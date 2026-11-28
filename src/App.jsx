@@ -570,9 +570,10 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Saturday, derby eve, and the eleven is all but written: Ngumoha on the right, Araujo at right-back, Isak
-          alone up front, with Munoz a late call on a knocked knee. Liverpool are fourth on twenty-one, Brighton play
-          this afternoon, and Everton wait at noon tomorrow without their captain.
+          Saturday night, and Liverpool lost ground without playing: Brentford won 4-0 at Old Trafford, Leeds beat
+          Coventry, and both now sit a single point behind them. Fourth on twenty-one, Iraola's side go to Everton at noon
+          tomorrow, ahead of Brighton and of Arsenal against City, with the eleven every preview has named and Munoz
+          still unconfirmed.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +606,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Saturday</span>,{" "}
-              and the derby has narrowed to a single knee. Munoz missed Friday's session and was due to try again this morning;
-              RotoWire calls it a late fitness decision, and by breakfast nobody had reported how it went. The previews have
-              stopped waiting for him. RotoWire, The False 9 and FotMob all start Ngumoha on the right, and on the other side all
-              three now start Grealish, with Keane in for the banned Tarkowski. Moyes says his captain will be missed for his
-              leadership; Chris Sutton thinks that absence is what swings it. Further off, a call from deadline day is still
-              ringing: Liverpool, Ben Jacobs reports, remain keen on Lamine Camara for January. Tomorrow at noon, the only
-              forecast that counts is the one that kicks off.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
+              the table did the talking. Brentford ended a wait that began in 1937 with four goals at Old Trafford, Leeds put
+              three past Coventry, and the gap beneath fourth-placed Liverpool is now one point. Nothing about the derby has
+              changed, and everything about it has. The eleven is the one the Liverpool Echo's three writers all named on
+              Saturday night, Araujo at right-back, Ngumoha wide, Isak alone, and Munoz's knee is still a question nobody has
+              answered in public. Everton will be without Tarkowski and, perhaps, with Grealish. Then Sunday hands the table
+              to Brighton at five past two and to Arsenal and City at half past four. Liverpool kick off first, which is either
+              a privilege or a burden, and by lunchtime everyone will know which.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: the last training session; Grealish, after all; a phone
-              call on deadline day; five away, none lost; and three o'clock at the Amex. The derby kicks off at noon on Sunday.
+              five dispatches from the writers who never clock off: since 1937; hoping for a bench; provided he is ready; a
+              derby of his own; and nothing before half-time. The derby kicks off at noon on Sunday.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3830,7 +3831,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        One knee, one morning, one derby.
+        First to kick off, one point to spare.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",

@@ -1,4 +1,4 @@
-// ─── Liverpool FC Player Data (2026-27 Season · Updated 28 November 2026 (morning)) ──────
+// ─── Liverpool FC Player Data (2026-27 Season · Updated 28 November 2026 (evening)) ──────
 // Extracted from App.jsx — single source of truth for player, news, and RSS data
 
 // Statuses: "fit" | "injured" | "doubtful" | "recovering"
@@ -14,7 +14,7 @@
 export const PLAYERS = [
   // ── Goalkeepers ───────────────────────────────────────────────────────────
   {
-    id: 1, name: "Alisson Becker", number: 1, position: "GK", nationality: "🇧🇷 Brazil", age: 34, appearances: 32, goals: 0, assists: 0, cleanSheets: 10, xG: 0, tacklesPer90: 0, passCompletion: 82, progressiveCarries: 0.2, form: 6.5, status: "fit", injuryNote: "Sat Nov 28, morning - A derby start in all four previews read (RotoWire; The False 9; FotMob; Playmakerstats); AnfieldWatch, citing L'Equipe, links Lens's Robin Risser to the summer succession.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8amq961757087569.png",
+    id: 1, name: "Alisson Becker", number: 1, position: "GK", nationality: "🇧🇷 Brazil", age: 34, appearances: 32, goals: 0, assists: 0, cleanSheets: 10, xG: 0, tacklesPer90: 0, passCompletion: 82, progressiveCarries: 0.2, form: 6.5, status: "fit", injuryNote: "Sat Nov 28, evening - In goal in all three Liverpool Echo XIs published on Saturday night (via Yahoo Sports); his deal still runs only to the summer.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8amq961757087569.png",
     physical: { height: 191, weight: 91, pace: 48, acceleration: 45, sprintSpeed: 50 },
     career: [
       { years: "2008-2013", club: "Internacional", fee: null, type: "youth" },
@@ -24,7 +24,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 2, name: "Giorgi Mamardashvili", number: 25, position: "GK", nationality: "🇬🇪 Georgia", age: 26, appearances: 19, goals: 0, assists: 0, cleanSheets: 5, xG: 0, tacklesPer90: 0, passCompletion: 76, progressiveCarries: 0.1, form: 6.2, status: "fit", injuryNote: "Sat Nov 28, morning - AnfieldWatch calls his future unresolved while Alisson's deal runs to the summer; on the bench on Sunday.", image: "https://r2.thesportsdb.com/images/media/player/cutout/3yoja81757088527.png",
+    id: 2, name: "Giorgi Mamardashvili", number: 25, position: "GK", nationality: "🇬🇪 Georgia", age: 26, appearances: 19, goals: 0, assists: 0, cleanSheets: 5, xG: 0, tacklesPer90: 0, passCompletion: 76, progressiveCarries: 0.1, form: 6.2, status: "fit", injuryNote: "Sat Nov 28, evening - The No. 2 on the bench at Hill Dickinson; no Saturday news on his future.", image: "https://r2.thesportsdb.com/images/media/player/cutout/3yoja81757088527.png",
     physical: { height: 197, weight: 93, pace: 42, acceleration: 40, sprintSpeed: 44 },
     career: [
       { years: "2017-2021", club: "Dinamo Tbilisi", fee: null, type: "youth" },
@@ -36,7 +36,7 @@ export const PLAYERS = [
 
   // ── Defenders ─────────────────────────────────────────────────────────────
   {
-    id: 3, name: "Virgil van Dijk", number: 4, position: "DEF", nationality: "🇳🇱 Netherlands", age: 35, appearances: 43, goals: 6, assists: 1, cleanSheets: 11, xG: 3.2, tacklesPer90: 1.2, passCompletion: 92, progressiveCarries: 0.8, form: 7.4, status: "fit", injuryNote: "Sat Nov 28, morning - Starts in every derby XI read; Barry, six league goals from 7.40 expected (FotMob), is the assignment.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p97032.png",
+    id: 3, name: "Virgil van Dijk", number: 4, position: "DEF", nationality: "🇳🇱 Netherlands", age: 35, appearances: 43, goals: 6, assists: 1, cleanSheets: 11, xG: 3.2, tacklesPer90: 1.2, passCompletion: 92, progressiveCarries: 0.8, form: 7.4, status: "fit", injuryNote: "Sat Nov 28, evening - Leads the back four in every XI read; Liverpool have won the last three derbies, his 100th-minute winner deciding April's at this ground (Afrik-Foot).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p97032.png",
     physical: { height: 193, weight: 92, pace: 72, acceleration: 68, sprintSpeed: 75 },
     career: [
       { years: "2011-2013", club: "Groningen", fee: null, type: "youth" },
@@ -46,7 +46,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 5, name: "Joe Gomez", number: 2, position: "DEF", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 19, goals: 0, assists: 1, cleanSheets: 5, xG: 0.2, tacklesPer90: 1.3, passCompletion: 88, progressiveCarries: 1.5, form: 5.9, status: "fit", injuryNote: "Sat Nov 28, morning - Bench again in every Saturday-morning XI, the lone senior centre-back cover with Araujo wide.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p171287.png",
+    id: 5, name: "Joe Gomez", number: 2, position: "DEF", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 19, goals: 0, assists: 1, cleanSheets: 5, xG: 0.2, tacklesPer90: 1.3, passCompletion: 88, progressiveCarries: 1.5, form: 5.9, status: "fit", injuryNote: "Sat Nov 28, evening - Not in any Saturday-night XI; the senior centre-back on the bench while Araujo plays right-back.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p171287.png",
     physical: { height: 188, weight: 80, pace: 76, acceleration: 78, sprintSpeed: 74 },
     career: [
       { years: "2012-2015", club: "Charlton Athletic", fee: null, type: "youth" },
@@ -54,7 +54,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 7, name: "Milos Kerkez", number: 6, position: "DEF", nationality: "🇭🇺 Hungary", age: 22, appearances: 38, goals: 2, assists: 2, cleanSheets: 7, xG: 0.4, tacklesPer90: 2.0, passCompletion: 80, progressiveCarries: 4.8, form: 6.8, status: "fit", injuryNote: "Sat Nov 28, morning - Left-back in RotoWire's, The False 9's and FotMob's XIs, likely facing Röhl's side of Everton.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p544877.png",
+    id: 7, name: "Milos Kerkez", number: 6, position: "DEF", nationality: "🇭🇺 Hungary", age: 22, appearances: 38, goals: 2, assists: 2, cleanSheets: 7, xG: 0.4, tacklesPer90: 2.0, passCompletion: 80, progressiveCarries: 4.8, form: 6.8, status: "fit", injuryNote: "Sat Nov 28, evening - Left-back in all three Echo XIs and Sports Mole's, with O'Brien and Röhl on the side he faces.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p544877.png",
     physical: { height: 185, weight: 78, pace: 82, acceleration: 84, sprintSpeed: 80 },
     career: [
       { years: "2018-2021", club: "Györ", fee: null, type: "youth" },
@@ -65,7 +65,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 8, name: "Conor Bradley", number: 12, position: "DEF", nationality: "🇬🇧 N. Ireland", age: 23, appearances: 16, goals: 0, assists: 2, cleanSheets: 4, xG: 0.8, tacklesPer90: 2.6, passCompletion: 84, progressiveCarries: 5.1, form: 7.3, status: "injured", outSince: "2026-01-09", injuryNote: "Sat Nov 28, morning - Knee: back in training, Brit Brief reported on Friday evening, but not available on Sunday; 16 December at Bournemouth is the earliest named return (Liverpool Echo).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p492777.png",
+    id: 8, name: "Conor Bradley", number: 12, position: "DEF", nationality: "🇬🇧 N. Ireland", age: 23, appearances: 16, goals: 0, assists: 2, cleanSheets: 4, xG: 0.8, tacklesPer90: 2.6, passCompletion: 84, progressiveCarries: 5.1, form: 7.3, status: "injured", outSince: "2026-01-09", injuryNote: "Sat Nov 28, evening - Knee: among the long-term absentees in the club's derby team news (Liverpool FC); 16 December at Bournemouth remains the earliest named return (Liverpool Echo).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p492777.png",
     physical: { height: 180, weight: 72, pace: 83, acceleration: 85, sprintSpeed: 82 },
     career: [
       { years: "2019-2022", club: "Liverpool Academy", fee: null, type: "youth" },
@@ -74,7 +74,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 9, name: "Jeremie Frimpong", number: 30, position: "DEF", nationality: "🇳🇱 Netherlands", age: 25, appearances: 35, goals: 2, assists: 6, cleanSheets: 7, xG: 0.9, tacklesPer90: 2.2, passCompletion: 83, progressiveCarries: 3.8, form: 6.4, status: "fit", injuryNote: "Sat Nov 28, morning - Every preview read starts Araujo, so Frimpong is the specialist on the bench if Grealish gets at Liverpool's right.", image: "https://r2.thesportsdb.com/images/media/player/cutout/ehf7fi1757088020.png",
+    id: 9, name: "Jeremie Frimpong", number: 30, position: "DEF", nationality: "🇳🇱 Netherlands", age: 25, appearances: 35, goals: 2, assists: 6, cleanSheets: 7, xG: 0.9, tacklesPer90: 2.2, passCompletion: 83, progressiveCarries: 3.8, form: 6.4, status: "fit", injuryNote: "Sat Nov 28, evening - The bench right-back in every Saturday XI; Grealish, if Read Everton is right and he is fit, is why he may be needed.", image: "https://r2.thesportsdb.com/images/media/player/cutout/ehf7fi1757088020.png",
     physical: { height: 171, weight: 66, pace: 91, acceleration: 93, sprintSpeed: 89 },
     career: [
       { years: "2017-2019", club: "Manchester City Academy", fee: null, type: "youth" },
@@ -84,7 +84,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 10, name: "Giovanni Leoni", number: 15, position: "DEF", nationality: "🇮🇹 Italy", age: 19, appearances: 1, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 0, status: "injured", outSince: "2025-09-23", injuryNote: "Sat Nov 28, morning - Knee: training again after the ACL, Brit Brief reported on Friday, but not part of the derby picture.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8aws9t1766829004.png",
+    id: 10, name: "Giovanni Leoni", number: 15, position: "DEF", nationality: "🇮🇹 Italy", age: 19, appearances: 1, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 0, status: "injured", outSince: "2025-09-23", injuryNote: "Sat Nov 28, evening - Knee: listed long-term in the club's team news (Liverpool FC), training but out of the derby.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8aws9t1766829004.png",
     physical: { height: 190, weight: 82, pace: 70, acceleration: 68, sprintSpeed: 72 },
     career: [
       { years: "2020-2023", club: "Padova", fee: null, type: "youth" },
@@ -94,7 +94,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 11, name: "Jérémy Jacquet", number: 23, position: "DEF", nationality: "🇫🇷 France", age: 21, appearances: 7, goals: 1, assists: 0, cleanSheets: 3, xG: 0.2, tacklesPer90: 1.6, passCompletion: 86, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Sat Nov 28, morning - Van Dijk's partner in all four previews read; Everton have twelve league goals in eleven games (The False 9).", image: "https://r2.thesportsdb.com/images/media/player/cutout/d6qx171766136993.png",
+    id: 11, name: "Jérémy Jacquet", number: 23, position: "DEF", nationality: "🇫🇷 France", age: 21, appearances: 7, goals: 1, assists: 0, cleanSheets: 3, xG: 0.2, tacklesPer90: 1.6, passCompletion: 86, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Sat Nov 28, evening - One of four likely derby debutants, ESPN says, beside Van Dijk in every XI read.", image: "https://r2.thesportsdb.com/images/media/player/cutout/d6qx171766136993.png",
     physical: { height: 184, weight: 76, pace: 74, acceleration: 72, sprintSpeed: 75 },
     career: [
       { years: "2019-2024", club: "Rennes Academy", fee: null, type: "youth" },
@@ -103,7 +103,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 12, name: "Ifeanyi Ndukwe", number: 53, position: "DEF", nationality: "🇳🇬 Nigeria", age: 19, appearances: 2, goals: 0, assists: 0, cleanSheets: 1, xG: 0, tacklesPer90: 1.2, passCompletion: 82, progressiveCarries: 0.8, form: 6.3, status: "fit", injuryNote: "Sat Nov 28, morning - Levante loan; nothing new on Saturday morning.", image: "https://r2.thesportsdb.com/images/media/player/cutout/iagott1769030864.png",
+    id: 12, name: "Ifeanyi Ndukwe", number: 53, position: "DEF", nationality: "🇳🇬 Nigeria", age: 19, appearances: 2, goals: 0, assists: 0, cleanSheets: 1, xG: 0, tacklesPer90: 1.2, passCompletion: 82, progressiveCarries: 0.8, form: 6.3, status: "fit", injuryNote: "Sat Nov 28, evening - On loan at Levante; no Saturday report.", image: "https://r2.thesportsdb.com/images/media/player/cutout/iagott1769030864.png",
     physical: { height: 186, weight: 78, pace: 72, acceleration: 70, sprintSpeed: 73 },
     career: [
       { years: "2021-2025", club: "Liverpool Academy", fee: null, type: "youth" },
@@ -111,7 +111,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 32, name: "Kostas Tsimikas", number: 21, position: "DEF", nationality: "🇬🇷 Greece", age: 30, appearances: 6, goals: 0, assists: 3, cleanSheets: 1, xG: 0.2, tacklesPer90: 1.7, passCompletion: 79, progressiveCarries: 3.1, form: 5.8, status: "fit", injuryNote: "Sat Nov 28, morning - Kerkez's cover; none of the four previews read starts him.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p214285.png",
+    id: 32, name: "Kostas Tsimikas", number: 21, position: "DEF", nationality: "🇬🇷 Greece", age: 30, appearances: 6, goals: 0, assists: 3, cleanSheets: 1, xG: 0.2, tacklesPer90: 1.7, passCompletion: 79, progressiveCarries: 3.1, form: 5.8, status: "fit", injuryNote: "Sat Nov 28, evening - Not in any Saturday-night XI; Kerkez's cover at left-back.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p214285.png",
     physical: { height: 178, weight: 76, pace: 79, acceleration: 80, sprintSpeed: 78 },
     career: [
       { years: "2017-2020", club: "Olympiacos", fee: null, type: "senior" },
@@ -122,7 +122,7 @@ export const PLAYERS = [
 
   // ── Midfielders ───────────────────────────────────────────────────────────
   {
-    id: 13, name: "Alexis Mac Allister", number: 10, position: "MID", nationality: "🇦🇷 Argentina", age: 27, appearances: 41, goals: 2, assists: 4, cleanSheets: null, xG: 1.9, tacklesPer90: 1.9, passCompletion: 90, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Sat Nov 28, morning - In the pivot in RotoWire's, The False 9's and FotMob's derby XIs, beside Szoboszlai.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243016.png",
+    id: 13, name: "Alexis Mac Allister", number: 10, position: "MID", nationality: "🇦🇷 Argentina", age: 27, appearances: 41, goals: 2, assists: 4, cleanSheets: null, xG: 1.9, tacklesPer90: 1.9, passCompletion: 90, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Sat Nov 28, evening - In the pivot in every XI read, and one booking from a one-match ban (Liverpool FC).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243016.png",
     physical: { height: 174, weight: 72, pace: 68, acceleration: 70, sprintSpeed: 66 },
     career: [
       { years: "2013-2019", club: "Argentinos Juniors", fee: null, type: "youth" },
@@ -131,7 +131,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 14, name: "Ryan Gravenberch", number: 38, position: "MID", nationality: "🇳🇱 Netherlands", age: 24, appearances: 41, goals: 6, assists: 5, cleanSheets: null, xG: 3.1, tacklesPer90: 2.8, passCompletion: 91, progressiveCarries: 3.2, form: 7.2, status: "injured", outSince: "2026-11-03", injuryNote: "Sat Nov 28, morning - Heel: in a race against the clock, the Mirror says (via AOL); 101 Great Goals lists him a doubt and Brit Brief likely to miss out. Kept out here.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p441266.png",
+    id: 14, name: "Ryan Gravenberch", number: 38, position: "MID", nationality: "🇳🇱 Netherlands", age: 24, appearances: 41, goals: 6, assists: 5, cleanSheets: null, xG: 3.1, tacklesPer90: 2.8, passCompletion: 91, progressiveCarries: 3.2, form: 7.2, status: "injured", outSince: "2026-11-03", injuryNote: "Sat Nov 28, evening - Heel: expected to be unavailable for the derby, the club's team news says (Liverpool FC); Sports Mole lists him a doubt. Kept out here.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p441266.png",
     physical: { height: 190, weight: 80, pace: 74, acceleration: 76, sprintSpeed: 72 },
     career: [
       { years: "2010-2018", club: "Ajax Academy", fee: null, type: "youth" },
@@ -141,7 +141,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 15, name: "Dominik Szoboszlai", number: 8, position: "MID", nationality: "🇭🇺 Hungary", age: 25, appearances: 49, goals: 13, assists: 9, cleanSheets: null, xG: 6.2, tacklesPer90: 2.1, passCompletion: 86, progressiveCarries: 2.8, form: 7.6, status: "fit", injuryNote: "Sat Nov 28, morning - Beside Mac Allister in every derby XI read; the set-piece taker against a box Keane, not Tarkowski, will organise.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p424876.png",
+    id: 15, name: "Dominik Szoboszlai", number: 8, position: "MID", nationality: "🇭🇺 Hungary", age: 25, appearances: 49, goals: 13, assists: 9, cleanSheets: null, xG: 6.2, tacklesPer90: 2.1, passCompletion: 86, progressiveCarries: 2.8, form: 7.6, status: "fit", injuryNote: "Sat Nov 28, evening - Partners Mac Allister in all three Echo XIs; thirteen chances from set pieces, a league high (Opta Analyst).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p424876.png",
     physical: { height: 186, weight: 79, pace: 76, acceleration: 78, sprintSpeed: 74 },
     career: [
       { years: "2015-2018", club: "Liefering", fee: null, type: "youth" },
@@ -151,7 +151,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 17, name: "Wataru Endo", number: 3, position: "MID", nationality: "🇯🇵 Japan", age: 33, appearances: 14, goals: 0, assists: 1, cleanSheets: null, xG: 0.3, tacklesPer90: 3.1, passCompletion: 87, progressiveCarries: 1.2, form: 6.2, status: "fit", injuryNote: "Sat Nov 28, morning - Midfield depth while Gravenberch's heel stays undecided; Anfield Index links Lamine Camara for January.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p158983.png",
+    id: 17, name: "Wataru Endo", number: 3, position: "MID", nationality: "🇯🇵 Japan", age: 33, appearances: 14, goals: 0, assists: 1, cleanSheets: null, xG: 0.3, tacklesPer90: 3.1, passCompletion: 87, progressiveCarries: 1.2, form: 6.2, status: "fit", injuryNote: "Sat Nov 28, evening - Bench depth in midfield with Gravenberch expected to be unavailable (Liverpool FC).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p158983.png",
     physical: { height: 178, weight: 76, pace: 60, acceleration: 58, sprintSpeed: 62 },
     career: [
       { years: "2010-2012", club: "Yokohama F. Marinos", fee: null, type: "youth" },
@@ -163,7 +163,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 18, name: "Florian Wirtz", number: 7, position: "MID", nationality: "🇩🇪 Germany", age: 23, appearances: 33, goals: 6, assists: 7, cleanSheets: null, xG: 4.9, tacklesPer90: 1.0, passCompletion: 87, progressiveCarries: 4.1, form: 7.1, status: "fit", injuryNote: "Sat Nov 28, morning - At the ten in all four previews read; RotoWire tips Liverpool to win 2-1.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8t6bzo1757088899.png",
+    id: 18, name: "Florian Wirtz", number: 7, position: "MID", nationality: "🇩🇪 Germany", age: 23, appearances: 33, goals: 6, assists: 7, cleanSheets: null, xG: 4.9, tacklesPer90: 1.0, passCompletion: 87, progressiveCarries: 4.1, form: 7.1, status: "fit", injuryNote: "Sat Nov 28, evening - The ten in every XI read; twenty-nine open-play chances lead the league (Opta Analyst), and six goals and two assists in five games for club and country (Sports Mole).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8t6bzo1757088899.png",
     physical: { height: 176, weight: 70, pace: 78, acceleration: 82, sprintSpeed: 75 },
     career: [
       { years: "2015-2020", club: "1. FC Köln Academy", fee: null, type: "youth" },
@@ -172,7 +172,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 5, goals: 0, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-11-22", "2026-09-15"], injuryNote: "Sat Nov 28, morning - On the bench in every Saturday-morning XI, the first alternative in the pivot.", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
+    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 5, goals: 0, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-11-22", "2026-09-15"], injuryNote: "Sat Nov 28, evening - On ESPN's list of four likely derby debutants, from the bench in every Saturday XI.", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
     physical: { height: 178, weight: 68, pace: 74, acceleration: 76, sprintSpeed: 72 },
     career: [
       { years: "2020-2023", club: "Leicester City Academy", fee: null, type: "youth" },
@@ -182,7 +182,7 @@ export const PLAYERS = [
 
   // ── Forwards ──────────────────────────────────────────────────────────────
   {
-    id: 22, name: "Cody Gakpo", number: 18, position: "FWD", nationality: "🇳🇱 Netherlands", age: 27, appearances: 42, goals: 10, assists: 9, cleanSheets: null, xG: 7.1, tacklesPer90: 0.8, passCompletion: 81, progressiveCarries: 2.5, form: 7.0, status: "injured", outSince: "2026-11-22", injuryNote: "Sat Nov 28, morning - Calf: out of the derby with the problem from Netherlands duty, normally two or three weeks (Brit Brief; 101 Great Goals).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png",
+    id: 22, name: "Cody Gakpo", number: 18, position: "FWD", nationality: "🇳🇱 Netherlands", age: 27, appearances: 42, goals: 10, assists: 9, cleanSheets: null, xG: 7.1, tacklesPer90: 0.8, passCompletion: 81, progressiveCarries: 2.5, form: 7.0, status: "injured", outSince: "2026-11-22", injuryNote: "Sat Nov 28, evening - Muscle: ruled out of the derby by Iraola (Liverpool FC); Sports Mole calls it a calf problem, Afrik-Foot the soleus.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png",
     physical: { height: 189, weight: 82, pace: 80, acceleration: 82, sprintSpeed: 78 },
     career: [
       { years: "2007-2018", club: "PSV Academy", fee: null, type: "youth" },
@@ -191,7 +191,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 23, name: "Alexander Isak", number: 9, position: "FWD", nationality: "🇸🇪 Sweden", age: 27, appearances: 20, goals: 12, assists: 2, cleanSheets: null, xG: 9.6, tacklesPer90: 0.4, passCompletion: 76, progressiveCarries: 3.2, form: 7.5, status: "fit", injuryNote: "Sat Nov 28, morning - Seven league goals from 6.17 expected goals (FotMob); The False 9 tips him to score on Sunday.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
+    id: 23, name: "Alexander Isak", number: 9, position: "FWD", nationality: "🇸🇪 Sweden", age: 27, appearances: 20, goals: 12, assists: 2, cleanSheets: null, xG: 9.6, tacklesPer90: 0.4, passCompletion: 76, progressiveCarries: 3.2, form: 7.5, status: "fit", injuryNote: "Sat Nov 28, evening - The lone nine in every XI read; scored in six straight away games in all competitions but never yet in a derby (Afrik-Foot).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
     physical: { height: 192, weight: 80, pace: 82, acceleration: 80, sprintSpeed: 84 },
     career: [
       { years: "2014-2017", club: "AIK", fee: null, type: "youth" },
@@ -202,7 +202,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 24, name: "Hugo Ekitike", number: 22, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 41, goals: 18, assists: 5, cleanSheets: null, xG: 14.2, tacklesPer90: 0.4, passCompletion: 78, progressiveCarries: 2.1, form: 7.3, status: "injured", outSince: "2026-04-15", injuryNote: "Sat Nov 28, morning - Achilles: the return is still aimed at January, Brit Brief reported on Friday.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8za47v1757087851.png",
+    id: 24, name: "Hugo Ekitike", number: 22, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 41, goals: 18, assists: 5, cleanSheets: null, xG: 14.2, tacklesPer90: 0.4, passCompletion: 78, progressiveCarries: 2.1, form: 7.3, status: "injured", outSince: "2026-04-15", injuryNote: "Sat Nov 28, evening - Achilles: still aiming for January (Sports Mole); on the club's long-term list (Liverpool FC).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8za47v1757087851.png",
     physical: { height: 190, weight: 78, pace: 83, acceleration: 85, sprintSpeed: 82 },
     career: [
       { years: "2016-2020", club: "Reims Academy", fee: null, type: "youth" },
@@ -213,7 +213,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 25, name: "Rio Ngumoha", number: 48, position: "FWD", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 18, appearances: 13, goals: 2, assists: 2, cleanSheets: null, xG: 1.4, tacklesPer90: 0.3, passCompletion: 78, progressiveCarries: 3.5, form: 7.3, status: "fit", recentPlayedDates: ["2026-11-22", "2026-04-25", "2026-05-03", "2026-05-09", "2026-05-15"], injuryNote: "Sat Nov 28, morning - On the right in all four previews read, the starter if Munoz's late fitness test goes against him (RotoWire).", image: "https://r2.thesportsdb.com/images/media/player/cutout/ay5j761773955893.png",
+    id: 25, name: "Rio Ngumoha", number: 48, position: "FWD", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 18, appearances: 13, goals: 2, assists: 2, cleanSheets: null, xG: 1.4, tacklesPer90: 0.3, passCompletion: 78, progressiveCarries: 3.5, form: 7.3, status: "fit", recentPlayedDates: ["2026-11-22", "2026-04-25", "2026-05-03", "2026-05-09", "2026-05-15"], injuryNote: "Sat Nov 28, evening - Wide in all three Echo XIs, on the right in two of them (via Yahoo Sports); the Echo sees Munoz, if fit, only as bench depth.", image: "https://r2.thesportsdb.com/images/media/player/cutout/ay5j761773955893.png",
     physical: { height: 175, weight: 68, pace: 85, acceleration: 88, sprintSpeed: 83 },
     career: [
       { years: "2019-2024", club: "Chelsea Academy", fee: null, type: "youth" },
@@ -221,7 +221,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 31, name: "Lewis Koumas", number: 67, position: "FWD", nationality: "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales", age: 21, appearances: 7, goals: 2, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.3, passCompletion: 77, progressiveCarries: 1.8, form: 6.3, status: "fit", injuryNote: "Sat Nov 28, morning - Isak's only senior understudy; no preview starts him.", image: "",
+    id: 31, name: "Lewis Koumas", number: 67, position: "FWD", nationality: "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales", age: 21, appearances: 7, goals: 2, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.3, passCompletion: 77, progressiveCarries: 1.8, form: 6.3, status: "fit", injuryNote: "Sat Nov 28, evening - Not in any Saturday XI; the only senior alternative to Isak.", image: "",
     physical: { height: 180, weight: 73, pace: 80, acceleration: 81, sprintSpeed: 79 },
     career: [
       { years: "2013-", club: "Liverpool", fee: null, type: "youth" },
@@ -231,7 +231,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 26, name: "Federico Chiesa", number: 14, position: "FWD", nationality: "🇮🇹 Italy", age: 28, appearances: 12, goals: 1, assists: 1, cleanSheets: null, xG: 1.5, tacklesPer90: 0.6, passCompletion: 80, progressiveCarries: 2.2, form: 6.0, status: "fit", injuryNote: "Sat Nov 28, morning - The senior wide forward on the bench with Gakpo out and Munoz a late call.", image: "https://r2.thesportsdb.com/images/media/player/cutout/idecla1757087689.png",
+    id: 26, name: "Federico Chiesa", number: 14, position: "FWD", nationality: "🇮🇹 Italy", age: 28, appearances: 12, goals: 1, assists: 1, cleanSheets: null, xG: 1.5, tacklesPer90: 0.6, passCompletion: 80, progressiveCarries: 2.2, form: 6.0, status: "fit", injuryNote: "Sat Nov 28, evening - Senior wide cover on the bench, with Munoz unconfirmed and Gakpo out.", image: "https://r2.thesportsdb.com/images/media/player/cutout/idecla1757087689.png",
     physical: { height: 175, weight: 70, pace: 84, acceleration: 86, sprintSpeed: 82 },
     career: [
       { years: "2016-2020", club: "Fiorentina", fee: null, type: "senior" },
@@ -242,7 +242,7 @@ export const PLAYERS = [
 
   // ── Late additions ────────────────────────────────────────────────────────
   {
-    id: 27, name: "Freddie Woodman", number: 28, position: "GK", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 2, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 78, progressiveCarries: 0.1, form: 7.4, status: "fit", recentPlayedDates: ["2026-04-25", "2026-05-03"], injuryNote: "Sat Nov 28, morning - Third goalkeeper; nothing new on Saturday morning.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p155503.png",
+    id: 27, name: "Freddie Woodman", number: 28, position: "GK", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 2, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 78, progressiveCarries: 0.1, form: 7.4, status: "fit", recentPlayedDates: ["2026-04-25", "2026-05-03"], injuryNote: "Sat Nov 28, evening - Third goalkeeper; no change on Saturday.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p155503.png",
     physical: { height: 188, weight: 82, pace: 47, acceleration: 45, sprintSpeed: 50 },
     career: [
       { years: "2009-2013", club: "Crystal Palace Academy", fee: null, type: "youth" },
@@ -259,7 +259,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 28, name: "Victor Munoz", number: 21, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 3, goals: 1, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "doubtful", injuryNote: "Sat Nov 28, morning - Knee: a late fitness decision after missing Friday's session, his second knee problem of the season (RotoWire); 'no disruption in the knee', Iraola said on Friday (Liverpool FC).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
+    id: 28, name: "Victor Munoz", number: 21, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 3, goals: 1, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "doubtful", injuryNote: "Sat Nov 28, evening - Knee: still unconfirmed on Saturday night; the Liverpool Echo hopes he is 'passed fit to provide some attacking depth on the bench' (via Yahoo Sports). Missed Friday's session (Liverpool FC).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
     physical: { height: 178, weight: 71, pace: 86, acceleration: 88, sprintSpeed: 84 },
     career: [
       { years: "2018-2023", club: "Osasuna Academy", fee: null, type: "youth" },
@@ -269,7 +269,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 29, name: "Ronald Araujo", number: 33, position: "DEF", nationality: "🇺🇾 Uruguay", age: 27, appearances: 3, goals: 1, assists: 0, cleanSheets: 1, xG: 0.1, tacklesPer90: 1.8, passCompletion: 87, progressiveCarries: 1.1, form: 7.7, status: "fit", recentPlayedDates: ["2026-11-22", "2026-09-15"], injuryNote: "Sat Nov 28, morning - Right-back in all four previews read, a centre-back by trade who may face Grealish (The False 9).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg/330px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg",
+    id: 29, name: "Ronald Araujo", number: 33, position: "DEF", nationality: "🇺🇾 Uruguay", age: 27, appearances: 3, goals: 1, assists: 0, cleanSheets: 1, xG: 0.1, tacklesPer90: 1.8, passCompletion: 87, progressiveCarries: 1.1, form: 7.7, status: "fit", recentPlayedDates: ["2026-11-22", "2026-09-15"], injuryNote: "Sat Nov 28, evening - Right-back in every XI read and, ESPN says, one of four likely derby debutants; Grealish may be on his side.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg/330px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg",
     physical: { height: 188, weight: 79, pace: 78, acceleration: 74, sprintSpeed: 80 },
     career: [
       { years: "2016-2018", club: "Rentistas", fee: null, type: "youth" },
@@ -279,7 +279,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 30, name: "Bradley Barcola", number: 29, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 7, goals: 3, assists: 0, cleanSheets: null, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 6.0, status: "fit", injuryNote: "Sat Nov 28, morning - On the left in every derby XI read, opposite O'Brien and Röhl on Everton's right (The False 9).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/330px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg",
+    id: 30, name: "Bradley Barcola", number: 29, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 7, goals: 3, assists: 0, cleanSheets: null, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 6.0, status: "fit", injuryNote: "Sat Nov 28, evening - Wide in every XI read and, like Mac Allister, one booking from a ban (Liverpool FC); four assists in his last five appearances (Afrik-Foot).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/330px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg",
     physical: { height: 182, weight: 72, pace: 91, acceleration: 92, sprintSpeed: 90 },
     career: [
       { years: "2010-2020", club: "Lyon Academy", fee: null, type: "youth" },
@@ -423,7 +423,9 @@ export const COVER_IMAGE = {
   alt: "Editorial plate: an empty pitch under floodlights seen from the gantry, the white lines drawn in perspective through a low mist, the stand beyond in shadow.",
   focus: "Anfield, after dark",
   credit: "Editorial plate",
-  generatedAt: "2026-11-28T09:15:00Z",
+  generatedAt: "2026-11-28T23:15:00Z",
+  // Evening pass (Sat 28 November, cloud): NO LIVERPOOL MATCH since the morning edition, Tier 3; lead is Saturday's results, United 0-4 Brentford and Leeds 3-0 Coventry
+  // putting both a point behind Liverpool (Brentford FC; Sky Sports; ESPN). Not a photograph; plate carried, generatedAt re-stamped (STEP 7.5 not runnable in cloud).
   // Morning pass (Sat 28 November, cloud): NO MATCH since the evening edition, Tier 3; lead is derby eve, four previews agreeing on one Liverpool XI with Munoz a late
   // fitness call (RotoWire; The False 9; FotMob; Particle). Not a photograph; plate carried, generatedAt re-stamped (STEP 7.5 not runnable in cloud).
   // Evening pass (Fri 27 November, cloud): NO MATCH since the morning edition, Tier 3; lead is Iraola's press conference: no disruption in Munoz's knee, a big knock,
@@ -1233,26 +1235,27 @@ export const RESULTS = [
 // Refresh 2026-11-27 (Friday morning pass, cloud). Re-fetched from ESPN: byte-identical; the derby on Sunday is the next league game. LIVERPOOL fourth on twenty-one.
 // Refresh 2026-11-27 (Friday evening pass, cloud). Re-fetched from ESPN: Nottingham Forest 3-2 Chelsea tonight moves Forest to fourteenth on twelve and Sunderland to eighteenth. LIVERPOOL fourth on twenty-one.
 // Refresh 2026-11-28 (Saturday morning pass, cloud). Re-fetched from ESPN: byte-identical; Brighton v Newcastle, United v Brentford and Leeds v Coventry at 3pm, Ipswich v Villa at 5.30pm today. LIVERPOOL fourth on twenty-one.
+// Refresh 2026-11-28 (Saturday evening pass, cloud). Re-fetched from ESPN: United 0-4 Brentford and Leeds 3-0 Coventry put both on twenty, Brentford fifth; Ipswich and Villa drew; Bournemouth drop to seventh. Brighton v Newcastle is on Sunday, not Saturday. LIVERPOOL fourth on twenty-one, one clear.
 export const STANDINGS = [
   { pos: 1, team: "Arsenal", p: 11, w: 9, d: 1, l: 1, gd: 10, pts: 28, qualification: "UCL" },
   { pos: 2, team: "Brighton", p: 11, w: 7, d: 1, l: 3, gd: 17, pts: 22, qualification: "UCL" },
   { pos: 3, team: "Manchester City", p: 11, w: 7, d: 1, l: 3, gd: 8, pts: 22, qualification: "UCL" },
   { pos: 4, team: "Liverpool", p: 11, w: 6, d: 3, l: 2, gd: 8, pts: 21, qualification: "UCL", highlight: true },
-  { pos: 5, team: "Bournemouth", p: 11, w: 5, d: 3, l: 3, gd: 4, pts: 18, qualification: "UEL" },
-  { pos: 6, team: "Brentford", p: 11, w: 4, d: 5, l: 2, gd: 9, pts: 17 },
-  { pos: 7, team: "Leeds", p: 11, w: 4, d: 5, l: 2, gd: 5, pts: 17 },
+  { pos: 5, team: "Brentford", p: 12, w: 5, d: 5, l: 2, gd: 13, pts: 20, qualification: "UEL" },
+  { pos: 6, team: "Leeds", p: 12, w: 5, d: 5, l: 2, gd: 8, pts: 20 },
+  { pos: 7, team: "Bournemouth", p: 11, w: 5, d: 3, l: 3, gd: 4, pts: 18 },
   { pos: 8, team: "Chelsea", p: 12, w: 5, d: 1, l: 6, gd: -1, pts: 16 },
   { pos: 9, team: "Everton", p: 11, w: 4, d: 4, l: 3, gd: -2, pts: 16 },
   { pos: 10, team: "Tottenham", p: 11, w: 4, d: 3, l: 4, gd: 1, pts: 15 },
-  { pos: 11, team: "Hull", p: 11, w: 3, d: 5, l: 3, gd: 2, pts: 14 },
-  { pos: 12, team: "Aston Villa", p: 11, w: 3, d: 5, l: 3, gd: -3, pts: 14 },
+  { pos: 11, team: "Aston Villa", p: 12, w: 3, d: 6, l: 3, gd: -3, pts: 15 },
+  { pos: 12, team: "Hull", p: 11, w: 3, d: 5, l: 3, gd: 2, pts: 14 },
   { pos: 13, team: "Newcastle", p: 11, w: 3, d: 4, l: 4, gd: -3, pts: 13 },
   { pos: 14, team: "Nott'm Forest", p: 12, w: 3, d: 3, l: 6, gd: -5, pts: 12 },
-  { pos: 15, team: "Coventry", p: 11, w: 4, d: 0, l: 7, gd: -8, pts: 12 },
-  { pos: 16, team: "Fulham", p: 11, w: 2, d: 5, l: 4, gd: -2, pts: 11 },
-  { pos: 17, team: "Ipswich", p: 11, w: 3, d: 2, l: 6, gd: -7, pts: 11 },
+  { pos: 15, team: "Ipswich", p: 12, w: 3, d: 3, l: 6, gd: -7, pts: 12 },
+  { pos: 16, team: "Coventry", p: 12, w: 4, d: 0, l: 8, gd: -11, pts: 12 },
+  { pos: 17, team: "Fulham", p: 11, w: 2, d: 5, l: 4, gd: -2, pts: 11 },
   { pos: 18, team: "Sunderland", p: 11, w: 2, d: 3, l: 6, gd: -9, pts: 9, qualification: "REL" },
-  { pos: 19, team: "Manchester United", p: 11, w: 1, d: 5, l: 5, gd: -9, pts: 8, qualification: "REL" },
+  { pos: 19, team: "Manchester United", p: 12, w: 1, d: 5, l: 6, gd: -13, pts: 8, qualification: "REL" },
   { pos: 20, team: "Crystal Palace", p: 11, w: 2, d: 1, l: 8, gd: -15, pts: 7, qualification: "REL" },
 ];
 // ─── Standings Commentary (refreshed alongside STANDINGS by the skill) ─────
@@ -1265,153 +1268,143 @@ export const STANDINGS_COMMENTARY = {
   "source": "ESPN",
   "sourceUrl": "https://www.espn.com/soccer/table/_/league/eng.1",
   "matchweek": 11,
-  "generatedAt": "2026-11-28T09:15:00Z",
-  "overview": "Nothing has moved since Friday night, but Saturday afternoon can move it. Brighton, second on twenty-two with the league's best goal difference, host Newcastle at three o'clock and would go four points clear of Liverpool with a win before the derby (Newcastle United; ESPN). Brentford and Leeds, sixth and seventh on seventeen, play at Old Trafford and at home to Coventry at the same hour, and neither can pass Liverpool today. Arsenal remain six clear on twenty-eight and City third on twenty-two, while Liverpool, fourth on twenty-one, go to ninth-placed Everton at noon on Sunday.",
+  "generatedAt": "2026-11-28T23:15:00Z",
+  "overview": "Saturday tightened the table from below. Brentford's 4-0 at Old Trafford and Leeds's 3-0 over Coventry put both clubs on twenty from twelve games, one point behind fourth-placed Liverpool, with Brentford fifth on a goal difference of plus thirteen (ESPN; Brentford FC). Bournemouth slip to seventh on eighteen before they go to Fulham on Sunday afternoon. Liverpool play first, at Everton at noon; Brighton, second on twenty-two, host Newcastle at 2.05pm, and Arsenal, top on twenty-eight, host third-placed City at 4.30pm (Sky Sports; ESPN). At the bottom United stay nineteenth on eight, beaten by four goals in successive league games for the first time since 1963, Sky Sports reports.",
   "teams": {
-    "Liverpool": "Fourth on twenty-one; Everton away at noon on Sunday, by which time Brighton will have played.",
-    "Arsenal": "Top on twenty-eight, six clear of Brighton and City.",
-    "Brighton": "Second on twenty-two; home to Newcastle at 3pm on Saturday, where a win puts them four clear of Liverpool.",
-    "Manchester City": "Third on twenty-two, behind Brighton only on goal difference.",
-    "Bournemouth": "Fifth on eighteen, three behind Liverpool.",
-    "Brentford": "Sixth on seventeen; at Old Trafford on Saturday afternoon.",
-    "Leeds": "Seventh on seventeen; home to Coventry on Saturday, and at Anfield on 12 December.",
+    "Liverpool": "Fourth on twenty-one, one clear of Brentford and Leeds with a game in hand; at Everton at noon on Sunday.",
+    "Arsenal": "Top on twenty-eight; host City at 4.30pm on Sunday.",
+    "Brighton": "Second on twenty-two; home to Newcastle at 2.05pm on Sunday, not on Saturday as this morning's edition said.",
+    "Manchester City": "Third on twenty-two, level with Brighton; at the Emirates at 4.30pm on Sunday.",
+    "Brentford": "Fifth on twenty after a 4-0 at Old Trafford, their first win there since 1937 (Brentford FC).",
+    "Leeds": "Sixth on twenty after beating Coventry 3-0 (Blueprint); at Anfield on 12 December.",
+    "Bournemouth": "Seventh on eighteen, passed by two clubs on Saturday; at Fulham on Sunday afternoon.",
     "Chelsea": "Eighth on sixteen from twelve games; Liverpool's hosts next Saturday.",
-    "Everton": "Ninth on sixteen, five behind Liverpool; without the suspended Tarkowski for Sunday's noon derby.",
-    "Newcastle": "Thirteenth on thirteen; at Brighton on Saturday afternoon.",
-    "Sunderland": "Eighteenth on nine; at Anfield on Wednesday.",
-    "Manchester United": "Nineteenth on eight; home to Brentford on Saturday.",
-    "Crystal Palace": "Bottom on seven."
+    "Everton": "Ninth on sixteen, five behind Liverpool; Keane expected in for the banned Tarkowski at noon.",
+    "Aston Villa": "Eleventh on fifteen after a draw at Ipswich.",
+    "Newcastle": "Thirteenth on thirteen; at Brighton on Sunday afternoon.",
+    "Sunderland": "Eighteenth on nine; host Tottenham on Sunday, then at Anfield on Wednesday.",
+    "Manchester United": "Nineteenth on eight after losing 4-0 at home to Brentford in Pochettino's first home game (Sky Sports).",
+    "Crystal Palace": "Bottom on seven; home to Hull on Sunday."
   }
 };
 // ─── Dispatches (hand-curated long reads — separate from the wire feed) ────
 export const DISPATCHES = [
   {
     "n": "01",
-    "headline": "The Last Training Session.",
-    "byline": "Particle / RotoWire",
-    "dateline": "Kirkby · 28 November",
-    "category": "Injuries",
-    "body": "Saturday is the day the question gets answered, and by breakfast nobody had answered it. Victor Munoz missed Friday's session with the knee he hurt colliding with Spileers in Bruges, and Iraola's words were that he wanted to try today. RotoWire calls it a late fitness decision and notes it is his second knee problem of the season, after a knock at Brentford in October. There is no disruption in the knee, Iraola said on Friday, only a big knock (Liverpool FC). If he cannot go, every preview already has the answer: Rio Ngumoha on the right, where he finished the night in Belgium."
+    "headline": "Since 1937.",
+    "byline": "Brentford FC / Sky Sports",
+    "dateline": "Old Trafford · 28 November",
+    "category": "Race for Europe",
+    "body": "Liverpool did not play on Saturday and still finished it with less room than they started with. At Old Trafford Callum Wilson scored twice in the first half hour, Kristoffer Ajer added a third from a set piece and Kevin Schade a fourth in stoppage time: Brentford's first win there since February 1937, in Mauricio Pochettino's first home game in charge of United (Brentford FC; Sky Sports). At Elland Road, Leeds beat Coventry 3-0. Both clubs are now on twenty from twelve games, a point behind Liverpool, who have a game in hand and play it at noon tomorrow (ESPN)."
   },
   {
     "n": "02",
-    "headline": "Grealish, After All.",
-    "byline": "The False 9 / Read Liverpool",
-    "dateline": "Finch Farm · 27 November",
-    "category": "Football News",
-    "body": "Late on Friday the Everton team sheets in the previews changed by one name. The False 9, RotoWire and FotMob now start Jack Grealish on the left, behind Thierno Barry, with Tyrique George dropping out; only Playmakerstats still has George. Keane comes in beside Branthwaite for the banned Tarkowski, and Moyes did not pretend that is nothing: Tarky will be a miss, he said, because of his leadership. Chris Sutton, in his BBC column, thinks that same absence decides the game. It is his absence that swings it for me, he wrote, and he has Liverpool winning 2-1."
+    "headline": "Hoping For A Bench.",
+    "byline": "Liverpool Echo / Yahoo Sports",
+    "dateline": "Kirkby · 28 November",
+    "category": "Injuries",
+    "body": "Iraola said on Friday that Victor Munoz wanted to try on Saturday, and by Saturday night nobody outside the club had said whether he had. The Liverpool Echo's three writers, publishing late in the evening, did not wait for the answer. All three pick the same eleven, Ngumoha wide, Wirtz at the ten, Araujo at right-back, and the most any of them offers Munoz is a hope that he is passed fit to give some attacking depth from the bench. Gakpo is out and Gravenberch expected to be unavailable, the club's own team news says (Liverpool FC), so the bench is where the question now lives."
   },
   {
     "n": "03",
-    "headline": "A Phone Call On Deadline Day.",
-    "byline": "Anfield Index / Give Me Sport",
-    "dateline": "Liverpool · 28 November",
-    "category": "Transfers",
-    "body": "The window has been shut for three months and the most persistent Liverpool link of the autumn has not gone away. Ben Jacobs, via Anfield Index on Saturday morning, reports that Liverpool remain keen on Monaco's Lamine Camara for January; they called him on deadline day, and Chelsea's own late attempt failed. His manager, Filipe Luis, has already made the case: we are probably talking about one of the best midfielders in the world, he said. With Gravenberch's heel undecided and Endo and Nyoni the cover, the interest is not hard to explain. It is interest, though, not a bid."
+    "headline": "Provided He Is Ready.",
+    "byline": "Read Everton / ESPN",
+    "dateline": "Finch Farm · 28 November",
+    "category": "Football News",
+    "body": "Everton's Saturday team sheet is the one with a question mark on it. Read Everton's predicted eleven, published at seven in the evening, makes two changes from Brentford: Michael Keane for the suspended Tarkowski, and Jack Grealish for Tyrique George on the left, provided he is ready to start. Moyes says Keane has been in great form, though ESPN counts one league start in four appearances this season, and Tarkowski's red card was the first of his 351 Premier League games. The captain misses Villa on Wednesday and Fulham next Sunday as well. Harrison Armstrong may be the only Liverpool-born player to feature."
   },
   {
     "n": "04",
-    "headline": "Five Away, None Lost.",
-    "byline": "The False 9 / FotMob",
-    "dateline": "Hill Dickinson Stadium · 27 November",
-    "category": "Tactics",
-    "body": "Away from Anfield this season Liverpool have been the harder side to beat. The False 9 counts five league away games unbeaten, four of them won, and notes that Everton have scored twelve league goals in eleven matches. FotMob's match page sets the two centre-forwards side by side: Isak on seven league goals from 6.17 expected, Barry on six from 7.40. One is converting a little more than his chances suggest, the other a little less. Sunday at noon will say which of those numbers is the honest one, and whether a home crowd at an early kick-off can make up the difference."
+    "headline": "A Derby Of His Own.",
+    "byline": "AfricaSoccer / ESPN",
+    "dateline": "Kirkby · 27 November",
+    "category": "Manager",
+    "body": "Andoni Iraola has managed against Everton before, never in this fixture. On Friday he spoke about it as a newcomer might, which he is: very happy to be part of it, he said, and hoping to enjoy it, as long as Liverpool match Everton's effort and win their duels (AfricaSoccer). ESPN counts four Liverpool players likely to be playing their first Merseyside derby, Jacquet, Araujo, Barcola and Nyoni, and names the run a win would complete: four derbies in a row, last achieved in August 1991. Everton, for their part, have won one of their last fifteen home meetings (ESPN)."
   },
   {
     "n": "05",
-    "headline": "Three O'Clock At The Amex.",
-    "byline": "Newcastle United / ESPN",
-    "dateline": "Brighton · 28 November",
-    "category": "Race for Europe",
-    "body": "Liverpool will start Sunday knowing exactly where they stand, because the sides around them go first. Brighton, second on twenty-two with the best goal difference in the league, plus seventeen, host Newcastle at three o'clock this afternoon (Newcastle United; ESPN). A win would put them four clear of Liverpool before the derby. Brentford and Leeds, sixth and seventh on seventeen, are also out at three, at Old Trafford and at home to Coventry, and Ipswich host Villa at half past five. None of them can pass Liverpool today; Brighton can only stretch the gap."
+    "headline": "Nothing Before Half-Time.",
+    "byline": "Afrik-Foot / Sports Mole",
+    "dateline": "Hill Dickinson Stadium · 28 November",
+    "category": "Tactics",
+    "body": "The number that ought to shape Sunday's first half is two. That is how many league goals Everton have scored before the interval all season, the fewest in the division, and they have none at all in their last six league games (Afrik-Foot). At home they are sturdier, three wins, a draw and a defeat at Hill Dickinson, and Barry has six of their twelve league goals. Liverpool bring the league's leading open-play creator in Wirtz, twenty-nine chances (Opta Analyst), and four wins and a draw from five league trips (Afrik-Foot). Sports Mole goes 3-1 to Liverpool, Afrik-Foot 2-1."
   }
 ];
 export const NEWS_DIGEST = {
-  "generatedAt": "2026-11-28T09:15:00Z",
-  "summary": "Derby eve, and the overnight previews have settled on one Liverpool eleven: The False 9, RotoWire and FotMob all start Ngumoha on the right of a 4-2-3-1, with Victor Munoz a late fitness decision after missing Friday's session with his knee knock (RotoWire). As of Saturday morning no outlet has reported whether Munoz trained today; Gakpo is out and Gravenberch's heel is still a doubt (101 Great Goals; Mirror via AOL). The same previews now put Grealish, not George, on Everton's left, with Keane in for the suspended Tarkowski (The False 9). Away from Sunday, Anfield Index reports, citing Ben Jacobs, that Liverpool remain keen on Monaco's Lamine Camara for January. Liverpool are fourth on twenty-one, and Brighton, second, host Newcastle this afternoon (ESPN; Newcastle United).",
+  "generatedAt": "2026-11-28T23:15:00Z",
+  "summary": "Saturday evening, and the table tightened beneath Liverpool without them kicking a ball: Brentford won 4-0 at Old Trafford, their first win there since 1937, and Leeds beat Coventry 3-0, so both sit on twenty, one point behind fourth-placed Liverpool (Brentford FC; Sky Sports; Blueprint; ESPN). The noon derby at Everton now opens a Sunday on which Brighton host Newcastle at 2.05pm and Arsenal host City at 4.30pm (Sky Sports; ESPN). The Liverpool Echo's three writers, publishing on Saturday night, name the eleven every preview has named this week, Araujo at right-back and Ngumoha wide, and only hope Victor Munoz is fit for the bench (Liverpool Echo via Yahoo Sports). Gakpo is out and Gravenberch expected to be unavailable (Liverpool FC), while Read Everton's evening XI has Keane for the banned Tarkowski and Grealish in if he is ready.",
   "keyTopics": [
     {
-      "title": "Derby Eve: A Late Call On Munoz (Particle, today)",
-      "category": "injuries",
-      "detail": "Summarised early on Saturday by Particle: Liverpool will make a late call on Victor Munoz, whose knee Iraola said has 'no disruption' (Liverpool FC), while Gakpo misses out for two to three weeks. RotoWire, updated on Friday, notes it is his second knee problem of the season after a knock at Brentford in October; no Saturday session had been reported by this edition."
-    },
-    {
-      "title": "Camara Still Wanted For January (Anfield Index, today)",
-      "category": "transfers",
-      "detail": "Reported on Saturday morning, citing Ben Jacobs of Give Me Sport: Liverpool remain keen on Monaco midfielder Lamine Camara, having called him on deadline day, and Chelsea's late attempt failed. Monaco's Filipe Luis: 'We are probably talking about one of the best midfielders in the world.'"
-    },
-    {
-      "title": "Risser Named In Alisson Succession (AnfieldWatch, today)",
-      "category": "transfers",
-      "detail": "Published on Saturday, citing L'Equipe: Liverpool are in the running for Lens goalkeeper Robin Risser, 21, named Ligue 1's best goalkeeper last season, with PSG, Bayern, Inter and City also interested. Alisson's deal runs to the end of the season and Mamardashvili's future is unresolved."
-    },
-    {
-      "title": "Mohya On The Radar (Anfield Index, today)",
-      "category": "transfers",
-      "detail": "Reported on Saturday, citing talkSPORT: Liverpool are among the clubs tracking Borussia Mönchengladbach's 17-year-old playmaker Wael Mohya, alongside Bayern, Brighton and Barcelona. talkSPORT's Andy Brassell: 'Straight away it's clear that he's a pretty special talent.' Monitoring, not a move."
-    },
-    {
-      "title": "Brighton Can Go Four Clear Today (Newcastle United, today)",
+      "title": "Brentford And Leeds Close To A Point (Sky Sports, this evening)",
       "category": "matches",
-      "detail": "Scheduled for 3pm on Saturday: Brighton, second on twenty-two, host Newcastle before Liverpool play; United v Brentford and Leeds v Coventry are also at 3pm and Ipswich v Villa at 5.30pm (Newcastle United; sport-flash). No side below Liverpool can pass them today (ESPN)."
+      "detail": "Full time on Saturday afternoon: Manchester United 0-4 Brentford, Wilson scoring twice before Ajer and Schade added late goals, Brentford's first win at Old Trafford since 1937 (Brentford FC; Sky Sports); and Leeds 3-0 Coventry, Calvert-Lewin once and Longstaff twice (Blueprint). Both are on twenty from twelve games, a point and a game behind fourth-placed Liverpool (ESPN). Ipswich and Villa drew."
     },
     {
-      "title": "Grealish Back In The Everton XI (The False 9, 1d ago)",
+      "title": "Three Echo XIs, One Eleven (Liverpool Echo, tonight)",
+      "category": "tactics",
+      "detail": "Published late on Saturday night via Yahoo Sports: the Liverpool Echo's three writers all start Alisson; Araujo, Jacquet, Van Dijk, Kerkez; Mac Allister, Szoboszlai; Barcola, Wirtz, Ngumoha; Isak, one of them swapping the wide men. On Munoz: 'Hopefully Victor Munoz is passed fit to provide some attacking depth on the bench.'"
+    },
+    {
+      "title": "Grealish, Provided He Is Ready (Read Everton, this evening)",
       "category": "matches",
-      "detail": "Published late on Friday: The False 9, RotoWire and FotMob all start Grealish on the left of Everton's 4-2-3-1 behind Barry, with Keane beside Branthwaite; Playmakerstats (via Yahoo Sports) still has Tyrique George. Moyes: 'Tarky will be a miss because of his leadership.'"
+      "detail": "Published at 7pm on Saturday: Read Everton's predicted XI brings in Keane for the banned Tarkowski and Grealish for Tyrique George on the left, 'provided he is ready to start'. Tarkowski also misses Villa on Wednesday and Fulham next Sunday."
     },
     {
-      "title": "One Liverpool XI Across Four Previews (RotoWire; FotMob, 1d ago)",
+      "title": "Brighton Play Sunday, Not Saturday (Sky Sports, this evening)",
+      "category": "general",
+      "detail": "A correction to this morning's edition, checked on Saturday evening: Brighton v Newcastle kicks off at 2.05pm on Sunday, alongside Fulham v Bournemouth, and Arsenal host City at 4.30pm (Sky Sports; ESPN). Liverpool play first, at noon."
+    },
+    {
+      "title": "Pochettino's Home Debut Goes Wrong (Sky Sports, this evening)",
+      "category": "general",
+      "detail": "Reported after Saturday's 3pm games: 'Manchester United sank to another frightening low in Mauricio Pochettino's first home game in charge' (Sky Sports). United, beaten 4-0 at Anfield last Sunday, stay nineteenth on eight (ESPN)."
+    },
+    {
+      "title": "Everton's Empty First Halves (Afrik-Foot, today)",
       "category": "tactics",
-      "detail": "Published between Thursday and Friday night: RotoWire, The False 9, FotMob and Playmakerstats name the same eleven, Alisson; Araujo, Jacquet, Van Dijk, Kerkez; Mac Allister, Szoboszlai; Barcola, Wirtz, Ngumoha; Isak."
+      "detail": "Published on Saturday afternoon: Everton have two league goals before half-time all season, the fewest in the division, and none in their last six league games; Liverpool have four wins and a draw from five league trips, scoring in each (Afrik-Foot), which tips 2-1."
     },
     {
-      "title": "Sutton: Tarkowski's Absence 'Swings It' (Read Liverpool, 1d ago)",
+      "title": "Moyes On Keane: 'Great Form' (ESPN, today)",
       "category": "matches",
-      "detail": "Reported on Friday evening from his BBC column: Chris Sutton predicts a 2-1 Liverpool win, saying of the banned Everton captain: 'It is his absence that swings it for me because he is a real leader for Everton.' RotoWire also goes 2-1."
+      "detail": "Published on Saturday morning: Moyes says 'Michael Keane has been in great form' and 'we're not short there'; Keane has one league start in four appearances this season, and Tarkowski's red at Brentford was the first of his 351-game Premier League career (ESPN)."
     },
     {
-      "title": "Unbeaten In Five League Away Games (The False 9, 1d ago)",
+      "title": "Four Likely Derby Debutants (ESPN, today)",
       "category": "tactics",
-      "detail": "From Friday night's preview: Liverpool are unbeaten in five away league games, four of them wins, and Everton have twelve league goals in eleven games. Playmakerstats (via Yahoo Sports) counts 248 meetings in all, 102 won by Liverpool and 68 by Everton."
+      "detail": "Also from ESPN on Saturday: Jacquet, Araujo, Barcola and Nyoni are likely to play their first Merseyside derby, and a Liverpool win would be a fourth straight in the fixture, a run last completed in August 1991. Everton have won one of the last fifteen home meetings."
     },
     {
-      "title": "Isak And Barry, Goal For Goal (FotMob, 1d ago)",
-      "category": "tactics",
-      "detail": "Listed on FotMob's derby match page this week: Isak has seven league goals from 6.17 expected goals in ten appearances, Barry six from 7.40 in eleven, the visitor slightly ahead of his chances and the home striker slightly behind."
+      "title": "Iraola's First Derby (AfricaSoccer, today)",
+      "category": "general",
+      "detail": "Written up on Saturday morning from Friday's press conference, Iraola's first before a Merseyside derby: 'We have to be very competitive, do our part, win our duels,' he said, and 'I'm very happy to be part of it, and I hope I enjoy it.'"
     },
     {
-      "title": "Gravenberch 'In A Race Against The Clock' (Mirror via AOL, 1d ago)",
+      "title": "Predictions Lean Towards Liverpool (Sports Mole, today)",
+      "category": "matches",
+      "detail": "Updated early on Saturday: Sports Mole goes 3-1 to Liverpool, as does Anfield Index (via Yahoo Sports); dave.sport, whose preview is labelled AI-assisted, and Afrik-Foot go 2-1. The Opta supercomputer gave Liverpool 42.7 per cent on Friday (Opta Analyst)."
+    },
+    {
+      "title": "Barcola And Mac Allister On The Brink (Liverpool FC, 1d ago)",
       "category": "injuries",
-      "detail": "Published on Friday afternoon: the Mirror says Gravenberch's heel leaves him in a race against the clock for Sunday; 101 Great Goals calls him a doubt and Brit Brief says he is likely to miss out. The club lists him likely unavailable."
-    },
-    {
-      "title": "Leoni And Bradley Training Again (Brit Brief, 1d ago)",
-      "category": "injuries",
-      "detail": "Reported on Friday evening: Leoni, out since an ACL injury in September 2025, and Bradley, out since a January knee injury, are both back in training but not available on Sunday; Ekitike's Achilles return is still aimed at January."
+      "detail": "From the club's derby team news, published on Friday: Barcola and Mac Allister are each one yellow card from a one-match ban; Gakpo is out and Gravenberch expected to be unavailable, with Bradley, Ekitike and Leoni the long-term absentees (Liverpool FC)."
     }
   ],
   "sources": [
-    "Particle",
-    "RotoWire",
-    "Anfield Index",
-    "Give Me Sport",
-    "AnfieldWatch",
-    "L'Equipe",
-    "talkSPORT",
-    "Newcastle United",
-    "sport-flash",
-    "The False 9",
-    "FotMob",
-    "Playmakerstats",
+    "Sky Sports",
+    "Brentford FC",
+    "Blueprint",
+    "ESPN",
+    "Liverpool Echo",
     "Yahoo Sports",
-    "Read Liverpool",
-    "BBC",
-    "Mirror",
-    "AOL",
-    "101 Great Goals",
-    "Brit Brief",
-    "ESPN"
+    "Read Everton",
+    "Afrik-Foot",
+    "AfricaSoccer",
+    "Sports Mole",
+    "Anfield Index",
+    "dave.sport",
+    "Opta Analyst",
+    "Liverpool FC"
   ]
 };
 // ─────────────────────────────────────────────────────────────────────────────
@@ -1432,7 +1425,7 @@ export const NEWS_DIGEST = {
 // next edition and then into the auditor's blind spot.
 
 export const OPPOSITION = {
-  "generatedAt": "2026-11-28T09:15:00Z",
+  "generatedAt": "2026-11-28T23:15:00Z",
   "opponent": "Everton",
   "shortName": "Everton",
   "fixture": {
@@ -1445,32 +1438,38 @@ export const OPPOSITION = {
   "manager": "David Moyes (ToffeeWeb; Wikipedia)",
   "formation": "4-2-3-1",
   "leaguePosition": 9,
-  "summary": "Everton's Saturday is about the man they cannot pick: Moyes says Tarkowski 'will be a miss because of his leadership', and Keane is his replacement in The False 9's, RotoWire's and FotMob's XIs (The False 9). They are ninth on sixteen, five behind Liverpool (ESPN), five days on from a 4-0 at Brentford that The Stats Zone calls the heaviest defeat of Moyes's second spell. Twelve league goals in eleven games (The False 9) is a thin return for a side whose centre-forward, Barry, FotMob credits with 7.40 expected goals. Opta's supercomputer still gives them a thirty-two per cent chance (Opta Analyst). Off the pitch, The Athletic reports via Read Everton that Branthwaite's exit clause applies only in a summer window.",
-  "shape": "The overnight previews have converged on a 4-2-3-1 with Grealish restored on the left: O'Brien at right-back, Keane and Branthwaite inside, Armstrong and Garner as the pivot, Röhl, Dewsbury-Hall and Grealish behind Barry (The False 9; RotoWire; FotMob). Playmakerstats, via Yahoo Sports, is the outlier with Tyrique George instead of Grealish. Barry remains the reference point, involved in six of Everton's last seven league goals (SI).",
+  "summary": "Everton spent Saturday watching the clubs around them: Brentford, who beat them 4-0 on Monday, won by the same score at Old Trafford, and Leeds beat Coventry, so Moyes's ninth-placed side are now four points off fifth as well as five behind Liverpool (ESPN). His answer to Tarkowski's three-match ban is Keane, who 'has been in great form' but has one league start this season (ESPN), and Read Everton's Saturday-evening XI brings Grealish in for George 'provided he is ready to start'. Their problem is the first half: two league goals before the interval all season, the fewest in the division, and none in their last six (Afrik-Foot). At Hill Dickinson they are sturdier, three wins, a draw and a defeat (Afrik-Foot), yet they have beaten Liverpool once in fifteen home meetings (ESPN).",
+  "shape": "Read Everton (Saturday, 7pm) and Afrik-Foot both have the 4-2-3-1 with Keane beside Branthwaite, O'Brien at right-back, Armstrong and Garner as the pivot and Grealish on the left; Sports Mole keeps Tyrique George there, so the left flank is the one open selection. Röhl and Dewsbury-Hall complete the line behind Barry, who has six of Everton's twelve league goals and a hand in six of their last seven (Afrik-Foot).",
   "keyPlayers": [
     {
       "name": "Thierno Barry",
       "role": "Centre-forward",
-      "threat": "Six league goals from 7.40 expected goals (FotMob), ten in all competitions (Opta Analyst), and involved in six of Everton's last seven league goals (SI).",
-      "source": "FotMob / Opta Analyst / SI"
+      "threat": "Six of Everton's twelve league goals and involved in six of their last seven (Afrik-Foot); six league goals from 7.40 expected goals (FotMob).",
+      "source": "Afrik-Foot / FotMob"
     },
     {
-      "name": "Kiernan Dewsbury-Hall",
-      "role": "Attacking midfielder",
-      "threat": "Two league goals and an assist by 18 October (Read Everton); named behind Barry in every Friday XI (Opta Analyst; SI; Khel Now).",
-      "source": "Read Everton / Opta Analyst"
+      "name": "Michael Keane",
+      "role": "Centre-back",
+      "threat": "Tarkowski's replacement with one Premier League start in four appearances this season; Moyes: 'Michael Keane has been in great form' (ESPN).",
+      "source": "ESPN"
     },
     {
       "name": "Jack Grealish",
       "role": "Left winger",
-      "threat": "Restored to the left in The False 9's, RotoWire's and FotMob's XIs after a forty-five-minute cameo at Brentford; Moyes has asked his wide players for more goals and assists (Read Everton).",
-      "source": "The False 9 / Read Everton"
+      "threat": "Back from a disciplinary absence for the second 45 minutes at Brentford (Afrik-Foot); Read Everton starts him 'provided he is ready to start'.",
+      "source": "Afrik-Foot / Read Everton"
+    },
+    {
+      "name": "Kiernan Dewsbury-Hall",
+      "role": "Attacking midfielder",
+      "threat": "Two league goals and an assist by 18 October (Read Everton); behind Barry in Read Everton's, Sports Mole's and Afrik-Foot's XIs.",
+      "source": "Read Everton / Sports Mole"
     },
     {
       "name": "Jarrad Branthwaite",
       "role": "Centre-back",
-      "threat": "The senior centre-back with Tarkowski banned; valued above seventy million pounds (TEAMtalk via LiveScore), with an exit clause that applies only in summer (The Athletic via Read Everton).",
-      "source": "TEAMtalk via LiveScore / Read Everton"
+      "threat": "The senior centre-back with Tarkowski banned for three matches; valued above seventy million pounds (TEAMtalk via LiveScore).",
+      "source": "TEAMtalk via LiveScore / ESPN"
     }
   ],
   "predictedXI": [
@@ -1527,35 +1526,34 @@ export const OPPOSITION = {
       "note": "Premier League (ESPN)."
     }
   ],
-  "liverpoolAngle": "If Grealish starts, Everton's craft comes down their left, straight at Araujo, a centre-back by trade who is the right-back in every Liverpool XI read (RotoWire; The False 9; FotMob). Frimpong is the only specialist behind him, and SQUAD_LOAD rates right-back high with Bradley training but not competitive. At the other end Keane for Tarkowski removes Everton's organiser, which is the absence Chris Sutton says swings it (Read Liverpool). Barry against Van Dijk and Jacquet is the duel that matters, with Gomez the only senior centre-back cover, and Liverpool's set pieces, where Szoboszlai has created thirteen chances (Opta Analyst), are the obvious lever.",
+  "liverpoolAngle": "Everton's two first-half league goals all season (Afrik-Foot) argue for Liverpool starting fast, and a noon kick-off four days after Bruges, against a side with six days' rest (Afrik-Foot), argues the other way. If Grealish is fit, Everton's craft comes at Araujo, a centre-back playing right-back in every XI read (Liverpool Echo via Yahoo Sports), with Frimpong the only specialist behind him and right-back rated high in SQUAD_LOAD. Keane, with one league start this season (ESPN), replaces the organiser in Everton's box, which is where Szoboszlai's thirteen set-piece chances, a league high (Opta Analyst), become the lever. Barry against Van Dijk and Jacquet is still the duel that decides it, with Gomez the only senior centre-back cover.",
   "modelLine": {
     "source": "Opta supercomputer (Opta Analyst)",
     "liverpool": 42.7,
     "draw": 25.4,
     "opponent": 32,
-    "note": "Published by Opta Analyst on 27 November. RotoWire and Chris Sutton (BBC, via Read Liverpool) both predict 2-1 to Liverpool, as Khel Now did."
+    "note": "Opta supercomputer, published by Opta Analyst on 27 November. Scoreline calls since: Sports Mole and Anfield Index (via Yahoo Sports) 3-1 to Liverpool, Afrik-Foot and dave.sport 2-1."
   },
   "sources": [
-    "The False 9",
-    "RotoWire",
-    "FotMob",
-    "Playmakerstats via Yahoo Sports",
-    "Read Liverpool",
-    "Opta Analyst",
-    "SI",
     "Read Everton",
-    "The Athletic via Read Everton",
+    "Afrik-Foot",
+    "Sports Mole",
     "ESPN",
-    "The Stats Zone",
-    "ToffeeWeb",
-    "Khel Now"
+    "Liverpool Echo via Yahoo Sports",
+    "Anfield Index via Yahoo Sports",
+    "dave.sport",
+    "Opta Analyst",
+    "FotMob",
+    "TEAMtalk via LiveScore",
+    "The False 9",
+    "ToffeeWeb"
   ]
 };
 export const FORM_TRENDS = {
-  "generatedAt": "2026-11-28T09:15:00Z",
+  "generatedAt": "2026-11-28T23:15:00Z",
   "competition": "PL",
   "played": 11,
-  "headline": "Saturday adds no match, but it adds a cross-check. Planet Football's FotMob-sourced tables, published on 23 November, put Liverpool fourth in the league for expected-goal difference at plus 6.4, against plus 5.58 from the composite here across eleven games (18.99 for, 13.41 against). Isak's seven league goals from 6.17 expected (FotMob) say the finishing is in line with the chances, not running hot. Away from home the record is kinder still: five league away games unbeaten, four won (The False 9).",
+  "headline": "No Liverpool match on Saturday, so the underlying numbers did not move, but their context did. With Brentford and Leeds a point behind, the composite here still has Liverpool at plus 5.58 in expected-goal difference over eleven games (18.99 for, 13.41 against), and Planet Football's FotMob-sourced tables of 23 November ranked that fourth in the league. The away record is the strongest thread: four wins and a draw from five league trips, scoring in each (Afrik-Foot). Everton's is the opposite kind of number, two league goals before half-time all season (Afrik-Foot).",
   "diagnosis": [
     {
       "label": "Clean sheets, back to back",
@@ -1590,8 +1588,8 @@ export const FORM_TRENDS = {
     {
       "label": "The wings keep losing players",
       "severity": "high",
-      "source": "RotoWire / Liverpool Echo via Yahoo Sports",
-      "detail": "Munoz missed Friday's session and is a late fitness decision (RotoWire); Gakpo is out for 'normally two or three weeks' (Liverpool Echo via Yahoo Sports). Every derby XI read starts Barcola and Ngumoha, with Chiesa the senior cover."
+      "source": "Liverpool Echo via Yahoo Sports / Liverpool FC",
+      "detail": "Munoz was still unconfirmed on Saturday night, the Liverpool Echo only hoping he is 'passed fit to provide some attacking depth on the bench' (via Yahoo Sports); Gakpo is out (Liverpool FC). Every derby XI read starts Barcola and Ngumoha, with Chiesa the senior cover and Barcola one booking from a ban (Liverpool FC)."
     }
   ],
   "matches": [
@@ -1882,10 +1880,10 @@ export const FORM_TRENDS = {
     "note": "Premier League only, eleven games. xG for is 4.38 (United, Opta Analyst) plus 2.73 (Newcastle) plus 1.61 (Forest) plus 0.53 (Ipswich) plus 1.13 (Fulham) plus 1.57 (Bournemouth) plus 0.86 (City) plus 1.51 (Brentford) plus 0.87 (Brighton) plus 1.15 (Arsenal) plus 2.65 (Palace); xG against is 0.64 plus 1.43 plus 2.30 plus 0.72 plus 0.71 plus 0.76 plus 1.30 plus 0.85 plus 1.35 plus 0.96 plus 2.39. The Palace figures are The Transfer Hub's (2.39 being its 1.60 non-penalty figure plus its 0.79 for the penalty), the Brentford and Brighton figures are FotMob's, reported by SI, the City card's 1.30 is Sofascore's and the Arsenal card is LiveScore's; Opta's own figures replace them when published. Provenance caveat from 21 September stands: Opta's published season expected-goals-against figure through five games was 6.12 rather than the 5.92 those per-match cards summed to. Champions League and Carabao Cup cards are shown but not aggregated. First-half splits exist only for Forest and City among the league cards (and for the Tottenham Carabao Cup card) and are not aggregated."
   },
   "optaFacts": [
-    "Isak has seven Premier League goals from 6.17 expected goals this season; Barry has six from 7.40 (FotMob).",
-    "Liverpool are unbeaten in their last five Premier League away games, winning four (The False 9).",
-    "Everton have scored 12 Premier League goals in 11 games this season (The False 9).",
-    "Liverpool have won 102 of 248 meetings with Everton in all competitions, Everton 68 (Playmakerstats via Yahoo Sports)."
+    "Everton have scored two Premier League goals before half-time this season, the fewest in the division, and none in their last six league games (Afrik-Foot).",
+    "Liverpool are seeking a fourth successive Merseyside derby win for the first time since August 1991 (ESPN).",
+    "James Tarkowski's red card at Brentford was the first of his 351-game Premier League career (ESPN).",
+    "Isak has scored in six straight away games in all competitions but has yet to score in a Merseyside derby (Afrik-Foot)."
   ],
   "sources": [
     "The Stats Zone",
@@ -2000,34 +1998,35 @@ export const FORM_TRENDS = {
     "Last Word On Sports",
     "Read Everton",
     "Playmakerstats via Yahoo Sports",
-    "Particle"
+    "Particle",
+    "Afrik-Foot"
   ]
 };
 export const SQUAD_LOAD = {
-  "generatedAt": "2026-11-28T09:15:00Z",
-  "headline": "Saturday morning's only open question is the one Iraola left on Friday: whether Munoz's knee lets him train today. RotoWire calls him a late fitness decision, and no Saturday session had been reported by this edition. Gakpo is out and Gravenberch's heel is a race against the clock (Mirror via AOL), so the four previews read all start the same eleven, with Frimpong, Gomez, Nyoni, Endo and Chiesa among the senior bench.",
+  "generatedAt": "2026-11-28T23:15:00Z",
+  "headline": "Saturday night, and the one fitness question left is still unanswered in public: no outlet read has reported whether Munoz trained, and the Liverpool Echo's three writers only hope he makes the bench. The club's team news has Gakpo out and Gravenberch expected to be unavailable (Liverpool FC), so the eleven is the one every preview has named since Thursday, and Barcola and Mac Allister each carry one booking from a ban (Liverpool FC).",
   "minutesNote": "Premier League minutes are not published here yet. Eleven league games, five Champions League games and two Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated.",
   "unavailable": [
     {
       "name": "Victor Munoz",
       "issue": "Knee: a big knock from a collision with Spileers in Bruges, off on forty-two (Liverpool FC; Opta Analyst)",
-      "expected": "A late fitness decision for Everton (RotoWire); missed Friday's session and was due to try on Saturday (Liverpool FC)",
-      "note": "'No disruption in the knee', Iraola said on Friday (Liverpool FC); RotoWire notes his second knee problem of the season after an October knock at Brentford. PLAYERS status doubtful.",
-      "source": "RotoWire / Particle / Liverpool FC"
+      "expected": "Unconfirmed on Saturday night; the Liverpool Echo hopes he is 'passed fit to provide some attacking depth on the bench' (via Yahoo Sports)",
+      "note": "Missed Friday's session with a big knock (Liverpool FC); no Saturday training report found. RotoWire's late fitness decision stands. PLAYERS status doubtful.",
+      "source": "Liverpool Echo via Yahoo Sports / Liverpool FC / RotoWire"
     },
     {
       "name": "Ryan Gravenberch",
       "issue": "Heel problem (early November), described as pain in the fascia (Sports News Blitz)",
-      "expected": "Likely unavailable for Everton (Liverpool FC); Iraola: 'It's going to be difficult. I cannot say no'",
-      "note": "The Mirror (via AOL) calls it a race against the clock; 101 Great Goals lists him a doubt, Brit Brief likely to miss out.",
-      "source": "Liverpool FC / Mirror via AOL / 101 Great Goals / Brit Brief"
+      "expected": "Expected to be unavailable for Everton (Liverpool FC); Iraola: 'It's going to be difficult. I cannot say no'",
+      "note": "Sports Mole and Afrik-Foot list the heel as a doubt; dave.sport calls him unlikely to play.",
+      "source": "Liverpool FC / Sports Mole / Afrik-Foot / dave.sport"
     },
     {
       "name": "Cody Gakpo",
       "issue": "Soleus (calf) injury on Netherlands duty",
       "expected": "Out of Everton away; 'this kind of injury is normally two or three weeks' (Iraola, Liverpool Echo via Yahoo Sports)",
-      "note": "Iraola on Friday: 'Cody definitely not.' Picked up against Germany on Netherlands duty.",
-      "source": "Liverpool Echo via Yahoo Sports / Liverpool FC"
+      "note": "Sports Mole calls it a calf problem, Afrik-Foot the soleus; the club's team news calls it a muscle injury (Liverpool FC).",
+      "source": "Liverpool FC / Sports Mole / Afrik-Foot"
     },
     {
       "name": "Hugo Ekitike",
@@ -2091,8 +2090,8 @@ export const SQUAD_LOAD = {
       "name": "Rio Ngumoha",
       "issue": "No injury",
       "status": "Took over on the right in Bruges after Munoz went off (Read Liverpool)",
-      "note": "All four previews read start him on the right at Everton (RotoWire; The False 9; FotMob; Playmakerstats).",
-      "source": "Read Liverpool / RotoWire / The False 9 / FotMob"
+      "note": "Wide in all three Liverpool Echo XIs published on Saturday night (via Yahoo Sports), and in Sports Mole's and Afrik-Foot's.",
+      "source": "Read Liverpool / Liverpool Echo via Yahoo Sports / Sports Mole"
     }
   ],
   "startersLastMatch": {
@@ -2117,27 +2116,27 @@ export const SQUAD_LOAD = {
     {
       "position": "Centre-back",
       "level": "critical",
-      "detail": "Critical. Van Dijk and Jacquet in all four previews read; with Araujo at right-back Gomez is the lone senior centre-back on the bench, and Leoni is training but not available (Brit Brief)."
+      "detail": "Critical. Van Dijk and Jacquet in every XI read through Saturday night (Liverpool Echo via Yahoo Sports); Gomez the lone senior centre-back on the bench while Araujo plays wide, and Leoni on the long-term list (Liverpool FC)."
     },
     {
       "position": "Wide forward",
       "level": "high",
-      "detail": "High. Gakpo out and Munoz a late fitness decision (RotoWire): Barcola and Ngumoha start in all four previews read (RotoWire; The False 9; FotMob; Playmakerstats), Chiesa the senior cover."
+      "detail": "High. Munoz unconfirmed on Saturday night and Gakpo out (Liverpool FC); Barcola and Ngumoha start in all three Echo XIs, Chiesa the senior cover, and Barcola is one booking from a ban (Liverpool FC)."
     },
     {
       "position": "Right-back",
       "level": "high",
-      "detail": "High. Araujo, a centre-back by trade, starts at right-back in all four previews, likely against Grealish; Frimpong the alternative, Bradley training but not competitive (Brit Brief)."
+      "detail": "High. Araujo at right-back in every XI read, with Grealish on Everton's left if he is ready (Read Everton); Frimpong the only specialist on the bench, Bradley on the long-term list (Liverpool FC)."
     },
     {
       "position": "Central midfield",
       "level": "high",
-      "detail": "High. Gravenberch's heel a race against the clock (Mirror via AOL); Mac Allister and Szoboszlai the pivot in every preview, Nyoni and Endo behind them."
+      "detail": "High. Gravenberch expected to be unavailable (Liverpool FC); Mac Allister, one booking from a ban, and Szoboszlai the pivot, Nyoni and Endo behind them."
     },
     {
       "position": "Centre-forward",
       "level": "high",
-      "detail": "High. Isak and Koumas the only senior nines; Ekitike's plan 'has always been January' (Liverpool Echo via Yahoo Sports)."
+      "detail": "High. Isak and Koumas the only senior nines; Ekitike still aiming for January (Sports Mole)."
     },
     {
       "position": "Left-back",
@@ -2277,31 +2276,31 @@ export const SQUAD_LOAD = {
   ]
 };
 export const SEASON_PROJECTION = {
-  "generatedAt": "2026-11-28T09:15:00Z",
+  "generatedAt": "2026-11-28T23:15:00Z",
   "played": 11,
   "points": 21,
   "pointsPerGame": 1.91,
   "projectedPoints": 73,
-  "projectedFinish": "Above Champions League par on current pace, and fourth in the table as of Saturday morning",
-  "headline": "The pace is unchanged on Saturday morning: twenty-one points from eleven games is 1.91 a game, seventy-three over a season (ESPN). Brighton can stretch the gap above Liverpool to four this afternoon without touching that arithmetic. Eleven games is still a small sample; this is a pace, not a forecast.",
+  "projectedFinish": "Above Champions League par on current pace, and fourth in the table on Saturday night, one point clear of fifth",
+  "headline": "Twenty-one points from eleven games is still 1.91 a game and seventy-three over a season (ESPN), but Saturday changed what sits beneath it: Brentford and Leeds, on twenty from twelve games, have closed to a point without passing Liverpool, who keep a game in hand on both. Eleven games is a small sample; this is a pace, not a forecast.",
   "thresholds": [
     {
       "label": "Champions League (top 4)",
       "points": 68,
       "gap": 0,
-      "note": "Historical par for the last Champions League place in recent seasons. Cleared by five on current pace; Liverpool are fourth as of Saturday morning, before Brighton host Newcastle (ESPN; Newcastle United)."
+      "note": "Historical par for the last Champions League place in recent seasons. Cleared by five on current pace; Liverpool are fourth on Saturday night, one point above Brentford and Leeds (ESPN)."
     },
     {
       "label": "Europa League (5th)",
       "points": 60,
       "gap": 0,
-      "note": "Fifth-place par, where Bournemouth sit on eighteen. Cleared by thirteen on current pace."
+      "note": "Fifth-place par, where Brentford now sit on twenty from twelve games. Cleared by thirteen on current pace."
     },
     {
       "label": "Conference League (6th-7th)",
       "points": 55,
       "gap": 0,
-      "note": "Sixth to seventh place par, often decided by cup outcomes as much as league finish. Cleared by eighteen on current pace."
+      "note": "Sixth to seventh place par, Leeds's and Bournemouth's ground on Saturday night; often decided by cup outcomes as much as league finish. Cleared by eighteen on current pace."
     },
     {
       "label": "Safety",
@@ -2341,8 +2340,8 @@ export const SEASON_PROJECTION = {
       "opponent": "Leeds",
       "home": true,
       "competition": "PL",
-      "oppPosition": 7,
-      "difficulty": "medium"
+      "oppPosition": 6,
+      "difficulty": "hard"
     },
     {
       "date": "2026-12-19",
@@ -2357,11 +2356,11 @@ export const SEASON_PROJECTION = {
       "opponent": "Hull",
       "home": false,
       "competition": "PL",
-      "oppPosition": 11,
+      "oppPosition": 12,
       "difficulty": "medium"
     }
   ],
-  "runInVerdict": "Everton tomorrow, Sunderland on Wednesday and Chelsea next Saturday make a week that could shape December. Seven points from the three would mean twenty-eight from fourteen, a pace of seventy-six; two points would leave Liverpool on twenty-three and exposed to Bournemouth, Brentford and Leeds behind them. Sunderland, eighteenth, are the one fixture of the three the table calls easy.",
+  "runInVerdict": "Everton at noon, Sunderland on Wednesday and Chelsea next Saturday now come with Brentford and Leeds a point behind. Seven points from the three would mean twenty-eight from fourteen, a pace of seventy-six; two would leave Liverpool on twenty-three and liable to be passed by either. Leeds, sixth after Saturday, become the one hard fixture of the next six by this board's rule, at Anfield on 12 December.",
   "sources": [
     "ESPN",
     "SI",
@@ -2398,6 +2397,7 @@ export const SEASON_PROJECTION = {
     "AFP via Yahoo Sports",
     "Last Word On Sports",
     "Read Everton",
-    "Newcastle United"
+    "Newcastle United",
+    "Blueprint"
   ]
 };
