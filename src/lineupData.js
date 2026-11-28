@@ -514,7 +514,7 @@ export const SLOT_RATIONALE = {
   LAM: "Sat Nov 28, evening - Barcola, on the left in two of the three Echo XIs, one writer flipping him right; one booking from a ban (Liverpool FC). Medium.",
   CAM: "Sat Nov 28, evening - Wirtz, at the ten in every XI; twenty-nine open-play chances, a league high (Opta Analyst). High.",
   RAM: "Sat Nov 28, evening - Ngumoha, on the right in two of the three Echo XIs; Munoz unconfirmed on Saturday night, the Echo hoping only for a bench place. Medium.",
-  ST: "Sat Nov 28, evening - Isak, the lone nine everywhere; scored in six straight away games in all competitions (Afrik-Foot). High.",
+  ST: "Sat Nov 28, evening - Isak, the lone nine everywhere; scored in six straight away appearances in all competitions (Afrik-Foot). High.",
 };
 
 // ─── Alternatives per slot ──────────────────────────────────────────────────

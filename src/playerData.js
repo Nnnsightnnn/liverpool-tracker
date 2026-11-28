@@ -191,7 +191,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 23, name: "Alexander Isak", number: 9, position: "FWD", nationality: "🇸🇪 Sweden", age: 27, appearances: 20, goals: 12, assists: 2, cleanSheets: null, xG: 9.6, tacklesPer90: 0.4, passCompletion: 76, progressiveCarries: 3.2, form: 7.5, status: "fit", injuryNote: "Sat Nov 28, evening - The lone nine in every XI read; scored in six straight away games in all competitions but never yet in a derby (Afrik-Foot).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
+    id: 23, name: "Alexander Isak", number: 9, position: "FWD", nationality: "🇸🇪 Sweden", age: 27, appearances: 20, goals: 12, assists: 2, cleanSheets: null, xG: 9.6, tacklesPer90: 0.4, passCompletion: 76, progressiveCarries: 3.2, form: 7.5, status: "fit", injuryNote: "Sat Nov 28, evening - The lone nine in every XI read; scored in six straight away appearances in all competitions but never yet in a derby (Afrik-Foot).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
     physical: { height: 192, weight: 80, pace: 82, acceleration: 80, sprintSpeed: 84 },
     career: [
       { years: "2014-2017", club: "AIK", fee: null, type: "youth" },
@@ -1271,7 +1271,7 @@ export const STANDINGS_COMMENTARY = {
   "generatedAt": "2026-11-28T23:15:00Z",
   "overview": "Saturday tightened the table from below. Brentford's 4-0 at Old Trafford and Leeds's 3-0 over Coventry put both clubs on twenty from twelve games, one point behind fourth-placed Liverpool, with Brentford fifth on a goal difference of plus thirteen (ESPN; Brentford FC). Bournemouth slip to seventh on eighteen before they go to Fulham on Sunday afternoon. Liverpool play first, at Everton at noon; Brighton, second on twenty-two, host Newcastle at 2.05pm, and Arsenal, top on twenty-eight, host third-placed City at 4.30pm (Sky Sports; ESPN). At the bottom United stay nineteenth on eight, beaten by four goals in successive league games for the first time since 1963, Sky Sports reports.",
   "teams": {
-    "Liverpool": "Fourth on twenty-one, one clear of Brentford and Leeds with a game in hand; at Everton at noon on Sunday.",
+    "Liverpool": "Fourth on twenty-one, one clear of Brentford and Leeds, who have played a game more; at Everton at noon on Sunday.",
     "Arsenal": "Top on twenty-eight; host City at 4.30pm on Sunday.",
     "Brighton": "Second on twenty-two; home to Newcastle at 2.05pm on Sunday, not on Saturday as this morning's edition said.",
     "Manchester City": "Third on twenty-two, level with Brighton; at the Emirates at 4.30pm on Sunday.",
@@ -1295,7 +1295,7 @@ export const DISPATCHES = [
     "byline": "Brentford FC / Sky Sports",
     "dateline": "Old Trafford · 28 November",
     "category": "Race for Europe",
-    "body": "Liverpool did not play on Saturday and still finished it with less room than they started with. At Old Trafford Callum Wilson scored twice in the first half hour, Kristoffer Ajer added a third from a set piece and Kevin Schade a fourth in stoppage time: Brentford's first win there since February 1937, in Mauricio Pochettino's first home game in charge of United (Brentford FC; Sky Sports). At Elland Road, Leeds beat Coventry 3-0. Both clubs are now on twenty from twelve games, a point behind Liverpool, who have a game in hand and play it at noon tomorrow (ESPN)."
+    "body": "Liverpool did not play on Saturday and still finished it with less room than they started with. At Old Trafford Callum Wilson scored twice in the first half hour, Kristoffer Ajer added a third from a set piece and Kevin Schade a fourth in stoppage time: Brentford's first win there since February 1937, in Mauricio Pochettino's first home game in charge of United (Brentford FC; Sky Sports). At Elland Road, Leeds beat Coventry 3-0. Both clubs are now on twenty from twelve games, a point behind Liverpool, who have played a game fewer and play their twelfth at noon tomorrow (ESPN)."
   },
   {
     "n": "02",
@@ -1883,7 +1883,7 @@ export const FORM_TRENDS = {
     "Everton have scored two Premier League goals before half-time this season, the fewest in the division, and none in their last six league games (Afrik-Foot).",
     "Liverpool are seeking a fourth successive Merseyside derby win for the first time since August 1991 (ESPN).",
     "James Tarkowski's red card at Brentford was the first of his 351-game Premier League career (ESPN).",
-    "Isak has scored in six straight away games in all competitions but has yet to score in a Merseyside derby (Afrik-Foot)."
+    "Isak has scored in six straight away appearances in all competitions but has yet to score in a Merseyside derby (Afrik-Foot)."
   ],
   "sources": [
     "The Stats Zone",
@@ -2282,7 +2282,7 @@ export const SEASON_PROJECTION = {
   "pointsPerGame": 1.91,
   "projectedPoints": 73,
   "projectedFinish": "Above Champions League par on current pace, and fourth in the table on Saturday night, one point clear of fifth",
-  "headline": "Twenty-one points from eleven games is still 1.91 a game and seventy-three over a season (ESPN), but Saturday changed what sits beneath it: Brentford and Leeds, on twenty from twelve games, have closed to a point without passing Liverpool, who keep a game in hand on both. Eleven games is a small sample; this is a pace, not a forecast.",
+  "headline": "Twenty-one points from eleven games is still 1.91 a game and seventy-three over a season (ESPN), but Saturday changed what sits beneath it: Brentford and Leeds, on twenty from twelve games, have closed to a point without passing Liverpool, who have played a game fewer than both. Eleven games is a small sample; this is a pace, not a forecast.",
   "thresholds": [
     {
       "label": "Champions League (top 4)",
