@@ -256,12 +256,12 @@ export const PLAYER_EVIDENCE = {
   22: "Muscle · back 2 Dec (The False 9)",
   23: "Derby nine · 10 in 16, no derby goal",
   24: "Achilles · no return date",
-  25: "Derby right · scored v United",
+  25: "Derby wide · scored v United",
   26: "Bench · wide cover",
   27: "Third goalkeeper",
   28: "Knee · listed injured Sunday",
   29: "Derby RB · every Sunday XI",
-  30: "Derby left · one card from ban",
+  30: "Derby wide · one card from ban",
   31: "Bench · Isak's understudy",
   32: "Bench · Kerkez's cover",
 };
@@ -514,9 +514,9 @@ export const SLOT_RATIONALE = {
   RB: "Sun Nov 29, morning - Araujo, right-back in every Sunday XI (Anfield Index; The Football Faithful); Grealish likely opposite. Frimpong the alternative. Medium.",
   LDM: "Sun Nov 29, morning - Szoboszlai, in the pivot on Sunday morning (Anfield Index); Gravenberch 'still troubled by heel pain', Nyoni next. Medium.",
   RDM: "Sun Nov 29, morning - Mac Allister, beside Szoboszlai in both Sunday XIs; one booking from a ban with Michael Oliver refereeing. High.",
-  LAM: "Sun Nov 29, morning - Barcola, on the left in Anfield Index's Sunday XI; one booking from a ban (Liverpool FC). Medium.",
+  LAM: "Sun Nov 29, morning - Barcola, wide in both Sunday XIs, held on the left; one booking from a ban (Liverpool FC). Medium.",
   CAM: "Sun Nov 29, morning - Wirtz, the ten in both Sunday XIs; scored in successive games (The Football Faithful). High.",
-  RAM: "Sun Nov 29, morning - Ngumoha, on the right in Anfield Index's Sunday XI; Munoz listed among the injured, Chiesa the cover. Medium.",
+  RAM: "Sun Nov 29, morning - Ngumoha, wide in both Sunday XIs, held on the right; Munoz listed among the injured, Chiesa the cover. Medium.",
   ST: "Sun Nov 29, morning - Isak, the lone nine everywhere; ten goals in sixteen games, none yet in a derby (The Football Faithful; The Standard). High.",
 };
 

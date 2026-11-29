@@ -1281,12 +1281,12 @@ export const STANDINGS_COMMENTARY = {
     "Brentford": "Fifth on twenty, the Europa League place, having played twelve.",
     "Leeds": "Sixth on twenty from twelve; at Anfield on 12 December.",
     "Bournemouth": "Seventh on eighteen; at Fulham at 2.05pm with a chance to go back above Leeds and Brentford.",
-    "Chelsea": "Eighth on sixteen from twelve; Liverpool's next league opponents, on Saturday.",
+    "Chelsea": "Eighth on sixteen from twelve; at home to Liverpool on Saturday 5 December, after Sunderland.",
     "Everton": "Ninth on sixteen; without Tarkowski and with one derby win in ten (The Football Faithful).",
     "Newcastle": "Thirteenth on thirteen; at Brighton this afternoon.",
     "Sunderland": "Eighteenth on nine; Tottenham at home today, then Anfield on Wednesday.",
     "Manchester United": "Nineteenth on eight after Saturday's 4-0 home defeat to Brentford.",
-    "Crystal Palace": "Bottom on seven; Hull visit on Sunday."
+    "Crystal Palace": "Bottom on seven; Hull visit today."
   }
 };
 // ─── Dispatches (hand-curated long reads — separate from the wire feed) ────
@@ -1344,12 +1344,12 @@ export const NEWS_DIGEST = {
     {
       "title": "Gravenberch's Heel Still Sore (Anfield Index, today)",
       "category": "injuries",
-      "detail": "In Anfield Index's team news published at 7.20am on Sunday (via Yahoo Sports): Gravenberch is 'still troubled by heel pain', and Munoz is listed among the injured, having been expected to try to train over the weekend. Gakpo and Ekitike are out; Bradley and Leoni are doubts."
+      "detail": "In Anfield Index's team news published at 7.20am on Sunday (via Yahoo Sports): Gravenberch is 'still troubled by heel pain', and Munoz is listed among the injured, having been expected to try to train over the weekend. Gakpo and Ekitike are out; Bradley and Leoni remain long-term absentees (Liverpool FC)."
     },
     {
       "title": "Same Eleven, Sunday Edition (Anfield Index, today)",
       "category": "tactics",
-      "detail": "Also on Sunday morning, Anfield Index's predicted XI: Alisson; Araujo, Jacquet, Van Dijk, Kerkez; Mac Allister, Szoboszlai; Barcola, Wirtz, Ngumoha; Isak, the side that has scored seven in two games, it notes."
+      "detail": "Also on Sunday morning, Anfield Index's predicted XI: Alisson; Araujo, Jacquet, Van Dijk, Kerkez; Mac Allister, Szoboszlai; Barcola, Wirtz and Ngumoha behind Isak, the side that has scored seven in two games, it notes."
     },
     {
       "title": "Keane Or O'Brien Beside Branthwaite (Dave.Sport, today)",
@@ -1547,7 +1547,7 @@ export const FORM_TRENDS = {
   "generatedAt": "2026-11-29T09:45:00Z",
   "competition": "PL",
   "played": 11,
-  "headline": "Matchday, and the numbers that go into it are the ones the last two games built: three straight wins in all competitions, ten scored and one conceded (The Football Faithful), on top of a league composite of plus 5.58 in expected-goal difference over eleven games (18.99 for, 13.41 against), which Planet Football's FotMob-sourced tables of 23 November ranked fourth. Away from home Liverpool are unbeaten in five league games, four of them won (The False 9). Everton's league attack has twelve goals from eleven games (The False 9). The derby's own numbers arrive after full time and will be added only when a named source publishes them.",
+  "headline": "Matchday, and the numbers that go into it are the ones the last two games built: three straight wins in all competitions, ten scored and one conceded (The Football Faithful), on top of a league composite of plus 5.58 in expected-goal difference over eleven games (18.99 for, 13.41 against). Away from home Liverpool are unbeaten in five league games, four of them won (The False 9). Everton's league attack has twelve goals from eleven games (The False 9). The derby's own numbers arrive after full time and will be added only when a named source publishes them.",
   "diagnosis": [
     {
       "label": "Clean sheets, back to back",
@@ -1583,7 +1583,7 @@ export const FORM_TRENDS = {
       "label": "The wings keep losing players",
       "severity": "high",
       "source": "Liverpool Echo via Yahoo Sports / Liverpool FC",
-      "detail": "Munoz was still unconfirmed on Saturday night, the Liverpool Echo only hoping he is 'passed fit to provide some attacking depth on the bench' (via Yahoo Sports); Gakpo is out (Liverpool FC). Every derby XI read starts Barcola and Ngumoha, with Chiesa the senior cover and Barcola one booking from a ban (Liverpool FC)."
+      "detail": "Munoz is listed among the injured in Anfield Index's Sunday-morning team news (via Yahoo Sports) and Gakpo is out (Liverpool FC). Every Sunday XI read starts Barcola and Ngumoha, with Chiesa the senior cover and Barcola one booking from a ban (Liverpool FC)."
     }
   ],
   "matches": [
