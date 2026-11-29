@@ -235,32 +235,33 @@ export const FORMATIONS = {
 // Wed Nov 25 (evening): all 27 refreshed after Club Brugge 0-3 Liverpool (ESPN; Opta Analyst; Liverpool FC; Read Liverpool); re-pointed at Everton, PL, Sun 29 Nov.
 // Thu Nov 26 (morning): all 27 refreshed for Munoz's assessment day (Read Everton), the Echo's return dates (via Yahoo Sports) and The False 9's Ngumoha call.
 // Fri Nov 27 (morning): all 27 refreshed for Marca's Munoz report (via CaughtOffside), RotoWire's and The Stats Zone's derby XIs and the Van Dijk contract report.
+// Sun Nov 29 (morning, matchday): all 27 refreshed for Anfield Index's and The Football Faithful's Sunday-morning team news.
 export const PLAYER_EVIDENCE = {
-  1:  "Derby GK · all three Echo XIs",
-  2:  "Bench · No. 2 behind Alisson",
-  3:  "Derby LCB · Barry's six of 12",
-  5:  "Bench · the senior CB cover",
-  7:  "Derby LB · every XI read",
-  8:  "Knee · long-term, not in squad",
-  9:  "Bench · RB specialist v Grealish",
-  10: "ACL · training, no derby role",
-  11: "Derby RCB · likely derby debut",
-  12: "Levante loan · no change",
-  13: "Derby pivot · one card from ban",
-  14: "Heel · expected to miss Everton",
-  15: "Derby pivot · 13 set-piece chances",
-  17: "Midfield depth · bench",
-  18: "Derby ten · 29 open-play chances",
-  20: "Bench · possible derby debut",
-  22: "Muscle · out of the derby",
-  23: "Derby nine · no derby goal yet",
-  24: "Achilles · aiming for January",
-  25: "Derby wide · all three Echo XIs",
-  26: "Bench · senior wide cover",
-  27: "Third goalkeeper · bench",
-  28: "Knee · unconfirmed Saturday night",
-  29: "Derby RB · likely derby debut",
-  30: "Derby LW · one card from ban",
+  1:  "Derby GK · Sunday XIs agree",
+  2:  "Bench · Alisson's No. 2",
+  3:  "Derby LCB · 2 defeats in 31",
+  5:  "Bench · lone senior CB spare",
+  7:  "Derby LB · v O'Brien if Keane in",
+  8:  "Knee · stepping up training",
+  9:  "Bench · only specialist RB",
+  10: "ACL · stepping up training",
+  11: "Derby RCB · Barry duel",
+  12: "Levante loan · no Sunday news",
+  13: "Derby pivot · Oliver, one card",
+  14: "Heel · 'still troubled'",
+  15: "Derby pivot · set-piece taker",
+  17: "Bench · midfield depth",
+  18: "Derby ten · scored in last two",
+  20: "Bench · not in Sunday XIs",
+  22: "Muscle · back 2 Dec (The False 9)",
+  23: "Derby nine · 10 in 16, no derby goal",
+  24: "Achilles · no return date",
+  25: "Derby right · scored v United",
+  26: "Bench · wide cover",
+  27: "Third goalkeeper",
+  28: "Knee · listed injured Sunday",
+  29: "Derby RB · every Sunday XI",
+  30: "Derby left · one card from ban",
   31: "Bench · Isak's understudy",
   32: "Bench · Kerkez's cover",
 };
@@ -475,6 +476,8 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 //   decision (RotoWire), Ngumoha held at RAM. Levels unchanged. All 27 evidence strings and ten rationales refreshed. Overall Medium.
 // Sat Nov 28 (evening): no personnel change. The Liverpool Echo's three Saturday-night XIs (via Yahoo Sports), Sports Mole and Afrik-Foot name these eleven; Munoz
 //   unconfirmed, the Echo hoping only for a bench place; Gravenberch expected to be unavailable (Liverpool FC). Levels unchanged. All 27 evidence strings and ten rationales refreshed. Overall Medium.
+// Sun Nov 29 (morning, matchday): no personnel change. Anfield Index (7.20am) and The Football Faithful (6.43am, both via Yahoo Sports) name these eleven; Gravenberch
+//   'still troubled by heel pain', Munoz listed injured (Anfield Index). Levels unchanged. All 27 evidence strings and ten rationales refreshed. Overall Medium.
 // ─── Per-slot confidence levels ─────────────────────────────
 // Populated by the lineup predictor; hand-set initially. Keyed by the 4-2-3-1
 // slot keys. These read as confidence that the slot's occupant STARTS AGAINST EVERTON AWAY (PL, Sun 29 Nov, 12pm GMT; re-pointed Wed Nov 25 evening after Club Brugge 0-3 Liverpool. Previously Club Brugge away, UCL, Wed 25 Nov; re-pointed Sun Nov 22 evening after Liverpool 4-0 Manchester United. Previously Manchester United at home, PL, Sun 22 Nov; re-pointed Sun Nov 8 evening after Crystal Palace 1-3 Liverpool: RB High to Medium with Frimpong possibly back, CAM Medium to High, LDM stays Low on Szoboszlai's knee. Previously Crystal Palace away, PL, Sun 8 Nov; reviewed Sun Nov 8 morning, no level change, previews split two-two at LDM; reviewed Sat Nov 7 evening, LDM Medium to Low. Previously Fenerbahçe away, UCL, Wed 4 Nov; re-pointed Sun Nov 1 evening after Liverpool 0-1 Arsenal: baseline is the Anfield XI, rotation for Palace on Sunday expected, so GK, LB, RCB, RB, LAM Medium and LDM, RAM Low. Previously Arsenal at home, PL, Sun 1 Nov; re-pointed Wed Oct 28 evening after Liverpool 1-1 Chelsea, 6-5 pens: GK, LB, RCB, LDM, ST High, the rest Medium. Previously Chelsea at home, Carabao Cup, Wed 28 Oct; re-pointed Sun Oct 25 evening after Liverpool 2-0 Brighton: CAM and LAM Low, GK, LB, ST Medium for cup rotation. Previously Brighton at home, PL, Sun 25 Oct; reviewed Sun Oct 25 morning, no level change; reviewed Sat Oct 24 morning, no level change; reviewed Thu Oct 22 evening, no level change; reviewed Thu Oct 22 morning, no level change; reviewed Wed Oct 21 evening, no level change; reviewed Wed Oct 21 morning, no level change; re-pointed Tue Oct 20 evening after Liverpool 4-3 Villarreal. Previously Villarreal at home (UCL, Tue 20 Oct; re-pointed Sat Oct 17 evening after Brentford 1-2 Liverpool: LDM Gravenberch High, CAM Wirtz High, RCB High, ST Isak Medium, RAM Medium. Previously Brentford away; Sat Oct 17 morning: CAM High to Medium, three Echo writers pick Szoboszlai there; RAM Medium to Low, all four Echo writers pick Ngumoha; re-pointed Wed 14 Oct evening after LASK 3-6 Liverpool; previously LASK Linz, and before that Manchester City at
@@ -505,16 +508,16 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, is the target.
 export const SLOT_RATIONALE = {
-  LB: "Sat Nov 28, evening - Kerkez, at left-back in all three Liverpool Echo XIs (via Yahoo Sports) and Sports Mole's; Tsimikas the cover. Medium.",
-  LCB: "Sat Nov 28, evening - Van Dijk, in every XI read through Saturday night; Barry has six of Everton's twelve league goals (Afrik-Foot). High.",
-  RCB: "Sat Nov 28, evening - Jacquet, a likely derby debutant (ESPN), beside Van Dijk in every XI; Gomez the only senior cover. Medium.",
-  RB: "Sat Nov 28, evening - Araujo, another likely derby debutant (ESPN), at right-back in every XI; Read Everton starts Grealish opposite him if he is ready. Frimpong the alternative. Medium.",
-  LDM: "Sat Nov 28, evening - Szoboszlai, in the pivot in all three Echo XIs; Gravenberch expected to be unavailable (Liverpool FC), Nyoni next. Medium.",
-  RDM: "Sat Nov 28, evening - Mac Allister, beside Szoboszlai everywhere and one booking from a ban (Liverpool FC). High.",
-  LAM: "Sat Nov 28, evening - Barcola, on the left in two of the three Echo XIs, one writer flipping him right; one booking from a ban (Liverpool FC). Medium.",
-  CAM: "Sat Nov 28, evening - Wirtz, at the ten in every XI; twenty-nine open-play chances, a league high (Opta Analyst). High.",
-  RAM: "Sat Nov 28, evening - Ngumoha, on the right in two of the three Echo XIs; Munoz unconfirmed on Saturday night, the Echo hoping only for a bench place. Medium.",
-  ST: "Sat Nov 28, evening - Isak, the lone nine everywhere; scored in six straight away appearances in all competitions (Afrik-Foot). High.",
+  LB: "Sun Nov 29, morning - Kerkez, left-back in Sunday's Anfield Index and Football Faithful XIs; O'Brien stays right if Keane starts (Dave.Sport). Tsimikas the cover. Medium.",
+  LCB: "Sun Nov 29, morning - Van Dijk, in every Sunday XI; Liverpool have lost two of their last 31 league meetings with Everton (The False 9). High.",
+  RCB: "Sun Nov 29, morning - Jacquet, beside Van Dijk in both Sunday-morning XIs; Gomez the only senior cover, Leoni still only stepping up training. Medium.",
+  RB: "Sun Nov 29, morning - Araujo, right-back in every Sunday XI (Anfield Index; The Football Faithful); Grealish likely opposite. Frimpong the alternative. Medium.",
+  LDM: "Sun Nov 29, morning - Szoboszlai, in the pivot on Sunday morning (Anfield Index); Gravenberch 'still troubled by heel pain', Nyoni next. Medium.",
+  RDM: "Sun Nov 29, morning - Mac Allister, beside Szoboszlai in both Sunday XIs; one booking from a ban with Michael Oliver refereeing. High.",
+  LAM: "Sun Nov 29, morning - Barcola, on the left in Anfield Index's Sunday XI; one booking from a ban (Liverpool FC). Medium.",
+  CAM: "Sun Nov 29, morning - Wirtz, the ten in both Sunday XIs; scored in successive games (The Football Faithful). High.",
+  RAM: "Sun Nov 29, morning - Ngumoha, on the right in Anfield Index's Sunday XI; Munoz listed among the injured, Chiesa the cover. Medium.",
+  ST: "Sun Nov 29, morning - Isak, the lone nine everywhere; ten goals in sixteen games, none yet in a derby (The Football Faithful; The Standard). High.",
 };
 
 // ─── Alternatives per slot ──────────────────────────────────────────────────
@@ -540,7 +543,7 @@ export const ALTERNATIVES = {
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
   level: "Medium",
-  generated_at: "2026-11-28T23:15:00Z",
-  reason: "Sat Nov 28, evening. Everton away, Premier League, Sunday 12pm GMT. No personnel change: the Liverpool Echo's three writers (Saturday night, via Yahoo Sports), Sports Mole and Afrik-Foot all name these eleven players, Araujo at right-back with Barcola and Ngumoha wide, one Echo writer swapping the flanks. Munoz is unconfirmed, the Echo hoping he makes the bench, and Gravenberch is expected to be unavailable (Liverpool FC). Eight of these eleven started the 3-0 at Club Brugge (Liverpool FC).",
+  generated_at: "2026-11-29T09:45:00Z",
+  reason: "Sun Nov 29, morning, matchday. Everton away, Premier League, 12pm GMT. No personnel change: Anfield Index's Sunday-morning XI (7.20am, via Yahoo Sports) and The Football Faithful's (6.43am) name these eleven players, Araujo at right-back with Barcola and Ngumoha wide. Gravenberch is 'still troubled by heel pain' and Munoz is listed among the injured (Anfield Index). Eight of these eleven started the 3-0 at Club Brugge (Liverpool FC); the team sheet is due an hour before kick-off.",
 };
 
