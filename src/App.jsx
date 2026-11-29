@@ -607,8 +607,8 @@ function CoverView({ onJump }) {
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
               <span style={{ fontStyle: "italic", color: T.red }}>Evening</span>,{" "}
-              and the 249th Merseyside derby has gone into the book as 1-1, which is how eleven of Everton's last fifteen
-              home league meetings with Liverpool have ended. It began as the visitors wanted, Szoboszlai finishing from
+              and the 249th Merseyside derby has gone into the book as 1-1, the eleventh draw in Everton's last fifteen
+              home league meetings with Liverpool (Opta Analyst). It began as the visitors wanted, Szoboszlai finishing from
               Wirtz's pass after five minutes, and turned on one swing of Frimpong's leg at a free kick he was only there to
               defend because Araujo had a fever. Liverpool then had the ball, the shots and the better of the expected goals,
               and Isak had the chance that should have won it. Iraola called it not a good point, and nobody in red argued.

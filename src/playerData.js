@@ -172,7 +172,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 5, goals: 0, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-11-22", "2026-09-15"], injuryNote: "Sun Nov 29, evening - On for Ngumoha on fifty-eight at Everton (SI), then booked for stopping a counter (Dave.Sport).", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
+    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 5, goals: 0, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Sun Nov 29, evening - On for Ngumoha on fifty-eight at Everton (SI), then booked for stopping a counter (Dave.Sport).", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
     physical: { height: 178, weight: 68, pace: 74, acceleration: 76, sprintSpeed: 72 },
     career: [
       { years: "2020-2023", club: "Leicester City Academy", fee: null, type: "youth" },
@@ -259,7 +259,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 28, name: "Victor Munoz", number: 21, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 3, goals: 1, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "fit", injuryNote: "Sun Nov 29, evening - Made the derby bench after missing Friday's session (The False 9) and replaced Barcola on seventy-four (SI); available again.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
+    id: 28, name: "Victor Munoz", number: 21, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 3, goals: 1, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "fit", recentPlayedDates: ["2026-11-29"], injuryNote: "Sun Nov 29, evening - Made the derby bench after missing Friday's session (The False 9) and replaced Barcola on seventy-four (SI); available again.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
     physical: { height: 178, weight: 71, pace: 86, acceleration: 88, sprintSpeed: 84 },
     career: [
       { years: "2018-2023", club: "Osasuna Academy", fee: null, type: "youth" },
@@ -269,7 +269,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 29, name: "Ronald Araujo", number: 33, position: "DEF", nationality: "🇺🇾 Uruguay", age: 27, appearances: 3, goals: 1, assists: 0, cleanSheets: 1, xG: 0.1, tacklesPer90: 1.8, passCompletion: 87, progressiveCarries: 1.1, form: 7.7, status: "fit", recentPlayedDates: ["2026-11-22", "2026-09-15"], injuryNote: "Sun Nov 29, evening - A fever kept him out of the starting XI at Everton (The False 9; Brit Brief); on for Frimpong on seventy-four (SI). Iraola: 'We could get at least 20 minutes' (Football Today).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg/330px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg",
+    id: 29, name: "Ronald Araujo", number: 33, position: "DEF", nationality: "🇺🇾 Uruguay", age: 27, appearances: 3, goals: 1, assists: 0, cleanSheets: 1, xG: 0.1, tacklesPer90: 1.8, passCompletion: 87, progressiveCarries: 1.1, form: 7.7, status: "fit", recentPlayedDates: ["2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Sun Nov 29, evening - A fever kept him out of the starting XI at Everton (The False 9; Brit Brief); on for Frimpong on seventy-four (SI). Iraola: 'We could get at least 20 minutes' (Football Today).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg/330px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg",
     physical: { height: 188, weight: 79, pace: 78, acceleration: 74, sprintSpeed: 80 },
     career: [
       { years: "2016-2018", club: "Rentistas", fee: null, type: "youth" },
@@ -1317,7 +1317,7 @@ export const DISPATCHES = [
     "byline": "Brit Brief / The False 9",
     "dateline": "Hill Dickinson Stadium · 29 November",
     "category": "Injuries",
-    "body": "The team sheet changed the derby an hour before it began. Ronald Araujo, the right-back every preview had named, had been fighting a fever for days and was fit only for the bench (The False 9; Brit Brief). Frimpong started instead, and Grealish, back in Everton's XI, gave him a long afternoon (Football Today). Munoz made the bench after missing Friday's session and came on with sixteen minutes left; Araujo followed him on, Nyoni had replaced Ngumoha just before the hour (SI). Gravenberch was not in the squad. Sports Mole's evening list has no Liverpool suspensions for Wednesday."
+    "body": "The team sheet changed the derby an hour before it began. Ronald Araujo, the right-back every preview had named, had been fighting a fever for days and was fit only for the bench (The False 9; Brit Brief). Frimpong started instead, and Grealish, back in Everton's XI, gave him a long afternoon (Football Today). Munoz made the bench after missing Friday's session and came on with sixteen minutes left, Araujo with him, and Nyoni had replaced Ngumoha just before the hour (SI). Gravenberch was not in the squad. Sports Mole's evening list has no Liverpool suspensions for Wednesday."
   },
   {
     "n": "04",
@@ -1333,12 +1333,12 @@ export const DISPATCHES = [
     "byline": "ESPN / GiveMeSport via Yardbarker",
     "dateline": "Merseyside · 29 November",
     "category": "Race for Europe",
-    "body": "Beth Lindop called the draw a reality check for Liverpool's title ambitions (ESPN), and the afternoon's other results did nothing to soften it. Arsenal and City drew, so the gap to the top stays seven. Brighton lost at home to Newcastle, so Liverpool remain fourth only on goal difference, and Bournemouth's win at Fulham put them a point behind (ESPN). Szoboszlai, who has scored or assisted in four straight appearances for the first time (Opta Analyst), told TNT Sports it felt like 'two points lost' (GiveMeSport via Yardbarker). Sunderland come to Anfield in three days."
+    "body": "Beth Lindop called the draw a reality check for Liverpool's title ambitions (ESPN), and the afternoon's other results did nothing to soften it. Arsenal and City drew, so the gap to the top stays seven. Brighton lost at home to Newcastle, so Liverpool stay fourth, behind Brighton only on goal difference, and Bournemouth's win at Fulham put them a point behind (ESPN). Szoboszlai, who has scored or assisted in four straight appearances for the first time (Opta Analyst), told TNT Sports it felt like 'two points lost' (GiveMeSport via Yardbarker). Sunderland come to Anfield in three days."
   }
 ];
 export const NEWS_DIGEST = {
   "generatedAt": "2026-11-29T23:15:00Z",
-  "summary": "Sunday evening, 29 November: Liverpool drew 1-1 at Everton, Szoboszlai scoring after five minutes and Jeremie Frimpong turning Dewsbury-Hall's free kick into his own net on twenty-five, in a derby they dominated on the ball and in expected goals, 1.49 to 0.71 (ESPN; Opta Analyst). Andoni Iraola called it 'not a good point for us' (The Football Faithful via Yahoo Sports); Araujo, the right-back every preview named, had a fever and started on the bench (The False 9). Brighton's home defeat to Newcastle and Arsenal's draw with City leave Liverpool fourth on twenty-two, level with third-placed Brighton and a point above Bournemouth (ESPN). Next is Sunderland at Anfield on Wednesday at 7.30pm, against a side who lost 2-0 to Tottenham with ten men on Sunday (Sky Sports).",
+  "summary": "Sunday evening, 29 November: Liverpool drew 1-1 at Everton, Szoboszlai scoring after five minutes and Jeremie Frimpong turning Dewsbury-Hall's free kick into his own net on twenty-five, in a derby they dominated on the ball and in expected goals, 1.49 to 0.71 (ESPN). Andoni Iraola called it 'not a good point for us' (The Football Faithful via Yahoo Sports); Araujo, the right-back every preview named, had a fever and started on the bench (The False 9). Brighton's home defeat to Newcastle and Arsenal's draw with City leave Liverpool fourth on twenty-two, level with third-placed Brighton and a point above Bournemouth (ESPN). Next is Sunderland at Anfield on Wednesday at 7.30pm, against a side who lost 2-0 to Tottenham with ten men on Sunday (Sky Sports).",
   "keyTopics": [
     {
       "title": "Everton 1-1 Liverpool: Szoboszlai, Then Frimpong's Own Goal (ESPN, today)",
@@ -1547,7 +1547,7 @@ export const FORM_TRENDS = {
   "generatedAt": "2026-11-29T23:15:00Z",
   "competition": "PL",
   "played": 12,
-  "headline": "Everton is the clearest case yet of the gap between how Liverpool play and what they bank: 64 per cent of the ball, twenty-one shots and 1.49 expected goals against 0.71, and one goal, scored in the fifth minute (ESPN; Opta Analyst). Only three of those shots were on target (ESPN). The league composite after twelve games is 20.48 expected goals for and 14.12 against, a difference of plus 6.36, against a real goal difference of plus eight. The goal they conceded was their first from a set piece in the league this season (Opta Analyst).",
+  "headline": "Everton is the clearest case yet of the gap between how Liverpool play and what they bank: 64 per cent of the ball, twenty-one shots and 1.49 expected goals against 0.71, and one goal, scored in the fifth minute (ESPN). Only three of those shots were on target (ESPN). The league composite after twelve games is 20.48 expected goals for and 14.12 against, a difference of plus 6.36, against a real goal difference of plus eight. The goal they conceded was their first from a set piece in the league this season (Opta Analyst).",
   "diagnosis": [
     {
       "label": "Control without a second goal",
@@ -2012,7 +2012,7 @@ export const FORM_TRENDS = {
 export const SQUAD_LOAD = {
   "generatedAt": "2026-11-29T23:15:00Z",
   "headline": "The derby took its toll in the one place the closed squad cannot absorb it, right-back: Araujo's fever put Frimpong in at an hour's notice (The False 9), and both came off or on by seventy-four (SI). Munoz made it back to the bench and played the last sixteen minutes (SI), which takes him off the injury list. Sports Mole's Sunday-night list for Sunderland has no suspensions, Gakpo out until Porto on 9 December and Gravenberch a major doubt. Mac Allister and Barcola stay on four bookings, so the ban risk moves to Chelsea.",
-  "minutesNote": "Premier League minutes are not published here yet. Eleven league games, five Champions League games and two Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated.",
+  "minutesNote": "Premier League minutes are not published here yet. Twelve league games, five Champions League games and two Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated.",
   "unavailable": [
     {
       "name": "Ryan Gravenberch",
@@ -2287,7 +2287,7 @@ export const SEASON_PROJECTION = {
   "pointsPerGame": 1.83,
   "projectedPoints": 70,
   "projectedFinish": "Above Champions League par on current pace, and fourth in the table on Sunday night, level on points with third-placed Brighton",
-  "headline": "The draw at Everton takes the pace down to 1.83 points a game, twenty-two from twelve, which is seventy over a season (ESPN). That is still two points above the historical Champions League par, but the margin halved in one afternoon. Twelve games is a third of the season and still a small sample; this is a pace, not a forecast.",
+  "headline": "The draw at Everton takes the pace down to 1.83 points a game, twenty-two from twelve, which is seventy over a season (ESPN). That is still two points above the historical Champions League par, but the margin more than halved in one afternoon. Twelve games is a third of the season and still a small sample; this is a pace, not a forecast.",
   "thresholds": [
     {
       "label": "Champions League (top 4)",

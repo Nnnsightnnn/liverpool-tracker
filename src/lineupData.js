@@ -70,12 +70,12 @@ export const FORMATIONS = {
     // Sun 29 Nov (evening): Everton played, 1-1 (ESPN). Re-pointed at SUNDERLAND AT HOME (PL, Wed 2 Dec, 7.30pm GMT) on the eleven that started the derby
     //   (The False 9; Fantasy Football Scout): ONE change, Frimpong for Araujo at RB, as Araujo's fever kept him on the bench. No Sunderland preview XI yet.
     defaultXI: {
-      GK: 1,  // Alisson (clean sheet in Bruges)
+      GK: 1,  // Alisson (started at Everton)
       LB: 7, // Kerkez (started in Bruges; Read Everton's derby XI)
-      LCB: 3, // Van Dijk (rested in Bruges)
+      LCB: 3, // Van Dijk (started at Everton)
       RCB: 11, // Jacquet
       RB: 9, // Frimpong (started at Everton when Araujo had a fever, The False 9); Araujo the alternative
-      LCM: 13, // Mac Allister (rested in Bruges)
+      LCM: 13, // Mac Allister (started at Everton, still on four yellows)
       CM: 15, // Szoboszlai (captain in Bruges)
       RCM: 18, // Wirtz (scored v Brugge)
       LW: 30, // Barcola (left in Read Everton's derby XI)
@@ -130,16 +130,16 @@ export const FORMATIONS = {
     // Sun 29 Nov (evening): Everton played, 1-1 (ESPN). Re-pointed at SUNDERLAND AT HOME (PL, Wed 2 Dec, 7.30pm GMT) on the eleven that started the derby
     //   (The False 9; Fantasy Football Scout): ONE change, Frimpong for Araujo at RB, as Araujo's fever kept him on the bench. No Sunderland preview XI yet.
     defaultXI: {
-      GK: 1,  // Alisson (clean sheet in Bruges)
+      GK: 1,  // Alisson (started at Everton)
       LB: 7, // Kerkez (started in Bruges; Read Everton's derby XI)
-      LCB: 3, // Van Dijk (rested in Bruges)
+      LCB: 3, // Van Dijk (started at Everton)
       RCB: 11, // Jacquet (in both Thursday derby XIs)
       RB: 9, // Frimpong (started at Everton when Araujo had a fever, The False 9); Araujo the alternative
       LDM: 15, // Szoboszlai (captain in Bruges); Nyoni the alternative, Gravenberch out (heel)
-      RDM: 13, // Mac Allister (rested in Bruges)
+      RDM: 13, // Mac Allister (started at Everton, still on four yellows)
       LAM: 30, // Barcola (left in Read Everton's derby XI)
       CAM: 18, // Wirtz (scored v Brugge, third game running)
-      RAM: 25, // Ngumoha (on the right in Bruges; The False 9 tips him to start)
+      RAM: 25, // Ngumoha (started at Everton, off 58'; Munoz the alternative)
       ST: 23, // Isak (two v Brugge; Koumas the alternative)
     },
 
@@ -175,7 +175,7 @@ export const FORMATIONS = {
     // Fri 27 Nov (morning): unchanged; Araujo and Frimpong both already in it.
     // Sun 29 Nov (evening): re-pointed at Sunderland at home; unchanged, Araujo inside (on as a sub at Everton after a fever) and Frimpong at wing-back.
     defaultXI: {
-      GK: 1,  // Alisson (clean sheet in Bruges)
+      GK: 1,  // Alisson (started at Everton)
       LCB: 3, // Van Dijk
       CCB: 11, // Jacquet
       RCB: 29, // Araujo (started at centre-back in Bruges)
@@ -185,7 +185,7 @@ export const FORMATIONS = {
       RWB: 9, // Frimpong
       LW: 30, // Barcola
       ST: 23, // Isak
-      RW: 25, // Ngumoha (Munoz assessed, Gakpo out)
+      RW: 25, // Ngumoha (started at Everton; Munoz fit again, Gakpo out)
     },
 
   },
