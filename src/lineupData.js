@@ -67,12 +67,14 @@ export const FORMATIONS = {
     // Fri 27 Nov (morning): ONE change in the back-four shapes, Araujo for Frimpong at RB, as in RotoWire's and The Stats Zone's derby XIs (both 26 Nov,
     //   newer than Read Everton's); the 3-4-3 already has both. Munoz: no structural ligament damage reported (Marca via CaughtOffside), still held out.
     // Fri 27 Nov (evening): no personnel change; Opta Analyst, SI and Khel Now name this eleven. Munoz 'a big knock' (Iraola), not trained Friday, held out.
+    // Sun 29 Nov (evening): Everton played, 1-1 (ESPN). Re-pointed at SUNDERLAND AT HOME (PL, Wed 2 Dec, 7.30pm GMT) on the eleven that started the derby
+    //   (The False 9; Fantasy Football Scout): ONE change, Frimpong for Araujo at RB, as Araujo's fever kept him on the bench. No Sunderland preview XI yet.
     defaultXI: {
       GK: 1,  // Alisson (clean sheet in Bruges)
       LB: 7, // Kerkez (started in Bruges; Read Everton's derby XI)
       LCB: 3, // Van Dijk (rested in Bruges)
       RCB: 11, // Jacquet
-      RB: 29, // Araujo (RotoWire; The Stats Zone); Frimpong started in Bruges
+      RB: 9, // Frimpong (started at Everton when Araujo had a fever, The False 9); Araujo the alternative
       LCM: 13, // Mac Allister (rested in Bruges)
       CM: 15, // Szoboszlai (captain in Bruges)
       RCM: 18, // Wirtz (scored v Brugge)
@@ -125,12 +127,14 @@ export const FORMATIONS = {
     // Wed 25 Nov (evening): re-pointed at Everton away (PL, Sun 29 Nov, 12pm GMT) after Club Brugge 0-3 Liverpool, on Read Everton's derby XI.
     // Thu 26 Nov (morning): Barcola LAM and Ngumoha RAM, the flanks Read Everton gives them; Munoz's knee assessed today, no verdict published.
     // Fri 27 Nov (morning): Araujo for Frimpong at RB, following RotoWire's and The Stats Zone's derby XIs (26 Nov); Frimpong the alternative.
+    // Sun 29 Nov (evening): Everton played, 1-1 (ESPN). Re-pointed at SUNDERLAND AT HOME (PL, Wed 2 Dec, 7.30pm GMT) on the eleven that started the derby
+    //   (The False 9; Fantasy Football Scout): ONE change, Frimpong for Araujo at RB, as Araujo's fever kept him on the bench. No Sunderland preview XI yet.
     defaultXI: {
       GK: 1,  // Alisson (clean sheet in Bruges)
       LB: 7, // Kerkez (started in Bruges; Read Everton's derby XI)
       LCB: 3, // Van Dijk (rested in Bruges)
       RCB: 11, // Jacquet (in both Thursday derby XIs)
-      RB: 29, // Araujo (RotoWire; The Stats Zone); Frimpong started in Bruges
+      RB: 9, // Frimpong (started at Everton when Araujo had a fever, The False 9); Araujo the alternative
       LDM: 15, // Szoboszlai (captain in Bruges); Nyoni the alternative, Gravenberch out (heel)
       RDM: 13, // Mac Allister (rested in Bruges)
       LAM: 30, // Barcola (left in Read Everton's derby XI)
@@ -169,6 +173,7 @@ export const FORMATIONS = {
     // Wed 25 Nov (evening): re-pointed at Everton away; Araujo at RCB as in Bruges, Kerkez at LWB, Munoz (knee) out.
     // Thu 26 Nov (morning): Barcola left, Ngumoha right, matching the back-four shapes.
     // Fri 27 Nov (morning): unchanged; Araujo and Frimpong both already in it.
+    // Sun 29 Nov (evening): re-pointed at Sunderland at home; unchanged, Araujo inside (on as a sub at Everton after a fever) and Frimpong at wing-back.
     defaultXI: {
       GK: 1,  // Alisson (clean sheet in Bruges)
       LCB: 3, // Van Dijk
@@ -236,34 +241,35 @@ export const FORMATIONS = {
 // Thu Nov 26 (morning): all 27 refreshed for Munoz's assessment day (Read Everton), the Echo's return dates (via Yahoo Sports) and The False 9's Ngumoha call.
 // Fri Nov 27 (morning): all 27 refreshed for Marca's Munoz report (via CaughtOffside), RotoWire's and The Stats Zone's derby XIs and the Van Dijk contract report.
 // Sun Nov 29 (morning, matchday): all 27 refreshed for Anfield Index's and The Football Faithful's Sunday-morning team news.
+// Sun Nov 29 (evening): all 27 refreshed after Everton 1-1 Liverpool (ESPN; SI/FotMob; Dave.Sport; The False 9); re-pointed at Sunderland, PL, Wed 2 Dec.
 export const PLAYER_EVIDENCE = {
-  1:  "Derby GK · Sunday XIs agree",
-  2:  "Bench · Alisson's No. 2",
-  3:  "Derby LCB · 2 defeats in 31",
+  1:  "Derby GK · beaten by an OG only",
+  2:  "Bench · unused at Everton",
+  3:  "Started at Everton · FotMob 7.6",
   5:  "Bench · lone senior CB spare",
-  7:  "Derby LB · v O'Brien if Keane in",
-  8:  "Knee · stepping up training",
-  9:  "Bench · only specialist RB",
-  10: "ACL · stepping up training",
-  11: "Derby RCB · Barry duel",
-  12: "Levante loan · no Sunday news",
-  13: "Derby pivot · Oliver, one card",
-  14: "Heel · 'still troubled'",
-  15: "Derby pivot · set-piece taker",
-  17: "Bench · midfield depth",
-  18: "Derby ten · scored in last two",
-  20: "Bench · not in Sunday XIs",
-  22: "Muscle · back 2 Dec (The False 9)",
-  23: "Derby nine · 10 in 16, no derby goal",
-  24: "Achilles · no return date",
-  25: "Derby wide · scored v United",
-  26: "Bench · wide cover",
+  7:  "Started at Everton · FotMob 8.4",
+  8:  "Knee · Sports Mole: 5 Jan",
+  9:  "Started at Everton · OG, off 74'",
+  10: "ACL · not before New Year",
+  11: "Started at Everton · Dave.Sport 8",
+  12: "Levante loan · no news",
+  13: "Started at Everton · still 4 cards",
+  14: "Heel · major doubt (Sports Mole)",
+  15: "Scored v Everton 5' · FotMob 8.4",
+  17: "Not in the derby squad",
+  18: "Assist v Everton · FotMob 8.5",
+  20: "On 58' v Everton · booked",
+  22: "Calf · Porto 9 Dec (Sports Mole)",
+  23: "Started at Everton · missed sitter",
+  24: "Achilles · 5 Jan (Sports Mole)",
+  25: "Started at Everton · off 58'",
+  26: "Bench · unused at Everton",
   27: "Third goalkeeper",
-  28: "Knee · listed injured Sunday",
-  29: "Derby RB · every Sunday XI",
-  30: "Derby wide · one card from ban",
-  31: "Bench · Isak's understudy",
-  32: "Bench · Kerkez's cover",
+  28: "On 74' v Everton · knee fine",
+  29: "Fever · on 74' v Everton",
+  30: "Started at Everton · still 4 cards",
+  31: "On 89' v Everton · Isak's cover",
+  32: "Bench · unused at Everton",
 };
 // Default formation when entering the view: the 4-2-3-1 Iraola has used in every league game,
 // now pointed at Manchester City at home on Sunday 11 October, 4.30pm at Anfield. This is no
@@ -478,9 +484,12 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 //   unconfirmed, the Echo hoping only for a bench place; Gravenberch expected to be unavailable (Liverpool FC). Levels unchanged. All 27 evidence strings and ten rationales refreshed. Overall Medium.
 // Sun Nov 29 (morning, matchday): no personnel change. Anfield Index (7.20am) and The Football Faithful (6.43am, both via Yahoo Sports) name these eleven; Gravenberch
 //   'still troubled by heel pain', Munoz listed injured (Anfield Index). Levels unchanged. All 27 evidence strings and ten rationales refreshed. Overall Medium.
+// Sun Nov 29 (evening): Everton played, 1-1 (ESPN). Re-pointed at Sunderland at home, PL, Wed 2 Dec, 7.30pm GMT, on the eleven that started the derby: ONE change
+//   from the morning sheet, Frimpong for Araujo at RB (Araujo's fever, The False 9). RB Medium to Low (Araujo back on as a sub), RAM Medium to Low (Ngumoha off on 58',
+//   Munoz fit again), RDM High to Medium (midweek rotation, four bookings). No Sunderland preview XI yet. Overall Medium.
 // ─── Per-slot confidence levels ─────────────────────────────
 // Populated by the lineup predictor; hand-set initially. Keyed by the 4-2-3-1
-// slot keys. These read as confidence that the slot's occupant STARTS AGAINST EVERTON AWAY (PL, Sun 29 Nov, 12pm GMT; re-pointed Wed Nov 25 evening after Club Brugge 0-3 Liverpool. Previously Club Brugge away, UCL, Wed 25 Nov; re-pointed Sun Nov 22 evening after Liverpool 4-0 Manchester United. Previously Manchester United at home, PL, Sun 22 Nov; re-pointed Sun Nov 8 evening after Crystal Palace 1-3 Liverpool: RB High to Medium with Frimpong possibly back, CAM Medium to High, LDM stays Low on Szoboszlai's knee. Previously Crystal Palace away, PL, Sun 8 Nov; reviewed Sun Nov 8 morning, no level change, previews split two-two at LDM; reviewed Sat Nov 7 evening, LDM Medium to Low. Previously Fenerbahçe away, UCL, Wed 4 Nov; re-pointed Sun Nov 1 evening after Liverpool 0-1 Arsenal: baseline is the Anfield XI, rotation for Palace on Sunday expected, so GK, LB, RCB, RB, LAM Medium and LDM, RAM Low. Previously Arsenal at home, PL, Sun 1 Nov; re-pointed Wed Oct 28 evening after Liverpool 1-1 Chelsea, 6-5 pens: GK, LB, RCB, LDM, ST High, the rest Medium. Previously Chelsea at home, Carabao Cup, Wed 28 Oct; re-pointed Sun Oct 25 evening after Liverpool 2-0 Brighton: CAM and LAM Low, GK, LB, ST Medium for cup rotation. Previously Brighton at home, PL, Sun 25 Oct; reviewed Sun Oct 25 morning, no level change; reviewed Sat Oct 24 morning, no level change; reviewed Thu Oct 22 evening, no level change; reviewed Thu Oct 22 morning, no level change; reviewed Wed Oct 21 evening, no level change; reviewed Wed Oct 21 morning, no level change; re-pointed Tue Oct 20 evening after Liverpool 4-3 Villarreal. Previously Villarreal at home (UCL, Tue 20 Oct; re-pointed Sat Oct 17 evening after Brentford 1-2 Liverpool: LDM Gravenberch High, CAM Wirtz High, RCB High, ST Isak Medium, RAM Medium. Previously Brentford away; Sat Oct 17 morning: CAM High to Medium, three Echo writers pick Szoboszlai there; RAM Medium to Low, all four Echo writers pick Ngumoha; re-pointed Wed 14 Oct evening after LASK 3-6 Liverpool; previously LASK Linz, and before that Manchester City at
+// slot keys. These read as confidence that the slot's occupant STARTS AGAINST SUNDERLAND AT HOME (PL, Wed 2 Dec, 7.30pm GMT; re-pointed Sun Nov 29 evening after Everton 1-1 Liverpool. Previously Everton away, PL, Sun 29 Nov; re-pointed Wed Nov 25 evening after Club Brugge 0-3 Liverpool. Previously Club Brugge away, UCL, Wed 25 Nov; re-pointed Sun Nov 22 evening after Liverpool 4-0 Manchester United. Previously Manchester United at home, PL, Sun 22 Nov; re-pointed Sun Nov 8 evening after Crystal Palace 1-3 Liverpool: RB High to Medium with Frimpong possibly back, CAM Medium to High, LDM stays Low on Szoboszlai's knee. Previously Crystal Palace away, PL, Sun 8 Nov; reviewed Sun Nov 8 morning, no level change, previews split two-two at LDM; reviewed Sat Nov 7 evening, LDM Medium to Low. Previously Fenerbahçe away, UCL, Wed 4 Nov; re-pointed Sun Nov 1 evening after Liverpool 0-1 Arsenal: baseline is the Anfield XI, rotation for Palace on Sunday expected, so GK, LB, RCB, RB, LAM Medium and LDM, RAM Low. Previously Arsenal at home, PL, Sun 1 Nov; re-pointed Wed Oct 28 evening after Liverpool 1-1 Chelsea, 6-5 pens: GK, LB, RCB, LDM, ST High, the rest Medium. Previously Chelsea at home, Carabao Cup, Wed 28 Oct; re-pointed Sun Oct 25 evening after Liverpool 2-0 Brighton: CAM and LAM Low, GK, LB, ST Medium for cup rotation. Previously Brighton at home, PL, Sun 25 Oct; reviewed Sun Oct 25 morning, no level change; reviewed Sat Oct 24 morning, no level change; reviewed Thu Oct 22 evening, no level change; reviewed Thu Oct 22 morning, no level change; reviewed Wed Oct 21 evening, no level change; reviewed Wed Oct 21 morning, no level change; re-pointed Tue Oct 20 evening after Liverpool 4-3 Villarreal. Previously Villarreal at home (UCL, Tue 20 Oct; re-pointed Sat Oct 17 evening after Brentford 1-2 Liverpool: LDM Gravenberch High, CAM Wirtz High, RCB High, ST Isak Medium, RAM Medium. Previously Brentford away; Sat Oct 17 morning: CAM High to Medium, three Echo writers pick Szoboszlai there; RAM Medium to Low, all four Echo writers pick Ngumoha; re-pointed Wed 14 Oct evening after LASK 3-6 Liverpool; previously LASK Linz, and before that Manchester City at
 // Anfield on Sunday 11 October, RE-POINTED Sun Oct 11 (evening) at LASK Linz away on Wed 14 October: RB lowered to Low (Frimpong rotation), RCB to Medium (Gomez), LDM now Gravenberch at Medium, RDM Mac Allister High. (Reviewed Sun Oct 11, morning: no level change, matchday previews agree. Sat Oct 10, morning: no level change; ST now Barcola and LAM Ngumoha, both Medium. Fri Oct 9, evening: RCB raised Medium to High after Iraola declared Jacquet 'fit and ready to go'; ST raised Low to Medium after Iraola ruled Isak out and named Koumas the only natural nine. Fri Oct 9, morning: RCB lowered from High to Medium because RotoWire still lists Jacquet's hamstring tightness and picks Gomez, against Rousing The Kop's report that he took the full session; other levels unchanged. Thu Oct 8, evening: RCB raised to High after Jacquet trained; RAM raised to Medium with Gakpo absent from training; ST stays Low with Koumas in. Thu Oct 8, morning: levels unchanged, no new bulletin. Wed Oct 7, evening: levels unchanged after Iraola's update on Isak and Gakpo. Wed Oct 7, morning: levels unchanged, no club bulletin on Jacquet, Isak or Gakpo. Tue Oct 6, evening: RCB raised from Low to Medium on reports that Jacquet's strain is slight, unconfirmed by the club. Tue Oct 6, morning: levels unchanged. Mon Oct 5, evening: RCB cut from High to Low after Jacquet's left hamstring strain in the France camp; other levels unchanged since Sat Sep 26.) The basis has changed in kind: this
 // is no longer a preview consensus, it is the eleven that started and won at Bournemouth
 // last time out. That raises confidence in the spine and lowers it nowhere except the front three,
@@ -493,12 +502,12 @@ export const SLOT_CONFIDENCE = {
   LB: "Medium",
   LCB: "High",
   RCB: "Medium",
-  RB: "Medium",
+  RB: "Low",
   LDM: "Medium",
-  RDM: "High",
+  RDM: "Medium",
   LAM: "Medium",
   CAM: "High",
-  RAM: "Medium",
+  RAM: "Low",
   ST: "High",
 };
 
@@ -508,16 +517,16 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, is the target.
 export const SLOT_RATIONALE = {
-  LB: "Sun Nov 29, morning - Kerkez, left-back in Sunday's Anfield Index and Football Faithful XIs; O'Brien stays right if Keane starts (Dave.Sport). Tsimikas the cover. Medium.",
-  LCB: "Sun Nov 29, morning - Van Dijk, in every Sunday XI; Liverpool have lost two of their last 31 league meetings with Everton (The False 9). High.",
-  RCB: "Sun Nov 29, morning - Jacquet, beside Van Dijk in both Sunday-morning XIs; Gomez the only senior cover, Leoni still only stepping up training. Medium.",
-  RB: "Sun Nov 29, morning - Araujo, right-back in every Sunday XI (Anfield Index; The Football Faithful); Grealish likely opposite. Frimpong the alternative. Medium.",
-  LDM: "Sun Nov 29, morning - Szoboszlai, in the pivot on Sunday morning (Anfield Index); Gravenberch 'still troubled by heel pain', Nyoni next. Medium.",
-  RDM: "Sun Nov 29, morning - Mac Allister, beside Szoboszlai in both Sunday XIs; one booking from a ban with Michael Oliver refereeing. High.",
-  LAM: "Sun Nov 29, morning - Barcola, wide in both Sunday XIs, held on the left; one booking from a ban (Liverpool FC). Medium.",
-  CAM: "Sun Nov 29, morning - Wirtz, the ten in both Sunday XIs; scored in successive games (The Football Faithful). High.",
-  RAM: "Sun Nov 29, morning - Ngumoha, wide in both Sunday XIs, held on the right; Munoz listed among the injured, Chiesa the cover. Medium.",
-  ST: "Sun Nov 29, morning - Isak, the lone nine everywhere; ten goals in sixteen games, none yet in a derby (The Football Faithful; The Standard). High.",
+  LB: "Sun Nov 29, evening - Kerkez, FotMob's 8.4 at Everton (SI), keeps the shirt for Sunderland unless Iraola rotates; Tsimikas the cover. Medium.",
+  LCB: "Sun Nov 29, evening - Van Dijk, back in at Everton after his Bruges rest, FotMob's 7.6 (SI). High.",
+  RCB: "Sun Nov 29, evening - Jacquet, who started the derby beside Van Dijk; Gomez the only senior cover. Medium.",
+  RB: "Sun Nov 29, evening - Frimpong, who started at Everton when Araujo had a fever (The False 9); own goal, then off on 74. Araujo came on and is the likelier starter if recovered. Low.",
+  LDM: "Sun Nov 29, evening - Szoboszlai, who scored on five at Everton (ESPN); Gravenberch a major doubt (Sports Mole), Nyoni next. Medium.",
+  RDM: "Sun Nov 29, evening - Mac Allister, who started the derby unbooked and stays on four yellows, with Chelsea three days after Sunderland. Medium.",
+  LAM: "Sun Nov 29, evening - Barcola, started at Everton and off for Munoz on 74 (SI); on four yellows too. Medium.",
+  CAM: "Sun Nov 29, evening - Wirtz, who set up Szoboszlai's goal and was FotMob's best Liverpool player at 8.5 (SI). High.",
+  RAM: "Sun Nov 29, evening - Ngumoha, who started the derby but went off on 58 (SI); Munoz, fit again after sixteen minutes, is the alternative. Low.",
+  ST: "Sun Nov 29, evening - Isak, who missed the clearest chance at 1-1 (BBC Sport via Yahoo Sports); Koumas the only other senior nine. High.",
 };
 
 // ─── Alternatives per slot ──────────────────────────────────────────────────
@@ -526,16 +535,16 @@ export const SLOT_RATIONALE = {
 // 4-2-3-1 (the season-closing baseline shape).
 export const ALTERNATIVES = {
   GK:  [{ playerId: 2, reason: "Mamardashvili · No. 2" }, { playerId: 27, reason: "Woodman · third-choice" }],
-  LB:  [{ playerId: 32, reason: "Tsimikas · bench in Bruges" }],
+  LB:  [{ playerId: 32, reason: "Tsimikas · bench at Everton" }],
   LCB: [{ playerId: 5, reason: "Gomez · senior cover" }],
   RCB: [{ playerId: 29, reason: "Araujo · started at CB in Bruges" }, { playerId: 5, reason: "Gomez · senior cover" }],
-  RB:  [{ playerId: 9, reason: "Frimpong · started at RB in Bruges" }, { playerId: 5, reason: "Gomez · cover" }],
-  LDM: [{ playerId: 20, reason: "Nyoni · started in Bruges" }],
+  RB:  [{ playerId: 29, reason: "Araujo · on 74' after a fever" }, { playerId: 5, reason: "Gomez · cover" }],
+  LDM: [{ playerId: 20, reason: "Nyoni · on 58' at Everton" }],
   RDM: [{ playerId: 20, reason: "Nyoni · midfield cover" }, { playerId: 17, reason: "Endo · domestic option" }],
-  LAM: [{ playerId: 25, reason: "Ngumoha · played left before Bruges" }, { playerId: 26, reason: "Chiesa · domestic option" }],
+  LAM: [{ playerId: 28, reason: "Munoz · on for Barcola at Everton" }, { playerId: 26, reason: "Chiesa · domestic option" }],
   CAM: [{ playerId: 20, reason: "Nyoni · if Wirtz is rested" }],
-  RAM: [{ playerId: 26, reason: "Chiesa · senior wide cover" }, { playerId: 28, reason: "Munoz · late fitness call" }],
-  ST:  [{ playerId: 31, reason: "Koumas · the other senior nine" }],
+  RAM: [{ playerId: 28, reason: "Munoz · fit again" }, { playerId: 26, reason: "Chiesa · senior wide cover" }],
+  ST:  [{ playerId: 31, reason: "Koumas · on 89' at Everton" }],
 };
 
 // ─── Prediction confidence & metadata ───────────────────────────────────────
@@ -543,7 +552,7 @@ export const ALTERNATIVES = {
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
   level: "Medium",
-  generated_at: "2026-11-29T09:45:00Z",
-  reason: "Sun Nov 29, morning, matchday. Everton away, Premier League, 12pm GMT. No personnel change: Anfield Index's Sunday-morning XI (7.20am, via Yahoo Sports) and The Football Faithful's (6.43am) name these eleven players, Araujo at right-back with Barcola and Ngumoha wide. Gravenberch is 'still troubled by heel pain' and Munoz is listed among the injured (Anfield Index). Eight of these eleven started the 3-0 at Club Brugge (Liverpool FC); the team sheet is due an hour before kick-off.",
+  generated_at: "2026-11-29T23:15:00Z",
+  reason: "Sun Nov 29, evening. Sunderland at home, Premier League, Wednesday 7.30pm GMT. The eleven that started the 1-1 at Everton (The False 9; Fantasy Football Scout), which means Frimpong at right-back, where Araujo was expected before a fever put him on the bench. All eleven started the most recent match, but no Sunderland-week preview has been published and a three-game week invites rotation; Gravenberch is a major doubt and Gakpo out (Sports Mole), Munoz fit again.",
 };
 

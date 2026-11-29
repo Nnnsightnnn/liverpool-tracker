@@ -570,10 +570,10 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Derby day. Michael Oliver has the whistle at Hill Dickinson at noon, Everton have won one of the last ten
-          meetings, and Liverpool arrive fourth on twenty-one, a point clear of the two clubs who passed the time on
-          Saturday by closing the gap. Gravenberch's heel still hurts, Munoz is listed injured, and the eleven is the one
-          everyone has named all week.
+          Sunday night, and the derby has become a draw. Szoboszlai scored inside five minutes at Everton, Frimpong
+          turned a free kick into his own net twenty minutes later, and Liverpool, with nearly two-thirds of the ball,
+          could not find a second. Fourth on twenty-two, level on points with Brighton, they have Sunderland at Anfield
+          on Wednesday.
         </p>
 
         <StatStrip stats={stats} />
@@ -606,21 +606,23 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Sunday</span>,{" "}
-              and the 249th Merseyside derby is two hours away when this edition goes up. The morning's news is mostly about
-              who will be watching from the bench: Gravenberch, still troubled by a heel, and Munoz, listed among the injured
-              though he meant to train this weekend. Everton's question is the mirror of it, Keane or O'Brien where Tarkowski
-              should be. The record says Liverpool, who have lost two of their last 31 league meetings, and derbies have a
-              long habit of ignoring the record. Isak has ten goals this season and none in a derby. Michael Oliver will
-              decide how much of it is football and how much is temper, and the rest of the league plays after.
+              <span style={{ fontStyle: "italic", color: T.red }}>Evening</span>,{" "}
+              and the 249th Merseyside derby has gone into the book as 1-1, which is how eleven of Everton's last fifteen
+              home league meetings with Liverpool have ended. It began as the visitors wanted, Szoboszlai finishing from
+              Wirtz's pass after five minutes, and turned on one swing of Frimpong's leg at a free kick he was only there to
+              defend because Araujo had a fever. Liverpool then had the ball, the shots and the better of the expected goals,
+              and Isak had the chance that should have won it. Iraola called it not a good point, and nobody in red argued.
+              The table was kinder than the afternoon, with Brighton beaten and Arsenal held, so Liverpool are still fourth.
+              Sunderland come on Wednesday, and a draw like this one is a debt, not a result.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: Oliver has the whistle; still troubled; O'Brien stays
-              right; a deal questioned; and the goal Isak lacks. The derby kicks off at noon today.
+              five dispatches from the writers who never clock off: two points left at Bramley-Moore; not a good point; a
+              fever and a different right-back; ten men, then Anfield; and the title talk, interrupted. Sunderland are at
+              Anfield on Wednesday evening.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -720,9 +722,9 @@ function FormBlock({ results }) {
         color: T.ivoryDim, lineHeight: 1.6,
         borderTop: `1px solid ${T.rule}`, paddingTop: 14,
       }}>
-        Club Brugge 3-0 in Bruges on Wednesday, Isak twice and Wirtz, a second clean sheet
-        in four days after Manchester United 4-0 at Anfield on Sunday (ESPN; Opta Analyst).
-        Three wins and two defeats across the last five in all competitions.
+        Everton 1-1 on Sunday, Szoboszlai's fifth-minute goal cancelled by Frimpong's own goal,
+        after Club Brugge 3-0 in Bruges and Manchester United 4-0 at Anfield (ESPN; Opta Analyst).
+        Three wins, a draw and a defeat across the last five in all competitions.
       </p>
     </div>
   );
@@ -3830,7 +3832,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Two hundred and forty-nine, and counting.
+        A goal in five, then nothing.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
@@ -3996,7 +3998,7 @@ export default function LiverpoolTracker() {
           <section style={{ animation: `pageTurn .55s ${T.ease} both`, padding: "72px 0", borderBottom: `1px solid ${T.rule}` }}>
             <SectionHead
               title="Lineup"
-              meta={<>Predicted XI<br />Everton · 29 November</>}
+              meta={<>Predicted XI<br />Sunderland · 2 December</>}
             />
             <LineupView players={PLAYERS} nextMatch={NEXT_MATCH} />
           </section>
