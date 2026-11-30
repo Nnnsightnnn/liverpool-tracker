@@ -570,10 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Sunday night, and the derby has become a draw. Szoboszlai scored inside five minutes at Everton, Frimpong
-          turned a free kick into his own net twenty minutes later, and Liverpool, with nearly two-thirds of the ball,
-          could not find a second. Fourth on twenty-two, level on points with Brighton, they have Sunderland at Anfield
-          on Wednesday.
+          Monday, and the derby has become an argument about one position. Jamie Carragher calls full-back a major
+          issue, the first two Sunderland previews cannot agree whether Araujo or Frimpong plays there, and Liverpool,
+          fourth on twenty-two and seven behind Arsenal, have two days to settle it before Anfield on Wednesday night.
         </p>
 
         <StatStrip stats={stats} />
@@ -606,23 +605,23 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Evening</span>,{" "}
-              and the 249th Merseyside derby has gone into the book as 1-1, the eleventh draw in Everton's last fifteen
-              home league meetings with Liverpool (Opta Analyst). It began as the visitors wanted, Szoboszlai finishing from
-              Wirtz's pass after five minutes, and turned on one swing of Frimpong's leg at a free kick he was only there to
-              defend because Araujo had a fever. Liverpool then had the ball, the shots and the better of the expected goals,
-              and Isak had the chance that should have won it. Iraola called it not a good point, and nobody in red argued.
-              The table was kinder than the afternoon, with Brighton beaten and Arsenal held, so Liverpool are still fourth.
-              Sunderland come on Wednesday, and a draw like this one is a debt, not a result.
+              <span style={{ fontStyle: "italic", color: T.red }}>Monday</span>,{" "}
+              and the morning after a derby is always a trial, this one held at right-back. Carragher put the charge plainly
+              overnight, a major issue at full-back, and Sofascore supplied the evidence: six of eight duels lost to Grealish.
+              Araujo, the man the shirt was meant for, spent Sunday recovering from an illness and played twenty minutes.
+              Starting 11 picks him for Wednesday, Statz picks Frimpong, and Iraola has not yet shown his hand. Elsewhere the list
+              is familiar, Gravenberch's heel at twenty-five per cent and Gakpo out until Porto. Sunderland arrive as the
+              league's lowest scorers, waiting on a scan for their best player. The easiest fixture of the week is also the one
+              that will say most about who Iraola trusts.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: two points left at Bramley-Moore; not a good point; a
-              fever and a different right-back; ten men, then Anfield; and the title talk, interrupted. Sunderland are at
-              Anfield on Wednesday evening.
+              five dispatches from the writers who never clock off: the full-back problem, said aloud; a whistle with the ball
+              still in the air; twenty-five per cent; January, seen from right-back; and Sunderland, waiting on a scan. Kick-off
+              against Sunderland is 7.30pm on Wednesday.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3832,7 +3831,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        A goal in five, then nothing.
+        Two right-backs, one shirt.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",

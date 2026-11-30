@@ -1,4 +1,4 @@
-// ─── Liverpool FC Player Data (2026-27 Season · Updated 29 November 2026 (evening)) ──────
+// ─── Liverpool FC Player Data (2026-27 Season · Updated 30 November 2026 (morning)) ──────
 // Extracted from App.jsx — single source of truth for player, news, and RSS data
 
 // Statuses: "fit" | "injured" | "doubtful" | "recovering"
@@ -14,7 +14,7 @@
 export const PLAYERS = [
   // ── Goalkeepers ───────────────────────────────────────────────────────────
   {
-    id: 1, name: "Alisson Becker", number: 1, position: "GK", nationality: "🇧🇷 Brazil", age: 34, appearances: 32, goals: 0, assists: 0, cleanSheets: 10, xG: 0, tacklesPer90: 0, passCompletion: 82, progressiveCarries: 0.2, form: 6.5, status: "fit", injuryNote: "Sun Nov 29, evening - Beaten only by Frimpong's deflection from a free kick at Everton; FotMob's 7.4 (SI), and Liverpool's first set-piece goal conceded in the league this season (Opta Analyst).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8amq961757087569.png",
+    id: 1, name: "Alisson Becker", number: 1, position: "GK", nationality: "🇧🇷 Brazil", age: 34, appearances: 32, goals: 0, assists: 0, cleanSheets: 10, xG: 0, tacklesPer90: 0, passCompletion: 82, progressiveCarries: 0.2, form: 6.5, status: "fit", injuryNote: "Mon Nov 30, morning - In goal in both Sunderland XIs published so far (Starting 11; Statz), and Statz gives Liverpool a 42 per cent clean-sheet rate, the fourth highest in the league.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8amq961757087569.png",
     physical: { height: 191, weight: 91, pace: 48, acceleration: 45, sprintSpeed: 50 },
     career: [
       { years: "2008-2013", club: "Internacional", fee: null, type: "youth" },
@@ -24,7 +24,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 2, name: "Giorgi Mamardashvili", number: 25, position: "GK", nationality: "🇬🇪 Georgia", age: 26, appearances: 19, goals: 0, assists: 0, cleanSheets: 5, xG: 0, tacklesPer90: 0, passCompletion: 76, progressiveCarries: 0.1, form: 6.2, status: "fit", injuryNote: "Sun Nov 29, evening - On the bench at Everton (The False 9) and unused; Alisson keeps the gloves for Sunderland.", image: "https://r2.thesportsdb.com/images/media/player/cutout/3yoja81757088527.png",
+    id: 2, name: "Giorgi Mamardashvili", number: 25, position: "GK", nationality: "🇬🇪 Georgia", age: 26, appearances: 19, goals: 0, assists: 0, cleanSheets: 5, xG: 0, tacklesPer90: 0, passCompletion: 76, progressiveCarries: 0.1, form: 6.2, status: "fit", injuryNote: "Mon Nov 30, morning - Neither Monday preview names him; the No. 2 behind Alisson for Wednesday.", image: "https://r2.thesportsdb.com/images/media/player/cutout/3yoja81757088527.png",
     physical: { height: 197, weight: 93, pace: 42, acceleration: 40, sprintSpeed: 44 },
     career: [
       { years: "2017-2021", club: "Dinamo Tbilisi", fee: null, type: "youth" },
@@ -36,7 +36,7 @@ export const PLAYERS = [
 
   // ── Defenders ─────────────────────────────────────────────────────────────
   {
-    id: 3, name: "Virgil van Dijk", number: 4, position: "DEF", nationality: "🇳🇱 Netherlands", age: 35, appearances: 43, goals: 6, assists: 1, cleanSheets: 11, xG: 3.2, tacklesPer90: 1.2, passCompletion: 92, progressiveCarries: 0.8, form: 7.4, status: "fit", injuryNote: "Sun Nov 29, evening - Back in the XI at Everton after his Bruges rest; FotMob's 7.6, the best of the back four bar Kerkez (SI).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p97032.png",
+    id: 3, name: "Virgil van Dijk", number: 4, position: "DEF", nationality: "🇳🇱 Netherlands", age: 35, appearances: 43, goals: 6, assists: 1, cleanSheets: 11, xG: 3.2, tacklesPer90: 1.2, passCompletion: 92, progressiveCarries: 0.8, form: 7.4, status: "fit", injuryNote: "Mon Nov 30, morning - 'Nailed on' in Starting 11's Sunderland XI; Statz notes a shot in each of his last four league games.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p97032.png",
     physical: { height: 193, weight: 92, pace: 72, acceleration: 68, sprintSpeed: 75 },
     career: [
       { years: "2011-2013", club: "Groningen", fee: null, type: "youth" },
@@ -46,7 +46,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 5, name: "Joe Gomez", number: 2, position: "DEF", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 19, goals: 0, assists: 1, cleanSheets: 5, xG: 0.2, tacklesPer90: 1.3, passCompletion: 88, progressiveCarries: 1.5, form: 5.9, status: "fit", injuryNote: "Sun Nov 29, evening - The one senior centre-back on the bench at Everton (The False 9); unused.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p171287.png",
+    id: 5, name: "Joe Gomez", number: 2, position: "DEF", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 19, goals: 0, assists: 1, cleanSheets: 5, xG: 0.2, tacklesPer90: 1.3, passCompletion: 88, progressiveCarries: 1.5, form: 5.9, status: "fit", injuryNote: "Mon Nov 30, morning - Football365 floats him as a right-back answer after Frimpong's derby; no Wednesday preview starts him.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p171287.png",
     physical: { height: 188, weight: 80, pace: 76, acceleration: 78, sprintSpeed: 74 },
     career: [
       { years: "2012-2015", club: "Charlton Athletic", fee: null, type: "youth" },
@@ -54,7 +54,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 7, name: "Milos Kerkez", number: 6, position: "DEF", nationality: "🇭🇺 Hungary", age: 22, appearances: 38, goals: 2, assists: 2, cleanSheets: 7, xG: 0.4, tacklesPer90: 2.0, passCompletion: 80, progressiveCarries: 4.8, form: 6.8, status: "fit", injuryNote: "Sun Nov 29, evening - FotMob's 8.4 at Everton, joint second-best in the side (SI); left-back again for Sunderland unless Iraola rotates.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p544877.png",
+    id: 7, name: "Milos Kerkez", number: 6, position: "DEF", nationality: "🇭🇺 Hungary", age: 22, appearances: 38, goals: 2, assists: 2, cleanSheets: 7, xG: 0.4, tacklesPer90: 2.0, passCompletion: 80, progressiveCarries: 4.8, form: 6.8, status: "fit", injuryNote: "Mon Nov 30, morning - Won eleven of fifteen duels at Everton but found a teammate with one of eight crosses (Sofascore via Empire of the Kop); both Sunderland previews start him.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p544877.png",
     physical: { height: 185, weight: 78, pace: 82, acceleration: 84, sprintSpeed: 80 },
     career: [
       { years: "2018-2021", club: "Györ", fee: null, type: "youth" },
@@ -65,7 +65,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 8, name: "Conor Bradley", number: 12, position: "DEF", nationality: "🇬🇧 N. Ireland", age: 23, appearances: 16, goals: 0, assists: 2, cleanSheets: 4, xG: 0.8, tacklesPer90: 2.6, passCompletion: 84, progressiveCarries: 5.1, form: 7.3, status: "injured", outSince: "2026-01-09", injuryNote: "Sun Nov 29, evening - Knee: Sports Mole's Sunday-night list now gives 5 January at Sunderland as a possible return, after lower-level games; the Echo had named 16 December.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p492777.png",
+    id: 8, name: "Conor Bradley", number: 12, position: "DEF", nationality: "🇬🇧 N. Ireland", age: 23, appearances: 16, goals: 0, assists: 2, cleanSheets: 4, xG: 0.8, tacklesPer90: 2.6, passCompletion: 84, progressiveCarries: 5.1, form: 7.3, status: "injured", outSince: "2026-01-09", injuryNote: "Mon Nov 30, morning - Knee: 'a few more weeks' before he is considered, after lower-level matches (Sports Mole); Football365 says his return could make Frimpong a January casualty.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p492777.png",
     physical: { height: 180, weight: 72, pace: 83, acceleration: 85, sprintSpeed: 82 },
     career: [
       { years: "2019-2022", club: "Liverpool Academy", fee: null, type: "youth" },
@@ -74,7 +74,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 9, name: "Jeremie Frimpong", number: 30, position: "DEF", nationality: "🇳🇱 Netherlands", age: 25, appearances: 35, goals: 2, assists: 6, cleanSheets: 7, xG: 0.9, tacklesPer90: 2.2, passCompletion: 83, progressiveCarries: 3.8, form: 6.4, status: "fit", injuryNote: "Sun Nov 29, evening - Started at Everton when Araujo's fever ruled him out, his first league start since August (ESPN); own goal on twenty-five, three chances created, off on seventy-four. Iraola: 'I think he played really well, Jeremie' (Hayters via Yahoo Sports).", image: "https://r2.thesportsdb.com/images/media/player/cutout/ehf7fi1757088020.png",
+    id: 9, name: "Jeremie Frimpong", number: 30, position: "DEF", nationality: "🇳🇱 Netherlands", age: 25, appearances: 35, goals: 2, assists: 6, cleanSheets: 7, xG: 0.9, tacklesPer90: 2.2, passCompletion: 83, progressiveCarries: 3.8, form: 6.4, status: "fit", injuryNote: "Mon Nov 30, morning - Lost six of eight duels against Grealish (Sofascore via Empire of the Kop), and Carragher called full-back 'a major issue'; Statz still starts him on Wednesday, Starting 11 does not.", image: "https://r2.thesportsdb.com/images/media/player/cutout/ehf7fi1757088020.png",
     physical: { height: 171, weight: 66, pace: 91, acceleration: 93, sprintSpeed: 89 },
     career: [
       { years: "2017-2019", club: "Manchester City Academy", fee: null, type: "youth" },
@@ -84,7 +84,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 10, name: "Giovanni Leoni", number: 15, position: "DEF", nationality: "🇮🇹 Italy", age: 19, appearances: 1, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 0, status: "injured", outSince: "2025-09-23", injuryNote: "Sun Nov 29, evening - Knee: a comeback before New Year 'incredibly unlikely', Sports Mole said on Sunday night; possible return 5 January.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8aws9t1766829004.png",
+    id: 10, name: "Giovanni Leoni", number: 15, position: "DEF", nationality: "🇮🇹 Italy", age: 19, appearances: 1, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 0, status: "injured", outSince: "2025-09-23", injuryNote: "Mon Nov 30, morning - Knee: in the 'last part' of his recovery, but must play behind closed doors or for the Under-21s first (Sports Mole).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8aws9t1766829004.png",
     physical: { height: 190, weight: 82, pace: 70, acceleration: 68, sprintSpeed: 72 },
     career: [
       { years: "2020-2023", club: "Padova", fee: null, type: "youth" },
@@ -94,7 +94,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 11, name: "Jérémy Jacquet", number: 23, position: "DEF", nationality: "🇫🇷 France", age: 21, appearances: 7, goals: 1, assists: 0, cleanSheets: 3, xG: 0.2, tacklesPer90: 1.6, passCompletion: 86, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Sun Nov 29, evening - Started beside Van Dijk at Everton; joint top of Dave.Sport's Liverpool marks with Szoboszlai, on 8.", image: "https://r2.thesportsdb.com/images/media/player/cutout/d6qx171766136993.png",
+    id: 11, name: "Jérémy Jacquet", number: 23, position: "DEF", nationality: "🇫🇷 France", age: 21, appearances: 7, goals: 1, assists: 0, cleanSheets: 3, xG: 0.2, tacklesPer90: 1.6, passCompletion: 86, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Mon Nov 30, morning - 'The real deal', Football365 wrote after the derby, already an upgrade on Konate; in both Sunderland XIs.", image: "https://r2.thesportsdb.com/images/media/player/cutout/d6qx171766136993.png",
     physical: { height: 184, weight: 76, pace: 74, acceleration: 72, sprintSpeed: 75 },
     career: [
       { years: "2019-2024", club: "Rennes Academy", fee: null, type: "youth" },
@@ -103,7 +103,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 12, name: "Ifeanyi Ndukwe", number: 53, position: "DEF", nationality: "🇳🇬 Nigeria", age: 19, appearances: 2, goals: 0, assists: 0, cleanSheets: 1, xG: 0, tacklesPer90: 1.2, passCompletion: 82, progressiveCarries: 0.8, form: 6.3, status: "fit", injuryNote: "Sun Nov 29, evening - On loan at Levante; nothing new tonight.", image: "https://r2.thesportsdb.com/images/media/player/cutout/iagott1769030864.png",
+    id: 12, name: "Ifeanyi Ndukwe", number: 53, position: "DEF", nationality: "🇳🇬 Nigeria", age: 19, appearances: 2, goals: 0, assists: 0, cleanSheets: 1, xG: 0, tacklesPer90: 1.2, passCompletion: 82, progressiveCarries: 0.8, form: 6.3, status: "fit", injuryNote: "Mon Nov 30, morning - On loan at Levante; nothing in Monday's reporting.", image: "https://r2.thesportsdb.com/images/media/player/cutout/iagott1769030864.png",
     physical: { height: 186, weight: 78, pace: 72, acceleration: 70, sprintSpeed: 73 },
     career: [
       { years: "2021-2025", club: "Liverpool Academy", fee: null, type: "youth" },
@@ -111,7 +111,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 32, name: "Kostas Tsimikas", number: 21, position: "DEF", nationality: "🇬🇷 Greece", age: 30, appearances: 6, goals: 0, assists: 3, cleanSheets: 1, xG: 0.2, tacklesPer90: 1.7, passCompletion: 79, progressiveCarries: 3.1, form: 5.8, status: "fit", injuryNote: "Sun Nov 29, evening - On the bench at Everton and unused (The False 9).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p214285.png",
+    id: 32, name: "Kostas Tsimikas", number: 21, position: "DEF", nationality: "🇬🇷 Greece", age: 30, appearances: 6, goals: 0, assists: 3, cleanSheets: 1, xG: 0.2, tacklesPer90: 1.7, passCompletion: 79, progressiveCarries: 3.1, form: 5.8, status: "fit", injuryNote: "Mon Nov 30, morning - Left-back cover; neither Monday preview rotates Kerkez out.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p214285.png",
     physical: { height: 178, weight: 76, pace: 79, acceleration: 80, sprintSpeed: 78 },
     career: [
       { years: "2017-2020", club: "Olympiacos", fee: null, type: "senior" },
@@ -122,7 +122,7 @@ export const PLAYERS = [
 
   // ── Midfielders ───────────────────────────────────────────────────────────
   {
-    id: 13, name: "Alexis Mac Allister", number: 10, position: "MID", nationality: "🇦🇷 Argentina", age: 27, appearances: 41, goals: 2, assists: 4, cleanSheets: null, xG: 1.9, tacklesPer90: 1.9, passCompletion: 90, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Sun Nov 29, evening - Started the derby and was not booked (Dave.Sport names only Nyoni), so he stays on four yellows: a booking against Sunderland would cost him Chelsea (Evening Standard via AOL; Sports Mole).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243016.png",
+    id: 13, name: "Alexis Mac Allister", number: 10, position: "MID", nationality: "🇦🇷 Argentina", age: 27, appearances: 41, goals: 2, assists: 4, cleanSheets: null, xG: 1.9, tacklesPer90: 1.9, passCompletion: 90, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Mon Nov 30, morning - Two or more shots in each of his last four league games, averaging 2.8 (Statz); still a booking from a ban that would cost him Chelsea.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243016.png",
     physical: { height: 174, weight: 72, pace: 68, acceleration: 70, sprintSpeed: 66 },
     career: [
       { years: "2013-2019", club: "Argentinos Juniors", fee: null, type: "youth" },
@@ -131,7 +131,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 14, name: "Ryan Gravenberch", number: 38, position: "MID", nationality: "🇳🇱 Netherlands", age: 24, appearances: 41, goals: 6, assists: 5, cleanSheets: null, xG: 3.1, tacklesPer90: 2.8, passCompletion: 91, progressiveCarries: 3.2, form: 7.2, status: "injured", outSince: "2026-11-03", injuryNote: "Sun Nov 29, evening - Heel: not in the derby squad (The False 9); a major doubt for Sunderland, Liverpool trying to manage the pain (Sports Mole). Kept out here.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p441266.png",
+    id: 14, name: "Ryan Gravenberch", number: 38, position: "MID", nationality: "🇳🇱 Netherlands", age: 24, appearances: 41, goals: 6, assists: 5, cleanSheets: null, xG: 3.1, tacklesPer90: 2.8, passCompletion: 91, progressiveCarries: 3.2, form: 7.2, status: "injured", outSince: "2026-11-03", injuryNote: "Mon Nov 30, morning - Heel: Starting 11 carries a 25 per cent chance of playing; Sports Mole calls him a major doubt, with Liverpool managing the pain. Kept out here.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p441266.png",
     physical: { height: 190, weight: 80, pace: 74, acceleration: 76, sprintSpeed: 72 },
     career: [
       { years: "2010-2018", club: "Ajax Academy", fee: null, type: "youth" },
@@ -141,7 +141,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 15, name: "Dominik Szoboszlai", number: 8, position: "MID", nationality: "🇭🇺 Hungary", age: 25, appearances: 49, goals: 13, assists: 9, cleanSheets: null, xG: 6.2, tacklesPer90: 2.1, passCompletion: 86, progressiveCarries: 2.8, form: 7.6, status: "fit", injuryNote: "Sun Nov 29, evening - Scored on five at Everton with the outside of his right foot, his fourth straight appearance with a goal or an assist (Opta Analyst); 'I feel that it's two points lost' (GiveMeSport via Yardbarker).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p424876.png",
+    id: 15, name: "Dominik Szoboszlai", number: 8, position: "MID", nationality: "🇭🇺 Hungary", age: 25, appearances: 49, goals: 13, assists: 9, cleanSheets: null, xG: 6.2, tacklesPer90: 2.1, passCompletion: 86, progressiveCarries: 2.8, form: 7.6, status: "fit", injuryNote: "Mon Nov 30, morning - A 'toss-up' in Starting 11's pivot despite his derby goal; Iraola moved him towards the left when Nyoni came on (AfricaSoccer).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p424876.png",
     physical: { height: 186, weight: 79, pace: 76, acceleration: 78, sprintSpeed: 74 },
     career: [
       { years: "2015-2018", club: "Liefering", fee: null, type: "youth" },
@@ -151,7 +151,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 17, name: "Wataru Endo", number: 3, position: "MID", nationality: "🇯🇵 Japan", age: 33, appearances: 14, goals: 0, assists: 1, cleanSheets: null, xG: 0.3, tacklesPer90: 3.1, passCompletion: 87, progressiveCarries: 1.2, form: 6.2, status: "fit", injuryNote: "Sun Nov 29, evening - Not in the matchday squad at Everton (The False 9).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p158983.png",
+    id: 17, name: "Wataru Endo", number: 3, position: "MID", nationality: "🇯🇵 Japan", age: 33, appearances: 14, goals: 0, assists: 1, cleanSheets: null, xG: 0.3, tacklesPer90: 3.1, passCompletion: 87, progressiveCarries: 1.2, form: 6.2, status: "fit", injuryNote: "Mon Nov 30, morning - Not named in either Sunderland preview.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p158983.png",
     physical: { height: 178, weight: 76, pace: 60, acceleration: 58, sprintSpeed: 62 },
     career: [
       { years: "2010-2012", club: "Yokohama F. Marinos", fee: null, type: "youth" },
@@ -163,7 +163,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 18, name: "Florian Wirtz", number: 7, position: "MID", nationality: "🇩🇪 Germany", age: 23, appearances: 33, goals: 6, assists: 7, cleanSheets: null, xG: 4.9, tacklesPer90: 1.0, passCompletion: 87, progressiveCarries: 4.1, form: 7.1, status: "fit", injuryNote: "Sun Nov 29, evening - Assisted Szoboszlai's fifth-minute goal (ESPN); FotMob's 8.5, the side's best (SI). Off for Koumas on eighty-nine.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8t6bzo1757088899.png",
+    id: 18, name: "Florian Wirtz", number: 7, position: "MID", nationality: "🇩🇪 Germany", age: 23, appearances: 33, goals: 6, assists: 7, cleanSheets: null, xG: 4.9, tacklesPer90: 1.0, passCompletion: 87, progressiveCarries: 4.1, form: 7.1, status: "fit", injuryNote: "Mon Nov 30, morning - A shot on target in each of his last five league games (Statz), though Sky Sports says his two at Everton barely bothered Pickford.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8t6bzo1757088899.png",
     physical: { height: 176, weight: 70, pace: 78, acceleration: 82, sprintSpeed: 75 },
     career: [
       { years: "2015-2020", club: "1. FC Köln Academy", fee: null, type: "youth" },
@@ -172,7 +172,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 5, goals: 0, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Sun Nov 29, evening - On for Ngumoha on fifty-eight at Everton (SI), then booked for stopping a counter (Dave.Sport).", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
+    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 5, goals: 0, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Mon Nov 30, morning - 91 per cent passing and four of five duels won off the bench at Everton (Empire of the Kop via LiveScore); Iraola: 'I wanted to put Trey in midfield because I think we were not sharp in the build-up' (AfricaSoccer).", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
     physical: { height: 178, weight: 68, pace: 74, acceleration: 76, sprintSpeed: 72 },
     career: [
       { years: "2020-2023", club: "Leicester City Academy", fee: null, type: "youth" },
@@ -182,7 +182,7 @@ export const PLAYERS = [
 
   // ── Forwards ──────────────────────────────────────────────────────────────
   {
-    id: 22, name: "Cody Gakpo", number: 18, position: "FWD", nationality: "🇳🇱 Netherlands", age: 27, appearances: 42, goals: 10, assists: 9, cleanSheets: null, xG: 7.1, tacklesPer90: 0.8, passCompletion: 81, progressiveCarries: 2.5, form: 7.0, status: "injured", outSince: "2026-11-22", injuryNote: "Sun Nov 29, evening - Calf: out of Sunderland; Sports Mole's possible return is Porto on 9 December.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png",
+    id: 22, name: "Cody Gakpo", number: 18, position: "FWD", nationality: "🇳🇱 Netherlands", age: 27, appearances: 42, goals: 10, assists: 9, cleanSheets: null, xG: 7.1, tacklesPer90: 0.8, passCompletion: 81, progressiveCarries: 2.5, form: 7.0, status: "injured", outSince: "2026-11-22", injuryNote: "Mon Nov 30, morning - Calf: Sky Sports calls him 'a big miss' after the derby; still out of Sunderland, with Porto on 9 December the possible return (Sports Mole).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png",
     physical: { height: 189, weight: 82, pace: 80, acceleration: 82, sprintSpeed: 78 },
     career: [
       { years: "2007-2018", club: "PSV Academy", fee: null, type: "youth" },
@@ -191,7 +191,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 23, name: "Alexander Isak", number: 9, position: "FWD", nationality: "🇸🇪 Sweden", age: 27, appearances: 20, goals: 12, assists: 2, cleanSheets: null, xG: 9.6, tacklesPer90: 0.4, passCompletion: 76, progressiveCarries: 3.2, form: 7.5, status: "fit", injuryNote: "Sun Nov 29, evening - Missed the clearest chance at 1-1 from Frimpong's cross (BBC Sport via Yahoo Sports; Dave.Sport); still no derby goal, and Liverpool finished with three shots on target (ESPN).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
+    id: 23, name: "Alexander Isak", number: 9, position: "FWD", nationality: "🇸🇪 Sweden", age: 27, appearances: 20, goals: 12, assists: 2, cleanSheets: null, xG: 9.6, tacklesPer90: 0.4, passCompletion: 76, progressiveCarries: 3.2, form: 7.5, status: "fit", injuryNote: "Mon Nov 30, morning - 'Firing blanks all afternoon' at Everton, in Sky Sports' verdict; 'probable' to lead the line on Wednesday (Starting 11).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
     physical: { height: 192, weight: 80, pace: 82, acceleration: 80, sprintSpeed: 84 },
     career: [
       { years: "2014-2017", club: "AIK", fee: null, type: "youth" },
@@ -202,7 +202,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 24, name: "Hugo Ekitike", number: 22, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 41, goals: 18, assists: 5, cleanSheets: null, xG: 14.2, tacklesPer90: 0.4, passCompletion: 78, progressiveCarries: 2.1, form: 7.3, status: "injured", outSince: "2026-04-15", injuryNote: "Sun Nov 29, evening - Achilles: Sports Mole's possible return is 5 January at Sunderland; still expected to miss the rest of 2026.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8za47v1757087851.png",
+    id: 24, name: "Hugo Ekitike", number: 22, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 41, goals: 18, assists: 5, cleanSheets: null, xG: 14.2, tacklesPer90: 0.4, passCompletion: 78, progressiveCarries: 2.1, form: 7.3, status: "injured", outSince: "2026-04-15", injuryNote: "Mon Nov 30, morning - Achilles: January remains the target, Sunderland away on 5 January the possible return (Sports Mole).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8za47v1757087851.png",
     physical: { height: 190, weight: 78, pace: 83, acceleration: 85, sprintSpeed: 82 },
     career: [
       { years: "2016-2020", club: "Reims Academy", fee: null, type: "youth" },
@@ -213,7 +213,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 25, name: "Rio Ngumoha", number: 48, position: "FWD", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 18, appearances: 13, goals: 2, assists: 2, cleanSheets: null, xG: 1.4, tacklesPer90: 0.3, passCompletion: 78, progressiveCarries: 3.5, form: 7.3, status: "fit", recentPlayedDates: ["2026-11-22", "2026-04-25", "2026-05-03", "2026-05-09", "2026-05-15"], injuryNote: "Sun Nov 29, evening - Started on the flank at Everton, off for Nyoni on fifty-eight; FotMob's 5.8, the lowest of the starters (SI).", image: "https://r2.thesportsdb.com/images/media/player/cutout/ay5j761773955893.png",
+    id: 25, name: "Rio Ngumoha", number: 48, position: "FWD", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 18, appearances: 13, goals: 2, assists: 2, cleanSheets: null, xG: 1.4, tacklesPer90: 0.3, passCompletion: 78, progressiveCarries: 3.5, form: 7.3, status: "fit", recentPlayedDates: ["2026-11-22", "2026-04-25", "2026-05-03", "2026-05-09", "2026-05-15"], injuryNote: "Mon Nov 30, morning - AnfieldWatch says Liverpool turned down a £58.5m Bayern bid for him in the summer (via LiveScore); in both Sunderland XIs, on opposite flanks.", image: "https://r2.thesportsdb.com/images/media/player/cutout/ay5j761773955893.png",
     physical: { height: 175, weight: 68, pace: 85, acceleration: 88, sprintSpeed: 83 },
     career: [
       { years: "2019-2024", club: "Chelsea Academy", fee: null, type: "youth" },
@@ -221,7 +221,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 31, name: "Lewis Koumas", number: 67, position: "FWD", nationality: "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales", age: 21, appearances: 7, goals: 2, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.3, passCompletion: 77, progressiveCarries: 1.8, form: 6.3, status: "fit", injuryNote: "Sun Nov 29, evening - On for Wirtz on eighty-nine at Everton (SI); still the only other senior nine.", image: "",
+    id: 31, name: "Lewis Koumas", number: 67, position: "FWD", nationality: "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales", age: 21, appearances: 7, goals: 2, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.3, passCompletion: 77, progressiveCarries: 1.8, form: 6.3, status: "fit", injuryNote: "Mon Nov 30, morning - The only other senior nine; neither preview starts him.", image: "",
     physical: { height: 180, weight: 73, pace: 80, acceleration: 81, sprintSpeed: 79 },
     career: [
       { years: "2013-", club: "Liverpool", fee: null, type: "youth" },
@@ -231,7 +231,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 26, name: "Federico Chiesa", number: 14, position: "FWD", nationality: "🇮🇹 Italy", age: 28, appearances: 12, goals: 1, assists: 1, cleanSheets: null, xG: 1.5, tacklesPer90: 0.6, passCompletion: 80, progressiveCarries: 2.2, form: 6.0, status: "fit", injuryNote: "Sun Nov 29, evening - On the bench at Everton and unused (The False 9).", image: "https://r2.thesportsdb.com/images/media/player/cutout/idecla1757087689.png",
+    id: 26, name: "Federico Chiesa", number: 14, position: "FWD", nationality: "🇮🇹 Italy", age: 28, appearances: 12, goals: 1, assists: 1, cleanSheets: null, xG: 1.5, tacklesPer90: 0.6, passCompletion: 80, progressiveCarries: 2.2, form: 6.0, status: "fit", injuryNote: "Mon Nov 30, morning - Starting 11 lists him among the absentees without a reason, but he was on the bench at Everton on Sunday; kept fit here.", image: "https://r2.thesportsdb.com/images/media/player/cutout/idecla1757087689.png",
     physical: { height: 175, weight: 70, pace: 84, acceleration: 86, sprintSpeed: 82 },
     career: [
       { years: "2016-2020", club: "Fiorentina", fee: null, type: "senior" },
@@ -242,7 +242,7 @@ export const PLAYERS = [
 
   // ── Late additions ────────────────────────────────────────────────────────
   {
-    id: 27, name: "Freddie Woodman", number: 28, position: "GK", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 2, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 78, progressiveCarries: 0.1, form: 7.4, status: "fit", recentPlayedDates: ["2026-04-25", "2026-05-03"], injuryNote: "Sun Nov 29, evening - Not in the derby matchday squad (The False 9); third goalkeeper.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p155503.png",
+    id: 27, name: "Freddie Woodman", number: 28, position: "GK", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 2, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 78, progressiveCarries: 0.1, form: 7.4, status: "fit", recentPlayedDates: ["2026-04-25", "2026-05-03"], injuryNote: "Mon Nov 30, morning - Third goalkeeper; nothing new.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p155503.png",
     physical: { height: 188, weight: 82, pace: 47, acceleration: 45, sprintSpeed: 50 },
     career: [
       { years: "2009-2013", club: "Crystal Palace Academy", fee: null, type: "youth" },
@@ -259,7 +259,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 28, name: "Victor Munoz", number: 21, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 3, goals: 1, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "fit", recentPlayedDates: ["2026-11-29"], injuryNote: "Sun Nov 29, evening - Made the derby bench after missing Friday's session (The False 9) and replaced Barcola on seventy-four (SI); available again.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
+    id: 28, name: "Victor Munoz", number: 21, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 3, goals: 1, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "fit", recentPlayedDates: ["2026-11-29"], injuryNote: "Mon Nov 30, morning - Starting 11 still lists a knee injury, a day after he played the last sixteen minutes at Everton (SI); treated as available here.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
     physical: { height: 178, weight: 71, pace: 86, acceleration: 88, sprintSpeed: 84 },
     career: [
       { years: "2018-2023", club: "Osasuna Academy", fee: null, type: "youth" },
@@ -269,7 +269,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 29, name: "Ronald Araujo", number: 33, position: "DEF", nationality: "🇺🇾 Uruguay", age: 27, appearances: 3, goals: 1, assists: 0, cleanSheets: 1, xG: 0.1, tacklesPer90: 1.8, passCompletion: 87, progressiveCarries: 1.1, form: 7.7, status: "fit", recentPlayedDates: ["2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Sun Nov 29, evening - A fever kept him out of the starting XI at Everton (The False 9; Brit Brief); on for Frimpong on seventy-four (SI). Iraola: 'We could get at least 20 minutes' (Football Today).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg/330px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg",
+    id: 29, name: "Ronald Araujo", number: 33, position: "DEF", nationality: "🇺🇾 Uruguay", age: 27, appearances: 3, goals: 1, assists: 0, cleanSheets: 1, xG: 0.1, tacklesPer90: 1.8, passCompletion: 87, progressiveCarries: 1.1, form: 7.7, status: "fit", recentPlayedDates: ["2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Mon Nov 30, morning - A 'toss-up' at right-back in Starting 11's Sunderland XI after the illness that limited him to twenty minutes at Everton (AfricaSoccer); Statz prefers Frimpong.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg/330px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg",
     physical: { height: 188, weight: 79, pace: 78, acceleration: 74, sprintSpeed: 80 },
     career: [
       { years: "2016-2018", club: "Rentistas", fee: null, type: "youth" },
@@ -279,7 +279,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 30, name: "Bradley Barcola", number: 29, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 7, goals: 3, assists: 0, cleanSheets: null, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 6.0, status: "fit", injuryNote: "Sun Nov 29, evening - Started on the flank at Everton and was not booked (Dave.Sport names only Nyoni); still on four yellows, so a booking against Sunderland would cost him Chelsea (Evening Standard via AOL). Off for Munoz on seventy-four.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/330px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg",
+    id: 30, name: "Bradley Barcola", number: 29, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 7, goals: 3, assists: 0, cleanSheets: null, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 6.0, status: "fit", injuryNote: "Mon Nov 30, morning - 'For the price, I'd expect better technique,' Pat Nevin said on 5 Live (Express via AOL); still on four yellows, so a booking on Wednesday rules him out of Chelsea.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/330px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg",
     physical: { height: 182, weight: 72, pace: 91, acceleration: 92, sprintSpeed: 90 },
     career: [
       { years: "2010-2020", club: "Lyon Academy", fee: null, type: "youth" },
@@ -395,6 +395,8 @@ export const TEAM_LOGOS = {
 //     and repoints `src` + `credit` + `generatedAt` at it.
 // `focus` is the one-line "most important focus of the latest edition."
 export const COVER_IMAGE = {
+  // Morning pass (Mon 30 November, cloud): NO MATCH since the evening edition, Tier 3; lead is the right-back question for Sunderland, Carragher's 'major issue at full-back'
+  // (Empire of the Kop via Yardbarker) and the first two previews splitting Araujo and Frimpong (Starting 11; Statz). Not a photograph; plate carried, generatedAt re-stamped (STEP 7.5 not runnable in cloud).
   // Evening pass (Sun 29 November, cloud): MATCH PLAYED, Everton 1-1 Liverpool (ESPN; AP), Tier 2; Szoboszlai on five, Frimpong own goal on twenty-five (Opta Analyst).
   // A photographable derby, but STEP 7.5 cannot run in the cloud, so the evergreen plate is carried and only generatedAt is re-stamped.
   // Morning pass (Sun 29 November, cloud): matchday, NO MATCH since the evening edition, Tier 3; lead is derby-day team news, Michael Oliver to referee (The Football Faithful), Gravenberch 'still troubled by heel pain' and Munoz listed injured (Anfield Index).
@@ -427,7 +429,7 @@ export const COVER_IMAGE = {
   alt: "Editorial plate: an empty pitch under floodlights seen from the gantry, the white lines drawn in perspective through a low mist, the stand beyond in shadow.",
   focus: "Anfield, after dark",
   credit: "Editorial plate",
-  generatedAt: "2026-11-29T23:15:00Z",
+  generatedAt: "2026-11-30T09:15:00Z",
   // Evening pass (Sat 28 November, cloud): NO LIVERPOOL MATCH since the morning edition, Tier 3; lead is Saturday's results, United 0-4 Brentford and Leeds 3-0 Coventry
   // putting both a point behind Liverpool (Brentford FC; Sky Sports; ESPN). Not a photograph; plate carried, generatedAt re-stamped (STEP 7.5 not runnable in cloud).
   // Morning pass (Sat 28 November, cloud): NO MATCH since the evening edition, Tier 3; lead is derby eve, four previews agreeing on one Liverpool XI with Munoz a late
@@ -1243,6 +1245,7 @@ export const RESULTS = [
 // Refresh 2026-11-28 (Saturday evening pass, cloud). Re-fetched from ESPN: United 0-4 Brentford and Leeds 3-0 Coventry put both on twenty, Brentford fifth; Ipswich and Villa drew; Bournemouth drop to seventh. Brighton v Newcastle is on Sunday, not Saturday. LIVERPOOL fourth on twenty-one, one clear.
 // Refresh 2026-11-29 (Sunday evening pass, cloud). Re-fetched from ESPN after all Sunday games: Everton 1-1 Liverpool, Brighton 0-1 Newcastle, Arsenal and City drew, Bournemouth won at Fulham, Spurs won at Sunderland, Hull won at Palace. LIVERPOOL fourth on twenty-two, every side on twelve played.
 // Refresh 2026-11-29 (Sunday morning pass, cloud). Re-fetched from ESPN: byte-identical to Saturday evening; derby at noon, Brighton v Newcastle and Fulham v Bournemouth 2.05pm, Arsenal v City 4.30pm. LIVERPOOL fourth on twenty-one.
+// Refresh 2026-11-30 (Monday morning pass, cloud). Re-fetched from ESPN: byte-identical to Sunday evening; no league games since. LIVERPOOL fourth on twenty-two.
 export const STANDINGS = [
   { pos: 1, team: "Arsenal", p: 12, w: 9, d: 2, l: 1, gd: 10, pts: 29, qualification: "UCL" },
   { pos: 2, team: "Manchester City", p: 12, w: 7, d: 2, l: 3, gd: 8, pts: 23, qualification: "UCL" },
@@ -1275,21 +1278,21 @@ export const STANDINGS_COMMENTARY = {
   "source": "ESPN",
   "sourceUrl": "https://www.espn.com/soccer/table/_/league/eng.1",
   "matchweek": 12,
-  "generatedAt": "2026-11-29T23:15:00Z",
-  "overview": "Sunday took points off almost everyone near the top. Liverpool drew 1-1 at Everton at noon and stay fourth on twenty-two, level on points with Brighton, who lost 1-0 at home to Newcastle to Harvey Barnes's eighth-minute penalty (ESPN; PA). Arsenal and City drew at the Emirates, which leaves Arsenal six clear on twenty-nine and City second on twenty-three (ESPN; Channels Television). Bournemouth won at Fulham and are fifth on twenty-one, a point behind Liverpool, with Brentford and Leeds a point further back. Every side has now played twelve, so the table finally reads straight across.",
+  "generatedAt": "2026-11-30T09:15:00Z",
+  "overview": "Nobody has played since Sunday, so Monday's table is the one the derby left: Arsenal six clear on twenty-nine, City second on twenty-three, and Brighton and Liverpool level on twenty-two, Brighton third on goal difference (ESPN). Liverpool's fifteen away points are the most in the division (Sky Sports), which is why fourth still holds after a draw at Everton. The pack behind is tight: Bournemouth a point back, Brentford and Leeds two. Wednesday's round puts Liverpool at home to eighteenth-placed Sunderland, whose 0.67 goals a game is the league's lowest (Statz), and the top-five line could move on one result.",
   "teams": {
-    "Liverpool": "Fourth on twenty-two after the 1-1 at Everton, behind Brighton only on goal difference; Sunderland at Anfield on Wednesday.",
-    "Arsenal": "Top on twenty-nine after drawing with City; six points clear with twelve played.",
-    "Manchester City": "Second on twenty-three after the draw at the Emirates.",
-    "Brighton": "Third on twenty-two, a first home defeat of the season to Barnes's penalty (ESPN).",
-    "Bournemouth": "Fifth on twenty-one after winning at Fulham, the Europa League place and a point behind Liverpool.",
-    "Brentford": "Sixth on twenty, overtaken by Bournemouth on Sunday.",
+    "Liverpool": "Fourth on twenty-two, seven behind Arsenal; fifteen away points, the league's most (Sky Sports). Sunderland at Anfield on Wednesday.",
+    "Arsenal": "Six clear at the top on twenty-nine after the draw with City; seven ahead of Liverpool.",
+    "Manchester City": "Second on twenty-three, held at the Emirates on Sunday.",
+    "Brighton": "Third on twenty-two, ahead of Liverpool only on goal difference (+16 to +8) after losing to Newcastle.",
+    "Bournemouth": "Fifth on twenty-one, a point behind Liverpool and holding the Europa League place.",
+    "Brentford": "Sixth on twenty, two behind Liverpool on a goal difference of +13.",
     "Leeds": "Seventh on twenty; at Anfield on 12 December.",
-    "Everton": "Tenth on seventeen after holding Liverpool; eleven draws in their last fifteen home league derbies (Opta Analyst).",
-    "Chelsea": "Eleventh on sixteen; Liverpool's hosts on Saturday 5 December.",
+    "Everton": "Tenth on seventeen after Sunday's 1-1, level on points with Hull.",
+    "Chelsea": "Eleventh on sixteen; Liverpool's hosts on Saturday, three days after Sunderland.",
     "Newcastle": "Twelfth on sixteen after a first win in four league games, at Brighton (ESPN).",
     "Hull": "Ninth on seventeen after winning at Crystal Palace; Liverpool go there on Boxing Day.",
-    "Sunderland": "Eighteenth on nine after losing 2-0 at home to Tottenham with ten men; at Anfield on Wednesday (Sky Sports).",
+    "Sunderland": "Eighteenth on nine, two behind Fulham; 0.67 goals a game, the fewest in the league (Statz). At Anfield on Wednesday without Meunier.",
     "Crystal Palace": "Bottom on seven after losing at home to Hull."
   }
 };
@@ -1297,120 +1300,121 @@ export const STANDINGS_COMMENTARY = {
 export const DISPATCHES = [
   {
     "n": "01",
-    "headline": "Two Points, Left At Bramley-Moore.",
-    "byline": "ESPN / Opta Analyst",
-    "dateline": "Hill Dickinson Stadium · 29 November",
-    "category": "Match Report",
-    "body": "It took Liverpool five minutes to find the goal they had come for. Wirtz slid the ball to Szoboszlai, who finished with the outside of his right foot, the earliest goal in this fixture since October 2020 (Opta Analyst). Twenty minutes later Kiernan Dewsbury-Hall swung in a free kick and Jeremie Frimpong, making his first league start since August, turned it into his own net from close range (ESPN). After that Liverpool had 64 per cent of the ball, twenty-one shots and 1.49 expected goals to Everton's 0.71 (ESPN), and three shots on target to show for it. It finished 1-1."
+    "headline": "The Full-Back Problem, Said Aloud.",
+    "byline": "Empire of the Kop via Yardbarker / Football365",
+    "dateline": "Merseyside · 30 November",
+    "category": "Tactics",
+    "body": "By Monday morning the derby had been reduced, by its most influential reviewer, to one position. Liverpool 'have got a major issue at full-back and it stood out like a sore thumb against Everton,' Jamie Carragher said on The Gary Neville Podcast (Empire of the Kop via Yardbarker). The numbers he leaned on were Sofascore's: Frimpong lost six of his eight duels with Jack Grealish, and even Kerkez, who won eleven of fifteen, found a teammate with one of eight crosses. Football365 went further and called Frimpong a possible January casualty, with Bradley nearing a return. Sunderland, on Wednesday, is the first answer Iraola can give."
   },
   {
     "n": "02",
-    "headline": "\"Not A Good Point.\"",
-    "byline": "The Football Faithful / Football Insider",
+    "headline": "A Whistle With The Ball Still In The Air.",
+    "byline": "Express via AOL / AfricaSoccer",
     "dateline": "Hill Dickinson Stadium · 29 November",
     "category": "Manager",
-    "body": "Andoni Iraola did not pretend. 'I think it is not a good point for us,' he said afterwards, and the reasoning was simple: his side had the best chances, so the point could not please him (The Football Faithful via Yahoo Sports). Football Insider watched him at the whistle, visibly frustrated and remonstrating with the fourth official while David Moyes looked on, unamused. In the press room he was gentler with his right-back. 'I think he played really well, Jeremie,' he said, and he did not blame him for the goal (Hayters via Yahoo Sports). The finishing, he told ESPN, had not been sharp enough."
+    "body": "The footage the cameras missed on Sunday was Iraola's face at the end. Michael Oliver blew for full time while a Szoboszlai free kick was still in the air, and the Liverpool head coach was seen raging before he shook hands with David Moyes and his staff (Express via AOL). His explanation afterwards was quieter and more damaging. 'Probably the worst minutes we had were after we scored the goal,' he said, and he had changed the midfield because 'we were not sharp in the build-up' (AfricaSoccer). Nyoni went in, Szoboszlai went left, and the second goal never came."
   },
   {
     "n": "03",
-    "headline": "A Fever, And A Different Right-Back.",
-    "byline": "Brit Brief / The False 9",
-    "dateline": "Hill Dickinson Stadium · 29 November",
+    "headline": "Twenty-Five Per Cent.",
+    "byline": "Sports Mole / Starting 11",
+    "dateline": "Merseyside · 30 November",
     "category": "Injuries",
-    "body": "The team sheet changed the derby an hour before it began. Ronald Araujo, the right-back every preview had named, had been fighting a fever for days and was fit only for the bench (The False 9; Brit Brief). Frimpong started instead, and Grealish, back in Everton's XI, gave him a long afternoon (Football Today). Munoz made the bench after missing Friday's session and came on with sixteen minutes left, Araujo with him, and Nyoni had replaced Ngumoha just before the hour (SI). Gravenberch was not in the squad. Sports Mole's evening list has no Liverpool suspensions for Wednesday."
+    "body": "The number attached to Ryan Gravenberch on Monday was twenty-five, the chance of playing Starting 11 carries for him against Sunderland; Sports Mole still calls him a major doubt, with the club managing the pain in his heel. Gakpo is out until Porto on 9 December at the earliest. Bradley needs 'a few more weeks' and lower-level games, Leoni is in the 'last part' of a long recovery, and Ekitike's target is still January (Sports Mole). Nobody is suspended. What the list does not contain is a fit right-back everyone agrees on, which is why Wednesday's eleven is still being argued over."
   },
   {
     "n": "04",
-    "headline": "Ten Men, Then Anfield.",
-    "byline": "Sky Sports / Khel Now",
-    "dateline": "Stadium of Light · 29 November",
-    "category": "Football News",
-    "body": "Sunderland's Sunday went wrong in the twelfth minute, when Thomas Meunier was sent off after a VAR review, and James Maddison scored twice for Tottenham, the second straight from a corner (Sky Sports; Khel Now). Enzo Le Fée, joint top scorer with three league goals (top-scorers.com), went off on sixty-nine with a knock Régis Le Bris said looked 'not minor' (Sky Sports). They are eighteenth on nine, without Xhaka and Brobbey (The False 9), and Meunier's ban starts at Anfield. 'We're ready for the fight,' Le Bris said (Roundtable via Yahoo Sports)."
+    "headline": "January, Seen From Right-Back.",
+    "byline": "Football365 / SI via LiveScore",
+    "dateline": "Merseyside · 29 November",
+    "category": "Transfers",
+    "body": "The window is a month away and the derby has already written part of its agenda. Football365's Jason Soutar, watching Frimpong turn in the equaliser, wrote that the Dutchman could become a transfer casualty in January as Conor Bradley nears his return, and that Jacquet, at twenty-one, is already the real deal. SI, meanwhile, reports interest in a January loan for Barcelona's Alejandro Balde, with Barcelona said to prefer a sale (via LiveScore). None of it can be done before 1 January. All of it is now attached to the side Iraola picks on Wednesday."
   },
   {
     "n": "05",
-    "headline": "The Title Talk, Interrupted.",
-    "byline": "ESPN / GiveMeSport via Yardbarker",
-    "dateline": "Merseyside · 29 November",
-    "category": "Race for Europe",
-    "body": "Beth Lindop called the draw a reality check for Liverpool's title ambitions (ESPN), and the afternoon's other results did nothing to soften it. Arsenal and City drew, so the gap to the top stays seven. Brighton lost at home to Newcastle, so Liverpool stay fourth, behind Brighton only on goal difference, and Bournemouth's win at Fulham put them a point behind (ESPN). Szoboszlai, who has scored or assisted in four straight appearances for the first time (Opta Analyst), told TNT Sports it felt like 'two points lost' (GiveMeSport via Yardbarker). Sunderland come to Anfield in three days."
+    "headline": "Sunderland, Waiting On A Scan.",
+    "byline": "Sports Mole / RotoWire / Statz",
+    "dateline": "Stadium of Light · 30 November",
+    "category": "Football News",
+    "body": "Sunderland spent Sunday night waiting to learn how badly Enzo Le Fée is hurt. He went down unopposed against Tottenham and left on sixty-nine, and Régis Le Bris said it 'does not look minor', with a clearer diagnosis expected on Monday (Sports Mole). RotoWire says he will miss time either way. Meunier is suspended, Xhaka, Brobbey and Ballard injured, and Ballard not due back until mid-December. They arrive at Anfield eighteenth, with 0.67 goals a game, the league's fewest (Statz). Statz's model gives Liverpool a 67 per cent chance of winning."
   }
 ];
 export const NEWS_DIGEST = {
-  "generatedAt": "2026-11-29T23:15:00Z",
-  "summary": "Sunday evening, 29 November: Liverpool drew 1-1 at Everton, Szoboszlai scoring after five minutes and Jeremie Frimpong turning Dewsbury-Hall's free kick into his own net on twenty-five, in a derby they dominated on the ball and in expected goals, 1.49 to 0.71 (ESPN). Andoni Iraola called it 'not a good point for us' (The Football Faithful via Yahoo Sports); Araujo, the right-back every preview named, had a fever and started on the bench (The False 9). Brighton's home defeat to Newcastle and Arsenal's draw with City leave Liverpool fourth on twenty-two, level with third-placed Brighton and a point above Bournemouth (ESPN). Next is Sunderland at Anfield on Wednesday at 7.30pm, against a side who lost 2-0 to Tottenham with ten men on Sunday (Sky Sports).",
+  "generatedAt": "2026-11-30T09:15:00Z",
+  "summary": "Monday morning, 30 November: the derby's argument has narrowed to right-back, where Jamie Carragher says Liverpool 'have got a major issue at full-back' after Frimpong lost six of eight duels to Grealish (Empire of the Kop via Yardbarker, citing Sofascore), and the first two Sunderland previews cannot agree, Starting 11 picking Araujo and Statz Frimpong. Iraola was seen raging when Michael Oliver ended Sunday's 1-1 with a Szoboszlai free kick in the air (Express via AOL), and said the worst minutes came after Liverpool scored (AfricaSoccer). Gravenberch's heel is still a major doubt and Gakpo is out (Sports Mole), while Sunderland await a diagnosis on Le Fée's knee. Liverpool are fourth on twenty-two, seven behind Arsenal (ESPN), with Sunderland at Anfield on Wednesday at 7.30pm.",
   "keyTopics": [
     {
-      "title": "Everton 1-1 Liverpool: Szoboszlai, Then Frimpong's Own Goal (ESPN, today)",
-      "category": "matches",
-      "detail": "Played at noon on Sunday: Szoboszlai scored on five from Wirtz's pass, Frimpong turned in Dewsbury-Hall's free kick on twenty-five (ESPN; AP). ESPN's team stats: 64 per cent possession, twenty-one shots to fourteen, three on target to four, 1.49 expected goals to 0.71."
-    },
-    {
-      "title": "Iraola: 'Not A Good Point For Us' (The Football Faithful, today)",
-      "category": "general",
-      "detail": "Said after full time on Sunday (via Yahoo Sports): 'We've been the team having the best chances, and when this happens you cannot finish fully pleased with the point.' He told ESPN the finishing 'hasn't been sharp enough'."
-    },
-    {
-      "title": "Iraola Backs Frimpong After The Own Goal (Hayters, today)",
-      "category": "general",
-      "detail": "In Sunday's post-match press conference (Hayters via Yahoo Sports): 'I think he played really well, Jeremie.' Frimpong's was the first own goal by a Liverpool player against Everton in the league since Sami Hyypiä in October 2007 (Opta Analyst)."
-    },
-    {
-      "title": "Isak's Close-Range Miss (BBC Sport, today)",
+      "title": "Carragher: 'A Major Issue At Full-Back' (Empire of the Kop, this morning)",
       "category": "tactics",
-      "detail": "Sunday's ratings: BBC Sport (via Yahoo Sports) says Isak 'missed a sitter when the game was 1-1 after Frimpong had teed him up'; Dave.Sport calls it Liverpool's biggest missed opportunity. Still no derby goal for him."
+      "detail": "Published overnight via Yardbarker: Carragher on The Gary Neville Podcast said the problem 'stood out like a sore thumb against Everton'. Sofascore's figures, cited in the piece: Frimpong lost six of eight duels to Grealish; Kerkez won eleven of fifteen but found a teammate with one of eight crosses."
     },
     {
-      "title": "Szoboszlai: 'Two Points Lost' (GiveMeSport, today)",
-      "category": "general",
-      "detail": "Speaking to TNT Sports after Sunday's draw (GiveMeSport via Yardbarker): 'I feel that it's two points lost.' Opta Analyst notes he has scored or assisted in four consecutive appearances for the first time."
-    },
-    {
-      "title": "Araujo's Fever Opens The Door For Frimpong (Brit Brief, today)",
-      "category": "injuries",
-      "detail": "Reported an hour before Sunday's kick-off: Araujo had been ill in recent days and was considered fit only for the bench (Brit Brief, citing The Athletic); The False 9 called it a fever. He came on for Frimpong on seventy-four (SI)."
-    },
-    {
-      "title": "Iraola Remonstrates With The Fourth Official (Football Insider, today)",
-      "category": "general",
-      "detail": "Football Insider's Sunday-afternoon piece: Iraola 'looked visibly frustrated' at the whistle and spoke at length with the fourth official, with Moyes unamused; what was said is not reported."
-    },
-    {
-      "title": "Sunderland Beaten By Ten-Man Collapse (Sky Sports, today)",
+      "title": "Two Previews, Two Right-Backs (Starting 11 / Statz, this morning)",
       "category": "matches",
-      "detail": "Sunday afternoon: Meunier sent off on twelve after VAR, Maddison scored twice, the second direct from a corner, and Le Fée went off injured on sixty-nine (Sky Sports; Khel Now). Sunderland stay eighteenth on nine (ESPN)."
+      "detail": "Updated on Monday morning: Starting 11's GW13 model XI has Araujo at right-back as a 'toss-up', Ngumoha left and Barcola right; Statz (7am) starts Frimpong, with Barcola left and Ngumoha right. Both name Alisson, Kerkez, Van Dijk, Jacquet, Mac Allister, Szoboszlai, Wirtz and Isak."
     },
     {
-      "title": "No Suspensions For Wednesday (Sports Mole, today)",
-      "category": "injuries",
-      "detail": "Sports Mole's Sunday-night list for Sunderland: no Liverpool players suspended, Gakpo out with a possible return against Porto on 9 December, Gravenberch a major doubt. Mac Allister and Barcola entered the derby on four bookings each (Evening Standard via AOL); Dave.Sport names Nyoni as Liverpool's booked player."
+      "title": "Iraola's Final-Whistle Anger (Express, this morning)",
+      "category": "general",
+      "detail": "Reported at 5.30am via AOL: Iraola was seen raging when Michael Oliver blew for full time with a Szoboszlai free kick still in the air, then shook hands with Moyes and his staff. The Express piece also carries Pat Nevin on Barcola: 'For the price, I'd expect better technique.'"
     },
     {
-      "title": "A Reality Check For The Title Talk (ESPN, today)",
+      "title": "'The Worst Minutes Were After We Scored' (AfricaSoccer, this morning)",
+      "category": "general",
+      "detail": "Iraola's post-derby remarks, collected on Monday morning: 'Probably the worst minutes we had were after we scored the goal.' On sending on Nyoni: 'I wanted to put Trey in midfield because I think we were not sharp in the build-up.'"
+    },
+    {
+      "title": "Statz Make Liverpool 67 Per Cent Favourites (Statz, this morning)",
       "category": "matches",
-      "detail": "Beth Lindop's Sunday column for ESPN: the draw is a reality check for Liverpool's title ambitions. Arsenal's draw with City left the gap to the top at seven, and Liverpool are fourth on twenty-two (ESPN)."
+      "detail": "Statz's preview, published at 7am on Monday: Liverpool 67 per cent, draw 20, Sunderland 13 in its own model. Sunderland average 0.67 goals a game, the league's fewest; Liverpool keep clean sheets in 42 per cent of games, the fourth-highest rate."
+    },
+    {
+      "title": "Nyoni's Case To Start (Empire of the Kop, this morning)",
+      "category": "tactics",
+      "detail": "Picked up in LiveScore's Monday round-up: Liverpool writers want Nyoni to start against Sunderland after a derby cameo with 91 per cent passing and four of five duels won."
+    },
+    {
+      "title": "A January Loan Link For Balde (SI, this morning)",
+      "category": "transfers",
+      "detail": "Carried in Monday's LiveScore round-up: SI reports Liverpool interest in a January loan for Barcelona's Alejandro Balde; Barcelona would prefer a sale and want defensive cover first."
+    },
+    {
+      "title": "Gravenberch At Twenty-Five Per Cent (Starting 11 / Sports Mole, Sunday night)",
+      "category": "injuries",
+      "detail": "Sports Mole's list, published at 9.49pm on Sunday, has Gravenberch a major doubt with his heel and Gakpo out until Porto on 9 December; Starting 11 gives Gravenberch a 25 per cent chance of playing. No Liverpool suspensions."
+    },
+    {
+      "title": "'Liverpool Remain In Transition' (Sky Sports, Sunday evening)",
+      "category": "matches",
+      "detail": "Sky's hits and misses, published at 7.43pm on Sunday: Liverpool have fifteen away points, more than any other side, but Isak was 'firing blanks all afternoon' and Gakpo 'remains a big miss'."
+    },
+    {
+      "title": "Le Fée's Knee 'Does Not Look Minor' (Sports Mole, Sunday night)",
+      "category": "injuries",
+      "detail": "Reported at 6.14pm on Sunday: Le Bris said the diagnosis was unclear and a clearer idea would come 'tomorrow probably'. RotoWire says Le Fée will miss time either way; Ballard is expected back in mid-December and Meunier is suspended for Anfield."
+    },
+    {
+      "title": "Frimpong A January Casualty? (Football365, Sunday)",
+      "category": "transfers",
+      "detail": "Jason Soutar's Sunday-afternoon column: Frimpong could become a transfer casualty in January as Bradley nears a return, while Jacquet is 'the real deal'."
     }
   ],
   "sources": [
-    "ESPN",
-    "AP",
-    "Opta Analyst",
-    "The Football Faithful",
-    "Yahoo Sports",
-    "Hayters",
-    "BBC Sport",
-    "Dave.Sport",
-    "GiveMeSport",
+    "Empire of the Kop",
     "Yardbarker",
-    "Brit Brief",
-    "The Athletic",
-    "The False 9",
-    "SI",
-    "Football Insider",
-    "Sky Sports",
-    "Khel Now",
+    "Sofascore",
+    "Starting 11",
+    "Statz",
+    "Express",
+    "AOL",
+    "AfricaSoccer",
+    "LiveScore",
     "Sports Mole",
-    "Evening Standard"
+    "RotoWire",
+    "Sky Sports",
+    "Football365",
+    "SI",
+    "ESPN"
   ]
 };
 // ─────────────────────────────────────────────────────────────────────────────
@@ -1431,7 +1435,7 @@ export const NEWS_DIGEST = {
 // next edition and then into the auditor's blind spot.
 
 export const OPPOSITION = {
-  "generatedAt": "2026-11-29T23:15:00Z",
+  "generatedAt": "2026-11-30T09:15:00Z",
   "opponent": "Sunderland",
   "shortName": "Sunderland",
   "fixture": {
@@ -1444,14 +1448,14 @@ export const OPPOSITION = {
   "manager": "Régis Le Bris (The False 9; Sky Sports)",
   "formation": "4-2-3-1",
   "leaguePosition": 18,
-  "summary": "Sunderland come to Anfield eighteenth on nine points from twelve games, having lost 2-0 at home to Tottenham on Sunday after Thomas Meunier was sent off in the twelfth minute (Sky Sports; ESPN). It was their seventh league defeat of the season (Roundtable via Yahoo Sports), three days after a 1-1 with Jagiellonia in the Europa League (Dave.sport). Le Bris kept his job through the international break while two of the bottom three changed managers (The False 9), and Yahoo's Roundtable piece says the pressure is mounting with Liverpool, Newcastle and AC Milan next. They have eight league goals and have made eight errors leading to goals, a Premier League high shared with Aston Villa (top-scorers.com; The False 9).",
-  "shape": "Starting11's pre-Spurs prediction had a 4-2-3-1, and VAVEL's ratings list the side that started on Sunday: Roefs; Meunier, Mukiele, O'Nien, Mandava; Sadiki and Ahoka; Hume, Le Fée and Talbi; Isidor. Meunier is now suspended and Le Fée injured, so the right-back and the ten both change. No named preview of the Anfield line-up had been published by Sunday night, so no predicted XI is entered here.",
+  "summary": "Sunderland spent Monday morning waiting on a scan: Enzo Le Fée, joint top scorer with three league goals, went off against Tottenham with a knee injury Régis Le Bris said 'does not look minor' (Sports Mole), and RotoWire says he will miss time either way. That 2-0 home defeat, with Meunier sent off in the twelfth minute, was their seventh in the league and leaves them eighteenth on nine, two points behind Fulham (Sports Mole; ESPN). They have won one of their last six in all competitions (Sports Mole) and average 0.67 league goals a game, the fewest in the division (Statz). After Anfield come Newcastle away and AC Milan in the Europa League on 10 December (Sports Mole).",
+  "shape": "Statz's Monday preview lines them up Roefs; O'Nien, Mukiele, Methalie, Mandava; Sadiki, Ahoka, Hume; Talbi, Rigg; Isidor, which is a back four behind a three and two creators off Isidor. Starting 11's model has a 4-2-3-1 with Alderete at right-back and Angulo at ten, and lists Talbi as ruled out, so the right-back and the creative line are the unsettled parts. Without Meunier and probably Le Fée, the threat is less what they build than the set pieces and second balls Liverpool conceded from at Everton.",
   "keyPlayers": [
     {
       "name": "Enzo Le Fée",
       "role": "Attacking midfielder",
-      "threat": "Joint top scorer with three league goals and an assist in ten games (top-scorers.com); went off on sixty-nine against Spurs with a knock Le Bris said 'looks something not minor' (Sky Sports).",
-      "source": "top-scorers.com / Sky Sports"
+      "threat": "Joint top scorer with three league goals (Sports Mole; top-scorers.com); left on sixty-nine against Spurs with a knee injury, diagnosis awaited on Monday (Sports Mole; RotoWire).",
+      "source": "Sports Mole / RotoWire / top-scorers.com"
     },
     {
       "name": "Nilson Angulo",
@@ -1466,13 +1470,25 @@ export const OPPOSITION = {
       "source": "ESPN / The False 9"
     },
     {
-      "name": "Thomas Meunier",
-      "role": "Right-back",
-      "threat": "One league assist in eight games (top-scorers.com); suspended after his twelfth-minute red card against Tottenham, so he misses Anfield, Newcastle and Forest (Roundtable via Yahoo Sports).",
-      "source": "top-scorers.com / Yahoo Sports"
+      "name": "Trai Hume",
+      "role": "Right-sided midfielder",
+      "threat": "Two or more fouls in each of his last five games, averaging 2.8 (Statz); booked against Tottenham (Sports Mole). In both Monday predicted XIs.",
+      "source": "Statz / Sports Mole"
     }
   ],
-  "predictedXI": [],
+  "predictedXI": [
+    "Roefs",
+    "O'Nien",
+    "Mukiele",
+    "Methalie",
+    "Mandava",
+    "Sadiki",
+    "Ahoka",
+    "Hume",
+    "Talbi",
+    "Rigg",
+    "Isidor"
+  ],
   "absentees": [
     {
       "name": "Thomas Meunier",
@@ -1481,7 +1497,7 @@ export const OPPOSITION = {
     },
     {
       "name": "Enzo Le Fée",
-      "issue": "Non-contact injury against Tottenham; Le Bris: 'not minor' (Sky Sports; Roundtable via Yahoo Sports)",
+      "issue": "Knee, against Tottenham; Le Bris: 'does not look minor', diagnosis expected Monday (Sports Mole; RotoWire)",
       "status": "Doubt"
     },
     {
@@ -1495,8 +1511,8 @@ export const OPPOSITION = {
       "status": "Out"
     },
     {
-      "name": "Ballard",
-      "issue": "Hamstring (The False 9)",
+      "name": "Dom Ballard",
+      "issue": "Expected back in mid-December (Sports Mole)",
       "status": "Out"
     },
     {
@@ -1508,6 +1524,16 @@ export const OPPOSITION = {
       "name": "Romaine Mundle",
       "issue": "Knee (The False 9)",
       "status": "Out"
+    },
+    {
+      "name": "Chemsdine Talbi",
+      "issue": "Listed as ruled out by Starting 11, no reason given; named in Statz's XI",
+      "status": "Doubt"
+    },
+    {
+      "name": "Methalie",
+      "issue": "Listed as a doubt by Starting 11; named in Statz's XI",
+      "status": "Doubt"
     }
   ],
   "recentForm": [
@@ -1528,8 +1554,14 @@ export const OPPOSITION = {
       "note": "Europa League league phase (Dave.sport); Alderete was dizzy afterwards and has been assessed as fine (The False 9)."
     }
   ],
-  "liverpoolAngle": "Sunderland have scored eight league goals in twelve games (top-scorers.com) and will be without Meunier and probably Le Fée, so the threat to Liverpool is less what they create than what they concede: eight errors leading to goals, the league's joint most (The False 9). That suits a Liverpool side that had twenty-one shots and 1.49 expected goals at Everton and finished three of them on target (ESPN), the finishing Iraola called not sharp enough. The defensive question is the one Sunday asked: Liverpool's first set-piece goal conceded this league season came at Everton (Opta Analyst), and right-back is rated high in SQUAD_LOAD, with Araujo recovering from a fever and Frimpong the alternative. Mac Allister and Barcola are still a booking from a ban, now with Chelsea three days later.",
-  "modelLine": null,
+  "liverpoolAngle": "Sunderland score 0.67 league goals a game, the fewest in the division (Statz), and will be without Meunier and probably Le Fée, so Wednesday is mostly a test of whether Liverpool can turn control into a second goal, the thing Iraola said was missing at Everton. The defensive question is the one Carragher raised overnight: full-back, where Frimpong lost six of eight duels to Grealish (Sofascore via Empire of the Kop) and right-back is rated critical in SQUAD_LOAD, Araujo just over an illness and Bradley weeks away. Liverpool's first league set-piece goal conceded came at Everton (Opta Analyst), and Statz's Hume is a fouler, so dead balls around the box matter in both directions. Mac Allister and Barcola are a booking from missing Chelsea three days later.",
+  "modelLine": {
+    "source": "Statz (own model, published 30 November)",
+    "liverpool": 67,
+    "draw": 20,
+    "opponent": 13,
+    "note": "Statz's own simulation, not a betting price; it also has 2-0 as the most likely score at 12 per cent. Reported, not endorsed."
+  },
   "sources": [
     "Sky Sports",
     "ESPN",
@@ -1540,20 +1572,26 @@ export const OPPOSITION = {
     "top-scorers.com",
     "VAVEL",
     "Starting11",
-    "Opta Analyst"
+    "Opta Analyst",
+    "Sports Mole",
+    "RotoWire",
+    "Statz",
+    "Starting 11",
+    "Empire of the Kop via Yardbarker",
+    "Sofascore"
   ]
 };
 export const FORM_TRENDS = {
-  "generatedAt": "2026-11-29T23:15:00Z",
+  "generatedAt": "2026-11-30T09:15:00Z",
   "competition": "PL",
   "played": 12,
-  "headline": "Everton is the clearest case yet of the gap between how Liverpool play and what they bank: 64 per cent of the ball, twenty-one shots and 1.49 expected goals against 0.71, and one goal, scored in the fifth minute (ESPN). Only three of those shots were on target (ESPN). The league composite after twelve games is 20.48 expected goals for and 14.12 against, a difference of plus 6.36, against a real goal difference of plus eight. The goal they conceded was their first from a set piece in the league this season (Opta Analyst).",
+  "headline": "Twelve league games in, the composite says Liverpool create more than they score and concede fewer than the chances they allow: 20.48 expected goals for against nineteen scored, 14.12 against with eleven conceded. Everton was the extreme case, 1.49 to 0.71 in expected goals and one goal from twenty-one shots (ESPN). Away from home the results have held up, fifteen points and the league's best record on the road (Sky Sports). Sunderland, the lowest scorers in the division at 0.67 a game (Statz), are a fair test of whether the finishing comes back at Anfield.",
   "diagnosis": [
     {
       "label": "Control without a second goal",
       "severity": "high",
-      "source": "ESPN",
-      "detail": "At Everton: 64 per cent possession, twenty-one shots, 1.49 expected goals, three on target and nine corners (ESPN). Iraola: 'the finishing hasn't been sharp enough' (ESPN). The best chance, Isak's from Frimpong's cross, was missed at 1-1 (BBC Sport via Yahoo Sports)."
+      "source": "ESPN / AfricaSoccer / Sky Sports",
+      "detail": "At Everton: 64 per cent possession, twenty-one shots, 1.49 expected goals and three on target (ESPN). Iraola: 'Probably the worst minutes we had were after we scored the goal' (AfricaSoccer). Sky Sports had Isak 'firing blanks all afternoon'."
     },
     {
       "label": "A first set-piece goal conceded",
@@ -1570,14 +1608,14 @@ export const FORM_TRENDS = {
     {
       "label": "The best away record in the league",
       "severity": "positive",
-      "source": "Opta Analyst",
-      "detail": "Fourteen away points, the most in the Premier League, and unbeaten in six league away games (W4 D2), the fifth time Liverpool have started a campaign that way (Opta Analyst)."
+      "source": "Sky Sports / Opta Analyst",
+      "detail": "Fifteen away points after the draw at Everton, more than any other side (Sky Sports), and unbeaten in seven league away games: the six Opta Analyst counted before the derby, W4 D2, plus Sunday's 1-1."
     },
     {
-      "label": "Right-back is where the plans keep changing",
+      "label": "Full-back, the position the derby exposed",
       "severity": "high",
-      "source": "The False 9 / Football Today / SI",
-      "detail": "Araujo's fever moved Frimpong in at an hour's notice (The False 9); Frimpong created three chances but struggled with Grealish (Football Today) and was replaced on seventy-four (SI). Bradley's return is still in the future."
+      "source": "Sofascore via Empire of the Kop / Sports Mole / AfricaSoccer",
+      "detail": "Frimpong lost six of eight duels with Grealish and Kerkez found a teammate with one of eight crosses (Sofascore via Empire of the Kop); Carragher calls full-back 'a major issue'. Araujo's illness limited him to twenty minutes (AfricaSoccer) and Bradley needs 'a few more weeks' (Sports Mole)."
     }
   ],
   "matches": [
@@ -1883,10 +1921,10 @@ export const FORM_TRENDS = {
     "note": "Premier League only, twelve games. xG for is 1.49 (Everton, ESPN) plus 4.38 (United, Opta Analyst) plus 2.73 (Newcastle) plus 1.61 (Forest) plus 0.53 (Ipswich) plus 1.13 (Fulham) plus 1.57 (Bournemouth) plus 0.86 (City) plus 1.51 (Brentford) plus 0.87 (Brighton) plus 1.15 (Arsenal) plus 2.65 (Palace); xG against is 0.71 plus 0.64 plus 1.43 plus 2.30 plus 0.72 plus 0.71 plus 0.76 plus 1.30 plus 0.85 plus 1.35 plus 0.96 plus 2.39. The Everton figures are ESPN's team-stats page, the Palace figures are The Transfer Hub's (2.39 being its 1.60 non-penalty figure plus its 0.79 for the penalty), the Brentford and Brighton figures are FotMob's, reported by SI, the City card's 1.30 is Sofascore's and the Arsenal card is LiveScore's; Opta's own figures replace them when published. Provenance caveat from 21 September stands: Opta's published season expected-goals-against figure through five games was 6.12 rather than the 5.92 those per-match cards summed to. Champions League and Carabao Cup cards are shown but not aggregated. First-half splits exist only for Forest and City among the league cards (and for the Tottenham Carabao Cup card) and are not aggregated."
   },
   "optaFacts": [
-    "Eleven of Everton's last fifteen home Premier League games against Liverpool have been drawn, with one Everton win and three for Liverpool (Opta Analyst).",
-    "Frimpong's was the first own goal in a Premier League Merseyside derby since Leighton Baines in October 2012, and the first by a Liverpool player against Everton in the league since Sami Hyypiä in October 2007 (Opta Analyst).",
-    "Szoboszlai's fifth-minute goal was Liverpool's earliest in this fixture since Mané scored in the third minute in October 2020 (Opta Analyst).",
-    "Sunday was David Moyes's thirtieth Merseyside derby as Everton manager: four wins, ten draws, sixteen defeats (Opta Analyst)."
+    "Wirtz has had a shot on target in each of his last five league games (Statz).",
+    "Mac Allister has taken two or more shots in each of his last four league games, averaging 2.8 (Statz).",
+    "Liverpool have kept clean sheets in 42 per cent of league games, the fourth-highest rate, and their nineteen goals are the sixth most (Statz).",
+    "Kerkez won eleven of his fifteen duels at Everton (Sofascore via Empire of the Kop)."
   ],
   "sources": [
     "The Stats Zone",
@@ -2006,27 +2044,28 @@ export const FORM_TRENDS = {
     "The Football Faithful",
     "The Standard",
     "Football Today",
-    "GiveMeSport via Yardbarker"
+    "GiveMeSport via Yardbarker",
+    "Sofascore via Empire of the Kop"
   ]
 };
 export const SQUAD_LOAD = {
-  "generatedAt": "2026-11-29T23:15:00Z",
-  "headline": "The derby took its toll in the one place the closed squad cannot absorb it, right-back: Araujo's fever put Frimpong in at an hour's notice (The False 9), and both came off or on by seventy-four (SI). Munoz made it back to the bench and played the last sixteen minutes (SI), which takes him off the injury list. Sports Mole's Sunday-night list for Sunderland has no suspensions, Gakpo out until Porto on 9 December and Gravenberch a major doubt. Mac Allister and Barcola stay on four bookings, so the ban risk moves to Chelsea.",
+  "generatedAt": "2026-11-30T09:15:00Z",
+  "headline": "Monday's availability is the same as Sunday night's, and the argument has moved to who starts at right-back: Araujo, over the illness that limited him to twenty minutes at Everton (AfricaSoccer), or Frimpong, whose derby Carragher used as evidence of 'a major issue at full-back' (Empire of the Kop via Yardbarker). Gravenberch is a major doubt, at 25 per cent in Starting 11's listing, and Gakpo is out (Sports Mole). Nobody is suspended, but Mac Allister and Barcola are a booking from missing Chelsea.",
   "minutesNote": "Premier League minutes are not published here yet. Twelve league games, five Champions League games and two Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated.",
   "unavailable": [
     {
       "name": "Ryan Gravenberch",
       "issue": "Heel problem (early November), described as pain in the fascia (Sports News Blitz)",
-      "expected": "A major doubt for Sunderland, Liverpool trying to manage the pain (Sports Mole, Sunday night)",
+      "expected": "A major doubt for Sunderland (Sports Mole); a 25 per cent chance of playing in Starting 11's Monday listing",
       "note": "Not in the derby squad (The False 9; Fantasy Football Scout).",
-      "source": "Sports Mole / The False 9"
+      "source": "Sports Mole / Starting 11"
     },
     {
       "name": "Cody Gakpo",
       "issue": "Soleus (calf) injury on Netherlands duty",
       "expected": "Out of Sunderland; Sports Mole's possible return is Porto on 9 December",
-      "note": "Calf (soleus); Iraola had said 'this kind of injury is normally two or three weeks' (Liverpool Echo via Yahoo Sports).",
-      "source": "Sports Mole / Liverpool Echo via Yahoo Sports"
+      "note": "Sky Sports calls him 'a big miss' after the derby.",
+      "source": "Sports Mole / Sky Sports"
     },
     {
       "name": "Hugo Ekitike",
@@ -2039,15 +2078,15 @@ export const SQUAD_LOAD = {
       "name": "Giovanni Leoni",
       "issue": "ACL (September 2025)",
       "expected": "Sports Mole's possible return is 5 January, a comeback before New Year 'incredibly unlikely'; the Echo had named Bournemouth on 16 December",
-      "note": "Stepping up training (The Football Faithful).",
+      "note": "In the 'last part' of his recovery; must play behind closed doors or for the Under-21s first (Sports Mole).",
       "source": "Sports Mole / Liverpool Echo via Yahoo Sports"
     },
     {
       "name": "Conor Bradley",
       "issue": "Knee (surgery on bone and ligament damage, January)",
-      "expected": "Sports Mole's possible return is 5 January, after lower-level matches; the Echo had named Bournemouth in the Carabao Cup on 16 December",
-      "note": "Not involved at Everton.",
-      "source": "Sports Mole / Liverpool Echo via Yahoo Sports"
+      "expected": "'A few more weeks' before he is considered, after lower-level matches; possible return 5 January (Sports Mole)",
+      "note": "Football365 links his return to a possible January exit for Frimpong.",
+      "source": "Sports Mole / Football365"
     }
   ],
   "returning": [
@@ -2055,22 +2094,22 @@ export const SQUAD_LOAD = {
       "name": "Victor Munoz",
       "issue": "Knee knock in Bruges, 25 November",
       "status": "On for Barcola on seventy-four at Everton (SI)",
-      "note": "'Has made it' to the bench after missing Friday's session (The False 9).",
-      "source": "SI / The False 9"
+      "note": "Starting 11 still lists a knee injury; he played the last sixteen minutes on Sunday.",
+      "source": "SI / Starting 11"
     },
     {
       "name": "Ronald Araujo",
       "issue": "Fever in the days before the derby",
-      "status": "On the bench, on for Frimpong on seventy-four (SI)",
-      "note": "Iraola: 'We could get at least 20 minutes [from Araujo] and he has helped us' (Football Today).",
-      "source": "Brit Brief / Football Today / SI"
+      "status": "Played twenty minutes at Everton after being ill (AfricaSoccer); a 'toss-up' at right-back in Starting 11's Sunderland XI",
+      "note": "Football365 says he had a fever this week and that the derby was his first.",
+      "source": "AfricaSoccer / Starting 11 / Football365"
     },
     {
       "name": "Jeremie Frimpong",
       "issue": "Muscle injury at Brentford on 17 October",
       "status": "First league start since August at Everton (ESPN)",
-      "note": "Own goal on twenty-five; three chances created (Football Today).",
-      "source": "ESPN / Football Today"
+      "note": "Lost six of eight duels to Grealish (Sofascore via Empire of the Kop); Statz starts him on Wednesday. Starting 11 lists a muscle bruise, which no other source reports.",
+      "source": "ESPN / Empire of the Kop via Yardbarker / Statz / Starting 11"
     },
     {
       "name": "Virgil van Dijk",
@@ -2083,8 +2122,8 @@ export const SQUAD_LOAD = {
       "name": "Trey Nyoni",
       "issue": "No injury",
       "status": "On for Ngumoha on fifty-eight (SI)",
-      "note": "Booked for stopping a counter (Dave.Sport).",
-      "source": "SI / Dave.Sport"
+      "note": "91 per cent passing and four of five duels won (Empire of the Kop via LiveScore); booked (Dave.Sport).",
+      "source": "SI / Empire of the Kop via LiveScore / Dave.Sport"
     },
     {
       "name": "Lewis Koumas",
@@ -2116,7 +2155,7 @@ export const SQUAD_LOAD = {
     {
       "position": "Right-back",
       "level": "critical",
-      "detail": "Critical. Araujo's fever forced Frimpong in at Everton (The False 9) and both were used by seventy-four (SI); Bradley's possible return is 5 January (Sports Mole), so two senior options carry the next three games."
+      "detail": "Critical. Two senior options, Araujo just over an illness and Frimpong after a derby Carragher called evidence of 'a major issue' (Empire of the Kop via Yardbarker); the two Monday previews split between them. Bradley 'a few more weeks' away (Sports Mole)."
     },
     {
       "position": "Centre-back",
@@ -2126,7 +2165,7 @@ export const SQUAD_LOAD = {
     {
       "position": "Central midfield",
       "level": "high",
-      "detail": "High. Gravenberch a major doubt for Sunderland (Sports Mole); Mac Allister, on four bookings, and Szoboszlai the pivot, Nyoni next."
+      "detail": "High. Gravenberch at 25 per cent (Starting 11) and a major doubt (Sports Mole); Szoboszlai and Mac Allister the pivot, Nyoni, praised for his derby cameo, next."
     },
     {
       "position": "Wide forward",
@@ -2277,17 +2316,21 @@ export const SQUAD_LOAD = {
     "The Standard",
     "Football Today",
     "Fantasy Football Scout",
-    "Dave.Sport"
+    "Dave.Sport",
+    "Starting 11",
+    "Statz",
+    "Empire of the Kop via Yardbarker",
+    "Empire of the Kop via LiveScore"
   ]
 };
 export const SEASON_PROJECTION = {
-  "generatedAt": "2026-11-29T23:15:00Z",
+  "generatedAt": "2026-11-30T09:15:00Z",
   "played": 12,
   "points": 22,
   "pointsPerGame": 1.83,
   "projectedPoints": 70,
-  "projectedFinish": "Above Champions League par on current pace, and fourth in the table on Sunday night, level on points with third-placed Brighton",
-  "headline": "The draw at Everton takes the pace down to 1.83 points a game, twenty-two from twelve, which is seventy over a season (ESPN). That is still two points above the historical Champions League par, but the margin more than halved in one afternoon. Twelve games is a third of the season and still a small sample; this is a pace, not a forecast.",
+  "projectedFinish": "Above Champions League par on current pace, and fourth in Monday's table, level on points with third-placed Brighton",
+  "headline": "Nothing has moved since Sunday: twenty-two points from twelve games, 1.83 a game, a pace of seventy (ESPN). That is two above the historical Champions League par, a thinner cushion than a week ago. With a third of the season gone the sample is still small, and this remains a pace, not a forecast.",
   "thresholds": [
     {
       "label": "Champions League (top 4)",
@@ -2365,7 +2408,7 @@ export const SEASON_PROJECTION = {
       "difficulty": "medium"
     }
   ],
-  "runInVerdict": "The next three are Sunderland at Anfield on Wednesday, Chelsea away on Saturday and Leeds at home on 12 December, and none of them is a top-six side on Sunday night's table. Seven points or more would put Liverpool on twenty-nine from fifteen, a pace of seventy-three; four or fewer would leave them on a pace in the mid-sixties, below the Champions League par. Leeds drop from hard to medium by this board's rule after falling to seventh, and Villa away on 30 December (Liverpool FC) joins the six.",
+  "runInVerdict": "Wednesday's opponent is the league's lowest scorer, eighteenth with 0.67 goals a game (Statz), and Chelsea away and Leeds at home follow within ten days. Seven points from those three would take Liverpool to twenty-nine from fifteen, a pace of seventy-three; four or fewer would drop the pace into the mid-sixties, below the Champions League par. None of the six fixtures on the board is against a current top-six side.",
   "sources": [
     "ESPN",
     "SI",
