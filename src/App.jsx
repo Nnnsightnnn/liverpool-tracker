@@ -608,7 +608,7 @@ function CoverView({ onJump }) {
               <span style={{ fontStyle: "italic", color: T.red }}>Monday</span>,{" "}
               and the morning after a derby is always a trial, this one held at right-back. Carragher put the charge plainly
               overnight, a major issue at full-back, and Sofascore supplied the evidence: six of eight duels lost to Grealish.
-              Araujo, the man the shirt was meant for, spent Sunday recovering from an illness and played twenty minutes.
+              Araujo, the man the shirt was meant for, spent Sunday recovering from an illness and played the last sixteen minutes.
               Starting 11 picks him for Wednesday, Statz picks Frimpong, and Iraola has not yet shown his hand. Elsewhere the list
               is familiar, Gravenberch's heel at twenty-five per cent and Gakpo out until Porto. Sunderland arrive as the
               league's lowest scorers, waiting on a scan for their best player. The easiest fixture of the week is also the one

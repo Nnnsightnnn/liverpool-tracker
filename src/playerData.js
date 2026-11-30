@@ -269,7 +269,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 29, name: "Ronald Araujo", number: 33, position: "DEF", nationality: "🇺🇾 Uruguay", age: 27, appearances: 3, goals: 1, assists: 0, cleanSheets: 1, xG: 0.1, tacklesPer90: 1.8, passCompletion: 87, progressiveCarries: 1.1, form: 7.7, status: "fit", recentPlayedDates: ["2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Mon Nov 30, morning - A 'toss-up' at right-back in Starting 11's Sunderland XI after the illness that limited him to twenty minutes at Everton (AfricaSoccer); Statz prefers Frimpong.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg/330px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg",
+    id: 29, name: "Ronald Araujo", number: 33, position: "DEF", nationality: "🇺🇾 Uruguay", age: 27, appearances: 3, goals: 1, assists: 0, cleanSheets: 1, xG: 0.1, tacklesPer90: 1.8, passCompletion: 87, progressiveCarries: 1.1, form: 7.7, status: "fit", recentPlayedDates: ["2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Mon Nov 30, morning - A 'toss-up' at right-back in Starting 11's Sunderland XI after the illness that kept him on the bench at Everton until the last sixteen minutes (SI; AfricaSoccer); Statz prefers Frimpong.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg/330px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg",
     physical: { height: 188, weight: 79, pace: 78, acceleration: 74, sprintSpeed: 80 },
     career: [
       { years: "2016-2018", club: "Rentistas", fee: null, type: "youth" },
@@ -1279,9 +1279,9 @@ export const STANDINGS_COMMENTARY = {
   "sourceUrl": "https://www.espn.com/soccer/table/_/league/eng.1",
   "matchweek": 12,
   "generatedAt": "2026-11-30T09:15:00Z",
-  "overview": "Nobody has played since Sunday, so Monday's table is the one the derby left: Arsenal six clear on twenty-nine, City second on twenty-three, and Brighton and Liverpool level on twenty-two, Brighton third on goal difference (ESPN). Liverpool's fifteen away points are the most in the division (Sky Sports), which is why fourth still holds after a draw at Everton. The pack behind is tight: Bournemouth a point back, Brentford and Leeds two. Wednesday's round puts Liverpool at home to eighteenth-placed Sunderland, whose 0.67 goals a game is the league's lowest (Statz), and the top-five line could move on one result.",
+  "overview": "Nobody has played since Sunday, so Monday's table is the one the derby left: Arsenal six clear on twenty-nine, City second on twenty-three, and Brighton and Liverpool level on twenty-two, Brighton third on goal difference (ESPN). Liverpool's fourteen away points are the most in the division (Opta Analyst), which is why fourth still holds after a draw at Everton. The pack behind is tight: Bournemouth a point back, Brentford and Leeds two. Wednesday's round puts Liverpool at home to eighteenth-placed Sunderland, whose 0.67 goals a game is the league's lowest (Statz), and the top-five line could move on one result.",
   "teams": {
-    "Liverpool": "Fourth on twenty-two, seven behind Arsenal; fifteen away points, the league's most (Sky Sports). Sunderland at Anfield on Wednesday.",
+    "Liverpool": "Fourth on twenty-two, seven behind Arsenal; fourteen away points, the league's most (Opta Analyst). Sunderland at Anfield on Wednesday.",
     "Arsenal": "Six clear at the top on twenty-nine after the draw with City; seven ahead of Liverpool.",
     "Manchester City": "Second on twenty-three, held at the Emirates on Sunday.",
     "Brighton": "Third on twenty-two, ahead of Liverpool only on goal difference (+16 to +8) after losing to Newcastle.",
@@ -1386,7 +1386,7 @@ export const NEWS_DIGEST = {
     {
       "title": "'Liverpool Remain In Transition' (Sky Sports, Sunday evening)",
       "category": "matches",
-      "detail": "Sky's hits and misses, published at 7.43pm on Sunday: Liverpool have fifteen away points, more than any other side, but Isak was 'firing blanks all afternoon' and Gakpo 'remains a big miss'."
+      "detail": "Sky's hits and misses, published at 7.43pm on Sunday: Liverpool's away record is the best in the league (Opta Analyst counts fourteen points, W4 D2), but Isak was 'firing blanks all afternoon' and Gakpo 'remains a big miss'."
     },
     {
       "title": "Le Fée's Knee 'Does Not Look Minor' (Sports Mole, Sunday night)",
@@ -1566,12 +1566,10 @@ export const OPPOSITION = {
     "Sky Sports",
     "ESPN",
     "Khel Now",
-    "Roundtable via Yahoo Sports",
     "Dave.sport",
     "The False 9",
     "top-scorers.com",
     "VAVEL",
-    "Starting11",
     "Opta Analyst",
     "Sports Mole",
     "RotoWire",
@@ -1585,7 +1583,7 @@ export const FORM_TRENDS = {
   "generatedAt": "2026-11-30T09:15:00Z",
   "competition": "PL",
   "played": 12,
-  "headline": "Twelve league games in, the composite says Liverpool create more than they score and concede fewer than the chances they allow: 20.48 expected goals for against nineteen scored, 14.12 against with eleven conceded. Everton was the extreme case, 1.49 to 0.71 in expected goals and one goal from twenty-one shots (ESPN). Away from home the results have held up, fifteen points and the league's best record on the road (Sky Sports). Sunderland, the lowest scorers in the division at 0.67 a game (Statz), are a fair test of whether the finishing comes back at Anfield.",
+  "headline": "Twelve league games in, the composite says Liverpool create more than they score and concede fewer than the chances they allow: 20.48 expected goals for against nineteen scored, 14.12 against with eleven conceded. Everton was the extreme case, 1.49 to 0.71 in expected goals and one goal from twenty-one shots (ESPN). Away from home the results have held up, fourteen points and the league's best record on the road (Opta Analyst). Sunderland, the lowest scorers in the division at 0.67 a game (Statz), are a fair test of whether the finishing comes back at Anfield.",
   "diagnosis": [
     {
       "label": "Control without a second goal",
@@ -1609,13 +1607,13 @@ export const FORM_TRENDS = {
       "label": "The best away record in the league",
       "severity": "positive",
       "source": "Sky Sports / Opta Analyst",
-      "detail": "Fifteen away points after the draw at Everton, more than any other side (Sky Sports), and unbeaten in seven league away games: the six Opta Analyst counted before the derby, W4 D2, plus Sunday's 1-1."
+      "detail": "Fourteen away points, more than any other side, and unbeaten in six league away games, W4 D2, the derby included (Opta Analyst)."
     },
     {
       "label": "Full-back, the position the derby exposed",
       "severity": "high",
       "source": "Sofascore via Empire of the Kop / Sports Mole / AfricaSoccer",
-      "detail": "Frimpong lost six of eight duels with Grealish and Kerkez found a teammate with one of eight crosses (Sofascore via Empire of the Kop); Carragher calls full-back 'a major issue'. Araujo's illness limited him to twenty minutes (AfricaSoccer) and Bradley needs 'a few more weeks' (Sports Mole)."
+      "detail": "Frimpong lost six of eight duels with Grealish and Kerkez found a teammate with one of eight crosses (Sofascore via Empire of the Kop); Carragher calls full-back 'a major issue'. Araujo's illness kept him to the last sixteen minutes (SI; AfricaSoccer) and Bradley needs 'a few more weeks' (Sports Mole)."
     }
   ],
   "matches": [
@@ -2050,7 +2048,7 @@ export const FORM_TRENDS = {
 };
 export const SQUAD_LOAD = {
   "generatedAt": "2026-11-30T09:15:00Z",
-  "headline": "Monday's availability is the same as Sunday night's, and the argument has moved to who starts at right-back: Araujo, over the illness that limited him to twenty minutes at Everton (AfricaSoccer), or Frimpong, whose derby Carragher used as evidence of 'a major issue at full-back' (Empire of the Kop via Yardbarker). Gravenberch is a major doubt, at 25 per cent in Starting 11's listing, and Gakpo is out (Sports Mole). Nobody is suspended, but Mac Allister and Barcola are a booking from missing Chelsea.",
+  "headline": "Monday's availability is the same as Sunday night's, and the argument has moved to who starts at right-back: Araujo, over the illness that kept him on the bench at Everton until the last sixteen minutes (SI; AfricaSoccer), or Frimpong, whose derby Carragher used as evidence of 'a major issue at full-back' (Empire of the Kop via Yardbarker). Gravenberch is a major doubt, at 25 per cent in Starting 11's listing, and Gakpo is out (Sports Mole). Nobody is suspended, but Mac Allister and Barcola are a booking from missing Chelsea.",
   "minutesNote": "Premier League minutes are not published here yet. Twelve league games, five Champions League games and two Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated.",
   "unavailable": [
     {
@@ -2100,7 +2098,7 @@ export const SQUAD_LOAD = {
     {
       "name": "Ronald Araujo",
       "issue": "Fever in the days before the derby",
-      "status": "Played twenty minutes at Everton after being ill (AfricaSoccer); a 'toss-up' at right-back in Starting 11's Sunderland XI",
+      "status": "On for the last sixteen minutes at Everton after being ill (SI; AfricaSoccer); a 'toss-up' at right-back in Starting 11's Sunderland XI",
       "note": "Football365 says he had a fever this week and that the derby was his first.",
       "source": "AfricaSoccer / Starting 11 / Football365"
     },
@@ -2336,7 +2334,7 @@ export const SEASON_PROJECTION = {
       "label": "Champions League (top 4)",
       "points": 68,
       "gap": 0,
-      "note": "Historical par for the last Champions League place in recent seasons. Cleared by two on current pace; Liverpool are fourth on Sunday night, level with Brighton and a point above Bournemouth (ESPN)."
+      "note": "Historical par for the last Champions League place in recent seasons. Cleared by two on current pace; Liverpool are fourth in Monday's table, level with Brighton and a point above Bournemouth (ESPN)."
     },
     {
       "label": "Europa League (5th)",
