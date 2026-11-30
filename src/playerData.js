@@ -36,7 +36,7 @@ export const PLAYERS = [
 
   // ── Defenders ─────────────────────────────────────────────────────────────
   {
-    id: 3, name: "Virgil van Dijk", number: 4, position: "DEF", nationality: "🇳🇱 Netherlands", age: 35, appearances: 43, goals: 6, assists: 1, cleanSheets: 11, xG: 3.2, tacklesPer90: 1.2, passCompletion: 92, progressiveCarries: 0.8, form: 7.4, status: "fit", injuryNote: "Mon Nov 30, evening - In all five Liverpool XIs read on Monday (Sports Mole; Football365; The Stats Zone; Khel Now; The 4th Official via Yardbarker).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p97032.png",
+    id: 3, name: "Virgil van Dijk", number: 4, position: "DEF", nationality: "🇳🇱 Netherlands", age: 35, appearances: 43, goals: 6, assists: 1, cleanSheets: 11, xG: 3.2, tacklesPer90: 1.2, passCompletion: 92, progressiveCarries: 0.8, form: 7.4, status: "fit", injuryNote: "Mon Nov 30, evening - In every Liverpool XI published on Monday (Sports Mole; The Stats Zone; Khel Now; The 4th Official via Yardbarker; Goal).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p97032.png",
     physical: { height: 193, weight: 92, pace: 72, acceleration: 68, sprintSpeed: 75 },
     career: [
       { years: "2011-2013", club: "Groningen", fee: null, type: "youth" },
@@ -54,7 +54,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 7, name: "Milos Kerkez", number: 6, position: "DEF", nationality: "🇭🇺 Hungary", age: 22, appearances: 38, goals: 2, assists: 2, cleanSheets: 7, xG: 0.4, tacklesPer90: 2.0, passCompletion: 80, progressiveCarries: 4.8, form: 6.8, status: "fit", injuryNote: "Mon Nov 30, evening - At left-back in four of the five Monday XIs read; Goal's probable lineup alone picks Tsimikas.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p544877.png",
+    id: 7, name: "Milos Kerkez", number: 6, position: "DEF", nationality: "🇭🇺 Hungary", age: 22, appearances: 38, goals: 2, assists: 2, cleanSheets: 7, xG: 0.4, tacklesPer90: 2.0, passCompletion: 80, progressiveCarries: 4.8, form: 6.8, status: "fit", injuryNote: "Mon Nov 30, evening - At left-back in Sports Mole's, The Stats Zone's, Khel Now's and The 4th Official's XIs; Goal's probable lineup alone picks Tsimikas.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p544877.png",
     physical: { height: 185, weight: 78, pace: 82, acceleration: 84, sprintSpeed: 80 },
     career: [
       { years: "2018-2021", club: "Györ", fee: null, type: "youth" },
@@ -1109,7 +1109,7 @@ export const RESULTS = [
 // `qualification` is derived from ESPN's note.description field:
 //   "UCL" = Champions League, "UEL" = Europa League, "UECL" = Conference League,
 //   "REL" = Relegation. Liverpool's row is flagged with `highlight: true`.
-// Last refresh: 2026-11-06 (Friday evening, ~6pm ET): Everton 3-1 Coventry, Everton fifth, Liverpool sixth; see the dated log below. Earlier: 2026-11-02 (Monday evening, ~6pm ET): Everton won at Newcastle on Monday night, Everton 14th to 7th, Newcastle 12th to 13th; see the dated log below. Earlier: 2026-10-28 (Wednesday morning, ~4am ET). Re-fetched from ESPN, byte-identical to Tuesday evening; no league game until Sunday.
+// Last refresh: 2026-11-30 (Monday evening pass, cloud); the dated log below is authoritative. Earlier: 2026-11-06 (Friday evening, ~6pm ET): Everton 3-1 Coventry, Everton fifth, Liverpool sixth; see the dated log below. Earlier: 2026-11-02 (Monday evening, ~6pm ET): Everton won at Newcastle on Monday night, Everton 14th to 7th, Newcastle 12th to 13th; see the dated log below. Earlier: 2026-10-28 (Wednesday morning, ~4am ET). Re-fetched from ESPN, byte-identical to Tuesday evening; no league game until Sunday.
 // Prior refresh: 2026-10-27 (Tuesday morning, ~4am ET). Re-fetched from ESPN, byte-identical to Monday evening; no league game until Sunday.
 // Prior refresh: 2026-10-26 (Monday evening, ~6pm ET). Re-fetched from ESPN, byte-identical to Sunday evening; no league game on Monday.
 // Prior refresh: 2026-10-25 (Sunday evening, ~6pm ET). Re-fetched from ESPN after Sunday's five games: LIVERPOOL 2-0 Brighton, Man Utd 0-3
@@ -1248,6 +1248,7 @@ export const RESULTS = [
 // Refresh 2026-11-29 (Sunday evening pass, cloud). Re-fetched from ESPN after all Sunday games: Everton 1-1 Liverpool, Brighton 0-1 Newcastle, Arsenal and City drew, Bournemouth won at Fulham, Spurs won at Sunderland, Hull won at Palace. LIVERPOOL fourth on twenty-two, every side on twelve played.
 // Refresh 2026-11-29 (Sunday morning pass, cloud). Re-fetched from ESPN: byte-identical to Saturday evening; derby at noon, Brighton v Newcastle and Fulham v Bournemouth 2.05pm, Arsenal v City 4.30pm. LIVERPOOL fourth on twenty-one.
 // Refresh 2026-11-30 (Monday morning pass, cloud). Re-fetched from ESPN: byte-identical to Sunday evening; no league games since. LIVERPOOL fourth on twenty-two.
+// Refresh 2026-11-30 (Monday evening pass, cloud). Re-fetched from ESPN: byte-identical to the morning; no league games until Wednesday. LIVERPOOL fourth on twenty-two.
 export const STANDINGS = [
   { pos: 1, team: "Arsenal", p: 12, w: 9, d: 2, l: 1, gd: 10, pts: 29, qualification: "UCL" },
   { pos: 2, team: "Manchester City", p: 12, w: 7, d: 2, l: 3, gd: 8, pts: 23, qualification: "UCL" },
@@ -1548,7 +1549,7 @@ export const OPPOSITION = {
       "note": "Europa League league phase (Dave.sport); Alderete was dizzy afterwards and has been assessed as fine (The False 9)."
     }
   ],
-  "liverpoolAngle": "Sunderland have eight league goals in twelve games (Sports Mole) and will be without their joint top scorer, Le Fée, and Xhaka, so the question at Anfield is Liverpool's, not theirs: whether sixty-odd per cent of the ball turns into a second goal, which it did not at Everton, where Szoboszlai admitted Liverpool were 'sloppy' after his goal (Anfield Index).Right-back, rated critical in SQUAD_LOAD, should be Araujo's on the evening previews, a centre-back by trade against a side whose wide threat is modest; the risk is less pace in behind than the dead balls that produced Liverpool's first set-piece goal conceded of the league season at Everton (Opta Analyst). Sunderland have conceded thirteen in six away league games (Football365), so an early goal changes the shape of the night. Mac Allister and Barcola, both on four bookings, are a yellow card from missing Chelsea on Saturday.",
+  "liverpoolAngle": "Sunderland have eight league goals in twelve games (Sports Mole) and will be without their joint top scorer, Le Fée, and Xhaka, so the question at Anfield is Liverpool's, not theirs: whether possession, 64 per cent of it at Everton (ESPN), turns into a second goal, which it did not at Everton, where Szoboszlai admitted Liverpool were 'sloppy' after his goal (Anfield Index). Right-back, rated critical in SQUAD_LOAD, should be Araujo's on the evening previews, a centre-back by trade against a side whose wide threat is modest; the risk is less pace in behind than the dead balls that produced Liverpool's first set-piece goal conceded of the league season at Everton (Opta Analyst). Sunderland have conceded thirteen in six away league games (Football365), so an early goal changes the shape of the night. Mac Allister and Barcola, both on four bookings, are a yellow card from missing Chelsea on Saturday.",
   "modelLine": {
     "source": "Statz (own model, published 30 November)",
     "liverpool": 67,
@@ -1620,7 +1621,7 @@ export const FORM_TRENDS = {
       "xgFirstHalfAgainst": null,
       "shotsFor": 21,
       "pending": false,
-      "verdict": "Szoboszlai scored on five from Wirtz's pass; Frimpong turned Dewsbury-Hall's free kick into his own net on twenty-five (ESPN; Opta Analyst). ESPN's team stats give Liverpool 1.49 expected goals to 0.71, 1.28 of theirs from open play, twenty-one shots to fourteen, three on target to four and 64 per cent of the ball; GiveMeSport counts eighteen shots, and the card keeps ESPN's figures so the parts add up. Everton's 0.43 from set plays outweighed their 0.28 in open play (ESPN). Opta Analyst's article publishes no xG in its text, and first-half splits are not published, so they stay null.",
+      "verdict": "Szoboszlai scored on five from Wirtz's pass; Frimpong turned Dewsbury-Hall's free kick into his own net on twenty-five (ESPN; Opta Analyst). ESPN's team stats give Liverpool 1.49 expected goals to 0.71, 1.28 of Liverpool's from open play, twenty-one shots to fourteen, three on target to four and 64 per cent of the ball; GiveMeSport counts eighteen shots, and the card keeps ESPN's figures so the parts add up. Everton's 0.43 from set plays outweighed their 0.28 in open play (ESPN). Opta Analyst's article publishes no xG in its text, and first-half splits are not published, so they stay null.",
       "source": "ESPN (team stats) / Opta Analyst"
     },
     {
@@ -2170,7 +2171,7 @@ export const SQUAD_LOAD = {
     {
       "position": "Left-back",
       "level": "low",
-      "detail": "Low. Kerkez in four of the five Monday XIs read; Goal alone has Tsimikas."
+      "detail": "Low. Kerkez in every Monday-evening XI read; Goal's probable lineup alone has Tsimikas."
     }
   ],
   "sources": [
@@ -2400,7 +2401,7 @@ export const SEASON_PROJECTION = {
       "difficulty": "medium"
     }
   ],
-  "runInVerdict": "The three games in the next ten days are Sunderland at home, Chelsea away and Leeds at home, and on paper only the first is straightforward: Sunderland have scored eight league goals, the fewest, and have not won away (Sports Mole; Football365). Win all three and Liverpool reach thirty-one from fifteen, a pace of seventy-nine; four points would leave them at twenty-six from fifteen, a pace of sixty-six, under the Champions League par. No side on the six-game board is currently in the top six.",
+  "runInVerdict": "The next three league games, all within twelve days, are Sunderland at home, Chelsea away and Leeds at home, and on paper only the first is straightforward: Sunderland have scored eight league goals, the fewest, and have not won away (Sports Mole; Football365). Win all three and Liverpool reach thirty-one from fifteen, a pace of seventy-nine; four points would leave them at twenty-six from fifteen, a pace of sixty-six, under the Champions League par. No side on the six-game board is currently in the top six.",
   "sources": [
     "ESPN",
     "SI",

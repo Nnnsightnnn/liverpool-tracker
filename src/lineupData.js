@@ -133,13 +133,13 @@ export const FORMATIONS = {
     // Sun 29 Nov (evening): Everton played, 1-1 (ESPN). Re-pointed at SUNDERLAND AT HOME (PL, Wed 2 Dec, 7.30pm GMT) on the eleven that started the derby
     //   (The False 9; Fantasy Football Scout): ONE change, Frimpong for Araujo at RB, as Araujo's fever kept him on the bench. No Sunderland preview XI yet.
     // Mon 30 Nov (morning): no personnel change; Statz's Sunderland XI matches this sheet, Starting 11's has Araujo at RB, Ngumoha LAM and Barcola RAM.
-    // Mon 30 Nov (evening): ONE personnel change, Araujo for Frimpong at RB, as in all five Monday-evening XIs read. Sports Mole alone rests Mac Allister for Nyoni,
+    // Mon 30 Nov (evening): ONE personnel change, Araujo for Frimpong at RB, as in every Monday-evening XI read (Sports Mole; The 4th Official; The Stats Zone; Khel Now) and Football365's team news. Sports Mole alone rests Mac Allister for Nyoni,
     //   held; flanks split (Barcola left for The 4th Official and The Stats Zone, right for Sports Mole and Khel Now), held.
     defaultXI: {
       GK: 1,  // Alisson (started at Everton)
       LB: 7, // Kerkez (started in Bruges; Read Everton's derby XI)
       LCB: 3, // Van Dijk (started at Everton)
-      RCB: 11, // Jacquet (in both Monday Sunderland XIs)
+      RCB: 11, // Jacquet (in every Monday-evening Sunderland XI)
       RB: 29, // Araujo (over the illness; every Monday-evening XI); Frimpong the alternative
       LDM: 15, // Szoboszlai (captain in Bruges); Nyoni the alternative, Gravenberch out (heel)
       RDM: 13, // Mac Allister (started at Everton, still on four yellows)
@@ -257,7 +257,7 @@ export const PLAYER_EVIDENCE = {
   2:  "Deputy · not in evening XIs",
   3:  "In all five evening XIs",
   5:  "Bench (4th Official) · CB cover",
-  7:  "LB in four of five XIs",
+  7:  "LB in every evening XI",
   8:  "Knee · training, not ready",
   9:  "Benched in 4th Official's XI",
   10: "ACL · training, not ready",
@@ -531,8 +531,8 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, is the target.
 export const SLOT_RATIONALE = {
-  LB: "Mon Nov 30, evening - Kerkez, at left-back in four of the five Monday-evening XIs; Goal's probable lineup alone has Tsimikas. Medium.",
-  LCB: "Mon Nov 30, evening - Van Dijk, in all five Liverpool XIs read on Monday evening. High.",
+  LB: "Mon Nov 30, evening - Kerkez, at left-back in Sports Mole's, The Stats Zone's, Khel Now's and The 4th Official's XIs; Goal's alone has Tsimikas. Medium.",
+  LCB: "Mon Nov 30, evening - Van Dijk, in every Liverpool XI published on Monday. High.",
   RCB: "Mon Nov 30, evening - Jacquet, beside Van Dijk in every evening XI; with Araujo at right-back, Gomez is the only senior cover. Medium.",
   RB: "Mon Nov 30, evening - Araujo, restored in Sports Mole's, Football365's and The 4th Official's previews after the illness that limited him to a cameo at Everton; Frimpong the alternative, benched by The 4th Official. Medium.",
   LDM: "Mon Nov 30, evening - Szoboszlai, in every evening XI and the derby's scorer, who called it 'two points lost' (Anfield Index); Nyoni next, Gravenberch's heel still to be checked (Football365). Medium.",
