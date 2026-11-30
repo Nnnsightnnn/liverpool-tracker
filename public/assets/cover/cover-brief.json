@@ -3,7 +3,7 @@
   "generatedAt": "2026-10-01T12:00:00Z",
   "status": "OPEN",
   "tracker": "liverpool",
-  "leadStory": "Monday 30 November, morning: Carragher calls full-back 'a major issue' after the Everton draw (Empire of the Kop via Yardbarker), and the first Sunderland previews split between Araujo and Frimpong at right-back (Starting 11; Statz); Sunderland at Anfield on Wednesday.",
+  "leadStory": "Monday 30 November, evening: Le Bris says Le Fée could be out 'a couple of weeks' but misses Anfield, one of seven Sunderland absentees (Hayters; DaveOCKOP), and the evening previews settle on Araujo at right-back (Sports Mole; Football365); Sunderland at Anfield on Wednesday.",
   "action": "generate",
   "note": "Kenny asked for a better cover than the hand-drawn SVG plates. Generate ONE image per the prompt, save it at `output`, then set COVER_IMAGE.src to it, credit 'Illustration · Antigravity', a fresh generatedAt, and set this file's status to CLOSED. Evergreen on purpose: it should still be right after the City result.",
   "currentPlate": "/assets/cover/2026-10-01-anfield-after-dark.svg",

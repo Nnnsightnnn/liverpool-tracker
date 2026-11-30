@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Monday, and the derby has become an argument about one position. Jamie Carragher calls full-back a major
-          issue, the first two Sunderland previews cannot agree whether Araujo or Frimpong plays there, and Liverpool,
-          fourth on twenty-two and seven behind Arsenal, have two days to settle it before Anfield on Wednesday night.
+          Monday night, and Sunderland's list has grown longer than Liverpool's. Régis Le Bris says Le Fée will miss
+          Anfield, one of seven absentees, while the evening previews have settled the morning's argument in Araujo's
+          favour. Fourth on twenty-two, seven behind Arsenal, Liverpool have Wednesday to show the derby was a stumble.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,23 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Monday</span>,{" "}
-              and the morning after a derby is always a trial, this one held at right-back. Carragher put the charge plainly
-              overnight, a major issue at full-back, and Sofascore supplied the evidence: six of eight duels lost to Grealish.
-              Araujo, the man the shirt was meant for, spent Sunday recovering from an illness and played the last sixteen minutes.
-              Starting 11 picks him for Wednesday, Statz picks Frimpong, and Iraola has not yet shown his hand. Elsewhere the list
-              is familiar, Gravenberch's heel at twenty-five per cent and Gakpo out until Porto. Sunderland arrive as the
-              league's lowest scorers, waiting on a scan for their best player. The easiest fixture of the week is also the one
-              that will say most about who Iraola trusts.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
+              two days out, Sunderland's injury list has done the arguing for them. Régis Le Bris said on Monday that Le Fée's
+              knee could be a couple of weeks, which is still too long for Anfield, and that Xhaka, Brobbey and Diarra had spent
+              the day in MRI scanners; Meunier is banned for three games and Alderete is struggling after an illness. On the other
+              side the previews have stopped disagreeing: Araujo at right-back, Frimpong on the bench, and Sports Mole even resting
+              Mac Allister for Nyoni. Szoboszlai, who scored at Everton, called the derby two points lost. Sunderland have not won in
+              seventeen league visits here. A depleted opponent asks for patience, and patience was what ran out on Sunday.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: the full-back problem, said aloud; a whistle with the ball
-              still in the air; twenty-five per cent; January, seen from right-back; and Sunderland, waiting on a scan. Kick-off
-              against Sunderland is 7.30pm on Wednesday.
+              five dispatches from the writers who never clock off: seven missing, one scan read; Araujo, by consensus; two
+              points, said by the scorer; closer, not yet; and next year's names. Kick-off against Sunderland is 7.30pm on
+              Wednesday.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3831,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Two right-backs, one shirt.
+        A thin opponent asks for patience.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
