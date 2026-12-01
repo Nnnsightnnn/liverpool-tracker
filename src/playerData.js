@@ -221,7 +221,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 31, name: "Lewis Koumas", number: 67, position: "FWD", nationality: "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales", age: 21, appearances: 7, goals: 2, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.3, passCompletion: 77, progressiveCarries: 1.8, form: 6.3, status: "fit", injuryNote: "Tue Dec 1, morning - Liverpool have decided to keep him rather than loan him out in January, amid concerns over Isak's fitness (Sports Mole, citing Football Insider).", image: "",
+    id: 31, name: "Lewis Koumas", number: 67, position: "FWD", nationality: "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales", age: 21, appearances: 17, goals: 2, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.3, passCompletion: 77, progressiveCarries: 1.8, form: 6.3, status: "fit", injuryNote: "Tue Dec 1, morning - Liverpool have decided to keep him rather than loan him out in January, amid concerns over Isak's fitness (Sports Mole, citing Football Insider).", image: "",
     physical: { height: 180, weight: 73, pace: 80, acceleration: 81, sprintSpeed: 79 },
     career: [
       { years: "2013-", club: "Liverpool", fee: null, type: "youth" },
@@ -1111,7 +1111,7 @@ export const RESULTS = [
 // `qualification` is derived from ESPN's note.description field:
 //   "UCL" = Champions League, "UEL" = Europa League, "UECL" = Conference League,
 //   "REL" = Relegation. Liverpool's row is flagged with `highlight: true`.
-// Last refresh: 2026-11-30 (Monday evening pass, cloud); the dated log below is authoritative. Earlier: 2026-11-06 (Friday evening, ~6pm ET): Everton 3-1 Coventry, Everton fifth, Liverpool sixth; see the dated log below. Earlier: 2026-11-02 (Monday evening, ~6pm ET): Everton won at Newcastle on Monday night, Everton 14th to 7th, Newcastle 12th to 13th; see the dated log below. Earlier: 2026-10-28 (Wednesday morning, ~4am ET). Re-fetched from ESPN, byte-identical to Tuesday evening; no league game until Sunday.
+// Last refresh: 2026-12-01 (Tuesday morning pass, cloud); the dated log below is authoritative. Earlier: 2026-11-06 (Friday evening, ~6pm ET): Everton 3-1 Coventry, Everton fifth, Liverpool sixth; see the dated log below. Earlier: 2026-11-02 (Monday evening, ~6pm ET): Everton won at Newcastle on Monday night, Everton 14th to 7th, Newcastle 12th to 13th; see the dated log below. Earlier: 2026-10-28 (Wednesday morning, ~4am ET). Re-fetched from ESPN, byte-identical to Tuesday evening; no league game until Sunday.
 // Prior refresh: 2026-10-27 (Tuesday morning, ~4am ET). Re-fetched from ESPN, byte-identical to Monday evening; no league game until Sunday.
 // Prior refresh: 2026-10-26 (Monday evening, ~6pm ET). Re-fetched from ESPN, byte-identical to Sunday evening; no league game on Monday.
 // Prior refresh: 2026-10-25 (Sunday evening, ~6pm ET). Re-fetched from ESPN after Sunday's five games: LIVERPOOL 2-0 Brighton, Man Utd 0-3
@@ -1355,11 +1355,6 @@ export const NEWS_DIGEST = {
       "detail": "Published at 7.50am on Tuesday, against Monday night's consensus: Alisson; Frimpong, Jacquet, Van Dijk, Kerkez; Szoboszlai, Mac Allister; Munoz, Wirtz, Barcola; Isak. Ngumoha drops out and Araujo is not in the eleven."
     },
     {
-      "title": "Iraola Could Rest A Forward (Brit Brief, today)",
-      "category": "tactics",
-      "detail": "Posted just after midnight on Tuesday, relaying the Liverpool Echo: Wirtz could be rotated, Nyoni is pushing for a start, Araujo could return at right-back with Gomez the other option, and Isak would make a fifth straight start if picked."
-    },
-    {
       "title": "Carragher: 'Just Not A Liverpool Player' (Dave.sport, today)",
       "category": "general",
       "detail": "Tuesday morning's talking points carry Carragher on the Gary Neville Podcast, as reported by the Liverpool Echo: 'Frimpong is just not a Liverpool player.' He would have picked Gomez at right-back for the derby."
@@ -1373,6 +1368,11 @@ export const NEWS_DIGEST = {
       "title": "Koumas Kept For January (Sports Mole, today)",
       "category": "transfers",
       "detail": "Published at 12.53am on Tuesday, citing Football Insider: Liverpool have decided to keep Lewis Koumas for the second half of the season amid concerns over Isak's fitness. Pete O'Rourke: 'I think Lewis Koumas will get more opportunities in this Liverpool side' (CaughtOffside)."
+    },
+    {
+      "title": "Iraola Could Rest A Forward (Brit Brief, today)",
+      "category": "tactics",
+      "detail": "Posted just after midnight on Tuesday, relaying the Liverpool Echo: Wirtz could be rotated, Nyoni is pushing for a start, Araujo could return at right-back with Gomez the other option, and Isak would make a fifth straight start if picked."
     },
     {
       "title": "Iraola Speaks At 1.30pm (The L Files, today)",
