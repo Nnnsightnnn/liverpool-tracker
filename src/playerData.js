@@ -24,7 +24,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 2, name: "Giorgi Mamardashvili", number: 25, position: "GK", nationality: "🇬🇪 Georgia", age: 26, appearances: 19, goals: 0, assists: 0, cleanSheets: 5, xG: 0, tacklesPer90: 0, passCompletion: 76, progressiveCarries: 0.1, form: 6.2, status: "fit", injuryNote: "Tue Dec 1, evening - Iraola wants to 'choose the moments' to rest players through eight December games (Brit Brief); still without a Premier League minute this season.", image: "https://r2.thesportsdb.com/images/media/player/cutout/3yoja81757088527.png",
+    id: 2, name: "Giorgi Mamardashvili", number: 25, position: "GK", nationality: "🇬🇪 Georgia", age: 26, appearances: 19, goals: 0, assists: 0, cleanSheets: 5, xG: 0, tacklesPer90: 0, passCompletion: 76, progressiveCarries: 0.1, form: 6.2, status: "fit", injuryNote: "Tue Dec 1, evening - Iraola wants to 'choose the moments' to rest players, with six games in eighteen days ahead (Brit Brief); still without a Premier League minute this season.", image: "https://r2.thesportsdb.com/images/media/player/cutout/3yoja81757088527.png",
     physical: { height: 197, weight: 93, pace: 42, acceleration: 40, sprintSpeed: 44 },
     career: [
       { years: "2017-2021", club: "Dinamo Tbilisi", fee: null, type: "youth" },
@@ -1292,7 +1292,7 @@ export const STANDINGS_COMMENTARY = {
   "teams": {
     "Liverpool": "Fourth on twenty-two; Sunderland at home on Wednesday without Gakpo and Gravenberch (Liverpool FC), Chelsea away on Saturday.",
     "Arsenal": "Top on twenty-nine, seven clear of Liverpool, their round still to come.",
-    "Manchester City": "Second on twenty-three, the one side Liverpool can pass on Wednesday night.",
+    "Manchester City": "Second on twenty-three; a Liverpool win on Wednesday would pass City and Brighton.",
     "Brighton": "Third on twenty-two, level with Liverpool and eight goals better off.",
     "Bournemouth": "Fifth on twenty-one, the Europa League place; at Anfield in the Carabao Cup on 16 December (The L Files).",
     "Brentford": "Sixth on twenty, the best goal difference outside the top three at +13.",
@@ -1301,7 +1301,7 @@ export const STANDINGS_COMMENTARY = {
     "Hull": "Ninth on seventeen; Liverpool go there on Boxing Day.",
     "Coventry": "Up two places to fourteenth after beating Ipswich on Tuesday, one of two sides to have played thirteen (ESPN).",
     "Ipswich": "Sixteenth on twelve after Tuesday's defeat at Coventry, a goal difference of -9 (ESPN).",
-    "Sunderland": "Eighteenth on nine with eight league goals, the fewest in the division (Sports Mole); winless in seventeen Premier League visits to Anfield.",
+    "Sunderland": "Eighteenth on nine with eight league goals, the fewest in the division, and winless in seventeen Premier League visits to Anfield (Sports Mole).",
     "Manchester United": "Nineteenth on eight, one behind Sunderland.",
     "Crystal Palace": "Bottom on seven, two behind United."
   }
@@ -1322,7 +1322,7 @@ export const DISPATCHES = [
     "byline": "Brit Brief / The L Files",
     "dateline": "Anfield · 1 December",
     "category": "Manager",
-    "body": "Asked whether the workload worried him, Iraola answered that it worried him the way it worries every manager in December. Liverpool play eight times this month, and 'definitely we will need more than 12, 13, 14 players,' he said, recalling that Van Dijk and Mac Allister had already been rested in Europe (Brit Brief). The fixture list is not the only thing being rearranged. The L Files reports that the club is trialling a new matchday routine for Wednesday: players arriving at Anfield about three hours before kick-off, eating and resting there rather than at a hotel, and no team coach. A tighter squad, a shorter journey."
+    "body": "Asked whether the workload worried him, Iraola answered that it worried him the way it worries every manager in December. Liverpool play six times in eighteen days, and 'definitely we will need more than 12, 13, 14 players,' he said, recalling that Van Dijk and Mac Allister had already been rested in Europe (Brit Brief). The fixture list is not the only thing being rearranged. The L Files reports that the club is trialling a new matchday routine for Wednesday: players arriving at Anfield about three hours before kick-off, eating and resting there rather than at a hotel, and no team coach. A tighter squad, a shorter journey."
   },
   {
     "n": "03",
@@ -1346,12 +1346,12 @@ export const DISPATCHES = [
     "byline": "Sports Mole / The Hard Tackle / Dave.sport",
     "dateline": "Sunderland · 1 December",
     "category": "Football News",
-    "body": "Sunderland arrive with eight league goals from twelve games, the fewest in the division (Sports Mole), and without most of the players who scored them: Le Fée, Brobbey and Xhaka are all out, and Diarra is a late check (Liverpool FC). Kevin Danso, ineligible against his parent club Tottenham, returns. Sunderland had until Tuesday to appeal Thomas Meunier's red card (Dave.sport, citing the Northern Echo); no outcome had been reported by the evening. History is not much comfort either: no win in six away league games this season and none in seventeen Premier League visits to Anfield (The Hard Tackle)."
+    "body": "Sunderland arrive with eight league goals from twelve games, the fewest in the division (Sports Mole), and without most of the players who scored them: Le Fée, Brobbey and Xhaka are all out, and Diarra is a late check (Liverpool FC). Kevin Danso, ineligible against his parent club Tottenham, returns. Sunderland had until Tuesday to appeal Thomas Meunier's red card (Dave.sport, citing the Northern Echo); no outcome had been reported by the evening. History is not much comfort either: no win in six away league games this season (The Hard Tackle) and none in seventeen Premier League visits to Anfield (Sports Mole)."
   }
 ];
 export const NEWS_DIGEST = {
   "generatedAt": "2026-12-01T23:00:00Z",
-  "summary": "Tuesday evening, 1 December: Andoni Iraola ruled Cody Gakpo and Ryan Gravenberch out of Wednesday's visit of Sunderland at his afternoon press conference, 'Neither of them will be available for tomorrow' (Liverpool FC), with Gravenberch rested for a week because his heel lets him train one day and not the next (Brit Brief). Conor Bradley and Giovanni Leoni are training with the squad and 'close', but will play for the Under-21s or behind closed doors first (Brit Brief). Iraola said Liverpool will need 'more than 12, 13, 14 players' through eight December fixtures and that January is 'not now the number one of my priorities', and the club is trialling a matchday routine that has the players arriving at Anfield three hours before kick-off (The L Files). Tuesday's previews put Araujo back at right-back and Nyoni in for Mac Allister (SI; Sports Mole; The Hard Tackle). Liverpool are fourth on twenty-two (ESPN); no outcome of Sunderland's Meunier appeal decision had been reported by Tuesday evening (Dave.sport).",
+  "summary": "Tuesday evening, 1 December: Andoni Iraola ruled Cody Gakpo and Ryan Gravenberch out of Wednesday's visit of Sunderland at his afternoon press conference, 'Neither of them will be available for tomorrow' (Liverpool FC), with Gravenberch rested for a week because his heel lets him train one day and not the next (Brit Brief). Conor Bradley and Giovanni Leoni are training with the squad and 'close', but will play for the Under-21s or behind closed doors first (Brit Brief). Iraola said Liverpool will need 'more than 12, 13, 14 players' for six games in eighteen days (Brit Brief) and that January is 'not now the number one of my priorities', and the club is trialling a matchday routine that has the players arriving at Anfield three hours before kick-off (The L Files). Tuesday's previews put Araujo back at right-back and Nyoni in for Mac Allister (SI; Sports Mole; The Hard Tackle). Liverpool are fourth on twenty-two (ESPN); no outcome of Sunderland's Meunier appeal decision had been reported by Tuesday evening (Dave.sport).",
   "keyTopics": [
     {
       "title": "Gakpo And Gravenberch Ruled Out (Liverpool FC, today)",
@@ -1381,7 +1381,7 @@ export const NEWS_DIGEST = {
     {
       "title": "'More Than 12, 13, 14 Players' (Brit Brief, today)",
       "category": "general",
-      "detail": "Iraola on Tuesday, asked about eight games in December: rest has to be chosen, as it was for Van Dijk and Mac Allister in Europe, and every player has to be ready because 'you never know when your chance is gonna arrive'."
+      "detail": "Iraola on Tuesday, asked about six games in eighteen days: rest has to be chosen, as it was for Van Dijk and Mac Allister in Europe, and every player has to be ready because 'you never know when your chance is gonna arrive'."
     },
     {
       "title": "January Can Wait (Brit Brief, today)",
@@ -1394,19 +1394,14 @@ export const NEWS_DIGEST = {
       "detail": "Reported on Tuesday afternoon: French reports of a minor setback in Ekitike's Achilles rehab; the Liverpool Echo understands the club still targets a return to training in January."
     },
     {
-      "title": "Araujo Back, Nyoni In (SI / Sports Mole / The Hard Tackle, today)",
-      "category": "tactics",
-      "detail": "All three of Tuesday's updated previews start Araujo at right-back and Nyoni beside Szoboszlai, Mac Allister rested; SI alone picks Tsimikas at left-back and Munoz on the wing."
-    },
-    {
-      "title": "Meunier Appeal Deadline (Dave.sport, today)",
-      "category": "general",
-      "detail": "Published on Tuesday morning, citing the Northern Echo: Sunderland had until Tuesday to appeal Meunier's red card; if the ban stands he misses Liverpool, Newcastle and Forest. No outcome reported by the evening."
-    },
-    {
       "title": "Seventeen Home Meetings, No Defeat (The Hard Tackle, today)",
       "category": "matches",
       "detail": "Tuesday's preview: Liverpool have never lost a home Premier League game to Sunderland, eight wins and nine draws, and Sunderland have not won any of their six away league games this season."
+    },
+    {
+      "title": "Araujo Back, Nyoni In (SI / Sports Mole / The Hard Tackle, today)",
+      "category": "tactics",
+      "detail": "All three of Tuesday's updated previews start Araujo at right-back and Nyoni beside Szoboszlai, Mac Allister rested; SI alone picks Tsimikas at left-back and Munoz on the wing."
     }
   ],
   "sources": [
@@ -2048,7 +2043,7 @@ export const FORM_TRENDS = {
 };
 export const SQUAD_LOAD = {
   "generatedAt": "2026-12-01T23:00:00Z",
-  "headline": "Iraola settled the two open availability questions on Tuesday afternoon, both the wrong way: Gakpo and Gravenberch will not play Sunderland (Liverpool FC). Bradley and Leoni are training and 'close' but are headed for Under-21 or behind-closed-doors minutes first (Brit Brief), so the closed squad meets eight December games with the numbers it had in November, and Iraola says it will need 'more than 12, 13, 14 players'. Nobody is suspended; Mac Allister and Barcola are a booking from missing Chelsea (Liverpool FC).",
+  "headline": "Iraola settled the two open availability questions on Tuesday afternoon, both the wrong way: Gakpo and Gravenberch will not play Sunderland (Liverpool FC). Bradley and Leoni are training and 'close' but are headed for Under-21 or behind-closed-doors minutes first (Brit Brief), so the closed squad meets six games in eighteen days (Brit Brief) with the numbers it had in November, and Iraola says it will need 'more than 12, 13, 14 players'. Nobody is suspended; Mac Allister and Barcola are a booking from missing Chelsea (Liverpool FC).",
   "minutesNote": "Premier League minutes are not published here yet. Twelve league games, five Champions League games and two Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated; FPL percentages are quoted as the site publishes them, via The False 9.",
   "unavailable": [
     {
@@ -2410,7 +2405,7 @@ export const SEASON_PROJECTION = {
       "difficulty": "medium"
     }
   ],
-  "runInVerdict": "Eight games in December, three of them league fixtures in the next eleven days: Sunderland at home, Chelsea away, Leeds at home (The L Files). Nine points from those three would make thirty-one from fifteen, a seventy-nine-point pace; four would leave twenty-six from fifteen, a sixty-six-point pace and under the Champions League par. Sunderland, eighteenth with eight league goals (Sports Mole), are the most forgiving of the six opponents on the board, none of whom is in the current top six.",
+  "runInVerdict": "Eight matches in December by The L Files' count, three of them league fixtures in the next eleven days: Sunderland at home, Chelsea away, Leeds at home (The L Files). Nine points from those three would make thirty-one from fifteen, a seventy-nine-point pace; four would leave twenty-six from fifteen, a sixty-six-point pace and under the Champions League par. Sunderland, eighteenth with eight league goals (Sports Mole), are the most forgiving of the six opponents on the board, none of whom is in the current top six.",
   "sources": [
     "ESPN",
     "SI",

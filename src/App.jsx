@@ -610,7 +610,7 @@ function CoverView({ onJump }) {
               the waiting is over and the news is the expected kind. 'Neither of them will be available for tomorrow,' Iraola
               said of Gakpo and Gravenberch, and the heel that lets Gravenberch train one day and not the next has earned him a
               week of rest rather than another gamble. Bradley and Leoni are back with the group, 'close', he said, but bound for
-              an Under-21 game first. Asked about January, he pointed at the calendar instead: eight matches in December, and
+              an Under-21 game first. Asked about January, he pointed at the calendar instead, six games in eighteen days, and
               'definitely we will need more than 12, 13, 14 players.' The right-back question he left for the teamsheet. Even
               the routine is new, the players arriving at Anfield three hours before kick-off, no hotel, no coach. A squad
               closed until January is learning to travel light.
