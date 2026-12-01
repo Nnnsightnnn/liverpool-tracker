@@ -252,34 +252,35 @@ export const FORMATIONS = {
 // Sun Nov 29 (evening): all 27 refreshed after Everton 1-1 Liverpool (ESPN; SI/FotMob; Dave.Sport; The False 9); re-pointed at Sunderland, PL, Wed 2 Dec.
 // Mon Nov 30 (morning): all 27 refreshed for the first Sunderland XIs (Starting 11; Statz), Carragher on full-back (Empire of the Kop via Yardbarker) and Sports Mole's list.
 // Mon Nov 30 (evening): all 27 refreshed for the Monday-evening XIs (Sports Mole; Football365; The 4th Official via Yardbarker; The Stats Zone; Khel Now) and Le Bris's update (Hayters).
+// Tue Dec 1 (morning): all 27 refreshed for The False 9's Tuesday XI, Brit Brief's Echo-sourced rotation report, Dave.sport's talking points and Opta's predictions.
 export const PLAYER_EVIDENCE = {
-  1:  "In every Monday-evening XI",
-  2:  "Deputy · not in evening XIs",
-  3:  "In all five evening XIs",
-  5:  "Bench (4th Official) · CB cover",
-  7:  "LB in every evening XI",
-  8:  "Knee · training, not ready",
-  9:  "Benched in 4th Official's XI",
-  10: "ACL · training, not ready",
-  11: "Beside Van Dijk in every XI",
-  12: "Levante loan · quiet",
-  13: "Rested for Nyoni (Sports Mole)",
-  14: "Heel · to be checked (F365)",
-  15: "'Two points lost' · POTM",
-  17: "Not in any evening XI",
-  18: "F365: 'Wirtz to star'",
-  20: "Starts in Sports Mole's XI",
-  22: "Calf · 'edging closer' (F365)",
-  23: "7 league goals in 11 (SM)",
-  24: "Achilles · next year (F365)",
-  25: "Every XI · flank disputed",
-  26: "Wide cover · fit",
+  1:  "Opta: 69% · Sunderland blank in 6/12",
+  2:  "Deputy · no PL minutes yet",
+  3:  "In False 9's Tuesday XI",
+  5:  "Carragher's RB pick · CB cover",
+  7:  "'Impressed' at LB (Brit Brief)",
+  8:  "Knee · FPL return 12 Dec",
+  9:  "RB in False 9's XI · Carragher critic",
+  10: "ACL · 'closing in' (Brit Brief)",
+  11: "Beside Van Dijk in Tuesday XI",
+  12: "Levante loan · no news",
+  13: "Pivot · one yellow from a ban",
+  14: "Heel · 25% on FPL (False 9)",
+  15: "Pivot · 4 straight G/A (Opta)",
+  17: "In no Tuesday XI",
+  18: "9 G/A in last 11 (Opta) · rest?",
+  20: "Pushing for a start (Brit Brief)",
+  22: "Muscle · Porto earliest (SM)",
+  23: "10 in 17 all comps (SM)",
+  24: "Achilles · January (SM)",
+  25: "Dropped in False 9's XI",
+  26: "Wide cover · one PL outing",
   27: "Third goalkeeper",
-  28: "Bench in 4th Official's XI",
-  29: "RB in every evening XI",
-  30: "Every XI · 4 yellows",
-  31: "Bench option behind Isak",
-  32: "Goal's LB pick · cover",
+  28: "Starts in False 9's Tuesday XI",
+  29: "RB for Brit Brief · not False 9",
+  30: "LW in Tuesday XIs · 4 yellows",
+  31: "Kept for January (SM)",
+  32: "One PL start · LB cover",
 };
 // Default formation when entering the view: the 4-2-3-1 Iraola has used in every league game,
 // now pointed at Manchester City at home on Sunday 11 October, 4.30pm at Anfield. This is no
@@ -501,6 +502,8 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 //   RB stays Low, RAM stays Low. No Iraola presser yet. All 27 evidence strings and ten rationales refreshed. Overall Medium.
 // Mon Nov 30 (evening): ONE personnel change in the back-four shapes, Araujo for Frimpong at RB. Sports Mole (10.04pm), Football365 (9.26pm), The 4th Official (via
 //   Yardbarker), The Stats Zone and Khel Now all start him; Frimpong benched by The 4th Official. RB Low to Medium. Sports Mole's Nyoni-for-Mac Allister call held. Overall Medium.
+// Tue Dec 1 (morning): no personnel change. The False 9's Tuesday XI (7.50am) keeps Frimpong at RB and starts Munoz for Ngumoha; Brit Brief (00:27, relaying the Echo)
+//   expects Araujo and says a forward, Wirtz among them, could be rested. Held at Monday night's majority; RB Medium to Low, CAM High to Medium. Overall Medium until Iraola's 1.30pm presser.
 // ─── Per-slot confidence levels ─────────────────────────────
 // Populated by the lineup predictor; hand-set initially. Keyed by the 4-2-3-1
 // slot keys. These read as confidence that the slot's occupant STARTS AGAINST SUNDERLAND AT HOME (PL, Wed 2 Dec, 7.30pm GMT; re-pointed Sun Nov 29 evening after Everton 1-1 Liverpool. Previously Everton away, PL, Sun 29 Nov; re-pointed Wed Nov 25 evening after Club Brugge 0-3 Liverpool. Previously Club Brugge away, UCL, Wed 25 Nov; re-pointed Sun Nov 22 evening after Liverpool 4-0 Manchester United. Previously Manchester United at home, PL, Sun 22 Nov; re-pointed Sun Nov 8 evening after Crystal Palace 1-3 Liverpool: RB High to Medium with Frimpong possibly back, CAM Medium to High, LDM stays Low on Szoboszlai's knee. Previously Crystal Palace away, PL, Sun 8 Nov; reviewed Sun Nov 8 morning, no level change, previews split two-two at LDM; reviewed Sat Nov 7 evening, LDM Medium to Low. Previously Fenerbahçe away, UCL, Wed 4 Nov; re-pointed Sun Nov 1 evening after Liverpool 0-1 Arsenal: baseline is the Anfield XI, rotation for Palace on Sunday expected, so GK, LB, RCB, RB, LAM Medium and LDM, RAM Low. Previously Arsenal at home, PL, Sun 1 Nov; re-pointed Wed Oct 28 evening after Liverpool 1-1 Chelsea, 6-5 pens: GK, LB, RCB, LDM, ST High, the rest Medium. Previously Chelsea at home, Carabao Cup, Wed 28 Oct; re-pointed Sun Oct 25 evening after Liverpool 2-0 Brighton: CAM and LAM Low, GK, LB, ST Medium for cup rotation. Previously Brighton at home, PL, Sun 25 Oct; reviewed Sun Oct 25 morning, no level change; reviewed Sat Oct 24 morning, no level change; reviewed Thu Oct 22 evening, no level change; reviewed Thu Oct 22 morning, no level change; reviewed Wed Oct 21 evening, no level change; reviewed Wed Oct 21 morning, no level change; re-pointed Tue Oct 20 evening after Liverpool 4-3 Villarreal. Previously Villarreal at home (UCL, Tue 20 Oct; re-pointed Sat Oct 17 evening after Brentford 1-2 Liverpool: LDM Gravenberch High, CAM Wirtz High, RCB High, ST Isak Medium, RAM Medium. Previously Brentford away; Sat Oct 17 morning: CAM High to Medium, three Echo writers pick Szoboszlai there; RAM Medium to Low, all four Echo writers pick Ngumoha; re-pointed Wed 14 Oct evening after LASK 3-6 Liverpool; previously LASK Linz, and before that Manchester City at
@@ -516,11 +519,11 @@ export const SLOT_CONFIDENCE = {
   LB: "Medium",
   LCB: "High",
   RCB: "Medium",
-  RB: "Medium",
+  RB: "Low",
   LDM: "Medium",
   RDM: "Medium",
   LAM: "Medium",
-  CAM: "High",
+  CAM: "Medium",
   RAM: "Low",
   ST: "High",
 };
@@ -531,16 +534,16 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, is the target.
 export const SLOT_RATIONALE = {
-  LB: "Mon Nov 30, evening - Kerkez, at left-back in Sports Mole's, The Stats Zone's, Khel Now's and The 4th Official's XIs; Goal's alone has Tsimikas. Medium.",
-  LCB: "Mon Nov 30, evening - Van Dijk, in every Liverpool XI published on Monday. High.",
-  RCB: "Mon Nov 30, evening - Jacquet, beside Van Dijk in every evening XI; with Araujo at right-back, Gomez is the only senior cover. Medium.",
-  RB: "Mon Nov 30, evening - Araujo, restored in Sports Mole's, Football365's and The 4th Official's previews after the illness that limited him to a cameo at Everton; Frimpong the alternative, benched by The 4th Official. Medium.",
-  LDM: "Mon Nov 30, evening - Szoboszlai, in every evening XI and the derby's scorer, who called it 'two points lost' (Anfield Index); Nyoni next, Gravenberch's heel still to be checked (Football365). Medium.",
-  RDM: "Mon Nov 30, evening - Mac Allister, kept by four of five previews; Sports Mole rests him for Nyoni with Chelsea three days later and four yellows on his record. Medium.",
-  LAM: "Mon Nov 30, evening - Barcola, left for The 4th Official and The Stats Zone, right for Sports Mole and Khel Now; on four yellows. Medium.",
-  CAM: "Mon Nov 30, evening - Wirtz, at ten in every XI; Football365's preview tips him 'to star against depleted Black Cats'. High.",
-  RAM: "Mon Nov 30, evening - Ngumoha, in every XI but on a different flank depending on the preview; Munoz on The 4th Official's bench. Low.",
-  ST: "Mon Nov 30, evening - Isak, seven league goals in eleven appearances (Sports Mole), expected to lead the line; Koumas the option off the bench. High.",
+  LB: "Tue Dec 1, morning - Kerkez, who 'has impressed' (Brit Brief) and starts in The False 9's Tuesday XI; Tsimikas has one league start. Medium.",
+  LCB: "Tue Dec 1, morning - Van Dijk, in The False 9's Tuesday XI; said after Everton that the side grew too casual once ahead (The L Files). High.",
+  RCB: "Tue Dec 1, morning - Jacquet, beside Van Dijk in every Tuesday XI read; Gomez and Araujo the cover if he is rested (Brit Brief). Medium.",
+  RB: "Tue Dec 1, morning - Araujo, held on Monday night's previews and Brit Brief's Echo report; The False 9's Tuesday XI keeps Frimpong, and Carragher would pick Gomez (Dave.sport). Low.",
+  LDM: "Tue Dec 1, morning - Szoboszlai, in the pivot in The False 9's XI after four straight games with a goal or assist (Opta Analyst); Nyoni pushing (Brit Brief). Medium.",
+  RDM: "Tue Dec 1, morning - Mac Allister, beside Szoboszlai in The False 9's Tuesday XI; one booking from missing Chelsea, with Nyoni pushing for a start. Medium.",
+  LAM: "Tue Dec 1, morning - Barcola, on the left in The False 9's XI and in Brit Brief's front three; on four yellows. Medium.",
+  CAM: "Tue Dec 1, morning - Wirtz, nine goal involvements in his last eleven (Opta Analyst), but Brit Brief, relaying the Echo, names him as a rotation candidate. Medium.",
+  RAM: "Tue Dec 1, morning - Ngumoha, held on Brit Brief's front three; The False 9's Tuesday XI starts Munoz instead. Low.",
+  ST: "Tue Dec 1, morning - Isak, ten goals in seventeen games in all competitions (Sports Mole), a fifth straight start if picked (Brit Brief); Koumas kept for January. High.",
 };
 
 // ─── Alternatives per slot ──────────────────────────────────────────────────
@@ -552,12 +555,12 @@ export const ALTERNATIVES = {
   LB:  [{ playerId: 32, reason: "Tsimikas · bench at Everton" }],
   LCB: [{ playerId: 5, reason: "Gomez · senior cover" }],
   RCB: [{ playerId: 5, reason: "Gomez · senior cover" }],
-  RB:  [{ playerId: 9, reason: "Frimpong · started at Everton" }, { playerId: 5, reason: "Gomez · cover" }],
+  RB:  [{ playerId: 9, reason: "Frimpong · The False 9's Tuesday pick" }, { playerId: 5, reason: "Gomez · Carragher's choice" }],
   LDM: [{ playerId: 20, reason: "Nyoni · derby cameo praised" }],
   RDM: [{ playerId: 20, reason: "Nyoni · Sports Mole's pick" }, { playerId: 17, reason: "Endo · domestic option" }],
   LAM: [{ playerId: 28, reason: "Munoz · on for Barcola at Everton" }, { playerId: 26, reason: "Chiesa · domestic option" }],
   CAM: [{ playerId: 20, reason: "Nyoni · if Wirtz is rested" }],
-  RAM: [{ playerId: 28, reason: "Munoz · fit again" }, { playerId: 26, reason: "Chiesa · senior wide cover" }],
+  RAM: [{ playerId: 28, reason: "Munoz · starts in The False 9's XI" }, { playerId: 26, reason: "Chiesa · senior wide cover" }],
   ST:  [{ playerId: 31, reason: "Koumas · on 89' at Everton" }],
 };
 
@@ -566,7 +569,7 @@ export const ALTERNATIVES = {
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
   level: "Medium",
-  generated_at: "2026-11-30T23:15:00Z",
-  reason: "Mon Nov 30, evening. Sunderland at home, Premier League, Wednesday 7.30pm GMT. Ten of the eleven that started the 1-1 at Everton, with Araujo back for Frimpong at right-back as in every Liverpool XI published on Monday evening (Sports Mole; Football365; The 4th Official via Yardbarker); Sports Mole alone also rests Mac Allister for Nyoni. Gravenberch's heel to be checked and Gakpo probably not ready (Football365); Iraola's pre-match press conference still to come.",
+  generated_at: "2026-12-01T09:15:00Z",
+  reason: "Tue Dec 1, morning. Sunderland at home, Premier League, Wednesday 7.30pm GMT. Ten of the eleven that started the 1-1 at Everton, Araujo for Frimpong at right-back as in Monday night's previews and Brit Brief's Echo report; The False 9's Tuesday XI keeps Frimpong and starts Munoz for Ngumoha, and Brit Brief hears a forward could be rested. Gravenberch awaits a fitness assessment (Dave.sport); Iraola's press conference is at 1.30pm.",
 };
 

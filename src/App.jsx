@@ -570,9 +570,10 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Monday night, and Sunderland's list has grown longer than Liverpool's. Régis Le Bris says Le Fée will miss
-          Anfield, one of seven absentees, while the evening previews have settled the morning's argument in Araujo's
-          favour. Fourth on twenty-two, seven behind Arsenal, Liverpool have Wednesday to show the derby was a stumble.
+          Tuesday, the day before Sunderland, and the selection argument Monday night seemed to settle has opened again:
+          one morning preview keeps Frimpong at right-back, another hears Iraola may rest a forward. Opta's supercomputer
+          gives Liverpool sixty-nine per cent. Iraola speaks at half past one, and Anfield on Wednesday asks for the second
+          goal the derby never found.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +606,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
-              two days out, Sunderland's injury list has done the arguing for them. Régis Le Bris said on Monday that Le Fée's
-              knee could be a couple of weeks, which is still too long for Anfield, and that Xhaka, Brobbey and Diarra had spent
-              the day in MRI scanners; Meunier is banned for three games and Alderete is struggling after an illness. On the other
-              side the previews have stopped disagreeing: Araujo at right-back, Frimpong on the bench, and Sports Mole even resting
-              Mac Allister for Nyoni. Szoboszlai, who scored at Everton, called the derby two points lost. Sunderland have not won in
-              seventeen league visits here. A depleted opponent asks for patience, and patience was what ran out on Sunday.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tuesday</span>,{" "}
+              and the consensus lasted one night. Monday's previews had Araujo back at right-back; by breakfast The False 9 had
+              kept Frimpong there and brought Munoz in for Ngumoha, and Brit Brief, relaying the Echo, had Iraola weighing whether
+              to leave out a forward. Jamie Carragher, on a podcast, said Frimpong is not a Liverpool player at all. Gravenberch is
+              still waiting on a fitness assessment. Opta's supercomputer, which does not listen to podcasts, makes Liverpool
+              sixty-nine per cent favourites against a Sunderland side without seven. Iraola meets the press at half past one.
+              The model can count chances; on Sunday at Everton, so could everyone, and only one went in.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: seven missing, one scan read; Araujo, by consensus; two
-              points, said by the scorer; closer, not yet; and next year's names. Kick-off against Sunderland is 7.30pm on
-              Wednesday.
+              five dispatches from the writers who never clock off: the argument reopens; sixty-nine per cent; twenty-five
+              per cent; the second nine stays; and the appeal clock. Sunderland come to Anfield at 7.30pm on Wednesday, with
+              Chelsea away three days later.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3830,7 +3831,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Seven missing, and still no excuses.
+        Sixty-nine per cent, and still a game.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
