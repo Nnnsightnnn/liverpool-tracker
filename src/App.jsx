@@ -570,10 +570,10 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Tuesday, the day before Sunderland, and the selection argument Monday night seemed to settle has opened again:
-          one morning preview keeps Frimpong at right-back, another hears Iraola may rest a forward. Opta's supercomputer
-          gives Liverpool sixty-nine per cent. Iraola speaks at half past one, and Anfield on Wednesday asks for the second
-          goal the derby never found.
+          Tuesday night, and the answers are in: neither Gakpo nor Gravenberch will play Sunderland, Iraola said this
+          afternoon, while Bradley and Leoni are training and close, though their first minutes will come with the
+          Under-21s. Liverpool are fourth, a point off City. Tomorrow at half past seven, Anfield asks for more than
+          fourteen players' worth of December.
         </p>
 
         <StatStrip stats={stats} />
@@ -606,22 +606,23 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tuesday</span>,{" "}
-              and the consensus lasted one night. Monday's previews had Araujo back at right-back; by breakfast The False 9 had
-              kept Frimpong there and brought Munoz in for Ngumoha, and Brit Brief, relaying the Echo, had Iraola weighing whether
-              to leave out a forward. Jamie Carragher, on a podcast, said Frimpong is not a Liverpool player at all. Gravenberch is
-              still waiting on a fitness assessment. Opta's supercomputer, which does not listen to podcasts, makes Liverpool
-              sixty-nine per cent favourites against a Sunderland side without seven. Iraola meets the press at half past one.
-              The model can count chances; on Sunday at Everton, so could everyone, and only one went in.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
+              the waiting is over and the news is the expected kind. 'Neither of them will be available for tomorrow,' Iraola
+              said of Gakpo and Gravenberch, and the heel that lets Gravenberch train one day and not the next has earned him a
+              week of rest rather than another gamble. Bradley and Leoni are back with the group, 'close', he said, but bound for
+              an Under-21 game first. Asked about January, he pointed at the calendar instead: eight matches in December, and
+              'definitely we will need more than 12, 13, 14 players.' The right-back question he left for the teamsheet. Even
+              the routine is new, the players arriving at Anfield three hours before kick-off, no hotel, no coach. A squad
+              closed until January is learning to travel light.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: the argument reopens; sixty-nine per cent; twenty-five
-              per cent; the second nine stays; and the appeal clock. Sunderland come to Anfield at 7.30pm on Wednesday, with
-              Chelsea away three days later.
+              five dispatches from the writers who never clock off: neither of them; not far; a lot of games; three hours
+              at Anfield; and the side with eight goals. Sunderland come to Anfield at 7.30pm on Wednesday, with Chelsea
+              away three days later.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3831,7 +3832,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Odds are a promise nobody signed.
+        December needs more than fourteen.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",

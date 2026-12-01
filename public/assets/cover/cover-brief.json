@@ -3,7 +3,7 @@
   "generatedAt": "2026-10-01T12:00:00Z",
   "status": "OPEN",
   "tracker": "liverpool",
-  "leadStory": "Tuesday 1 December, morning: the selection argument reopens before Iraola's 1.30pm press conference, The False 9 keeping Frimpong at right-back and starting Munoz, Brit Brief (via the Echo) hearing a forward could be rested; Opta makes Liverpool 69 per cent favourites against Sunderland at Anfield on Wednesday.",
+  "leadStory": "Tuesday 1 December, evening: Iraola rules Gakpo and Gravenberch out of Sunderland at Anfield on Wednesday ('Neither of them will be available for tomorrow', Liverpool FC), with Bradley and Leoni training and 'close' but bound for Under-21 minutes first (Brit Brief).",
   "action": "generate",
   "note": "Kenny asked for a better cover than the hand-drawn SVG plates. Generate ONE image per the prompt, save it at `output`, then set COVER_IMAGE.src to it, credit 'Illustration · Antigravity', a fresh generatedAt, and set this file's status to CLOSED. Evergreen on purpose: it should still be right after the City result.",
   "currentPlate": "/assets/cover/2026-10-01-anfield-after-dark.svg",
