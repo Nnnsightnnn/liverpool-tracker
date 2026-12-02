@@ -1,4 +1,4 @@
-// ─── Liverpool FC Player Data (2026-27 Season · Updated 30 November 2026 (morning)) ──────
+// ─── Liverpool FC Player Data (2026-27 Season · Updated 2 December 2026 (evening)) ──────
 // Extracted from App.jsx — single source of truth for player, news, and RSS data
 
 // Statuses: "fit" | "injured" | "doubtful" | "recovering"
@@ -2383,7 +2383,7 @@ export const SEASON_PROJECTION = {
       "difficulty": "medium"
     }
   ],
-  "runInVerdict": "The next three are Chelsea away on Saturday, then Leeds and Spurs at Anfield (Empire of the Kop), all three mid-table on tonight's table, the trip to Stamford Bridge the hardest on paper. Seven points from those three would make thirty-two from sixteen, a seventy-six-point pace; four would make twenty-nine, a sixty-nine-point pace, just over the Champions League par. None of the six opponents on the board is in the current top six.",
+  "runInVerdict": "The next three are Chelsea away on Saturday, then Leeds and Spurs at Anfield (Empire of the Kop), all three mid-table on tonight's table, the trip to Stamford Bridge the hardest of the three as the only away game. Seven points from those three would make thirty-two from sixteen, a seventy-six-point pace; four would make twenty-nine, a sixty-nine-point pace, just over the Champions League par. None of the six opponents on the board is in the current top six.",
   "sources": [
     "ESPN",
     "SI",
