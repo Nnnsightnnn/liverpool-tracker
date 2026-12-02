@@ -74,18 +74,20 @@ export const FORMATIONS = {
     //   The 4th Official via Yardbarker; The Stats Zone; Khel Now) restores him after the illness; The 4th Official benches Frimpong.
     // Tue 1 Dec (evening): ONE personnel change, Nyoni for Mac Allister. Iraola ruled out Gakpo and Gravenberch and spoke of choosing moments to rest players, citing
     //   Mac Allister (Brit Brief); all three updated Tuesday XIs (SI; Sports Mole; The Hard Tackle) start Nyoni with Araujo at RB.
+    // Wed 2 Dec (evening): Sunderland played, Liverpool won 2-1 (Flashscore; Sky Sports). Re-pointed at CHELSEA AWAY (PL, Sat 5 Dec, 12.30pm GMT) on the eleven that
+    //   started v Sunderland (Liverpool FC; The False 9): Tsimikas, Nyoni and Munoz in, Kerkez and Barcola out. No Chelsea-week preview yet; confidence Low.
     defaultXI: {
-      GK: 1,  // Alisson (started at Everton)
-      LB: 7, // Kerkez (started in Bruges; Read Everton's derby XI)
-      LCB: 3, // Van Dijk (started at Everton)
-      RCB: 11, // Jacquet
-      RB: 29, // Araujo (in all three Wednesday-morning XIs: Sports Mole, VAVEL, The Liverpool Offside); Frimpong the alternative
-      LCM: 20, // Nyoni (Sports Mole; VAVEL and The Liverpool Offside start Mac Allister, one booking from a ban)
-      CM: 15, // Szoboszlai (captain in Bruges)
-      RCM: 18, // Wirtz (scored v Brugge)
-      LW: 25, // Ngumoha (left in Sports Mole, VAVEL and The Liverpool Offside XIs, Wed 2 Dec)
-      ST: 23, // Isak (two v Brugge)
-      RW: 30, // Barcola (right in all three Wednesday-morning XIs; Gakpo out)
+      GK: 1, // Alisson (started v Sunderland)
+      LB: 32, // Tsimikas (started v Sunderland; Kerkez on at 63')
+      LCB: 3, // Van Dijk (started v Sunderland)
+      RCB: 11, // Jacquet (started v Sunderland)
+      RB: 29, // Araujo (started v Sunderland; treated around the hour, Goal)
+      LCM: 20, // Nyoni (started v Sunderland; Mac Allister on at 63')
+      CM: 15, // Szoboszlai (started v Sunderland)
+      RCM: 18, // Wirtz (scored v Sunderland)
+      LW: 25, // Ngumoha (started v Sunderland; Barcola on at 63')
+      ST: 23, // Isak (started v Sunderland)
+      RW: 28, // Munoz (started v Sunderland, assisted Wirtz)
     },
 
   },
@@ -140,17 +142,17 @@ export const FORMATIONS = {
     // Tue 1 Dec (evening): ONE personnel change, Nyoni for Mac Allister at RDM, as in all three updated Tuesday XIs (SI; Sports Mole; The Hard Tackle). Gakpo and
     //   Gravenberch ruled out by Iraola (Liverpool FC). SI's Tsimikas and Munoz calls held against the other two.
     defaultXI: {
-      GK: 1,  // Alisson (started at Everton)
-      LB: 7, // Kerkez (started in Bruges; Read Everton's derby XI)
-      LCB: 3, // Van Dijk (started at Everton)
-      RCB: 11, // Jacquet (in every Tuesday Sunderland XI)
-      RB: 29, // Araujo (in all three Wednesday-morning XIs: Sports Mole, VAVEL, The Liverpool Offside); Frimpong the alternative
-      LDM: 15, // Szoboszlai (captain in Bruges); Gravenberch ruled out (heel)
-      RDM: 20, // Nyoni (Sports Mole only on Wed morning); Mac Allister the alternative (VAVEL; The Liverpool Offside), one booking from a ban
-      LAM: 25, // Ngumoha (left in Sports Mole, VAVEL and The Liverpool Offside XIs, Wed 2 Dec)
-      CAM: 18, // Wirtz (scored v Brugge, third game running)
-      RAM: 30, // Barcola (right in all three; Munoz the alternative, Gakpo out)
-      ST: 23, // Isak (two v Brugge; Koumas the alternative)
+      GK: 1, // Alisson (started v Sunderland)
+      LB: 32, // Tsimikas (started v Sunderland; Kerkez on at 63')
+      LCB: 3, // Van Dijk (started v Sunderland)
+      RCB: 11, // Jacquet (started v Sunderland)
+      RB: 29, // Araujo (started v Sunderland; treated around the hour, Goal)
+      LDM: 15, // Szoboszlai (started v Sunderland); Gravenberch missed it (heel)
+      RDM: 20, // Nyoni (started v Sunderland, booked 21'); Mac Allister the alternative
+      LAM: 25, // Ngumoha (started v Sunderland); Barcola the alternative
+      CAM: 18, // Wirtz (scored v Sunderland)
+      RAM: 28, // Munoz (started v Sunderland, assisted Wirtz)
+      ST: 23, // Isak (started v Sunderland; Koumas the alternative)
     },
 
   },
@@ -188,17 +190,17 @@ export const FORMATIONS = {
     // Mon 30 Nov (evening): unchanged; Araujo already inside, Frimpong at wing-back is the one place he still fits.
     // Tue 1 Dec (evening): Nyoni for Mac Allister, matching the back-four shapes and Tuesday's three previews.
     defaultXI: {
-      GK: 1,  // Alisson (started at Everton)
+      GK: 1, // Alisson (started v Sunderland)
       LCB: 3, // Van Dijk
       CCB: 11, // Jacquet
-      RCB: 29, // Araujo (started at centre-back in Bruges)
-      LWB: 7, // Kerkez
-      LCM: 20, // Nyoni (Sports Mole; Mac Allister in VAVEL's and The Liverpool Offside's XIs)
+      RCB: 29, // Araujo (started at RB v Sunderland)
+      LWB: 32, // Tsimikas (started v Sunderland)
+      LCM: 20, // Nyoni (started v Sunderland)
       RCM: 15, // Szoboszlai
-      RWB: 9, // Frimpong
+      RWB: 9, // Frimpong (on at 85' v Sunderland)
       LW: 25, // Ngumoha
       ST: 23, // Isak
-      RW: 30, // Barcola (right in all three Wednesday-morning XIs; Gakpo out)
+      RW: 28, // Munoz (started v Sunderland)
     },
 
   },
@@ -259,34 +261,35 @@ export const FORMATIONS = {
 // Mon Nov 30 (evening): all 27 refreshed for the Monday-evening XIs (Sports Mole; Football365; The 4th Official via Yardbarker; The Stats Zone; Khel Now) and Le Bris's update (Hayters).
 // Tue Dec 1 (morning): all 27 refreshed for The False 9's Tuesday XI, Brit Brief's Echo-sourced rotation report, Dave.sport's talking points and Opta's predictions.
 // Tue Dec 1 (evening): all 27 refreshed for Iraola's press conference (Liverpool FC; Brit Brief; Goal via Yardbarker) and the updated Tuesday XIs (SI; Sports Mole; The Hard Tackle).
+// Wed Dec 2 (evening): all 27 refreshed after Liverpool 2-1 Sunderland (Flashscore; The False 9; Goal; Liverpool FC); re-pointed at Chelsea, PL, Sat 5 Dec.
 export const PLAYER_EVIDENCE = {
-  1:  "Matchday \u00b7 3 of last 5 home CS",
-  2:  "Deputy \u00b7 routine now at Anfield",
-  3:  "Beside Jacquet in every XI read",
-  5:  "Senior cover \u00b7 in no XI read",
-  7:  "LB in every Wednesday XI read",
-  8:  "Knee \u00b7 training, not available",
-  9:  "Makes way for Araujo in all XIs",
-  10: "ACL \u00b7 training, U21 game first",
-  11: "Partners Van Dijk in every XI",
-  12: "Levante loan \u00b7 no update",
-  13: "Starts for VAVEL/Offside \u00b7 4 yel",
-  14: "Heel \u00b7 out, extra rest",
-  15: "Midfield in every XI read",
-  17: "Domestic cover \u00b7 no XI read",
-  18: "10 chances v United at Anfield",
-  20: "Starts in Sports Mole's XI",
-  22: "Muscle \u00b7 out, Chelsea the target",
-  23: "7 PL goals in 11 (Sports Mole)",
-  24: "Achilles \u00b7 still out",
-  25: "Left in SM, VAVEL, Offside XIs",
-  26: "Wide cover \u00b7 in no XI read",
-  27: "Third goalkeeper",
-  28: "Bench in every XI read",
-  29: "RB in SM, VAVEL, Offside XIs",
-  30: "Right in every XI · 4 yellows",
-  31: "Sports Mole's bench nine",
-  32: "Cover for Kerkez",
+  1:  "Beaten at near post v Sunderland",
+  2:  "Unused v Sunderland",
+  3:  "9/11 duels v Sunderland (Goal)",
+  5:  "Unused sub v Sunderland",
+  7:  "On 63' v Sunderland \u00b7 7/8 duels",
+  8:  "Knee \u00b7 not in Sunderland squad",
+  9:  "On 85' for Araujo v Sunderland",
+  10: "ACL \u00b7 U21 or closed-doors first",
+  11: "Started v Sunderland \u00b7 73/83 passes",
+  12: "Levante loan",
+  13: "On 63' \u00b7 shot fell for winner",
+  14: "Heel \u00b7 missed Sunderland",
+  15: "Started v Sunderland \u00b7 6 shots",
+  17: "Not in Sunderland squad",
+  18: "Scored v Sunderland \u00b7 5 chances",
+  20: "Started v Sunderland \u00b7 booked 21'",
+  22: "Muscle \u00b7 missed Sunderland",
+  23: "Started v Sunderland \u00b7 no goal",
+  24: "Achilles \u00b7 January target",
+  25: "Started v Sunderland \u00b7 off 63'",
+  26: "Unused sub v Sunderland",
+  27: "Third goalkeeper \u00b7 not in squad",
+  28: "Assist for Wirtz v Sunderland",
+  29: "Started RB \u00b7 treated, played on",
+  30: "95th-minute winner v Sunderland",
+  31: "On 78' v Sunderland",
+  32: "Started LB v Sunderland \u00b7 off 63'",
 };
 // Default formation when entering the view: the 4-2-3-1 Iraola has used in every league game,
 // now pointed at Manchester City at home on Sunday 11 October, 4.30pm at Anfield. This is no
@@ -514,9 +517,11 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 //   Brit Brief); all three updated Tuesday XIs (SI; Sports Mole; The Hard Tackle) start Araujo and Nyoni. RB Low to Medium, RDM stays Medium (now Nyoni). All 27 evidence strings and ten rationales refreshed. Overall Medium.
 // Wed Dec 2 (morning, matchday): ONE positional change, Ngumoha left and Barcola right in all three shapes, as in all three previews read. Sports Mole keeps Nyoni; VAVEL (Tue 3.35pm) and The Liverpool Offside (Tue 10pm, via Yahoo Sports) start Mac Allister,
 //   a booking from missing Chelsea (The L Files). RDM Medium to Low, RAM Low to Medium. All 27 evidence strings and ten rationales refreshed. Overall Medium.
+// Wed Dec 2 (evening): Sunderland played, Liverpool won 2-1. Re-pointed at Chelsea away, PL, Sat 5 Dec, 12.30pm GMT, on the eleven that started v Sunderland. No Chelsea-week preview yet,
+//   and the three rested starters (Kerkez, Mac Allister, Barcola) came on together at 63'. LB, RDM, LAM, RAM Low; GK High to Medium after Alisson's error; CAM High. All 27 evidence strings and ten rationales refreshed. Overall Low.
 // ─── Per-slot confidence levels ─────────────────────────────
 // Populated by the lineup predictor; hand-set initially. Keyed by the 4-2-3-1
-// slot keys. These read as confidence that the slot's occupant STARTS AGAINST SUNDERLAND AT HOME (PL, Wed 2 Dec, 7.30pm GMT; re-pointed Sun Nov 29 evening after Everton 1-1 Liverpool. Previously Everton away, PL, Sun 29 Nov; re-pointed Wed Nov 25 evening after Club Brugge 0-3 Liverpool. Previously Club Brugge away, UCL, Wed 25 Nov; re-pointed Sun Nov 22 evening after Liverpool 4-0 Manchester United. Previously Manchester United at home, PL, Sun 22 Nov; re-pointed Sun Nov 8 evening after Crystal Palace 1-3 Liverpool: RB High to Medium with Frimpong possibly back, CAM Medium to High, LDM stays Low on Szoboszlai's knee. Previously Crystal Palace away, PL, Sun 8 Nov; reviewed Sun Nov 8 morning, no level change, previews split two-two at LDM; reviewed Sat Nov 7 evening, LDM Medium to Low. Previously Fenerbahçe away, UCL, Wed 4 Nov; re-pointed Sun Nov 1 evening after Liverpool 0-1 Arsenal: baseline is the Anfield XI, rotation for Palace on Sunday expected, so GK, LB, RCB, RB, LAM Medium and LDM, RAM Low. Previously Arsenal at home, PL, Sun 1 Nov; re-pointed Wed Oct 28 evening after Liverpool 1-1 Chelsea, 6-5 pens: GK, LB, RCB, LDM, ST High, the rest Medium. Previously Chelsea at home, Carabao Cup, Wed 28 Oct; re-pointed Sun Oct 25 evening after Liverpool 2-0 Brighton: CAM and LAM Low, GK, LB, ST Medium for cup rotation. Previously Brighton at home, PL, Sun 25 Oct; reviewed Sun Oct 25 morning, no level change; reviewed Sat Oct 24 morning, no level change; reviewed Thu Oct 22 evening, no level change; reviewed Thu Oct 22 morning, no level change; reviewed Wed Oct 21 evening, no level change; reviewed Wed Oct 21 morning, no level change; re-pointed Tue Oct 20 evening after Liverpool 4-3 Villarreal. Previously Villarreal at home (UCL, Tue 20 Oct; re-pointed Sat Oct 17 evening after Brentford 1-2 Liverpool: LDM Gravenberch High, CAM Wirtz High, RCB High, ST Isak Medium, RAM Medium. Previously Brentford away; Sat Oct 17 morning: CAM High to Medium, three Echo writers pick Szoboszlai there; RAM Medium to Low, all four Echo writers pick Ngumoha; re-pointed Wed 14 Oct evening after LASK 3-6 Liverpool; previously LASK Linz, and before that Manchester City at
+// slot keys. These read as confidence that the slot's occupant STARTS AGAINST CHELSEA AWAY (PL, Sat 5 Dec, 12.30pm GMT; re-pointed Wed Dec 2 evening after Liverpool 2-1 Sunderland. Previously Sunderland at home, PL, Wed 2 Dec; re-pointed Sun Nov 29 evening after Everton 1-1 Liverpool. Previously Everton away, PL, Sun 29 Nov; re-pointed Wed Nov 25 evening after Club Brugge 0-3 Liverpool. Previously Club Brugge away, UCL, Wed 25 Nov; re-pointed Sun Nov 22 evening after Liverpool 4-0 Manchester United. Previously Manchester United at home, PL, Sun 22 Nov; re-pointed Sun Nov 8 evening after Crystal Palace 1-3 Liverpool: RB High to Medium with Frimpong possibly back, CAM Medium to High, LDM stays Low on Szoboszlai's knee. Previously Crystal Palace away, PL, Sun 8 Nov; reviewed Sun Nov 8 morning, no level change, previews split two-two at LDM; reviewed Sat Nov 7 evening, LDM Medium to Low. Previously Fenerbahçe away, UCL, Wed 4 Nov; re-pointed Sun Nov 1 evening after Liverpool 0-1 Arsenal: baseline is the Anfield XI, rotation for Palace on Sunday expected, so GK, LB, RCB, RB, LAM Medium and LDM, RAM Low. Previously Arsenal at home, PL, Sun 1 Nov; re-pointed Wed Oct 28 evening after Liverpool 1-1 Chelsea, 6-5 pens: GK, LB, RCB, LDM, ST High, the rest Medium. Previously Chelsea at home, Carabao Cup, Wed 28 Oct; re-pointed Sun Oct 25 evening after Liverpool 2-0 Brighton: CAM and LAM Low, GK, LB, ST Medium for cup rotation. Previously Brighton at home, PL, Sun 25 Oct; reviewed Sun Oct 25 morning, no level change; reviewed Sat Oct 24 morning, no level change; reviewed Thu Oct 22 evening, no level change; reviewed Thu Oct 22 morning, no level change; reviewed Wed Oct 21 evening, no level change; reviewed Wed Oct 21 morning, no level change; re-pointed Tue Oct 20 evening after Liverpool 4-3 Villarreal. Previously Villarreal at home (UCL, Tue 20 Oct; re-pointed Sat Oct 17 evening after Brentford 1-2 Liverpool: LDM Gravenberch High, CAM Wirtz High, RCB High, ST Isak Medium, RAM Medium. Previously Brentford away; Sat Oct 17 morning: CAM High to Medium, three Echo writers pick Szoboszlai there; RAM Medium to Low, all four Echo writers pick Ngumoha; re-pointed Wed 14 Oct evening after LASK 3-6 Liverpool; previously LASK Linz, and before that Manchester City at
 // Anfield on Sunday 11 October, RE-POINTED Sun Oct 11 (evening) at LASK Linz away on Wed 14 October: RB lowered to Low (Frimpong rotation), RCB to Medium (Gomez), LDM now Gravenberch at Medium, RDM Mac Allister High. (Reviewed Sun Oct 11, morning: no level change, matchday previews agree. Sat Oct 10, morning: no level change; ST now Barcola and LAM Ngumoha, both Medium. Fri Oct 9, evening: RCB raised Medium to High after Iraola declared Jacquet 'fit and ready to go'; ST raised Low to Medium after Iraola ruled Isak out and named Koumas the only natural nine. Fri Oct 9, morning: RCB lowered from High to Medium because RotoWire still lists Jacquet's hamstring tightness and picks Gomez, against Rousing The Kop's report that he took the full session; other levels unchanged. Thu Oct 8, evening: RCB raised to High after Jacquet trained; RAM raised to Medium with Gakpo absent from training; ST stays Low with Koumas in. Thu Oct 8, morning: levels unchanged, no new bulletin. Wed Oct 7, evening: levels unchanged after Iraola's update on Isak and Gakpo. Wed Oct 7, morning: levels unchanged, no club bulletin on Jacquet, Isak or Gakpo. Tue Oct 6, evening: RCB raised from Low to Medium on reports that Jacquet's strain is slight, unconfirmed by the club. Tue Oct 6, morning: levels unchanged. Mon Oct 5, evening: RCB cut from High to Low after Jacquet's left hamstring strain in the France camp; other levels unchanged since Sat Sep 26.) The basis has changed in kind: this
 // is no longer a preview consensus, it is the eleven that started and won at Bournemouth
 // last time out. That raises confidence in the spine and lowers it nowhere except the front three,
@@ -525,16 +530,16 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 // Gakpo would take. Updated Mon Sep 28 (evening): Gakpo, withdrawn from the Dutch squad and reported out for
 // several weeks, is replaced at RAM by Munoz; Isak (thigh, 'a small problem' per Potter) remains a fitness doubt at ST.
 export const SLOT_CONFIDENCE = {
-  GK: "High",
-  LB: "Medium",
+  GK: "Medium",
+  LB: "Low",
   LCB: "High",
   RCB: "Medium",
   RB: "Medium",
   LDM: "Medium",
   RDM: "Low",
-  LAM: "Medium",
-  CAM: "Medium",
-  RAM: "Medium",
+  LAM: "Low",
+  CAM: "High",
+  RAM: "Low",
   ST: "High",
 };
 
@@ -544,16 +549,16 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, is the target.
 export const SLOT_RATIONALE = {
-  LB: "Wed Dec 2, morning - Kerkez, left-back in Sports Mole's, VAVEL's and The Liverpool Offside's XIs; Tsimikas the cover. Medium.",
-  LCB: "Wed Dec 2, morning - Van Dijk, in every XI read for Sunderland; one Liverpool defeat in fifty-five December league games (Opta Analyst). High.",
-  RCB: "Wed Dec 2, morning - Jacquet, partnering Van Dijk in every Wednesday-morning XI read; Gomez the cover. Medium.",
-  RB: "Wed Dec 2, morning - Araujo, at right-back for Sports Mole, VAVEL and The Liverpool Offside, Frimpong making way after starting the derby. Medium.",
-  LDM: "Wed Dec 2, morning - Szoboszlai, in midfield in every XI read whoever partners him; Gravenberch out with the heel (The L Files). Medium.",
-  RDM: "Wed Dec 2, morning - Nyoni, Sports Mole's pick; VAVEL and The Liverpool Offside start Mac Allister, a booking from missing Chelsea (The L Files). Low.",
-  LAM: "Wed Dec 2, morning - Ngumoha, on the left in Sports Mole's, VAVEL's and The Liverpool Offside's XIs, Barcola switching flanks (Sports Mole). Medium.",
-  CAM: "Wed Dec 2, morning - Wirtz, the ten in every XI read; ten chances in his last Anfield league game (All Football, via DaveOCKOP). Medium.",
-  RAM: "Wed Dec 2, morning - Barcola, on the right in every XI read and a booking from missing Chelsea (The L Files); Gakpo out, Munoz on the bench. Medium.",
-  ST: "Wed Dec 2, morning - Isak, seven league goals in eleven (Sports Mole), through the middle in every XI read; Koumas the cover. High.",
+  LB: "Wed Dec 2, evening - Tsimikas, who started v Sunderland; Kerkez, rested and on at sixty-three, is the likelier Saturday starter if Wednesday was rotation. Low.",
+  LCB: "Wed Dec 2, evening - Van Dijk, nine of eleven duels won v Sunderland (Goal). High.",
+  RCB: "Wed Dec 2, evening - Jacquet, seventy-three of eighty-three passes v Sunderland (Goal); Gomez the cover. Medium.",
+  RB: "Wed Dec 2, evening - Araujo, who started v Sunderland and needed treatment around the hour (Goal); Frimpong the alternative. Medium.",
+  LDM: "Wed Dec 2, evening - Szoboszlai, six attempts v Sunderland (Goal); Gravenberch missed it, The False 9 says he could be back. Medium.",
+  RDM: "Wed Dec 2, evening - Nyoni, booked on twenty-one v Sunderland; Mac Allister, on at sixty-three with the shot that made the winner, the likely alternative. Low.",
+  LAM: "Wed Dec 2, evening - Ngumoha, who started v Sunderland; Barcola, the 95th-minute scorer, and Gakpo, possibly back (The False 9), compete. Low.",
+  CAM: "Wed Dec 2, evening - Wirtz, the opener and five chances v Sunderland (Goal). High.",
+  RAM: "Wed Dec 2, evening - Munoz, who set up Wirtz v Sunderland; Barcola the alternative. Low.",
+  ST: "Wed Dec 2, evening - Isak, a full match without a goal v Sunderland (Goal); Koumas the cover. High.",
 };
 
 // ─── Alternatives per slot ──────────────────────────────────────────────────
@@ -562,24 +567,24 @@ export const SLOT_RATIONALE = {
 // 4-2-3-1 (the season-closing baseline shape).
 export const ALTERNATIVES = {
   GK:  [{ playerId: 2, reason: "Mamardashvili · No. 2" }, { playerId: 27, reason: "Woodman · third-choice" }],
-  LB:  [{ playerId: 32, reason: "Tsimikas · senior cover" }],
+  LB:  [{ playerId: 7, reason: "Kerkez · on at 63' v Sunderland" }],
   LCB: [{ playerId: 5, reason: "Gomez · senior cover" }],
   RCB: [{ playerId: 5, reason: "Gomez · senior cover" }],
-  RB:  [{ playerId: 9, reason: "Frimpong · started the derby" }, { playerId: 5, reason: "Gomez · bench option" }],
-  LDM: [{ playerId: 13, reason: "Mac Allister · if not rested" }],
-  RDM: [{ playerId: 13, reason: "Mac Allister · VAVEL, Offside pick" }, { playerId: 17, reason: "Endo · domestic option" }],
-  LAM: [{ playerId: 28, reason: "Munoz · on the bench in every XI" }, { playerId: 26, reason: "Chiesa · domestic option" }],
+  RB:  [{ playerId: 9, reason: "Frimpong · on at 85' v Sunderland" }, { playerId: 5, reason: "Gomez · bench option" }],
+  LDM: [{ playerId: 13, reason: "Mac Allister · on at 63'" }],
+  RDM: [{ playerId: 13, reason: "Mac Allister · shot made the winner" }, { playerId: 17, reason: "Endo · domestic option" }],
+  LAM: [{ playerId: 30, reason: "Barcola · 95th-minute winner" }, { playerId: 26, reason: "Chiesa · unused sub" }],
   CAM: [{ playerId: 20, reason: "Nyoni · if Wirtz is rested" }],
-  RAM: [{ playerId: 28, reason: "Munoz · on for Barcola at Everton" }, { playerId: 26, reason: "Chiesa · senior wide cover" }],
-  ST:  [{ playerId: 31, reason: "Koumas · on 89' at Everton" }],
+  RAM: [{ playerId: 30, reason: "Barcola · on at 63' v Sunderland" }, { playerId: 26, reason: "Chiesa · senior wide cover" }],
+  ST:  [{ playerId: 31, reason: "Koumas · on at 78' v Sunderland" }],
 };
 
 // ─── Prediction confidence & metadata ───────────────────────────────────────
 // Overall confidence chip shown above the pitch. Enriched with predictor
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
-  level: "Medium",
-  generated_at: "2026-12-02T09:00:00Z",
-  reason: "Wed Dec 2, morning, matchday. Sunderland at home, Premier League, 7.30pm GMT. Nine of the eleven that started the 1-1 at Everton: Araujo for Frimpong at right-back, as in every XI read, and Nyoni for Mac Allister, which only Sports Mole of this morning's three previews backs (VAVEL and The Liverpool Offside start Mac Allister). Gakpo and Gravenberch out (The L Files).",
+  level: "Low",
+  generated_at: "2026-12-02T23:15:00Z",
+  reason: "Wed Dec 2, evening. Chelsea away, Premier League, Sat 5 Dec, 12.30pm GMT. The eleven that started the 2-1 win over Sunderland (Liverpool FC; The False 9), with no Chelsea-week preview yet. Kerkez, Mac Allister and Barcola, rested and brought on together at 63' (Goal), are the likeliest changes, and The False 9 reports Gakpo and Gravenberch could be back.",
 };
 

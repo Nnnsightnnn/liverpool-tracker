@@ -570,10 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Wednesday, matchday, and the first change is to the day itself: the players will arrive at Anfield three hours or
-          more before kick-off, eat and rest there, no hotel and no coach, an idea Iraola has taken to every club he has
-          managed. Liverpool are fourth with eight points from six home games and fourteen from six away. Sunderland come
-          at half past seven tonight, and the house has to start paying its way.
+          Wednesday night, and the house finally paid: Bradley Barcola, on for the last half-hour, scored five minutes into
+          stoppage time to beat Sunderland 2-1, his first league goal for the club. Liverpool are third, a point behind City.
+          Chelsea, rescued by their own stoppage time tonight, wait at Stamford Bridge on Saturday lunchtime.
         </p>
 
         <StatStrip stats={stats} />
@@ -606,23 +605,23 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Wednesday</span>,{" "}
-              and the coach the supporters wait for outside Anfield will not come. 'It was my idea,'
-              Iraola said of moving the whole matchday into Anfield, the meal, the treatment, the rest, and he has done it
-              everywhere he has been. The reason sits in the table: fourteen points away, eight at home, a side that travels
-              better than it hosts. He offered no guarantee, only a trial, and 'maybe we don't like it and we don't do it any
-              more.' Sunderland, eighteenth and without an open-play league goal since September, are the first test, Mac
-              Allister and Barcola a booking from missing Chelsea. The previews still cannot agree who stands beside
-              Szoboszlai. Tonight the question is whether a stadium can be made to feel like an away ground.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
+              the new routine got its result, if not its performance. The players had been at Anfield since the afternoon,
+              and for ninety-four minutes the evening repeated the old complaint: twenty-seven shots, one Wirtz goal, and an
+              Isidor equaliser that went under Alisson. Then Mac Allister's shot struck a body and fell to Barcola, defended
+              by his manager only on Tuesday, and he did not miss. Iraola talked afterwards about keeping going rather than
+              about the plan, which was honest. Liverpool are third. Chelsea, who needed two stoppage-time goals of their own
+              to beat Palace, are next, and Saturday comes quickly. A winner in the ninety-fifth minute proves the patience,
+              not the method.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: my idea; ten chances; the thirteenth; looking for
-              goals; and fifty-five Decembers. Sunderland come to Anfield at 7.30pm tonight, with Chelsea away on
-              Saturday.
+              five dispatches from the writers who never clock off: ninety-five minutes; keep going; through the
+              gloves; the hour mark; and Alonso's reprieve. Chelsea away is at 12.30pm on Saturday, Leeds at Anfield
+              the Saturday after.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3832,7 +3831,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Three hours early, and home at last.
+        Ninety-five minutes, then the house paid.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
@@ -3998,7 +3997,7 @@ export default function LiverpoolTracker() {
           <section style={{ animation: `pageTurn .55s ${T.ease} both`, padding: "72px 0", borderBottom: `1px solid ${T.rule}` }}>
             <SectionHead
               title="Lineup"
-              meta={<>Predicted XI<br />Sunderland · 2 December</>}
+              meta={<>Predicted XI<br />Chelsea · 5 December</>}
             />
             <LineupView players={PLAYERS} nextMatch={NEXT_MATCH} />
           </section>

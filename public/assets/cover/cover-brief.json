@@ -3,7 +3,7 @@
   "generatedAt": "2026-10-01T12:00:00Z",
   "status": "OPEN",
   "tracker": "liverpool",
-  "leadStory": "Wednesday 2 December, matchday morning: Iraola moves Liverpool's whole pre-match routine into Anfield for Sunderland, no hotel and no coach ('It was my idea', Anfield Index), with eight home league points from six games against fourteen away.",
+  "leadStory": "Wednesday 2 December, evening: Liverpool 2-1 Sunderland at Anfield, Bradley Barcola's first Premier League goal for the club five minutes into stoppage time (Flashscore; Sky Sports); Liverpool third.",
   "action": "generate",
   "note": "Kenny asked for a better cover than the hand-drawn SVG plates. Generate ONE image per the prompt, save it at `output`, then set COVER_IMAGE.src to it, credit 'Illustration · Antigravity', a fresh generatedAt, and set this file's status to CLOSED. Evergreen on purpose: it should still be right after the City result.",
   "currentPlate": "/assets/cover/2026-10-01-anfield-after-dark.svg",
