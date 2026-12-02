@@ -570,10 +570,10 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Tuesday night, and the answers are in: neither Gakpo nor Gravenberch will play Sunderland, Iraola said this
-          afternoon, while Bradley and Leoni are training and close, though their first minutes will come with the
-          Under-21s. Liverpool are fourth, a point off City. Tomorrow at half past seven, Anfield asks for more than
-          fourteen players' worth of December.
+          Wednesday, matchday, and the first change is to the day itself: the players will arrive at Anfield three hours
+          before kick-off, eat and rest there, no hotel and no coach, an idea Iraola has taken to every club he has
+          managed. Liverpool are fourth with eight points from six home games and fourteen from six away. Sunderland come
+          at half past seven tonight, and the house has to start paying its way.
         </p>
 
         <StatStrip stats={stats} />
@@ -606,23 +606,23 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
-              the waiting is over and the news is the expected kind. 'Neither of them will be available for tomorrow,' Iraola
-              said of Gakpo and Gravenberch, and the heel that lets Gravenberch train one day and not the next has earned him a
-              week of rest rather than another gamble. Bradley and Leoni are back with the group, 'close', he said, but bound for
-              an Under-21 game first. Asked about January, he pointed at the calendar instead, six games in eighteen days, and
-              'definitely we will need more than 12, 13, 14 players.' The right-back question he left for the teamsheet. Even
-              the routine is new, the players arriving at Anfield three hours before kick-off, no hotel, no coach. A squad
-              closed until January is learning to travel light.
+              <span style={{ fontStyle: "italic", color: T.red }}>Wednesday</span>,{" "}
+              and the coach the supporters wait for outside Anfield will not come. 'It was my idea,'
+              Iraola said of moving the whole matchday into Anfield, the meal, the treatment, the rest, and he has done it
+              everywhere he has been. The reason sits in the table: fourteen points away, eight at home, a side that travels
+              better than it hosts. He offered no guarantee, only a trial, and 'maybe we don't like it and we don't do it any
+              more.' Sunderland, eighteenth and without an open-play league goal since September, are the first test, Mac
+              Allister and Barcola a booking from missing Chelsea. The previews still cannot agree who stands beside
+              Szoboszlai. Tonight the question is whether a stadium can be made to feel like an away ground.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: neither of them; not far; a lot of games; three hours
-              at Anfield; and the side with eight goals. Sunderland come to Anfield at 7.30pm on Wednesday, with Chelsea
-              away three days later.
+              five dispatches from the writers who never clock off: my idea; ten chances; the thirteenth; looking for
+              goals; and fifty-five Decembers. Sunderland come to Anfield at 7.30pm tonight, with Chelsea away on
+              Saturday.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3832,7 +3832,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        December needs more than fourteen.
+        Three hours early, and home at last.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
