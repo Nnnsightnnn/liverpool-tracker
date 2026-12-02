@@ -1367,11 +1367,6 @@ export const NEWS_DIGEST = {
       "detail": "Reported on Wednesday morning: the move ends the coach journey supporters gather to welcome; Liverpool have won six of sixteen Anfield matches in 2026, and five of their next six games are at home. 'We do not have a lot of time between games,' Iraola said."
     },
     {
-      "title": "Meunier Fallout Without A Verdict (Dave.sport, today)",
-      "category": "matches",
-      "detail": "Wednesday's 7.51am round-up: Le Bris did not defend the tackle on Marmoush and says Meunier accepts it was wrong, his complaint is consistency; the ban covers Liverpool, Newcastle and Forest if it stands, and no appeal outcome has been published."
-    },
-    {
       "title": "Le Bris: 'Under-Performing Our xG' (The False 9, today)",
       "category": "tactics",
       "detail": "Published at 7am on Wednesday: Sunderland's manager on a season of eight league goals, the fewest by four (BBC Sport); the FPL app has Le Fee back on 13 December, Alderete at seventy-five per cent, Meunier suspended to the twentieth; Sky Sports reports Sunderland interest in Richarlison."
@@ -1416,7 +1411,6 @@ export const NEWS_DIGEST = {
     "Anfield Index",
     "Goal",
     "Yahoo Sports",
-    "Dave.sport",
     "The False 9",
     "BBC Sport",
     "Sky Sports",
@@ -2354,7 +2348,7 @@ export const SEASON_PROJECTION = {
       "label": "Europa League (5th)",
       "points": 60,
       "gap": 0,
-      "note": "Fifth-place par, held in Tuesday's table by Bournemouth on twenty-one from twelve. Cleared by ten on current pace."
+      "note": "Fifth-place par, held in this morning's table by Bournemouth on twenty-one from twelve. Cleared by ten on current pace."
     },
     {
       "label": "Conference League (6th-7th)",

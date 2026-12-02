@@ -130,10 +130,10 @@ const RSS_FEEDS = [
 const LATEST_NEWS = [
   { source: "Anfield Index", title: "Andoni Iraola Tweaks Liverpool Matchday Routine to Fix Anfield Form", time: "today", category: "fan" },
   { source: "Goal via Yahoo Sports", title: "Andoni Iraola scraps long-standing Liverpool tradition to find 'small margins' in Anfield form boost", time: "today", category: "major" },
-  { source: "Dave.sport", title: "Tottenham Talking Points: Richarlison Exit Talk, Sol Campbell Honour and Meunier Fallout", time: "today", category: "fan" },
   { source: "The False 9", title: "Sunderland News Today: Le Bris Injury Update, Meunier Appeal and Richarlison (2 December)", time: "today", category: "fan" },
   { source: "Roker Report via Yahoo Sports", title: "Score Predictions: Can Sunderland Master Merseyside?", time: "today", category: "fan" },
   { source: "The Football Faithful via Yahoo Sports", title: "Sunderland XI vs Liverpool – Predicted lineup and team news", time: "today", category: "fan" },
+  { source: "Dave.sport", title: "Tottenham Talking Points: Richarlison Exit Talk, Sol Campbell Honour and Meunier Fallout", time: "today", category: "fan" },
   { source: "The Liverpool Offside via Yahoo Sports", title: "Liverpool vs. Sunderland: Premier League 2026-27 Preview & Team News", time: "1d ago", category: "fan" },
   { source: "All Football", title: "Wirtz Nears Suarez Anfield Record as Liverpool Host Sunderland", time: "1d ago", category: "fan" },
   { source: "Anfield Index via Yahoo Sports", title: "Andoni Iraola confirms slight Liverpool change ahead of Sunderland clash", time: "1d ago", category: "fan" },

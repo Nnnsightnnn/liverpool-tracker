@@ -79,8 +79,8 @@ export const FORMATIONS = {
       LB: 7, // Kerkez (started in Bruges; Read Everton's derby XI)
       LCB: 3, // Van Dijk (started at Everton)
       RCB: 11, // Jacquet
-      RB: 29, // Araujo (in all three Tuesday XIs); Frimpong the alternative
-      LCM: 20, // Nyoni (in all three Tuesday XIs; Mac Allister one booking from a ban)
+      RB: 29, // Araujo (in all three Wednesday-morning XIs: Sports Mole, VAVEL, The Liverpool Offside); Frimpong the alternative
+      LCM: 20, // Nyoni (Sports Mole; VAVEL and The Liverpool Offside start Mac Allister, one booking from a ban)
       CM: 15, // Szoboszlai (captain in Bruges)
       RCM: 18, // Wirtz (scored v Brugge)
       LW: 25, // Ngumoha (left in Sports Mole, VAVEL and The Liverpool Offside XIs, Wed 2 Dec)
@@ -144,9 +144,9 @@ export const FORMATIONS = {
       LB: 7, // Kerkez (started in Bruges; Read Everton's derby XI)
       LCB: 3, // Van Dijk (started at Everton)
       RCB: 11, // Jacquet (in every Tuesday Sunderland XI)
-      RB: 29, // Araujo (in all three Tuesday XIs); Frimpong the alternative
+      RB: 29, // Araujo (in all three Wednesday-morning XIs: Sports Mole, VAVEL, The Liverpool Offside); Frimpong the alternative
       LDM: 15, // Szoboszlai (captain in Bruges); Gravenberch ruled out (heel)
-      RDM: 20, // Nyoni (in all three Tuesday XIs); Mac Allister the alternative, one booking from a ban
+      RDM: 20, // Nyoni (Sports Mole only on Wed morning); Mac Allister the alternative (VAVEL; The Liverpool Offside), one booking from a ban
       LAM: 25, // Ngumoha (left in Sports Mole, VAVEL and The Liverpool Offside XIs, Wed 2 Dec)
       CAM: 18, // Wirtz (scored v Brugge, third game running)
       RAM: 30, // Barcola (right in all three; Munoz the alternative, Gakpo out)
@@ -193,7 +193,7 @@ export const FORMATIONS = {
       CCB: 11, // Jacquet
       RCB: 29, // Araujo (started at centre-back in Bruges)
       LWB: 7, // Kerkez
-      LCM: 20, // Nyoni (in all three Tuesday XIs)
+      LCM: 20, // Nyoni (Sports Mole; Mac Allister in VAVEL's and The Liverpool Offside's XIs)
       RCM: 15, // Szoboszlai
       RWB: 9, // Frimpong
       LW: 25, // Ngumoha

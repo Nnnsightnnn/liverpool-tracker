@@ -570,8 +570,8 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Wednesday, matchday, and the first change is to the day itself: the players will arrive at Anfield three hours
-          before kick-off, eat and rest there, no hotel and no coach, an idea Iraola has taken to every club he has
+          Wednesday, matchday, and the first change is to the day itself: the players will arrive at Anfield three hours or
+          more before kick-off, eat and rest there, no hotel and no coach, an idea Iraola has taken to every club he has
           managed. Liverpool are fourth with eight points from six home games and fourteen from six away. Sunderland come
           at half past seven tonight, and the house has to start paying its way.
         </p>
