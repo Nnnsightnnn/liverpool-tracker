@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Wednesday night, and the house finally paid: Bradley Barcola, on for the last half-hour, scored five minutes into
-          stoppage time to beat Sunderland 2-1, his first league goal for the club. Liverpool are third, a point behind City.
-          Chelsea, rescued by their own stoppage time tonight, wait at Stamford Bridge on Saturday lunchtime.
+          Thursday morning, and the late winner has a cost attached: Ronald Araujo, Liverpool's makeshift right-back, may have
+          strained a hamstring in its final minutes, Liverpool.com reports, and the club has yet to say. Third, a point off City,
+          Liverpool go to Stamford Bridge in two days, against the manager they did not choose.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,23 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
-              the new routine got its result, if not its performance. The players had been at Anfield since the afternoon,
-              and for ninety-four minutes the evening repeated the old complaint: twenty-seven shots, one Wirtz goal, and an
-              Isidor equaliser that went under Alisson. Then Mac Allister's shot struck a body and fell to Barcola, defended
-              by his manager only on Tuesday, and he did not miss. Iraola talked afterwards about keeping going rather than
-              about the plan, which was honest. Liverpool are third. Chelsea, who needed two stoppage-time goals of their own
-              to beat Palace, are next, and Saturday comes quickly. A winner in the ninety-fifth minute proves the patience,
-              not the method.
+              <span style={{ fontStyle: "italic", color: T.red }}>Thursday</span>,{" "}
+              and the bill for the ninety-fifth minute arrives. Araujo, the centre-back Iraola has stationed at right-back for
+              want of anyone else, came off late against Sunderland with what Liverpool.com calls a possible hamstring strain,
+              and the club has promised only more information. Frimpong would play by elimination; Gomez, the same report
+              says, is not fully fit. Iraola was careful not to let a late winner pass for a solved problem: celebrate, he
+              said, then analyse. Saturday is Chelsea, and Xabi Alonso, the man Chelsea chose instead of him. Two
+              stoppage-time escapes on the same Wednesday have set up a lunchtime that will not forgive a third.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: ninety-five minutes; keep going; through the
-              gloves; the hour mark; and Alonso's reprieve. Chelsea away is at 12.30pm on Saturday, Leeds at Anfield
-              the Saturday after.
+              five dispatches from the writers who never clock off: the limp; lower, lower, lower; the road not
+              taken; no rush; and pace to frighten. Chelsea away is at 12.30pm on Saturday, Leeds at Anfield the
+              Saturday after.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3831,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Ninety-five minutes, then the house paid.
+        Celebrate it, then count the hamstrings.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
