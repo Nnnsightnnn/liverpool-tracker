@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Thursday morning, and the late winner has a cost attached: Ronald Araujo, Liverpool's makeshift right-back, may have
-          strained a hamstring in its final minutes, Liverpool.com reports, and the club has yet to say. Third, a point off City,
-          Liverpool go to Stamford Bridge in two days, against the manager they did not choose.
+          Thursday evening, and the numbers have spoken before the manager has: Opta's supercomputer gives Liverpool a 41.4 per
+          cent chance at Stamford Bridge, Chelsea 33. Iraola talks at half past nine tomorrow, when Araujo's hamstring should have
+          an answer. Third, a point off City, Liverpool go to a ground where they have lost on each of their last two league visits.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Thursday</span>,{" "}
-              and the bill for the ninety-fifth minute arrives. Araujo, the centre-back Iraola has stationed at right-back for
-              want of anyone else, came off late against Sunderland with what Liverpool.com calls a possible hamstring strain,
-              and the club has promised only more information. Frimpong would play by elimination; Gomez, the same report
-              says, is not fully fit. Iraola was careful not to let a late winner pass for a solved problem: celebrate, he
-              said, then analyse. Saturday is Chelsea, and Xabi Alonso, the man Chelsea chose instead of him. Two
-              stoppage-time escapes on the same Wednesday have set up a lunchtime that will not forgive a third.
+              <span style={{ fontStyle: "italic", color: T.red }}>Evening</span>,{" "}
+              and the forecasts are in. Opta's ten thousand simulations make Liverpool favourites at Chelsea, a little better
+              than two in five, and put their chance of a top-four finish at seventy per cent. The previews agree on ten of
+              Iraola's eleven and argue about the eleventh: Sports Mole, the Evening Standard and Racing Post start Araujo at
+              right-back, Opta starts Frimpong, and the club has still said nothing about the hamstring. Chelsea's argument is
+              about Cole Palmer, whom Sports Mole expects Alonso to drop for Estevao. Across London, Tottenham drew with Fulham
+              and pushed Chelsea down to ninth. A forecast is a kind of weather report, and Saturday lunchtime will be the weather.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: the limp; lower, lower, lower; the road not
-              taken; no rush; and pace to frighten. Chelsea away is at 12.30pm on Saturday, Leeds at Anfield the
-              Saturday after.
+              five dispatches from the writers who never clock off: forty-one per cent; half past nine; a building
+              block; the long view; and a point in north London. Chelsea away is at 12.30pm on Saturday, Leeds at
+              Anfield the Saturday after.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3830,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Celebrate it, then count the hamstrings.
+        Forty-one per cent, and a Friday answer.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
