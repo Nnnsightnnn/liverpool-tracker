@@ -103,7 +103,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 12, name: "Ifeanyi Ndukwe", number: 53, position: "DEF", nationality: "🇳🇬 Nigeria", age: 19, appearances: 2, goals: 0, assists: 0, cleanSheets: 1, xG: 0, tacklesPer90: 1.2, passCompletion: 82, progressiveCarries: 0.8, form: 6.3, status: "fit", injuryNote: "Thu Dec 3, morning - On loan at Levante; nothing new reported overnight.", image: "https://r2.thesportsdb.com/images/media/player/cutout/iagott1769030864.png",
+    id: 12, name: "Ifeanyi Ndukwe", number: 53, position: "DEF", nationality: "🇳🇬 Nigeria", age: 19, appearances: 2, goals: 0, assists: 0, cleanSheets: 1, xG: 0, tacklesPer90: 1.2, passCompletion: 82, progressiveCarries: 0.8, form: 6.3, status: "fit", injuryNote: "Thu Dec 3, morning - No Liverpool news on him this week; he remains with Levante on loan.", image: "https://r2.thesportsdb.com/images/media/player/cutout/iagott1769030864.png",
     physical: { height: 186, weight: 78, pace: 72, acceleration: 70, sprintSpeed: 73 },
     career: [
       { years: "2021-2025", club: "Liverpool Academy", fee: null, type: "youth" },
@@ -221,7 +221,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 31, name: "Lewis Koumas", number: 67, position: "FWD", nationality: "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales", age: 21, appearances: 17, goals: 2, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.3, passCompletion: 77, progressiveCarries: 1.8, form: 6.3, status: "fit", injuryNote: "Thu Dec 3, morning - The only other senior nine while Ekitike is out (Sports Mole); a twelve-minute cameo on Wednesday.", image: "",
+    id: 31, name: "Lewis Koumas", number: 67, position: "FWD", nationality: "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales", age: 21, appearances: 17, goals: 2, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.3, passCompletion: 77, progressiveCarries: 1.8, form: 6.3, status: "fit", injuryNote: "Thu Dec 3, morning - A twelve-minute cameo against Sunderland; Isak's only senior understudy with Ekitike out until January (Sports Mole).", image: "",
     physical: { height: 180, weight: 73, pace: 80, acceleration: 81, sprintSpeed: 79 },
     career: [
       { years: "2013-", club: "Liverpool", fee: null, type: "youth" },
@@ -231,7 +231,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 26, name: "Federico Chiesa", number: 14, position: "FWD", nationality: "🇮🇹 Italy", age: 28, appearances: 12, goals: 1, assists: 1, cleanSheets: null, xG: 1.5, tacklesPer90: 0.6, passCompletion: 80, progressiveCarries: 2.2, form: 6.0, status: "fit", injuryNote: "Thu Dec 3, morning - Senior wide cover again with Gakpo a major doubt (Sports Mole); unused on Wednesday.", image: "https://r2.thesportsdb.com/images/media/player/cutout/idecla1757087689.png",
+    id: 26, name: "Federico Chiesa", number: 14, position: "FWD", nationality: "🇮🇹 Italy", age: 28, appearances: 12, goals: 1, assists: 1, cleanSheets: null, xG: 1.5, tacklesPer90: 0.6, passCompletion: 80, progressiveCarries: 2.2, form: 6.0, status: "fit", injuryNote: "Thu Dec 3, morning - Unused on Wednesday; with Gakpo a major doubt (Sports Mole), the senior winger left on the bench list.", image: "https://r2.thesportsdb.com/images/media/player/cutout/idecla1757087689.png",
     physical: { height: 175, weight: 70, pace: 84, acceleration: 86, sprintSpeed: 82 },
     career: [
       { years: "2016-2020", club: "Fiorentina", fee: null, type: "senior" },
@@ -242,7 +242,7 @@ export const PLAYERS = [
 
   // ── Late additions ────────────────────────────────────────────────────────
   {
-    id: 27, name: "Freddie Woodman", number: 28, position: "GK", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 2, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 78, progressiveCarries: 0.1, form: 7.4, status: "fit", recentPlayedDates: ["2026-04-25", "2026-05-03"], injuryNote: "Thu Dec 3, morning - Third goalkeeper; no change reported for Saturday.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p155503.png",
+    id: 27, name: "Freddie Woodman", number: 28, position: "GK", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 2, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 78, progressiveCarries: 0.1, form: 7.4, status: "fit", recentPlayedDates: ["2026-04-25", "2026-05-03"], injuryNote: "Thu Dec 3, morning - Behind Alisson and Mamardashvili for Saturday; no change reported.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p155503.png",
     physical: { height: 188, weight: 82, pace: 47, acceleration: 45, sprintSpeed: 50 },
     career: [
       { years: "2009-2013", club: "Crystal Palace Academy", fee: null, type: "youth" },
@@ -259,7 +259,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 28, name: "Victor Munoz", number: 21, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 3, goals: 1, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "fit", recentPlayedDates: ["2026-12-02", "2026-11-29"], injuryNote: "Thu Dec 3, morning - Drops out of FotMob's Saturday XI after starting and assisting on Wednesday, Barcola preferred on the right.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
+    id: 28, name: "Victor Munoz", number: 21, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 3, goals: 3, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "fit", recentPlayedDates: ["2026-12-02", "2026-11-29"], injuryNote: "Thu Dec 3, morning - Drops out of FotMob's Saturday XI after starting and assisting on Wednesday, Barcola preferred on the right.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
     physical: { height: 178, weight: 71, pace: 86, acceleration: 88, sprintSpeed: 84 },
     career: [
       { years: "2018-2023", club: "Osasuna Academy", fee: null, type: "youth" },
@@ -279,7 +279,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 30, name: "Bradley Barcola", number: 29, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 7, goals: 3, assists: 0, cleanSheets: null, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 6.0, status: "fit", injuryNote: "Thu Dec 3, morning - The sixth player whose first Liverpool league goal was a winner in the ninetieth minute or later (beIN Sports); Stewart Downing: 'I think that goal will be massive for him' (Goal via Yahoo Sports).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/330px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg",
+    id: 30, name: "Bradley Barcola", number: 29, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 7, goals: 4, assists: 0, cleanSheets: null, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 6.0, status: "fit", injuryNote: "Thu Dec 3, morning - The sixth player whose first Liverpool league goal was a winner in the ninetieth minute or later (beIN Sports); Stewart Downing: 'I think that goal will be massive for him' (Goal via Yahoo Sports).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/330px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg",
     physical: { height: 182, weight: 72, pace: 91, acceleration: 92, sprintSpeed: 90 },
     career: [
       { years: "2010-2020", club: "Lyon Academy", fee: null, type: "youth" },
@@ -1305,7 +1305,7 @@ export const STANDINGS_COMMENTARY = {
     "Liverpool": "Third on twenty-five, four wins in five league and cup games (Liverpool FC); Stamford Bridge on Saturday lunchtime.",
     "Brighton": "Fourth on twenty-three with the best goal difference in the division, +16 (ESPN).",
     "Bournemouth": "Fifth on twenty-two, holding the Europa League stripe; Carabao Cup visitors to Anfield on 16 December.",
-    "Brentford": "Sixth on twenty-one, unbeaten in eleven of thirteen (ESPN).",
+    "Brentford": "Sixth on twenty-one, two defeats in thirteen (ESPN).",
     "Leeds": "Seventh on twenty, five wins from thirteen; Liverpool's visitors on 12 December.",
     "Chelsea": "Eighth on nineteen after Estevao's stoppage-time winner over Palace, after four defeats in their previous five league games (ESPN); Liverpool's hosts on Saturday.",
     "Newcastle": "Ninth on nineteen, level on points with Chelsea, one goal of difference behind (ESPN).",
@@ -1356,7 +1356,7 @@ export const DISPATCHES = [
   {
     "n": "05",
     "headline": "Pace To Frighten.",
-    "byline": "Goal / beIN Sports",
+    "byline": "Goal / beIN Sports / The Thursday Times",
     "dateline": "Merseyside · 3 December",
     "category": "Football News",
     "body": "Bradley Barcola's first league goal for Liverpool came in his eleventh top-flight appearance for the club, from a few yards (The Thursday Times). beIN Sports counted him the sixth player whose first Liverpool league goal was a winner in the ninetieth minute or later, after Mellor, Cole, Klavan, Alisson and Ngumoha. Stewart Downing, who knows the weight of a big Anfield fee, told GOAL that it 'will be massive for him', that he has 'pace to frighten people to death', and that for a player at that price 'the noise never goes away'. FotMob's Saturday eleven starts him on the right."
@@ -1402,19 +1402,19 @@ export const NEWS_DIGEST = {
       "detail": "Sports Mole's Chelsea list, published at 3.57am on Thursday: Gakpo (calf) a 'major doubt', Gravenberch (heel) 'almost certain to be unavailable', Ekitike, Leoni and Bradley out, nobody suspended."
     },
     {
-      "title": "'Lower, Lower, Lower' (Liverpool FC, today)",
+      "title": "Spurs v Fulham Tonight (Covers; Dave.sport, today)",
+      "category": "matches",
+      "detail": "Tottenham host Fulham on Thursday night, the last game of matchweek thirteen; a win lifts Spurs to twenty-one, level with sixth-placed Brentford on ESPN's table."
+    },
+    {
+      "title": "'Lower, Lower, Lower' (Liverpool FC, 1d ago)",
       "category": "general",
       "detail": "Iraola's post-match press conference, published late on Wednesday: Sunderland 'were defending lower, lower, lower and getting more tired', and 'I think we have had chances and shots enough to win today, yes.'"
     },
     {
-      "title": "Le Bris On Liverpool's Bench (The Independent via Yahoo Sports, today)",
+      "title": "Le Bris On Liverpool's Bench (The Independent via Yahoo Sports, 1d ago)",
       "category": "matches",
       "detail": "Reported late on Wednesday: 'The depth of their squad is so big when Barcola comes off the bench,' said Regis Le Bris, and 'to concede this goal at the end was harsh.'"
-    },
-    {
-      "title": "Spurs v Fulham Tonight (Covers; Dave.sport, today)",
-      "category": "matches",
-      "detail": "Tottenham host Fulham on Thursday night, the last game of matchweek thirteen; a win lifts Spurs to twenty-one, level with sixth-placed Brentford on ESPN's table."
     },
     {
       "title": "Joao Pedro: 'For Saturday, We Will See' (Hayters, 2d ago)",
