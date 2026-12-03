@@ -141,7 +141,7 @@ const LATEST_NEWS = [
   { source: "Premier League News Now", title: "Chelsea predicted lineup vs Liverpool with Estevao in", time: "today", category: "fan" },
   { source: "Sports Mole", title: "Liverpool predicted lineup vs. Chelsea: Bradley Barcola returns in triple change", time: "today", category: "major" },
   { source: "Sports Mole", title: "Chelsea predicted lineup vs. Liverpool: Cole Palmer dropped as Estevao earns opportunity", time: "today", category: "major" },
-  { source: "Liverpool FC", title: "Watch Andoni Iraola's pre-Chelsea press conference live", time: "today", category: "official" },
+  { source: "Liverpool FC", title: "Friday | Watch Andoni Iraola's pre-Chelsea press conference live", time: "today", category: "official" },
 ];
 
 // ─── Next Fixture ──────────────────────────────────────────────────────────

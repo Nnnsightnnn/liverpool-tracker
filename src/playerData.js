@@ -1338,7 +1338,7 @@ export const DISPATCHES = [
     "byline": "Football365 / Sports Mole / Liverpool FC",
     "dateline": "Kirkby · 3 December",
     "category": "Injuries",
-    "body": "By Thursday evening nobody had settled Ronald Araujo's hamstring, and the previews had chosen sides. Football365 wrote that Liverpool are 'sweating on' him after 'a suspected hamstring problem'; Sports Mole, the Evening Standard and Racing Post still started him at right-back, and Opta Analyst picked Frimpong. The club announced only that Iraola will speak 'from 9.30am GMT on Friday' (Liverpool FC). The rest of the list is steadier: Gravenberch has had 'a setback with his heel', Premier League News Now reports, while Gakpo 'has a chance of making it'."
+    "body": "By Thursday evening nobody had settled Ronald Araujo's hamstring, and the previews had chosen sides. Football365 wrote that Liverpool are 'sweating on' him after 'a suspected hamstring problem'; Sports Mole, the Evening Standard and Racing Post still started him at right-back, and Opta Analyst picked Frimpong. The club announced only that Iraola will speak 'from 9.30am GMT on Friday' (Liverpool FC). Elsewhere, Gravenberch has had 'a setback with his heel', Premier League News Now reports, while Gakpo 'has a chance of making it'."
   },
   {
     "n": "03",
@@ -1410,11 +1410,6 @@ export const NEWS_DIGEST = {
       "detail": "Thursday's XIs all start Alisson, Van Dijk, Jacquet, Kerkez, Szoboszlai, Mac Allister, Ngumoha, Wirtz, Barcola and Isak; the right-back is Araujo for the Standard, Racing Post and Khel Now, Frimpong for Opta Analyst."
     },
     {
-      "title": "Palmer Dropped For Estevao? (Sports Mole; Premier League News Now, today)",
-      "category": "matches",
-      "detail": "Published on Thursday morning: Sports Mole expects Estevao to replace Palmer, who 'failed to score or assist for the fourth Premier League game in a row'; Premier League News Now names the same Chelsea XI with Emegha up front."
-    },
-    {
       "title": "Barcola's Winner, Liverpool's Fiftieth (Sports Mole; Opta Analyst, today)",
       "category": "general",
       "detail": "Noted on Thursday: Barcola's 95th-minute goal was Liverpool's 50th Premier League winner in the ninetieth minute or later (Sports Mole), the first side to reach that figure (Opta Analyst)."
@@ -1423,6 +1418,11 @@ export const NEWS_DIGEST = {
       "title": "Iraola Speaks Friday Morning (Liverpool FC, today)",
       "category": "general",
       "detail": "Announced on Thursday: Iraola's pre-Chelsea press conference is 'from 9.30am GMT on Friday', the first chance for a club word on Araujo since Wednesday night."
+    },
+    {
+      "title": "Palmer Dropped For Estevao? (Sports Mole; Premier League News Now, today)",
+      "category": "matches",
+      "detail": "Published on Thursday morning: Sports Mole expects Estevao to replace Palmer, who 'failed to score or assist for the fourth Premier League game in a row'; Premier League News Now names the same Chelsea XI with Emegha up front."
     }
   ],
   "sources": [
@@ -2451,7 +2451,7 @@ export const SEASON_PROJECTION = {
       "difficulty": "medium"
     }
   ],
-  "runInVerdict": "All three of the next league opponents sit between seventh and ninth, Chelsea away then Leeds and Spurs at Anfield (ESPN). Opta makes Saturday a 41.4 per cent Liverpool win (Opta Analyst): a win would make twenty-eight from fourteen, a seventy-six-point pace; a draw twenty-six, seventy-one; a defeat twenty-five, sixty-eight, exactly the Champions League par. Seven points from the three would hold the current pace; four or fewer would put it below seventy.",
+  "runInVerdict": "All three of the next league opponents sit between seventh and ninth, Chelsea away then Leeds and Spurs at Anfield (ESPN). Opta makes Saturday a 41.4 per cent Liverpool win (Opta Analyst): a win would make twenty-eight from fourteen, a seventy-six-point pace; a draw twenty-six, seventy-one; a defeat twenty-five, sixty-eight, exactly the Champions League par. Six points from the three would hold the current pace; four or fewer would put it below seventy.",
   "sources": [
     "ESPN",
     "SI",

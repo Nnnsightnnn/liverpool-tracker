@@ -80,17 +80,17 @@ export const FORMATIONS = {
     //   (Liverpool.com via Yahoo Sports): Kerkez for Tsimikas, Frimpong for Araujo, Mac Allister for Nyoni, Barcola for Munoz on the right.
     // Thu Dec 3 (evening): no personnel change. Five Saturday XIs match ten of eleven; Frimpong held at RB (Opta Analyst) against four that start Araujo (suspected hamstring, Football365).
     defaultXI: {
-      GK: 1, // Alisson (FotMob's Saturday XI)
+      GK: 1, // Alisson (all five Thursday XIs)
       LB: 7, // Kerkez (on at 63' v Sunderland; FotMob)
       LCB: 3, // Van Dijk
       RCB: 11, // Jacquet
       RB: 9, // Frimpong (Araujo a doubt, possible hamstring strain)
-      LCM: 13, // Mac Allister (FotMob)
+      LCM: 13, // Mac Allister (all five Thursday XIs)
       CM: 15, // Szoboszlai
       RCM: 18, // Wirtz
-      LW: 25, // Ngumoha (FotMob)
+      LW: 25, // Ngumoha (all five Thursday XIs)
       ST: 23, // Isak
-      RW: 30, // Barcola (95th-minute winner; FotMob)
+      RW: 30, // Barcola (95th-minute winner; all five Thursday XIs)
     },
 
   },
@@ -149,16 +149,16 @@ export const FORMATIONS = {
     // Thu Dec 3 (evening): no personnel change. Sports Mole, Opta Analyst, Racing Post, Khel Now and the Evening Standard (via Yahoo Sports) all name this eleven except RB,
     //   where only Opta Analyst picks Frimpong; held pending Iraola's Friday 9.30am presser, Araujo the first alternative. Gravenberch heel setback (Premier League News Now).
     defaultXI: {
-      GK: 1, // Alisson (FotMob's Saturday XI)
-      LB: 7, // Kerkez (FotMob; Tsimikas started Wednesday)
+      GK: 1, // Alisson (all five Thursday XIs)
+      LB: 7, // Kerkez (all five Thursday XIs; Tsimikas started Wednesday)
       LCB: 3, // Van Dijk
       RCB: 11, // Jacquet
       RB: 9, // Frimpong (Araujo a doubt)
       LDM: 15, // Szoboszlai
-      RDM: 13, // Mac Allister (FotMob; one booking from a ban)
-      LAM: 25, // Ngumoha (FotMob)
+      RDM: 13, // Mac Allister (all five Thursday XIs; one booking from a ban)
+      LAM: 25, // Ngumoha (all five Thursday XIs)
       CAM: 18, // Wirtz
-      RAM: 30, // Barcola (FotMob)
+      RAM: 30, // Barcola (all five Thursday XIs)
       ST: 23, // Isak (Koumas the alternative)
     },
 
