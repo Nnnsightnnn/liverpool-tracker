@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Thursday evening, and the numbers have spoken before the manager has: Opta's supercomputer gives Liverpool a 41.4 per
-          cent chance at Stamford Bridge, Chelsea 33. Iraola talks at half past nine tomorrow, when Araujo's hamstring should have
-          an answer. Third, a point off City, Liverpool go to a ground where they have lost on each of their last two league visits.
+          Friday, a day and a bit from Stamford Bridge, and the morning turns on one man's hamstring. Nobody at the club has
+          spoken for Ronald Araujo since Wednesday; Iraola sits down at nine-thirty. Third on twenty-five, one point below City,
+          Liverpool go to a Chelsea side whose manager, the reports say, is still playing for his job.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Evening</span>,{" "}
-              and the forecasts are in. Opta's ten thousand simulations make Liverpool favourites at Chelsea, a little better
-              than two in five, and put their chance of a top-four finish at seventy per cent. The previews agree on ten of
-              Iraola's eleven and argue about the eleventh: Sports Mole, the Evening Standard and Racing Post start Araujo at
-              right-back, Opta starts Frimpong, and the club has still said nothing about the hamstring. Chelsea's argument is
-              about Cole Palmer, whom Sports Mole expects Alonso to drop for Estevao. Across London, Tottenham drew with Fulham
-              and pushed Chelsea down to ninth. A forecast is a kind of weather report, and Saturday lunchtime will be the weather.
+              <span style={{ fontStyle: "italic", color: T.red }}>Friday</span>,{" "}
+              and the waiting has a time attached. Iraola sits down at nine-thirty with Ronald Araujo's hamstring the first
+              question in the room, two days after he came off against Sunderland. The answer matters twice: once for Saturday,
+              when Frimpong is the only other fit senior right-back, and once for January, when AS says Liverpool will finally
+              decide whether to buy him from Barcelona. Across London, Xabi Alonso faces his own briefing, Joao Pedro's thigh
+              to explain and a job Sports Mole says he is still fighting for. On Thursday night the Under-18s won at Ipswich
+              with a goal from the bench. The first team would settle for the same kind of afternoon.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: forty-one per cent; half past nine; a building
-              block; the long view; and a point in north London. Chelsea away is at 12.30pm on Saturday, Leeds at
+              five dispatches from the writers who never clock off: the January question; a misty night in
+              Suffolk; fighting for the job; names for January; and two-nil, says RotoWire. Chelsea away is at 12.30pm on Saturday, Leeds at
               Anfield the Saturday after.
             </p>
           </div>
@@ -3830,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Forty-one per cent, and a Friday answer.
+        One hamstring, two deadlines.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
