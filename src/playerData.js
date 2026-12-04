@@ -441,7 +441,7 @@ export const COVER_IMAGE = {
   alt: "Editorial plate: an empty pitch under floodlights seen from the gantry, the white lines drawn in perspective through a low mist, the stand beyond in shadow.",
   focus: "Anfield, after dark",
   credit: "Editorial plate",
-  generatedAt: "2026-12-04T09:30:00Z",
+  generatedAt: "2026-12-04T09:15:00Z",
   // Morning pass (Fri 4 December, cloud): NO MATCH since the evening edition, Tier 3; lead is Araujo, the suspected hamstring unresolved before Iraola's
   // 9.30am presser and AS's report that his Barcelona option waits for January (via AnfieldWatch). Not a photograph; plate carried, generatedAt re-stamped (STEP 7.5 not runnable in cloud).
   // Evening pass (Tue 1 December, cloud): NO MATCH since the morning edition, Tier 3; lead is Iraola's press conference ruling Gakpo and Gravenberch out of Sunderland,
@@ -1303,7 +1303,7 @@ export const STANDINGS_COMMENTARY = {
   "source": "ESPN",
   "sourceUrl": "https://www.espn.com/soccer/table/_/league/eng.1",
   "matchweek": 13,
-  "generatedAt": "2026-12-04T09:30:00Z",
+  "generatedAt": "2026-12-04T09:15:00Z",
   "overview": "Nothing moved overnight, and for Liverpool nothing will until lunchtime on Saturday at Stamford Bridge (ESPN). They are third on twenty-five, a point behind City and five behind Arsenal, with Brighton two back and Bournemouth three, the Europa League stripe the line between those two (ESPN). A win would take Liverpool second on twenty-eight, at least until City play; Chelsea, ninth and level on nineteen with Tottenham and Newcastle, would climb to twenty-two with a home win, level with Bournemouth (ESPN). At the other end Sunderland, United and Palace hold the three relegation places, Palace on seven after ten defeats in thirteen.",
   "teams": {
     "Arsenal": "Top on thirty, five clear of Liverpool and four of City, with one league defeat in thirteen (ESPN).",
@@ -1369,7 +1369,7 @@ export const DISPATCHES = [
   }
 ];
 export const NEWS_DIGEST = {
-  "generatedAt": "2026-12-04T09:30:00Z",
+  "generatedAt": "2026-12-04T09:15:00Z",
   "summary": "Friday morning, 4 December: Ronald Araujo's suspected hamstring goes into Iraola's 9.30am press conference without a word from the club since Wednesday, and AS reports that Liverpool will not decide on the option to make his loan from Barcelona permanent until January, 'a shift in the situation' expected then (via AnfieldWatch). RotoWire's preview starts him anyway and predicts Chelsea 0-2 Liverpool, while Chelsea's previews still cannot agree on a right-back or a nine: the Evening Standard picks Gusto and Emegha (via KhanList), The 4th Official Acheampong, Fofana and Welbeck (via Yahoo Sports). Sports Mole writes that Xabi Alonso 'is continuing to fight for his job', with a Joao Pedro update due at his own Friday briefing. On Thursday night Liverpool's Under-18s won 3-2 at Portman Road in the FA Youth Cup third round, substitute Lucas Clarke settling it (TWTD), and on Friday Foot Mercato reported that the club will talk to Giovanni Leoni about his recovery before January (via CaughtOffside).",
   "keyTopics": [
     {
@@ -1380,12 +1380,12 @@ export const NEWS_DIGEST = {
     {
       "title": "Leoni Talks Before The Window (Foot Mercato via CaughtOffside, today)",
       "category": "transfers",
-      "detail": "Reported just before 9am on Friday: Liverpool plan to meet Leoni about his recovery, not a move, while Napoli and Juventus explore a six-month loan without an option; he played the first half of the Under-21s' 4-0 win over Paris FC on Wednesday, his first match action in more than a year."
+      "detail": "Reported on Friday morning: Liverpool plan to meet Leoni about his recovery, not a move, while Napoli and Juventus explore a six-month loan without an option; he played the first half of the Under-21s' 4-0 win over Paris FC on Wednesday, his first match action in more than a year."
     },
     {
       "title": "Camara's Agent At Anfield? (Anfield Index, today)",
       "category": "transfers",
-      "detail": "Published at 8.50am on Friday, citing Indy Kaila: Lamine Camara's representatives watched the Sunderland win and 'an initial agreement has already been struck' on personal terms. Unconfirmed; the window opens on 1 January."
+      "detail": "Published on Friday morning, citing Indy Kaila: Lamine Camara's representatives watched the Sunderland win and 'an initial agreement has already been struck' on personal terms. Unconfirmed; the window opens on 1 January."
     },
     {
       "title": "Cisse: Barcola Can Win The Ballon d'Or (Liverpool Echo via Yahoo Sports, today)",
@@ -1457,7 +1457,7 @@ export const NEWS_DIGEST = {
 // next edition and then into the auditor's blind spot.
 
 export const OPPOSITION = {
-  "generatedAt": "2026-12-04T09:30:00Z",
+  "generatedAt": "2026-12-04T09:15:00Z",
   "opponent": "Chelsea",
   "shortName": "Chelsea",
   "fixture": {
@@ -1587,7 +1587,7 @@ export const OPPOSITION = {
   ]
 };
 export const FORM_TRENDS = {
-  "generatedAt": "2026-12-04T09:30:00Z",
+  "generatedAt": "2026-12-04T09:15:00Z",
   "competition": "PL",
   "played": 13,
   "headline": "A day out from Stamford Bridge, the unflattering number is still the finishing: twenty-one league goals from 23.27 expected across the thirteen cards, Sunderland's 2.79 turned into two. The kinder numbers are away from home, one defeat in nine under Iraola in all competitions (Opta Analyst), and in the recent run, which Khel Now's form line reads as W-W-W-D-W. Chelsea's home attack is the counterweight, sixteen goals in seven (Opta Analyst).",
@@ -2077,7 +2077,7 @@ export const FORM_TRENDS = {
   ]
 };
 export const SQUAD_LOAD = {
-  "generatedAt": "2026-12-04T09:30:00Z",
+  "generatedAt": "2026-12-04T09:15:00Z",
   "headline": "Friday morning and the right-back is still the open question: no club word on Araujo's suspected hamstring before Iraola's 9.30am press conference, though RotoWire and Khel Now start him. RotoWire also lists Amara Nallo unavailable beside the familiar absentees. The long-term cases are inching closer, Leoni after a half for the Under-21s on Wednesday (Foot Mercato via CaughtOffside) and Bradley, whom Khel Now places back in training.",
   "minutesNote": "Premier League minutes are not published here yet. Thirteen league games, five Champions League games and two Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated; FPL percentages are quoted as the site publishes them, via The False 9.",
   "unavailable": [
@@ -2369,7 +2369,7 @@ export const SQUAD_LOAD = {
   ]
 };
 export const SEASON_PROJECTION = {
-  "generatedAt": "2026-12-04T09:30:00Z",
+  "generatedAt": "2026-12-04T09:15:00Z",
   "played": 13,
   "points": 25,
   "pointsPerGame": 1.92,
