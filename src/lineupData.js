@@ -80,11 +80,11 @@ export const FORMATIONS = {
     //   (Liverpool.com via Yahoo Sports): Kerkez for Tsimikas, Frimpong for Araujo, Mac Allister for Nyoni, Barcola for Munoz on the right.
     // Thu Dec 3 (evening): no personnel change. Five Saturday XIs match ten of eleven; Frimpong held at RB (Opta Analyst) against four that start Araujo (suspected hamstring, Football365).
     defaultXI: {
-      GK: 1, // Alisson (all five Thursday XIs)
-      LB: 7, // Kerkez (on at 63' v Sunderland; FotMob)
+      GK: 1, // Alisson (every Friday XI)
+      LB: 7, // Kerkez (declared fit after a shoulder knock, Liverpool FC)
       LCB: 3, // Van Dijk
       RCB: 11, // Jacquet
-      RB: 9, // Frimpong (Araujo a doubt, possible hamstring strain)
+      RB: 29, // Araujo (not on the club's Friday injury list; every Friday XI)
       LCM: 13, // Mac Allister (all five Thursday XIs)
       CM: 15, // Szoboszlai
       RCM: 18, // Wirtz
@@ -151,10 +151,10 @@ export const FORMATIONS = {
     // Fri Dec 4 (morning): no personnel change; RotoWire and Khel Now match ten of eleven, Araujo at RB in both; Frimpong held pending Iraola's 9.30am presser.
     defaultXI: {
       GK: 1, // Alisson (all five Thursday XIs)
-      LB: 7, // Kerkez (all five Thursday XIs; Tsimikas started Wednesday)
+      LB: 7, // Kerkez (declared fit after a shoulder knock, Liverpool FC)
       LCB: 3, // Van Dijk
       RCB: 11, // Jacquet
-      RB: 9, // Frimpong (Araujo a doubt)
+      RB: 29, // Araujo (SI, Sports Mole, RotoWire Friday XIs)
       LDM: 15, // Szoboszlai
       RDM: 13, // Mac Allister (all five Thursday XIs; one booking from a ban)
       LAM: 25, // Ngumoha (all five Thursday XIs)
@@ -203,7 +203,7 @@ export const FORMATIONS = {
       GK: 1, // Alisson
       LCB: 3, // Van Dijk
       CCB: 11, // Jacquet
-      RCB: 5, // Gomez (Araujo a doubt; Gomez not at full fitness, Liverpool.com)
+      RCB: 29, // Araujo (centre-back by trade; Gomez the alternative)
       LWB: 7, // Kerkez
       LCM: 13, // Mac Allister
       RCM: 15, // Szoboszlai
@@ -276,33 +276,33 @@ export const FORMATIONS = {
 // Thu Dec 3 (evening): all 27 refreshed for Thursday's five Saturday XIs (Sports Mole; Opta Analyst; Racing Post; Khel Now; Evening Standard via Yahoo Sports) and Football365's team news.
 // Fri Dec 4 (morning): all 27 refreshed for RotoWire's and Khel Now's XIs, AS on Araujo's option (via AnfieldWatch), Foot Mercato on Leoni and Cisse on Barcola and Wirtz.
 export const PLAYER_EVIDENCE = {
-  1:  "In RotoWire's and Khel Now's XIs",
+  1:  "Every Friday XI · no change",
   2:  "Deputy · no change in goal",
-  3:  "Beside Jacquet in every preview",
-  5:  "Fitness doubt · in no preview XI",
-  7:  "Back at LB in RotoWire's XI",
-  8:  "Knee · RotoWire lists him out",
-  9:  "Opta's RB only · benched elsewhere",
-  10: "ACL · 45 mins U21s · talks due",
+  3:  "Beside Jacquet in every XI",
+  5:  "Fit · 'very reliable' · bench",
+  7:  "Shoulder knock · declared fit",
+  8:  "Knee · last part of rehab",
+  9:  "Bench · Araujo preferred",
+  10: "ACL · 45 U21 mins · 'good news'",
   11: "Partners Van Dijk in every XI",
   12: "Loan · Levante",
   13: "Pivot · one booking from a ban",
-  14: "Heel · out a month and more",
-  15: "Pivot in RotoWire and Khel Now",
-  17: "Midfield cover · Jan exit talk",
-  18: "Cisse tips him for PFA award",
-  20: "Bench · Mac Allister cover",
-  22: "Calf · RotoWire: unavailable",
-  23: "The nine in every preview",
-  24: "Achilles · January target",
-  25: "Left of Wirtz in both new XIs",
-  26: "Wide cover · Jan exit talk",
+  14: "Heel · club: still out",
+  15: "Pivot in all Friday XIs",
+  17: "Midfield cover · no XI",
+  18: "The ten · 4 in last 5 (SI)",
+  20: "New long-term deal signed",
+  22: "Muscle · club: still out",
+  23: "Fifth straight start (SI)",
+  24: "Achilles · 'remains sidelined'",
+  25: "Left of Wirtz in every XI",
+  26: "Wide cover · no XI",
   27: "Third goalkeeper",
   28: "Bench · Barcola kept right",
-  29: "Hamstring doubt · option in Jan",
-  30: "Cisse: Ballon d'Or potential",
+  29: "Not on injury list · starts RB",
+  30: "Right of Wirtz · one yellow off",
   31: "Isak's only senior understudy",
-  32: "Bench · Jan exit talk",
+  32: "Bench · Kerkez cleared",
 };
 // Default formation when entering the view: the 4-2-3-1 Iraola has used in every league game,
 // now pointed at Manchester City at home on Sunday 11 October, 4.30pm at Anfield. This is no
@@ -482,6 +482,8 @@ export const PLAYER_EVIDENCE = {
 //   Ngumoha the named replacement. All 27 evidence strings and ten rationales refreshed. Overall Medium until Iraola's 1.30pm presser.
 //   Auditor fix: inline Gravenberch comments in the 4-2-3-1 and 4-3-3 sheets brought up to the Pearce line.
 // Fri Dec 4 (morning): no personnel change. RotoWire and Khel Now (Thu) name this eleven except RB, where they start Araujo; Frimpong held pending Iraola's 9.30am presser.
+// Fri Dec 4 (evening): ONE personnel change in all three shapes, Araujo in at RB (RCB in the 3-4-3, for Gomez). The club's team news lists Gakpo and
+//   Gravenberch out and Kerkez fit after a shoulder knock, and names no Araujo problem; SI, Sports Mole and RotoWire all start him (Liverpool FC; Sportsjoe).
 //   Levels unchanged. All 27 evidence strings and ten rationales refreshed. Overall Medium.
 export const DEFAULT_FORMATION = "4-2-3-1";
 
@@ -547,12 +549,13 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 // Thu Dec 3 (morning): LB Low to Medium (Kerkez back, FotMob), RB stays Medium but now Frimpong (Araujo a doubt), RDM Low to Medium (Mac Allister), RAM stays Low (Barcola).
 // Thu Dec 3 (evening): five Saturday XIs agree on ten of these eleven; LB Medium to High; LAM and RAM Low to Medium (not every outlet states flanks);
 //   RB Medium to Low (Frimpong only in Opta Analyst's XI, Araujo in the other four, hamstring unresolved until Friday's presser).
+// Fri Dec 4 (evening): RB Low to High (Araujo, not on the club's injury list, starts in SI's, Sports Mole's and RotoWire's XIs); RCB Medium to High (Jacquet in every XI).
 export const SLOT_CONFIDENCE = {
   GK: "Medium",
   LB: "High",
   LCB: "High",
-  RCB: "Medium",
-  RB: "Low",
+  RCB: "High",
+  RB: "High",
   LDM: "Medium",
   RDM: "Medium",
   LAM: "Medium",
@@ -567,16 +570,16 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, is the target.
 export const SLOT_RATIONALE = {
-  LB: "Fri Dec 4, morning - Kerkez, also left-back in RotoWire's and Khel Now's XIs; Tsimikas the alternative. High.",
-  LCB: "Fri Dec 4, morning - Van Dijk, in every eleven read this week, RotoWire's and Khel Now's included. High.",
-  RCB: "Fri Dec 4, morning - Jacquet beside him in every preview; Gomez, the only senior cover, still in none. Medium.",
-  RB: "Fri Dec 4, morning - Frimpong held, as in Opta Analyst's XI, while Araujo's suspected hamstring awaits Iraola's 9.30am word; RotoWire and Khel Now join the four that start Araujo. Low.",
-  LDM: "Fri Dec 4, morning - Szoboszlai, with Gravenberch's heel keeping him out (RotoWire; Khel Now). Medium.",
-  RDM: "Fri Dec 4, morning - Mac Allister in RotoWire's and Khel Now's pivots too, a booking from a ban (Dave.sport); Nyoni next. Medium.",
-  LAM: "Fri Dec 4, morning - Ngumoha, left of Wirtz in RotoWire's and Khel Now's three; Gakpo listed unavailable. Medium.",
-  CAM: "Fri Dec 4, morning - Wirtz, the ten in every preview; Cisse tips him for the PFA award (Liverpool Echo via Yahoo Sports). High.",
-  RAM: "Fri Dec 4, morning - Barcola, right of Wirtz in RotoWire's and Khel Now's XIs; Munoz the alternative. Medium.",
-  ST: "Fri Dec 4, morning - Isak, the nine in every preview; Koumas the only senior cover. High.",
+  LB: "Fri Dec 4, evening - Kerkez, 'declared fit' after a shoulder knock (Liverpool FC) and left-back in every Friday XI; Tsimikas the alternative. High.",
+  LCB: "Fri Dec 4, evening - Van Dijk, in SI's, Sports Mole's and RotoWire's Friday back fours. High.",
+  RCB: "Fri Dec 4, evening - Jacquet beside him in all three Friday XIs; Gomez fit and called 'very reliable' by Iraola, but on the bench. High.",
+  RB: "Fri Dec 4, evening - Araujo: not on the club's Friday injury list, and Iraola said 'We use Ronald at right-back' (Sportsjoe); starts in every Friday XI, Frimpong the alternative. High.",
+  LDM: "Fri Dec 4, evening - Szoboszlai, with Gravenberch's 'ongoing heel injury' keeping him out (Liverpool FC). Medium.",
+  RDM: "Fri Dec 4, evening - Mac Allister, in every Friday pivot and a booking from a ban (Liverpool FC); Nyoni, newly re-signed, next. Medium.",
+  LAM: "Fri Dec 4, evening - Ngumoha, left of Wirtz in every Friday XI; Gakpo's muscle problem keeps him out (Liverpool FC). Medium.",
+  CAM: "Fri Dec 4, evening - Wirtz, the ten in every Friday XI, scorer in four of his last five (SI). High.",
+  RAM: "Fri Dec 4, evening - Barcola, right of Wirtz in every Friday XI and a booking from a ban; Munoz the alternative. Medium.",
+  ST: "Fri Dec 4, evening - Isak, a fifth straight start in SI's view; Koumas the only senior cover. High.",
 };
 
 // ─── Alternatives per slot ──────────────────────────────────────────────────
@@ -585,12 +588,12 @@ export const SLOT_RATIONALE = {
 // 4-2-3-1 (the season-closing baseline shape).
 export const ALTERNATIVES = {
   GK:  [{ playerId: 2, reason: "Mamardashvili · No. 2" }, { playerId: 27, reason: "Woodman · third-choice" }],
-  LB:  [{ playerId: 32, reason: "Tsimikas · started v Sunderland" }],
+  LB:  [{ playerId: 32, reason: "Tsimikas · if Kerkez's knock flares" }],
   LCB: [{ playerId: 5, reason: "Gomez · senior cover" }],
   RCB: [{ playerId: 5, reason: "Gomez · senior cover" }],
-  RB:  [{ playerId: 29, reason: "Araujo · in four of five previews" }, { playerId: 5, reason: "Gomez · not fully fit" }],
+  RB:  [{ playerId: 9, reason: "Frimpong · only other senior RB" }, { playerId: 5, reason: "Gomez · fit, short of minutes" }],
   LDM: [{ playerId: 20, reason: "Nyoni · started v Sunderland" }],
-  RDM: [{ playerId: 20, reason: "Nyoni · new deal close" }, { playerId: 17, reason: "Endo · domestic option" }],
+  RDM: [{ playerId: 20, reason: "Nyoni · new deal signed" }, { playerId: 17, reason: "Endo · domestic option" }],
   LAM: [{ playerId: 30, reason: "Barcola · either flank" }, { playerId: 26, reason: "Chiesa · unused sub" }],
   CAM: [{ playerId: 20, reason: "Nyoni · if Wirtz is rested" }],
   RAM: [{ playerId: 28, reason: "Munoz · assisted v Sunderland" }, { playerId: 26, reason: "Chiesa · senior wide cover" }],
@@ -602,7 +605,7 @@ export const ALTERNATIVES = {
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
   level: "Medium",
-  generated_at: "2026-12-04T09:15:00Z",
-  reason: "Fri Dec 4, morning. Chelsea away, Premier League, Sat 5 Dec, 12.30pm GMT. RotoWire and Khel Now add two more previews naming ten of this eleven, Kerkez, Mac Allister and Barcola back from Sunderland. Right-back still split: Frimpong held here, as in Opta Analyst's XI, while Araujo's suspected hamstring has no club update before Iraola's 9.30am press conference; RotoWire and Khel Now start Araujo.",
+  generated_at: "2026-12-04T23:30:00Z",
+  reason: "Fri Dec 4, evening. Chelsea away, Premier League, Sat 5 Dec, 12.30pm GMT. Eight of this eleven started v Sunderland (Dec 2); Kerkez, Mac Allister and Barcola return, as in SI's, Sports Mole's and RotoWire's Friday XIs. Araujo back at RB: the club's team news lists Gakpo and Gravenberch out and Kerkez fit, and names no Araujo problem.",
 };
 

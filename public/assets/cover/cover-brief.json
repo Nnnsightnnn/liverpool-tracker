@@ -3,7 +3,7 @@
   "generatedAt": "2026-10-01T12:00:00Z",
   "status": "OPEN",
   "tracker": "liverpool",
-  "leadStory": "Friday 4 December, morning: Araujo's suspected hamstring goes into Iraola's 9.30am press conference without a club update, and AS reports Liverpool will not decide on his Barcelona option until January (via AnfieldWatch); RotoWire predicts Chelsea 0-2 Liverpool on Saturday.",
+  "leadStory": "Friday 4 December, evening: Liverpool's team news for Chelsea rules Gakpo and Gravenberch out, declares Kerkez fit and lists no problem for Araujo, who starts at right-back in every preview (Liverpool FC; Sportsjoe); Trey Nyoni signs a new long-term deal (beIN Sports).",
   "action": "generate",
   "note": "Kenny asked for a better cover than the hand-drawn SVG plates. Generate ONE image per the prompt, save it at `output`, then set COVER_IMAGE.src to it, credit 'Illustration · Antigravity', a fresh generatedAt, and set this file's status to CLOSED. Evergreen on purpose: it should still be right after the City result.",
   "currentPlate": "/assets/cover/2026-10-01-anfield-after-dark.svg",
