@@ -85,12 +85,12 @@ export const FORMATIONS = {
       LCB: 3, // Van Dijk
       RCB: 11, // Jacquet
       RB: 29, // Araujo (not on the club's Friday injury list; every Friday XI)
-      LCM: 13, // Mac Allister (all five Thursday XIs)
+      LCM: 13, // Mac Allister (every Friday XI)
       CM: 15, // Szoboszlai
       RCM: 18, // Wirtz
-      LW: 25, // Ngumoha (all five Thursday XIs)
+      LW: 25, // Ngumoha (every Friday XI)
       ST: 23, // Isak
-      RW: 30, // Barcola (95th-minute winner; all five Thursday XIs)
+      RW: 30, // Barcola (95th-minute winner; every Friday XI)
     },
 
   },
@@ -150,16 +150,16 @@ export const FORMATIONS = {
     //   where only Opta Analyst picks Frimpong; held pending Iraola's Friday 9.30am presser, Araujo the first alternative. Gravenberch heel setback (Premier League News Now).
     // Fri Dec 4 (morning): no personnel change; RotoWire and Khel Now match ten of eleven, Araujo at RB in both; Frimpong held pending Iraola's 9.30am presser.
     defaultXI: {
-      GK: 1, // Alisson (all five Thursday XIs)
+      GK: 1, // Alisson (every Friday XI)
       LB: 7, // Kerkez (declared fit after a shoulder knock, Liverpool FC)
       LCB: 3, // Van Dijk
       RCB: 11, // Jacquet
       RB: 29, // Araujo (SI, Sports Mole, RotoWire Friday XIs)
       LDM: 15, // Szoboszlai
-      RDM: 13, // Mac Allister (all five Thursday XIs; one booking from a ban)
-      LAM: 25, // Ngumoha (all five Thursday XIs)
+      RDM: 13, // Mac Allister (every Friday XI; one booking from a ban)
+      LAM: 25, // Ngumoha (every Friday XI)
       CAM: 18, // Wirtz
-      RAM: 30, // Barcola (all five Thursday XIs)
+      RAM: 30, // Barcola (every Friday XI)
       ST: 23, // Isak (Koumas the alternative)
     },
 

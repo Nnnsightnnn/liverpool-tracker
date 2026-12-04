@@ -608,7 +608,7 @@ function CoverView({ onJump }) {
               <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
               the right-back question has an answer of sorts, and it came by omission. Liverpool's team news for Stamford Bridge
               lists Gakpo's muscle problem, Gravenberch's heel and a shoulder knock Kerkez has shaken off, and does not mention
-              Ronald Araujo at all; Iraola, asked about Joe Gomez, said only that "we use Ronald at right-back." In between,
+              Ronald Araujo at all; Iraola, asked about Joe Gomez, said only that "we use Ronald at right-back." Meanwhile,
               Trey Nyoni signed a new long-term contract, reportedly to 2032, with Kenny Dalglish looking on. Across London, Xabi
               Alonso called the talk about his job newspaper talk and confirmed Joao Pedro will miss out again. Tomorrow is the
               second of ten games in thirty-four days, and the eleven that walks out at half past twelve is only the first answer.

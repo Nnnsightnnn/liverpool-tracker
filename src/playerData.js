@@ -1381,6 +1381,11 @@ export const NEWS_DIGEST = {
       "detail": "Published by the club on Friday afternoon: Gakpo's 'muscle problem' and Gravenberch's 'ongoing heel injury' keep them out, Kerkez 'has been declared fit' after a shoulder knock, Ekitike 'remains sidelined', and Barcola and Mac Allister are a booking from a one-match ban. Araujo is not listed."
     },
     {
+      "title": "Camara: Monaco 'Ready To Sell' (Football Insider via AnfieldWatch, today)",
+      "category": "transfers",
+      "detail": "Reported on Friday night: Liverpool have been given 'the green light' to move for the Monaco midfielder in January. A single-outlet report; nothing is confirmed."
+    },
+    {
       "title": "Araujo At Right-Back In Every Friday XI (SI; Sports Mole; RotoWire; SB Nation via Yahoo Sports, today)",
       "category": "matches",
       "detail": "Previews published or updated on Friday all start Araujo, with Kerkez, Mac Allister and Barcola back from Sunderland; RotoWire's 3.11pm ET update still predicts 0-2. SB Nation describes him as 'back from illness', a different account from the hamstring scare the club never confirmed."
@@ -1414,11 +1419,6 @@ export const NEWS_DIGEST = {
       "title": "Sixty-Three Hours Between Games (Liverpool FC; Brit Brief, today)",
       "category": "tactics",
       "detail": "Noted at Friday's briefing: Saturday is the second of ten games in thirty-four days; Iraola said 'We go game by game, considering how they recover' and pointed to the substitutes who changed Wednesday's game."
-    },
-    {
-      "title": "Camara: Monaco 'Ready To Sell' (Football Insider via AnfieldWatch, today)",
-      "category": "transfers",
-      "detail": "Reported on Friday night: Liverpool have been given 'the green light' to move for the Monaco midfielder in January. A single-outlet report; nothing is confirmed."
     },
     {
       "title": "Second On Expected-Goal Difference (FotMob via Planet Football, 2d ago)",
