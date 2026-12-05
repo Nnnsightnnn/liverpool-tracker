@@ -611,7 +611,7 @@ function CoverView({ onJump }) {
               not argue: the first half, he said, was "the worst half we've played this season" (Liverpool FC). Barcola's two bookings
               in nine minutes left ten men and no way back, and Mac Allister's thirty-third-minute yellow, his fifth, means both miss
               Leeds. Alisson made seven saves and was the one player every rating spared. Wednesday brings Porto, top in Portugal and
-              unbeaten there until a ninety-eighth-minute equaliser this afternoon. The unbeaten run is over; the week is not.
+              perfect there until a ninety-eighth-minute equaliser this evening. The unbeaten run is over; the week is not.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,

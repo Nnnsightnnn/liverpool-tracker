@@ -206,16 +206,16 @@ export const FORMATIONS = {
     // Thu 3 Dec (morning): matched to the back-four shapes; Gomez inside for Araujo (possible hamstring strain), though reported short of full fitness (Liverpool.com).
     // Thu 3 Dec (evening): unchanged; Araujo still a suspected hamstring (Football365), Gomez inside by elimination.
     // Sat 5 Dec (morning, matchday): unchanged; Araujo inside, Frimpong at wing-back, the Saturday previews' players otherwise.
-    // Sat 5 Dec (evening): re-pointed at Porto at home (UCL); Munoz left for Ngumoha, as at Chelsea. Frimpong held at wing-back though ill before Chelsea (doubtful).
+    // Sat 5 Dec (evening): re-pointed at Porto at home (UCL); Munoz left for Ngumoha, as at Chelsea. Araujo to wing-back and Gomez inside, Frimpong doubtful after missing Chelsea ill (auditor fix).
     defaultXI: {
       GK: 1, // Alisson
       LCB: 3, // Van Dijk
       CCB: 11, // Jacquet
-      RCB: 29, // Araujo (centre-back by trade; Gomez the alternative)
+      RCB: 5, // Gomez (inside so Araujo can play wing-back, as at right-back at Chelsea)
       LWB: 7, // Kerkez
       LCM: 13, // Mac Allister
       RCM: 15, // Szoboszlai
-      RWB: 9, // Frimpong (doubtful, illness)
+      RWB: 29, // Araujo (Frimpong doubtful, illness)
       LW: 28, // Munoz
       ST: 23, // Isak
       RW: 30, // Barcola

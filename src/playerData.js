@@ -1,4 +1,4 @@
-// ─── Liverpool FC Player Data (2026-27 Season · Updated 4 December 2026 (morning)) ──────
+// ─── Liverpool FC Player Data (2026-27 Season · Updated 5 December 2026 (evening)) ──────
 // Extracted from App.jsx — single source of truth for player, news, and RSS data
 
 // Statuses: "fit" | "injured" | "doubtful" | "recovering"
@@ -1316,7 +1316,7 @@ export const STANDINGS_COMMENTARY = {
   "generatedAt": "2026-12-05T23:15:00Z",
   "overview": "Saturday's lunchtime result tightened everything below Arsenal without moving Liverpool: beaten 3-0 at Stamford Bridge, they stay third on twenty-five, but Manchester City are now three points above them on twenty-seven, and Brighton (twenty-four) and Leeds (twenty-three) are within two (ESPN). Arsenal lead on thirty with a game in hand on every side above tenth. Chelsea's win lifts them to seventh, level on twenty-two with Brentford and Bournemouth. The Champions League line, fourth place, now sits a single point beneath Liverpool, with Leeds coming to Anfield next Saturday.",
   "teams": {
-    "Arsenal": "Top on thirty from thirteen, five clear of City with a game in hand (ESPN).",
+    "Arsenal": "Top on thirty from thirteen, three clear of City with a game in hand (ESPN).",
     "Manchester City": "Second on twenty-seven, three above Liverpool after Saturday (ESPN).",
     "Liverpool": "Third on twenty-five after the 3-0 at Chelsea; Porto in Europe on Wednesday, then Leeds at Anfield without Mac Allister or Barcola.",
     "Brighton": "Fourth on twenty-four, a point behind Liverpool, with the division's best goal difference, plus sixteen (ESPN).",
@@ -1349,7 +1349,7 @@ export const DISPATCHES = [
     "byline": "Goal / The False 9 / BBC Sport via Yahoo Sports",
     "dateline": "Stamford Bridge · 5 December",
     "category": "Football News",
-    "body": "Bradley Barcola's afternoon lasted an hour and turned on nine minutes of it. Booked on fifty-one for kicking the ball away, he caught Pep Chavarria late on sixty and was gone (Goal). The ratings agreed in their way, a two from The False 9 and from the BBC, a four from Goal, and The False 9 put the cost in three words: 'He misses Leeds.' Iraola would not hide behind it, 'it's not the reason why we lost the game' (Liverpool FC), and he was right; Chelsea already led. Four days earlier the same player had won the Sunderland game in the ninety-fifth minute."
+    "body": "Bradley Barcola's afternoon lasted an hour and turned on nine minutes of it. Booked on fifty-one for kicking the ball away, he caught Pep Chavarria late on sixty and was gone (Goal). The ratings agreed in their way, a two from The False 9 and from the BBC, a four from Goal, and The False 9 put the cost in three words: 'He misses Leeds.' Iraola would not hide behind it, 'it's not the reason why we lost the game' (Liverpool FC), and he was right; Chelsea already led. Three days earlier the same player had won the Sunderland game in the ninety-fifth minute."
   },
   {
     "n": "03",
@@ -2190,7 +2190,7 @@ export const SQUAD_LOAD = {
       "Barcola",
       "Isak"
     ],
-    "changes": "Three changes from Sunderland: Kerkez, Mac Allister and Barcola in for Tsimikas, Nyoni and Ngumoha; Munoz started where every morning preview had Ngumoha. Subs: Koumas for Isak and Nyoni for Mac Allister 63', Ngumoha for Wirtz and Gomez for Araujo 83', McConnell for Szoboszlai 90+1' (Liverpool FC). Barcola sent off 60' (Goal).",
+    "changes": "Three changes from Sunderland: Kerkez, Mac Allister and Barcola in for Tsimikas, Nyoni and Ngumoha; Munoz started where every morning preview had Ngumoha. Subs: Koumas for Isak and Nyoni for Mac Allister 63' (Liverpool FC; 64' per Goal), Ngumoha for Wirtz and Gomez for Araujo 83', McConnell for Szoboszlai 90+1' (Liverpool FC). Barcola sent off 60' (Goal).",
     "source": "Liverpool FC / Goal"
   },
   "depthRisk": [
@@ -2276,7 +2276,6 @@ export const SQUAD_LOAD = {
     "Premier Injuries",
     "Premier League News Now",
     "Read Liverpool",
-    "RotoWire",
     "Roundtable via Yahoo Sports",
     "Rush The Kop",
     "SI",
