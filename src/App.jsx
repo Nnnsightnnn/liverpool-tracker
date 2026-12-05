@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Saturday, and the waiting is down to hours. Every morning preview names the same Liverpool eleven for Stamford
-          Bridge, Kerkez back on the left and Araujo on the right, while Xabi Alonso weighs whether Estevao has earned a
-          start. Three points would carry Liverpool past City into second by mid-afternoon; kick-off is half past twelve.
+          Chelsea 3, Liverpool 0. Caicedo headed in a corner on seventeen minutes, Barcola was sent off on the hour, and
+          two of Xabi Alonso's substitutes finished it. Liverpool stay third on twenty-five, now three behind City, with Porto
+          at Anfield on Wednesday night and Leeds on Saturday without Mac Allister or Barcola, both banned.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Saturday</span>,{" "}
-              and the morning has finished what Friday's silence began: every preview, one eleven. Kerkez is back on the left
-              after his shoulder knock, Mac Allister back beside Szoboszlai, and Araujo keeps right-back without a word of doubt
-              in any of them. Across the city the harder choice is Alonso's, whether Estevao's late winner against Palace is worth
-              a place that would cost Rogers, Palmer or Neto. Opta's numbers pull two ways, Liverpool second only to Arsenal on
-              points since September and yet beaten on their last two league visits to Stamford Bridge. Wirtz has a goal or an
-              assist in five straight; Isak has ten shots and nothing in three. Somewhere between those two runs lies the afternoon.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
+              the morning's settled eleven reads like a list of the beaten. Chelsea won 3-0 at Stamford Bridge, their biggest league
+              win over Liverpool since 2005 (beIN Sports), with twenty-three shots to nine and 2.73 expected goals to 0.65. Iraola did
+              not argue: the first half, he said, was "the worst half we've played this season" (Liverpool FC). Barcola's two bookings
+              in nine minutes left ten men and no way back, and Mac Allister's thirty-third-minute yellow, his fifth, means both miss
+              Leeds. Alisson made seven saves and was the one player every rating spared. Wednesday brings Porto, top in Portugal and
+              unbeaten there until a ninety-eighth-minute equaliser this afternoon. The unbeaten run is over; the week is not.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: one eleven, every preview; Estevao or everyone else;
-              fifty late winners; the succession question; and no setbacks, no dates. Chelsea away kicks off at 12.30pm today,
-              Leeds at Anfield next Saturday.
+              five dispatches from the writers who never clock off: the worst half; nine minutes, two yellows; the man who
+              kept it to three; two bans for Leeds; and the leaders of Portugal. Porto at Anfield kicks off at 8pm on
+              Wednesday, Leeds at 3pm on Saturday.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3830,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        The eleven is settled. The afternoon isn't.
+        Ten men, three goals, one long week.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
