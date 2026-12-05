@@ -79,18 +79,19 @@ export const FORMATIONS = {
     // Thu 3 Dec (morning): FOUR personnel changes, following FotMob's Saturday XI (the only one published) and Araujo's possible hamstring strain
     //   (Liverpool.com via Yahoo Sports): Kerkez for Tsimikas, Frimpong for Araujo, Mac Allister for Nyoni, Barcola for Munoz on the right.
     // Thu Dec 3 (evening): no personnel change. Five Saturday XIs match ten of eleven; Frimpong held at RB (Opta Analyst) against four that start Araujo (suspected hamstring, Football365).
+    // Sat Dec 5 (morning, matchday): no personnel change; every Saturday-morning XI read (The Standard; Brit Brief; Anfield Index via Yahoo Sports) names these eleven.
     defaultXI: {
-      GK: 1, // Alisson (every Friday XI)
-      LB: 7, // Kerkez (declared fit after a shoulder knock, Liverpool FC)
+      GK: 1, // Alisson (every Saturday XI)
+      LB: 7, // Kerkez ('available to face Chelsea today', Brit Brief)
       LCB: 3, // Van Dijk
       RCB: 11, // Jacquet
-      RB: 29, // Araujo (not on the club's Friday injury list; every Friday XI)
-      LCM: 13, // Mac Allister (every Friday XI)
+      RB: 29, // Araujo (every Saturday XI)
+      LCM: 13, // Mac Allister (every Saturday XI)
       CM: 15, // Szoboszlai
       RCM: 18, // Wirtz
-      LW: 25, // Ngumoha (every Friday XI)
+      LW: 25, // Ngumoha (fourth straight start, Anfield Index)
       ST: 23, // Isak
-      RW: 30, // Barcola (95th-minute winner; every Friday XI)
+      RW: 30, // Barcola (every Saturday XI)
     },
 
   },
@@ -149,17 +150,18 @@ export const FORMATIONS = {
     // Thu Dec 3 (evening): no personnel change. Sports Mole, Opta Analyst, Racing Post, Khel Now and the Evening Standard (via Yahoo Sports) all name this eleven except RB,
     //   where only Opta Analyst picks Frimpong; held pending Iraola's Friday 9.30am presser, Araujo the first alternative. Gravenberch heel setback (Premier League News Now).
     // Fri Dec 4 (morning): no personnel change; RotoWire and Khel Now match ten of eleven, Araujo at RB in both; Frimpong held pending Iraola's 9.30am presser.
+    // Sat Dec 5 (morning, matchday): no personnel change; The Standard (via KhanList), Brit Brief and Anfield Index (via Yahoo Sports) all name this exact 4-2-3-1.
     defaultXI: {
-      GK: 1, // Alisson (every Friday XI)
-      LB: 7, // Kerkez (declared fit after a shoulder knock, Liverpool FC)
+      GK: 1, // Alisson (every Saturday XI)
+      LB: 7, // Kerkez ('available to face Chelsea today', Brit Brief)
       LCB: 3, // Van Dijk
       RCB: 11, // Jacquet
-      RB: 29, // Araujo (SI, Sports Mole, RotoWire Friday XIs)
+      RB: 29, // Araujo (The Standard, Brit Brief, Anfield Index Saturday XIs)
       LDM: 15, // Szoboszlai
-      RDM: 13, // Mac Allister (every Friday XI; one booking from a ban)
-      LAM: 25, // Ngumoha (every Friday XI)
+      RDM: 13, // Mac Allister (every Saturday XI; one booking from a ban)
+      LAM: 25, // Ngumoha (every Saturday XI)
       CAM: 18, // Wirtz
-      RAM: 30, // Barcola (every Friday XI)
+      RAM: 30, // Barcola (every Saturday XI)
       ST: 23, // Isak (Koumas the alternative)
     },
 
@@ -199,6 +201,7 @@ export const FORMATIONS = {
     // Tue 1 Dec (evening): Nyoni for Mac Allister, matching the back-four shapes and Tuesday's three previews.
     // Thu 3 Dec (morning): matched to the back-four shapes; Gomez inside for Araujo (possible hamstring strain), though reported short of full fitness (Liverpool.com).
     // Thu 3 Dec (evening): unchanged; Araujo still a suspected hamstring (Football365), Gomez inside by elimination.
+    // Sat 5 Dec (morning, matchday): unchanged; Araujo inside, Frimpong at wing-back, the Saturday previews' players otherwise.
     defaultXI: {
       GK: 1, // Alisson
       LCB: 3, // Van Dijk
@@ -275,34 +278,35 @@ export const FORMATIONS = {
 // Thu Dec 3 (morning): all 27 refreshed for Araujo's possible hamstring strain (Liverpool.com via Yahoo Sports), Sports Mole's Chelsea list and FotMob's Saturday XI.
 // Thu Dec 3 (evening): all 27 refreshed for Thursday's five Saturday XIs (Sports Mole; Opta Analyst; Racing Post; Khel Now; Evening Standard via Yahoo Sports) and Football365's team news.
 // Fri Dec 4 (morning): all 27 refreshed for RotoWire's and Khel Now's XIs, AS on Araujo's option (via AnfieldWatch), Foot Mercato on Leoni and Cisse on Barcola and Wirtz.
+// Sat Dec 5 (morning, matchday): all 27 refreshed for the Saturday-morning XIs (The Standard via KhanList; Brit Brief; Anfield Index via Yahoo Sports) and beIN Sports' Opta numbers.
 export const PLAYER_EVIDENCE = {
-  1:  "Every Friday XI · no change",
-  2:  "Deputy · no change in goal",
-  3:  "Beside Jacquet in every XI",
-  5:  "Fit · 'very reliable' · bench",
-  7:  "Shoulder knock · declared fit",
-  8:  "Knee · last part of rehab",
-  9:  "Bench · Araujo preferred",
-  10: "ACL · 45 U21 mins · 'good news'",
-  11: "Partners Van Dijk in every XI",
+  1:  "Every Saturday XI · in goal",
+  2:  "Bench · Alisson starts",
+  3:  "Starts · succession talk back",
+  5:  "Bench · CB and RB cover",
+  7:  "Available today (Brit Brief)",
+  8:  "Knee · U21 outing 'soon'",
+  9:  "Bench · Araujo keeps RB",
+  10: "ACL · not for Chelsea",
+  11: "Van Dijk's partner in all XIs",
   12: "Loan · Levante",
-  13: "Pivot · one booking from a ban",
-  14: "Heel · club: still out",
-  15: "Pivot in all Friday XIs",
-  17: "Midfield cover · no XI",
-  18: "The ten · 4 in last 5 (SI)",
-  20: "New long-term deal signed",
-  22: "Muscle · club: still out",
-  23: "Fifth straight start (SI)",
-  24: "Achilles · 'remains sidelined'",
-  25: "Left of Wirtz in every XI",
-  26: "Wide cover · no XI",
+  13: "Back in pivot · one yellow off",
+  14: "Heel · out at Stamford Bridge",
+  15: "Pivot · early-goal threat",
+  17: "Depth · outside every XI",
+  18: "G/A in five straight (beIN)",
+  20: "Bench · deal signed Friday",
+  22: "Calf · three weeks out",
+  23: "0 in 3 PL · 10 shots (beIN)",
+  24: "Achilles · agent: 'no setbacks'",
+  25: "Fourth straight start due",
+  26: "Wide cover · bench",
   27: "Third goalkeeper",
-  28: "Bench · Barcola kept right",
-  29: "Not on injury list · starts RB",
-  30: "Right of Wirtz · one yellow off",
-  31: "Isak's only senior understudy",
-  32: "Bench · Kerkez cleared",
+  28: "Bench · right-side option",
+  29: "RB in every Saturday XI",
+  30: "50th late PL winner (beIN)",
+  31: "Bench · only senior nine",
+  32: "Bench · Kerkez back",
 };
 // Default formation when entering the view: the 4-2-3-1 Iraola has used in every league game,
 // now pointed at Manchester City at home on Sunday 11 October, 4.30pm at Anfield. This is no
@@ -485,6 +489,8 @@ export const PLAYER_EVIDENCE = {
 // Fri Dec 4 (evening): ONE personnel change in all three shapes, Araujo in at RB (RCB in the 3-4-3, for Gomez). The club's team news lists Gakpo and
 //   Gravenberch out and Kerkez fit after a shoulder knock, and names no Araujo problem; SI, Sports Mole and RotoWire all start him (Liverpool FC; Sportsjoe).
 //   Levels unchanged. All 27 evidence strings and ten rationales refreshed. Overall Medium.
+// Sat Dec 5 (morning, matchday): no personnel change. The Standard (via KhanList, 8.45am), Brit Brief (8.09am) and Anfield Index (via Yahoo Sports, 7.50am) all name this eleven;
+//   GK, LDM, RDM, LAM and RAM raised Medium to High. Overall stays Medium (eight of the eleven started v Sunderland). All 27 evidence strings and ten rationales refreshed.
 export const DEFAULT_FORMATION = "4-2-3-1";
 
 // Fri Nov 20 (evening): no personnel change. Iraola: Van Dijk 'fine to go', Szoboszlai 'not strapped today' (DaveOCKOP); LCB Medium to High. Gakpo no update, RAM stays Low.
@@ -550,17 +556,18 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 // Thu Dec 3 (evening): five Saturday XIs agree on ten of these eleven; LB Medium to High; LAM and RAM Low to Medium (not every outlet states flanks);
 //   RB Medium to Low (Frimpong only in Opta Analyst's XI, Araujo in the other four, hamstring unresolved until Friday's presser).
 // Fri Dec 4 (evening): RB Low to High (Araujo, not on the club's injury list, starts in SI's, Sports Mole's and RotoWire's XIs); RCB Medium to High (Jacquet in every XI).
+// Sat Dec 5 (morning): GK, LDM, RDM, LAM, RAM Medium to High; every Saturday-morning XI read names the same eleven in the same slots.
 export const SLOT_CONFIDENCE = {
-  GK: "Medium",
+  GK: "High",
   LB: "High",
   LCB: "High",
   RCB: "High",
   RB: "High",
-  LDM: "Medium",
-  RDM: "Medium",
-  LAM: "Medium",
+  LDM: "High",
+  RDM: "High",
+  LAM: "High",
   CAM: "High",
-  RAM: "Medium",
+  RAM: "High",
   ST: "High",
 };
 
@@ -570,16 +577,16 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, is the target.
 export const SLOT_RATIONALE = {
-  LB: "Fri Dec 4, evening - Kerkez, 'declared fit' after a shoulder knock (Liverpool FC) and left-back in every Friday XI; Tsimikas the alternative. High.",
-  LCB: "Fri Dec 4, evening - Van Dijk, in SI's, Sports Mole's and RotoWire's Friday back fours. High.",
-  RCB: "Fri Dec 4, evening - Jacquet beside him in all three Friday XIs; Gomez fit and called 'very reliable' by Iraola, but on the bench. High.",
-  RB: "Fri Dec 4, evening - Araujo: not on the club's Friday injury list, and Iraola said 'We use Ronald at right-back' (Sportsjoe); starts in every Friday XI, Frimpong the alternative. High.",
-  LDM: "Fri Dec 4, evening - Szoboszlai, with Gravenberch's 'ongoing heel injury' keeping him out (Liverpool FC). Medium.",
-  RDM: "Fri Dec 4, evening - Mac Allister, in every Friday pivot and a booking from a ban (Liverpool FC); Nyoni, newly re-signed, next. Medium.",
-  LAM: "Fri Dec 4, evening - Ngumoha, left of Wirtz in every Friday XI; Gakpo's muscle problem keeps him out (Liverpool FC). Medium.",
-  CAM: "Fri Dec 4, evening - Wirtz, the ten in every Friday XI, scorer in four of his last five (SI). High.",
-  RAM: "Fri Dec 4, evening - Barcola, right of Wirtz in every Friday XI and a booking from a ban; Munoz the alternative. Medium.",
-  ST: "Fri Dec 4, evening - Isak, a fifth straight start in SI's view; Koumas the only senior cover. High.",
+  LB: "Sat Dec 5, morning - Kerkez: 'Liverpool will have Milos Kerkez available to face Chelsea today' (Brit Brief); left-back in every Saturday XI, Tsimikas the alternative. High.",
+  LCB: "Sat Dec 5, morning - Van Dijk, captain, in The Standard's, Brit Brief's and Anfield Index's Saturday back fours. High.",
+  RCB: "Sat Dec 5, morning - Jacquet beside him in every Saturday XI; Gomez the bench cover. High.",
+  RB: "Sat Dec 5, morning - Araujo, right-back in every Saturday XI read, none of them raising a fitness question; Frimpong the alternative. High.",
+  LDM: "Sat Dec 5, morning - Szoboszlai, with Gravenberch on every Saturday list of the missing (The Standard via KhanList). High.",
+  RDM: "Sat Dec 5, morning - Mac Allister, back in the pivot in every Saturday XI and still a booking from a ban; Nyoni next. High.",
+  LAM: "Sat Dec 5, morning - Ngumoha, set for a fourth straight start (Anfield Index via Yahoo Sports); Gakpo three weeks out. High.",
+  CAM: "Sat Dec 5, morning - Wirtz, the ten in every Saturday XI, with a goal or assist in five straight (beIN Sports). High.",
+  RAM: "Sat Dec 5, morning - Barcola, right of Wirtz in every Saturday XI and a booking from a ban; Munoz the alternative. High.",
+  ST: "Sat Dec 5, morning - Isak, starting again though without a league goal in three despite ten shots (beIN Sports); Koumas the cover. High.",
 };
 
 // ─── Alternatives per slot ──────────────────────────────────────────────────
@@ -605,7 +612,7 @@ export const ALTERNATIVES = {
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
   level: "Medium",
-  generated_at: "2026-12-04T23:30:00Z",
-  reason: "Fri Dec 4, evening. Chelsea away, Premier League, Sat 5 Dec, 12.30pm GMT. Eight of this eleven started v Sunderland (Dec 2); Kerkez, Mac Allister and Barcola return, as in SI's, Sports Mole's and RotoWire's Friday XIs. Araujo back at RB: the club's team news lists Gakpo and Gravenberch out and Kerkez fit, and names no Araujo problem.",
+  generated_at: "2026-12-05T09:45:00Z",
+  reason: "Sat Dec 5, morning (matchday). Chelsea away, Premier League, 12.30pm GMT. Eight of this eleven started v Sunderland (Dec 2); Kerkez, Mac Allister and Barcola return, and The Standard's, Brit Brief's and Anfield Index's Saturday-morning XIs all name exactly this eleven.",
 };
 

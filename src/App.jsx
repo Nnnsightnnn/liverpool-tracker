@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Friday evening, and the morning's question has answered itself by silence. The club's team news rules out Gakpo
-          and Gravenberch, clears Kerkez, and says nothing of Ronald Araujo, who starts at right-back in every preview. Third
-          on twenty-five, Liverpool go to Stamford Bridge at half past twelve tomorrow, a win from second.
+          Saturday, and the waiting is down to hours. Every morning preview names the same Liverpool eleven for Stamford
+          Bridge, Kerkez back on the left and Araujo on the right, while Xabi Alonso weighs whether Estevao has earned a
+          start. Third on twenty-five, Liverpool kick off at half past twelve today, a win from second.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
-              the right-back question has an answer of sorts, and it came by omission. Liverpool's team news for Stamford Bridge
-              lists Gakpo's muscle problem, Gravenberch's heel and a shoulder knock Kerkez has shaken off, and does not mention
-              Ronald Araujo at all; Iraola, asked about Joe Gomez, said only that "we use Ronald at right-back." Meanwhile,
-              Trey Nyoni signed a new long-term contract, reportedly to 2032, with Kenny Dalglish looking on. Across London, Xabi
-              Alonso called the talk about his job newspaper talk and confirmed Joao Pedro will miss out again. Tomorrow is the
-              second of ten games in thirty-four days, and the eleven that walks out at half past twelve is only the first answer.
+              <span style={{ fontStyle: "italic", color: T.red }}>Saturday</span>,{" "}
+              and the morning has finished what Friday's silence began: every preview, one eleven. Kerkez is back on the left
+              after his shoulder knock, Mac Allister back beside Szoboszlai, and Araujo keeps right-back without a word of doubt
+              in any of them. Across the city the harder choice is Alonso's, whether Estevao's late winner against Palace is worth
+              a place that would cost Rogers, Palmer or Neto. Opta's numbers pull two ways, Liverpool second only to Arsenal on
+              points since September and yet beaten on their last two league visits to Stamford Bridge. Wirtz has a goal or an
+              assist in five straight; Isak has ten shots and nothing in three. Somewhere between those two runs lies the afternoon.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: nothing said, everything answered; Nyoni signs on;
-              newspaper talk; the last part of the rehab; and sixty-three hours. Chelsea away is at 12.30pm tomorrow, Leeds at
-              Anfield the Saturday after.
+              five dispatches from the writers who never clock off: one eleven, every preview; Estevao or everyone else;
+              fifty late winners; the succession question; and no setbacks, no dates. Chelsea away kicks off at 12.30pm today,
+              Leeds at Anfield next Saturday.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3830,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Silence at right-back is good news.
+        The eleven is settled. The afternoon isn't.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
