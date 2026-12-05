@@ -1426,7 +1426,7 @@ export const NEWS_DIGEST = {
     {
       "title": "Ekitike: 'No Setbacks' (Sports Mole; Brit Brief, 3d ago)",
       "category": "injuries",
-      "detail": "Said by his agent on Wednesday after L'Equipe reported a mid-February return. Saturday's previews still list him out, and Brit Brief does not expect him back before the new year."
+      "detail": "Said by his agent on Wednesday after L'Equipe via Sports Mole reported a mid-February return. Saturday's previews still list him out, and Brit Brief does not expect him back before the new year."
     }
   ],
   "sources": [
@@ -1441,7 +1441,8 @@ export const NEWS_DIGEST = {
     "beIN Sports",
     "101 Great Goals",
     "The Pride of London via LiveScore",
-    "Sports Mole"
+    "Sports Mole",
+    "L'Equipe via Sports Mole"
   ]
 };
 // ─────────────────────────────────────────────────────────────────────────────
@@ -2108,7 +2109,7 @@ export const SQUAD_LOAD = {
     },
     {
       "name": "Cody Gakpo",
-      "issue": "'Muscle problem' (Liverpool FC); calf per Sports Mole",
+      "issue": "'Muscle problem' (Liverpool FC); a calf problem from international duty per Anfield Index (via Yahoo Sports)",
       "expected": "Out at Chelsea; in no Saturday XI",
       "note": "Three weeks out since a calf problem on international duty (Anfield Index via Yahoo Sports).",
       "source": "Liverpool FC / Anfield Index via Yahoo Sports"

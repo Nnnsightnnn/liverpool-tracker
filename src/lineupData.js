@@ -613,6 +613,6 @@ export const ALTERNATIVES = {
 export const PREDICTION_NOTE = {
   level: "Medium",
   generated_at: "2026-12-05T09:45:00Z",
-  reason: "Sat Dec 5, morning (matchday). Chelsea away, Premier League, 12.30pm GMT. Eight of this eleven started v Sunderland (Dec 2); Kerkez, Mac Allister and Barcola return, and The Standard's, Brit Brief's and Anfield Index's Saturday-morning XIs all name exactly this eleven.",
+  reason: "Sat Dec 5, morning (matchday). Chelsea away, Premier League, 12.30pm GMT. Eight of this eleven started v Sunderland (Dec 2); Kerkez, Mac Allister and Barcola return, and The Standard's, Brit Brief's and Anfield Index's Saturday-morning XIs all name exactly this eleven. Every slot reads High, but the overall chip stays Medium because only eight of the eleven started the last match.",
 };
 

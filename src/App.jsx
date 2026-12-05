@@ -572,7 +572,7 @@ function CoverView({ onJump }) {
         }}>
           Saturday, and the waiting is down to hours. Every morning preview names the same Liverpool eleven for Stamford
           Bridge, Kerkez back on the left and Araujo on the right, while Xabi Alonso weighs whether Estevao has earned a
-          start. Third on twenty-five, Liverpool kick off at half past twelve today, a win from second.
+          start. Three points would carry Liverpool past City into second by mid-afternoon; kick-off is half past twelve.
         </p>
 
         <StatStrip stats={stats} />
