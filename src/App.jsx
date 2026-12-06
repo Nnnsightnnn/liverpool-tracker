@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Sunday, and the opponents are counting their own wounds. Porto left a soft pitch in the Azores with four players to
-          assess, their top scorer among them, three days before Anfield. Liverpool, third on twenty-five after the 3-0 at
-          Chelsea, have a midfield to mend before Wednesday and two banned players to replace by Saturday.
+          Sunday evening, and Porto have their answer from the doctors: Gabri Veiga and William Gomes will travel, Santiago
+          Gimenez probably will not. Liverpool end the weekend third on twenty-five, six behind an Arsenal held at Tottenham,
+          with three days to put a midfield back together before Wednesday and a captain promising Barcola a quiet word.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Sunday</span>,{" "}
-              and the news from Portugal is of ankles. William Gomes slipped in the warm-up at Santa Clara, Gabri Veiga went off
-              with an adductor, Martim Fernandes and Santiago Gimenez finished sore, and Farioli blamed the pitch (Record; Dia de
-              Jogo). None of the four has been ruled out yet. In Liverpool the inquest has moved from the scoreline to the shape:
-              Szoboszlai said only Alisson spared them three more goals (Football365), Carragher called the midfield "never right",
-              and Iraola asked why Barcola was booked for what he says fifty others have done unpunished (ESPN). The footage of
-              Barcola leaving the pitch may yet cost him more than Leeds (Goal). Wednesday will show which side recovers faster.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
+              the Porto bulletin reads better for Farioli than it did this morning. Veiga, the club's top scorer, and William Gomes
+              have what Dia de Jogo calls small knocks and are listed available; Gimenez has a bruised right ankle and, by one
+              Portuguese account, will not make the trip (Dia de Jogo; Bola na Rede). Liverpool's own list has not moved: Iraola's
+              count, carried by Goal today, still reads Gravenberch and Gakpo out, Frimpong ill, Mac Allister and Barcola gone for
+              Leeds. Van Dijk has promised to sit down with Barcola and to start on Porto on Monday (Futbol Chronicle via Yahoo
+              Sports). Arsenal's draw at Tottenham leaves the leaders six clear. Wednesday asks whether a side that was poor at
+              Chelsea can be organised at home.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: a soft pitch in the Azores; maybe fifty people; not good
-              enough either way; what the fan footage shows; and seventy-five per cent. Porto at Anfield kicks off at 8pm on
+              five dispatches from the writers who never clock off: two cleared, one grounded; a learning curve for all of us;
+              Ryan and Cody out; six points, not nine; and never beaten here. Porto at Anfield kicks off at 8pm on
               Wednesday, Leeds at 3pm on Saturday.
             </p>
           </div>
@@ -3830,7 +3831,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Both sides nursing something into Wednesday.
+        Two cleared, one grounded, Wednesday waits.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
