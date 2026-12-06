@@ -285,33 +285,33 @@ export const FORMATIONS = {
 // Fri Dec 4 (morning): all 27 refreshed for RotoWire's and Khel Now's XIs, AS on Araujo's option (via AnfieldWatch), Foot Mercato on Leoni and Cisse on Barcola and Wirtz.
 // Sat Dec 5 (morning, matchday): all 27 refreshed for the Saturday-morning XIs (The Standard via KhanList; Brit Brief; Anfield Index via Yahoo Sports) and beIN Sports' Opta numbers.
 export const PLAYER_EVIDENCE = {
-  1:  "Seven saves at Chelsea (Goal)",
-  2:  "Unused at Stamford Bridge",
-  3:  "'Very disappointing' · 53/56 passes",
-  5:  "On at 83' for Araujo",
-  7:  "Ninety mins · lost ball for 3rd",
-  8:  "Knee · not for Porto",
-  9:  "Ill · missed Chelsea squad",
-  10: "ACL · U21 minutes only",
-  11: "Treated early, played 90 (Goal)",
+  1:  "Saved 'three more' (Szoboszlai)",
+  2:  "Backup to Alisson",
+  3:  "Welbeck shout 'minimal' (PL)",
+  5:  "RB/CB cover with Frimpong ill",
+  7:  "VAR cleared handball (PL)",
+  8:  "Knee · FPL app says 12 Dec",
+  9:  "Ill · 75% on FPL app",
+  10: "ACL · FPL app says 12 Dec",
+  11: "Played through early knock",
   12: "Loan · Levante",
   13: "Banned for Leeds · fine for Porto",
-  14: "Heel · no return date",
-  15: "Four attempts at Chelsea (Goal)",
-  17: "Not on UCL list (SI)",
-  18: "Early chance, five tackles (Goal)",
-  20: "25/28 passes off the bench",
-  22: "Calf · fourth league game missed",
-  23: "15 touches · 0 in 4 PL",
+  14: "Foot/heel · no return date",
+  15: "4 of 9 shots at Chelsea (F365)",
+  17: "0 PL minutes · not UCL-listed",
+  18: "Fixed point at ten",
+  20: "Leeds starter in waiting",
+  22: "Calf · no new date",
+  23: "No PL goal in four",
   24: "Achilles · new-year target",
-  25: "Benched for Munoz · on 83'",
+  25: "Barcola's Leeds replacement?",
   26: "Not on UCL list (SI)",
   27: "Third goalkeeper",
-  28: "Started at Chelsea · booked 86'",
-  29: "10 clearances at Chelsea (Goal)",
-  30: "Red v Chelsea · banned for Leeds",
-  31: "On for Isak at 64'",
-  32: "Unused at Chelsea",
+  28: "Kept LAM after Chelsea start",
+  29: "Four PL yellows · one from ban",
+  30: "Possible FA dissent case (Goal)",
+  31: "Only other senior nine",
+  32: "Rotation option at LB",
 };
 // Default formation when entering the view: the 4-2-3-1 Iraola has used in every league game,
 // now pointed at Manchester City at home on Sunday 11 October, 4.30pm at Anfield. This is no
@@ -499,6 +499,8 @@ export const PLAYER_EVIDENCE = {
 // Sat Dec 5 (evening): Chelsea played, Liverpool lost 3-0 (Sports Mole; Liverpool FC). Re-pointed at Porto at home, Champions League, Wed 9 Dec, 8pm GMT, on the eleven that started
 //   at Stamford Bridge: ONE change from the morning sheet, Munoz for Ngumoha at LAM. No Porto-week preview yet, Leeds follows on Saturday and Isak made his fifth start in fourteen days
 //   (BBC Sport via Yahoo Sports), so most levels drop. All 27 evidence strings and ten rationales refreshed. Overall Medium to Low.
+// Sun Dec 6 (morning): no personnel change. No named Porto-week XI for Liverpool found; Frimpong 75 per cent on the FPL app (The False 9), Araujo held at RB. Levels unchanged.
+//   All 27 evidence strings and ten rationales refreshed. Overall Low.
 export const DEFAULT_FORMATION = "4-2-3-1";
 
 // Fri Nov 20 (evening): no personnel change. Iraola: Van Dijk 'fine to go', Szoboszlai 'not strapped today' (DaveOCKOP); LCB Medium to High. Gakpo no update, RAM stays Low.
@@ -586,16 +588,16 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, is the target.
 export const SLOT_RATIONALE = {
-  LB: "Sat Dec 5, evening - Kerkez played the ninety at Chelsea after his shoulder knock but lost the ball before the third goal (beIN Sports); Tsimikas fresh after sitting out. Medium.",
-  LCB: "Sat Dec 5, evening - Van Dijk, 'very disappointing' by his own word (Liverpool FC), is the one centre-back Liverpool cannot rest. High.",
-  RCB: "Sat Dec 5, evening - Jacquet needed early treatment at Stamford Bridge and still played ninety (Goal); Gomez the only senior cover. High.",
-  RB: "Sat Dec 5, evening - Araujo, booked on 13' and Liverpool's busiest defender at Chelsea (Goal); Frimpong missed the trip ill (Liverpool FC), Gomez the other option. Medium.",
-  LDM: "Sat Dec 5, evening - Szoboszlai, Liverpool's most frequent shooter at Chelsea with four attempts (Goal); Gravenberch still out. High.",
-  RDM: "Sat Dec 5, evening - Mac Allister is banned for Leeds, not for Europe (The False 9), which argues for starting him here and Nyoni on Saturday; Endo is not on the UEFA list. Medium.",
-  LAM: "Sat Dec 5, evening - Munoz started at Chelsea ahead of Ngumoha (Liverpool FC) but Football FanCast rated him 3; either could start. Low.",
-  CAM: "Sat Dec 5, evening - Wirtz, who forced Martinez into a first-minute save and made five tackles (Goal); Nyoni the alternative. High.",
-  RAM: "Sat Dec 5, evening - Barcola's red card at Chelsea is a domestic ban, so he can play Porto before missing Leeds (The False 9); Ngumoha the alternative, Chiesa not registered. Medium.",
-  ST: "Sat Dec 5, evening - Isak had fifteen touches on his fifth start in fourteen days (BBC Sport via Yahoo Sports) and is four league games without a goal; Koumas the only other senior nine. Medium.",
+  LB: "Sun Dec 6, morning - Kerkez, cleared by VAR of the twenty-third-minute handball (Premier League); Tsimikas the rotation option for a Wednesday-Saturday week. Medium.",
+  LCB: "Sun Dec 6, morning - Van Dijk, whose third-minute contact on Welbeck the Match Centre called minimal (Premier League); the centre-back Liverpool cannot rest. High.",
+  RCB: "Sun Dec 6, morning - Jacquet, named among Saturday's errors by Football365 but with no injury after early treatment (Goal); Gomez the only senior cover. High.",
+  RB: "Sun Dec 6, morning - Araujo again while Frimpong sits at seventy-five per cent in the FPL app after his illness (The False 9); Araujo is on four league bookings. Medium.",
+  LDM: "Sun Dec 6, morning - Szoboszlai, four of Liverpool's nine shots at Chelsea (Football365) and the sharpest critic of the display afterwards (Football360). High.",
+  RDM: "Sun Dec 6, morning - Mac Allister, banned for Leeds but not for Europe (The False 9); Carragher's 'never right' midfield (Football365) makes Nyoni the obvious alternative. Medium.",
+  LAM: "Sun Dec 6, morning - Munoz kept from the Chelsea start, with The False 9 naming him or Ngumoha for Barcola's place against Leeds; no Porto XI yet. Low.",
+  CAM: "Sun Dec 6, morning - Wirtz, the fixed point in The False 9's midfield plans for the week; Nyoni the alternative. High.",
+  RAM: "Sun Dec 6, morning - Barcola is free for Porto, but Goal reports possible further FA action over fan footage; Ngumoha the alternative, Chiesa not registered. Medium.",
+  ST: "Sun Dec 6, morning - Isak, four league games without a goal; Koumas the only other senior nine while Ekitike is out (Brit Brief). Medium.",
 };
 
 // ─── Alternatives per slot ──────────────────────────────────────────────────
@@ -621,7 +623,7 @@ export const ALTERNATIVES = {
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
   level: "Low",
-  generated_at: "2026-12-05T23:15:00Z",
-  reason: "Sat Dec 5, evening. Re-pointed at Porto at home, Champions League, Wed 9 Dec, 8pm GMT, after Chelsea 3-0 Liverpool. This is the eleven that started at Stamford Bridge (Liverpool FC), with Munoz on the left where the morning sheet had Ngumoha. No Porto-week preview has been published, Leeds follows on Saturday and Isak made his fifth start in fourteen days, so the chip drops to Low. Endo and Chiesa are not on the Champions League list (SI).",
+  generated_at: "2026-12-06T09:30:00Z",
+  reason: "Sun Dec 6, morning. Still the eleven that started at Stamford Bridge (Liverpool FC), pointed at Porto at Anfield on Wednesday. No Liverpool XI for Porto has been published by a named preview this morning, Frimpong is at seventy-five per cent in the FPL app (The False 9) and Leeds follows on Saturday, so the chip stays Low. Endo and Chiesa are not on the Champions League list (SI).",
 };
 
