@@ -610,7 +610,7 @@ function CoverView({ onJump }) {
               have what Dia de Jogo calls small knocks and are listed available; Gimenez has a bruised right ankle and, by one
               Portuguese account, will not make the trip (Dia de Jogo; Bola na Rede). Liverpool's own list has not moved: Iraola's
               count, carried by Goal today, still reads Gravenberch and Gakpo out, Frimpong ill, Mac Allister and Barcola gone for
-              Leeds. Van Dijk has promised to sit down with Barcola and to start on Porto on Monday (Futbol Chronicle via Yahoo
+              Leeds. Van Dijk says the players will sit down with Barcola and will probably meet on Monday to start on Porto (Futbol Chronicle via Yahoo
               Sports). Arsenal's draw at Tottenham leaves the leaders six clear. Wednesday asks whether a side that was poor at
               Chelsea can be organised at home.
             </p>
@@ -620,7 +620,7 @@ function CoverView({ onJump }) {
             }}>
               Inside, the squad as a roster, the standings live again, and
               five dispatches from the writers who never clock off: two cleared, one grounded; a learning curve for all of us;
-              Ryan and Cody out; six points, not nine; and never beaten here. Porto at Anfield kicks off at 8pm on
+              Ryan and Cody out; six points, not eight; and never beaten here. Porto at Anfield kicks off at 8pm on
               Wednesday, Leeds at 3pm on Saturday.
             </p>
           </div>

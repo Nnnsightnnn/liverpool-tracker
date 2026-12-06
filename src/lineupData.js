@@ -618,7 +618,7 @@ export const ALTERNATIVES = {
   LAM: [{ playerId: 25, reason: "Ngumoha · benched at Chelsea" }],
   CAM: [{ playerId: 20, reason: "Nyoni · if Wirtz is rested" }],
   RAM: [{ playerId: 25, reason: "Ngumoha · either flank" }],
-  ST:  [{ playerId: 31, reason: "Koumas · on at 64' at Chelsea" }],
+  ST:  [{ playerId: 31, reason: "Koumas · on at 63' at Chelsea" }],
 };
 
 // ─── Prediction confidence & metadata ───────────────────────────────────────

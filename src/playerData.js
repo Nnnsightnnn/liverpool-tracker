@@ -1319,7 +1319,7 @@ export const STANDINGS_COMMENTARY = {
   "sourceUrl": "https://www.espn.com/soccer/table/_/league/eng.1",
   "matchweek": 14,
   "generatedAt": "2026-12-06T23:45:00Z",
-  "overview": "Matchweek fourteen is complete and Liverpool end it where Saturday left them, third on twenty-five (ESPN). Arsenal could have gone seven clear of Manchester City at Tottenham and drew 1-1 instead, Gabriel's header answering Kudus (ESPN), so they lead on thirty-one, six above Liverpool. The pack underneath has not thinned: Brighton a point back in fourth, the last Champions League place, Leeds two back in fifth, and Brentford, Chelsea and Bournemouth three back on twenty-two. At the bottom, Trai Hume's added-time penalty at Newcastle lifted Sunderland from nineteenth to eighteenth on twelve (dave.sport; ESPN), level with Ipswich and one above Manchester United.",
+  "overview": "Matchweek fourteen is complete and Liverpool end it where Saturday left them, third on twenty-five (ESPN). Arsenal could have gone six clear of Manchester City at Tottenham and drew 1-1 instead, Gabriel's header answering Kudus (ESPN), so they lead on thirty-one, six above Liverpool. The pack underneath has not thinned: Brighton a point back in fourth, the last Champions League place, Leeds two back in fifth, and Brentford, Chelsea and Bournemouth three back on twenty-two. At the bottom, Trai Hume's penalty at Newcastle lifted Sunderland from nineteenth to eighteenth on twelve (dave.sport; ESPN), level with Ipswich and one above Manchester United.",
   "teams": {
     "Arsenal": "Top on thirty-one after a 1-1 at Tottenham, Gabriel's header cancelling out Kudus (ESPN); four clear of City.",
     "Manchester City": "Second on twenty-seven, four behind Arsenal and two above Liverpool (ESPN).",
@@ -1332,10 +1332,10 @@ export const STANDINGS_COMMENTARY = {
     "Hull": "Ninth on twenty-one; Liverpool's Boxing Day hosts.",
     "Tottenham": "Tenth on twenty after holding the leaders on Sunday (ESPN); at Anfield on 19 December.",
     "Aston Villa": "Eleventh on nineteen; Liverpool's hosts on 30 December.",
-    "Newcastle": "Twelfth on nineteen after losing the derby to a stoppage-time penalty, Dedic sent off two minutes later (dave.sport).",
+    "Newcastle": "Twelfth on nineteen after losing the derby 1-0 to a Hume penalty, Dedic sent off two minutes later (dave.sport).",
     "Everton": "Thirteenth on eighteen after a 2-2 with Fulham, Tete equalising late from a corner (dave.sport).",
     "Coventry": "Fourteenth on fifteen; at Anfield on 2 January.",
-    "Sunderland": "Eighteenth on twelve after Hume's added-time penalty won the derby at Newcastle (dave.sport); Liverpool's hosts on 5 January.",
+    "Sunderland": "Eighteenth on twelve after Hume's penalty won the derby at Newcastle (dave.sport); Liverpool's hosts on 5 January.",
     "Manchester United": "Nineteenth on eleven, passed by Sunderland on Sunday (ESPN).",
     "Crystal Palace": "Bottom on eight (ESPN)."
   }
@@ -1368,11 +1368,11 @@ export const DISPATCHES = [
   },
   {
     "n": "04",
-    "headline": "Six Points, Not Nine.",
+    "headline": "Six Points, Not Eight.",
     "byline": "ESPN / dave.sport",
     "dateline": "Tottenham · 6 December",
     "category": "Race for Europe",
-    "body": "Sunday did Liverpool one small favour. Arsenal went to Tottenham able to move seven clear of City and came away with a point, Kudus scoring on thirty-seven and Gabriel heading in Rice's free kick on seventy-four (ESPN). They lead on thirty-one, six above Liverpool rather than nine. In the north-east, Trai Hume's penalty five minutes into added time won the derby for Sunderland at Newcastle, Dedic sent off two minutes later (dave.sport), and Everton and Fulham drew 2-2. Liverpool end the round third, a point above Brighton and two above Leeds, who come to Anfield on Saturday (ESPN)."
+    "body": "Sunday did Liverpool one small favour. Arsenal went to Tottenham able to move six clear of City and came away with a point, Kudus scoring on thirty-seven and Gabriel heading in Rice's free kick on seventy-four (ESPN). They lead on thirty-one, six above Liverpool rather than eight. In the north-east, a Trai Hume penalty won the derby for Sunderland at Newcastle, Dedic sent off two minutes later (dave.sport), and Everton and Fulham drew 2-2. Liverpool end the round third, a point above Brighton and two above Leeds, who come to Anfield on Saturday (ESPN)."
   },
   {
     "n": "05",
@@ -1385,7 +1385,7 @@ export const DISPATCHES = [
 ];
 export const NEWS_DIGEST = {
   "generatedAt": "2026-12-06T23:45:00Z",
-  "summary": "Sunday evening, 6 December: Porto's examinations have answered most of the morning's questions, with Gabri Veiga, their top scorer, and William Gomes cleared of anything serious and listed available for Anfield, while Santiago Gimenez has a right-ankle contusion that Dia de Jogo says will keep him in Portugal and Bola na Rede still calls a doubt. On Liverpool's side Van Dijk said the players would 'sit down' with Barcola about his red card and would probably meet on Monday to turn to Porto (Futbol Chronicle via Yahoo Sports, citing The Mirror). Iraola's post-match count, published by Goal on Sunday, named Gravenberch and Gakpo out and Frimpong ill, with Mac Allister and Barcola lost for Leeds. Sunday's games left Liverpool third on twenty-five: Arsenal drew 1-1 at Tottenham to lead by six, and Sunderland won the Tyne-Wear derby with an added-time penalty (ESPN; dave.sport).",
+  "summary": "Sunday evening, 6 December: Porto's examinations have answered most of the morning's questions, with Gabri Veiga, their top scorer, and William Gomes cleared of anything serious and listed available for Anfield, while Santiago Gimenez has a right-ankle contusion that Dia de Jogo says will keep him in Portugal and Bola na Rede still calls a doubt. On Liverpool's side Van Dijk said the players would 'sit down' with Barcola about his red card and would probably meet on Monday to turn to Porto (Futbol Chronicle via Yahoo Sports, citing The Mirror). Iraola's post-match count, published by Goal on Sunday, named Gravenberch and Gakpo out and Frimpong ill, with Mac Allister and Barcola lost for Leeds. Sunday's games left Liverpool third on twenty-five: Arsenal drew 1-1 at Tottenham to lead by six, and Sunderland won the Tyne-Wear derby 1-0 at Newcastle through a Trai Hume penalty (ESPN; dave.sport).",
   "keyTopics": [
     {
       "title": "Veiga And Gomes Fit, Gimenez Set To Miss Anfield (Dia de Jogo; Bola na Rede, this evening)",
@@ -1413,9 +1413,9 @@ export const NEWS_DIGEST = {
       "detail": "Sunday afternoon: Kudus scored on thirty-seven and Gabriel headed in Rice's free kick on seventy-four for 1-1 (ESPN). Arsenal lead on thirty-one, six above third-placed Liverpool."
     },
     {
-      "title": "Sunderland Win The Derby In Added Time (dave.sport, today)",
+      "title": "Sunderland Win The Derby On A Hume Penalty (dave.sport, today)",
       "category": "matches",
-      "detail": "Sunday: Trai Hume's penalty five minutes into added time beat Newcastle 1-0, Dedic sent off two minutes later (dave.sport). Sunderland, Liverpool's hosts on 5 January, rise to eighteenth on twelve (ESPN)."
+      "detail": "Sunday: Trai Hume's penalty beat Newcastle 1-0, Dedic sent off two minutes later (dave.sport). Sunderland, Liverpool's hosts on 5 January, rise to eighteenth on twelve (ESPN)."
     },
     {
       "title": "Portuguese Press Lists Gakpo And Gravenberch As Doubts (Bola na Rede, today)",
@@ -1429,7 +1429,7 @@ export const NEWS_DIGEST = {
     },
     {
       "title": "Barcola Could Still Face The FA (Goal, 1d ago)",
-      "category": "injuries",
+      "category": "general",
       "detail": "First reported on Saturday night from fan footage of him confronting fourth official Thomas Bramall (Goal, citing talkSPORT); Futbol Chronicle noted on Sunday that any further sanction depends on an FA investigation. No charge yet."
     }
   ],
@@ -2414,7 +2414,7 @@ export const SEASON_PROJECTION = {
   "pointsPerGame": 1.79,
   "projectedPoints": 68,
   "projectedFinish": "Exactly on Champions League par on current pace; third, two behind City, six behind Arsenal and a point above Brighton",
-  "headline": "The round is complete and the arithmetic has not moved: twenty-five from fourteen (ESPN), 1.79 a game, sixty-eight points over a season, exactly the historical Champions League par. What Sunday changed was the view upward, Arsenal held at Tottenham and six clear rather than nine on matching games (ESPN). The view downward is unchanged, Brighton one point back and Leeds two, and fourteen games are still a small sample.",
+  "headline": "The round is complete and the arithmetic has not moved: twenty-five from fourteen (ESPN), 1.79 a game, sixty-eight points over a season, exactly the historical Champions League par. What Sunday changed was the view upward, Arsenal held at Tottenham and six clear of Liverpool rather than eight on matching games (ESPN). The view downward is unchanged, Brighton one point back and Leeds two, and fourteen games are still a small sample.",
   "thresholds": [
     {
       "label": "Champions League (top 4)",
