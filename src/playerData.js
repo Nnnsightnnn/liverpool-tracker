@@ -84,7 +84,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 10, name: "Giovanni Leoni", number: 15, position: "DEF", nationality: "🇮🇹 Italy", age: 19, appearances: 1, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 0, status: "injured", outSince: "2025-09-23", injuryNote: "Sun Dec 6, morning - Knee: the FPL app expects him back for Leeds on 12 December (The False 9), though his only minutes so far are at Under-21 level.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8aws9t1766829004.png",
+    id: 10, name: "Giovanni Leoni", number: 15, position: "DEF", nationality: "🇮🇹 Italy", age: 19, appearances: 1, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 0, status: "injured", outSince: "2025-09-23", injuryNote: "Sun Dec 6, morning - Knee: the FPL app expects him back for Leeds on 12 December (The False 9), though his only minutes this season are at Under-21 level.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8aws9t1766829004.png",
     physical: { height: 190, weight: 82, pace: 70, acceleration: 68, sprintSpeed: 72 },
     career: [
       { years: "2020-2023", club: "Padova", fee: null, type: "youth" },
@@ -131,7 +131,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 14, name: "Ryan Gravenberch", number: 38, position: "MID", nationality: "🇳🇱 Netherlands", age: 24, appearances: 41, goals: 6, assists: 5, cleanSheets: null, xG: 3.1, tacklesPer90: 2.8, passCompletion: 91, progressiveCarries: 3.2, form: 7.2, status: "injured", outSince: "2026-11-03", injuryNote: "Sun Dec 6, morning - Foot: out with no return date in the FPL app (The False 9); his agent has denied a January exit (LiveScore). Not expected on Wednesday.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p441266.png",
+    id: 14, name: "Ryan Gravenberch", number: 38, position: "MID", nationality: "🇳🇱 Netherlands", age: 24, appearances: 41, goals: 6, assists: 5, cleanSheets: null, xG: 3.1, tacklesPer90: 2.8, passCompletion: 91, progressiveCarries: 3.2, form: 7.2, status: "injured", outSince: "2026-11-03", injuryNote: "Sun Dec 6, morning - Heel: out with no return date (the FPL app lists it as a foot injury, via The False 9); his agent has denied a January exit (LiveScore). Not expected on Wednesday.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p441266.png",
     physical: { height: 190, weight: 80, pace: 74, acceleration: 76, sprintSpeed: 72 },
     career: [
       { years: "2010-2018", club: "Ajax Academy", fee: null, type: "youth" },
@@ -202,7 +202,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 24, name: "Hugo Ekitike", number: 22, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 41, goals: 18, assists: 5, cleanSheets: null, xG: 14.2, tacklesPer90: 0.4, passCompletion: 78, progressiveCarries: 2.1, form: 7.3, status: "injured", outSince: "2026-04-15", injuryNote: "Sun Dec 6, morning - Achilles: the FPL app lists no return date (The False 9); the new-year target stands (Brit Brief).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8za47v1757087851.png",
+    id: 24, name: "Hugo Ekitike", number: 22, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 41, goals: 18, assists: 5, cleanSheets: null, xG: 14.2, tacklesPer90: 0.4, passCompletion: 78, progressiveCarries: 2.1, form: 7.3, status: "injured", outSince: "2026-04-15", injuryNote: "Sun Dec 6, morning - Achilles: the FPL app, quoted by The False 9 on Sunday, still shows no return date; nothing from the club since Saturday.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8za47v1757087851.png",
     physical: { height: 190, weight: 78, pace: 83, acceleration: 85, sprintSpeed: 82 },
     career: [
       { years: "2016-2020", club: "Reims Academy", fee: null, type: "youth" },
@@ -221,7 +221,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 31, name: "Lewis Koumas", number: 67, position: "FWD", nationality: "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales", age: 21, appearances: 17, goals: 2, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.3, passCompletion: 77, progressiveCarries: 1.8, form: 6.3, status: "fit", injuryNote: "Sun Dec 6, morning - The one senior alternative to Isak while Ekitike is out; a half-hour at Stamford Bridge.", image: "",
+    id: 31, name: "Lewis Koumas", number: 67, position: "FWD", nationality: "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales", age: 21, appearances: 17, goals: 2, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.3, passCompletion: 77, progressiveCarries: 1.8, form: 6.3, status: "fit", injuryNote: "Sun Dec 6, morning - If Isak, without a league goal in four, needs a rest before Leeds, Koumas is the only senior nine Iraola has left.", image: "",
     physical: { height: 180, weight: 73, pace: 80, acceleration: 81, sprintSpeed: 79 },
     career: [
       { years: "2013-", club: "Liverpool", fee: null, type: "youth" },
@@ -1316,7 +1316,7 @@ export const STANDINGS_COMMENTARY = {
   "sourceUrl": "https://www.espn.com/soccer/table/_/league/eng.1",
   "matchweek": 13,
   "generatedAt": "2026-12-06T09:30:00Z",
-  "overview": "The table has not moved overnight (ESPN), but Sunday's games can only push Liverpool further from the top: Arsenal, on thirty with a game in hand, could go six clear of Manchester City, while none of the six sides still on thirteen games can catch Liverpool's twenty-five this round, Tottenham the closest on nineteen. Below them the squeeze from Saturday holds: Brighton a point back on twenty-four, Leeds two back on twenty-three, and three clubs on twenty-two, Brentford, Chelsea and Bournemouth. Fourth place, the last Champions League spot, is one point beneath Liverpool, and the side two points beneath comes to Anfield on Saturday.",
+  "overview": "The table has not moved overnight (ESPN), but Sunday's games can only push Liverpool further from the top: Arsenal, on thirty with a game in hand, could go six clear of Manchester City, while none of the five sides below Liverpool still on thirteen games can catch their twenty-five this round, Tottenham the closest on nineteen. Below them the squeeze from Saturday holds: Brighton a point back on twenty-four, Leeds two back on twenty-three, and three clubs on twenty-two, Brentford, Chelsea and Bournemouth. Fourth place, the last Champions League spot, is one point beneath Liverpool, and the side two points beneath comes to Anfield on Saturday.",
   "teams": {
     "Arsenal": "Top on thirty with a game in hand; a win in it would put them six clear of City (ESPN).",
     "Manchester City": "Second on twenty-seven, three above Liverpool after Saturday (ESPN).",
@@ -2414,7 +2414,7 @@ export const SEASON_PROJECTION = {
   "pointsPerGame": 1.79,
   "projectedPoints": 68,
   "projectedFinish": "Exactly on Champions League par on current pace; third, three behind City and a point above Brighton",
-  "headline": "Nothing moved overnight: twenty-five from fourteen, 1.79 a game, a sixty-eight-point season that sits exactly on the historical Champions League par (ESPN). The margin above fifth is two points and above fourth one, which is why Saturday's visit of Leeds weighs more than Wednesday's Champions League night. Fourteen games remain a small sample.",
+  "headline": "Nothing moved overnight: twenty-five from fourteen (ESPN), 1.79 a game, a sixty-eight-point season that sits exactly on the historical Champions League par. The margin above fifth is two points and above fourth one, which is why Saturday's visit of Leeds weighs more than Wednesday's Champions League night. Fourteen games remain a small sample.",
   "thresholds": [
     {
       "label": "Champions League (top 4)",

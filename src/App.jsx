@@ -608,7 +608,7 @@ function CoverView({ onJump }) {
               <span style={{ fontStyle: "italic", color: T.red }}>Sunday</span>,{" "}
               and the news from Portugal is of ankles. William Gomes slipped in the warm-up at Santa Clara, Gabri Veiga went off
               with an adductor, Martim Fernandes and Santiago Gimenez finished sore, and Farioli blamed the pitch (Record; Dia de
-              Jogo). Nobody at Porto has been ruled out yet. In Liverpool the inquest has moved from the scoreline to the shape:
+              Jogo). None of the four has been ruled out yet. In Liverpool the inquest has moved from the scoreline to the shape:
               Szoboszlai said only Alisson spared them three more goals (Football365), Carragher called the midfield "never right",
               and Iraola asked why Barcola was booked for what he says fifty others have done unpunished (ESPN). The footage of
               Barcola leaving the pitch may yet cost him more than Leeds (Goal). Wednesday will show which side recovers faster.

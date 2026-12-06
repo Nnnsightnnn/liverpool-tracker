@@ -83,12 +83,12 @@ export const FORMATIONS = {
     // Sat Dec 5 (evening): Chelsea played, Liverpool lost 3-0. Re-pointed at PORTO AT HOME (UCL, Wed 9 Dec, 8pm GMT) on the eleven that started at Stamford Bridge (Liverpool FC):
     //   ONE change from the morning sheet, Munoz for Ngumoha on the left. Mac Allister and Barcola are banned for Leeds, not for Europe. No Porto-week preview yet; confidence Low.
     defaultXI: {
-      GK: 1, // Alisson (every Saturday XI)
-      LB: 7, // Kerkez ('available to face Chelsea today', Brit Brief)
+      GK: 1, // Alisson (seven saves at Chelsea, Goal)
+      LB: 7, // Kerkez (started at Chelsea, Liverpool FC)
       LCB: 3, // Van Dijk
       RCB: 11, // Jacquet
-      RB: 29, // Araujo (every Saturday XI)
-      LCM: 13, // Mac Allister (every Saturday XI)
+      RB: 29, // Araujo (started at Chelsea; Frimpong 75% on FPL, The False 9)
+      LCM: 13, // Mac Allister (banned for Leeds only, The False 9)
       CM: 15, // Szoboszlai
       RCM: 18, // Wirtz
       LW: 28, // Munoz (started at Chelsea, Liverpool FC; Ngumoha the alternative)
@@ -156,8 +156,8 @@ export const FORMATIONS = {
     // Sat Dec 5 (evening): Chelsea played, Liverpool lost 3-0. Re-pointed at PORTO AT HOME (UCL, Wed 9 Dec, 8pm GMT) on the eleven that started at Stamford Bridge
     //   (Liverpool FC): Munoz for Ngumoha at LAM. Endo and Chiesa are not on the Champions League list (SI, 4 Sep). No Porto-week preview yet; overall Low.
     defaultXI: {
-      GK: 1, // Alisson (every Saturday XI)
-      LB: 7, // Kerkez ('available to face Chelsea today', Brit Brief)
+      GK: 1, // Alisson (seven saves at Chelsea, Goal)
+      LB: 7, // Kerkez (started at Chelsea, Liverpool FC)
       LCB: 3, // Van Dijk
       RCB: 11, // Jacquet
       RB: 29, // Araujo (started at Chelsea; Frimpong ill)
