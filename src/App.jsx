@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Monday evening, and Porto's list is one name shorter: Santiago Gimenez stays at home with his ankle, and two
-          reserves travel in his place. Liverpool, third on twenty-five, have Porto at Anfield on Wednesday, Leeds on Saturday,
-          and now, since the draw, a January afternoon at the City Ground to think about.
+          Monday evening, and the club has new partners in waiting: the regulators have cleared 1892 Holdings' minority
+          stake, FSG still in control. On the pitch Porto arrive without Santiago Gimenez, and Liverpool, third on twenty-five,
+          have Wednesday at Anfield, Leeds on Saturday and, since the draw, a January trip to the City Ground.
         </p>
 
         <StatStrip stats={stats} />
@@ -606,21 +606,21 @@ function CoverView({ onJump }) {
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
               <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
-              the visitors are one fewer. Porto's Monday bulletin, relayed by Sport TV, says Santiago Gimenez will not travel, his
-              ankle still being treated after Santa Clara, and that Farioli has called up two Porto B players, João Teixeira and
-              Eduardo Ferreira, to fill the seats. Later in the evening the FA Cup draw sent Liverpool to Nottingham Forest for the
-              second weekend of January (Premier League). Closer to home, the first named elevens for Wednesday put Ngumoha on the
-              left and Isak, five starts in fourteen days behind him, still through the middle; John Aldridge, in the Echo, says he
-              needs no rest at all. Frimpong is in the balance, Gravenberch out until Christmas. Porto have lost a striker; Liverpool
-              are still looking for a midfield.
+              the boardroom moved before the dressing room did. Liverpool confirmed on Monday that 1892 Holdings' strategic
+              minority investment, about 38 per cent, led by Amit Bhatia and backed by Jeff Bezos's K5 Sports, has the approvals it
+              needed; FSG keep control, Bhatia is to be vice-chairman, and completion comes next (Premier League; Hayters). Porto's
+              own bulletin, relayed by Sport TV, says Santiago Gimenez will not travel, two Porto B players called up in his place,
+              and the FA Cup draw sent Liverpool to Nottingham Forest in January. The first named elevens for Wednesday put Ngumoha
+              on the left and keep Isak through the middle; Frimpong is in the balance, Gravenberch out until Christmas. The club
+              has found new money; the team is still looking for a midfield.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: Gimenez stays behind; the City Ground in January;
-              five in fourteen days; two elevens, one left wing; and in the balance. Porto at Anfield kicks off at 8pm on
+              five dispatches from the writers who never clock off: approved, not yet complete; Gimenez stays behind;
+              the City Ground in January; two elevens, one left wing; and in the balance. Porto at Anfield kicks off at 8pm on
               Wednesday, Leeds at 3pm on Saturday.
             </p>
           </div>
@@ -3831,7 +3831,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        One striker fewer. Still one midfielder short.
+        New money upstairs. Same midfield downstairs.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",

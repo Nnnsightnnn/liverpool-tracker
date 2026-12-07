@@ -182,7 +182,7 @@ export const PLAYERS = [
 
   // ── Forwards ──────────────────────────────────────────────────────────────
   {
-    id: 22, name: "Cody Gakpo", number: 18, position: "FWD", nationality: "🇳🇱 Netherlands", age: 27, appearances: 42, goals: 10, assists: 9, cleanSheets: null, xG: 7.1, tacklesPer90: 0.8, passCompletion: 81, progressiveCarries: 2.5, form: 7.0, status: "injured", outSince: "2026-11-22", injuryNote: "Mon Dec 7, evening - Calf: still a major doubt for Porto; Read Liverpool expects him to be eased back carefully rather than rushed, Leeds the earliest date.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png",
+    id: 22, name: "Cody Gakpo", number: 18, position: "FWD", nationality: "🇳🇱 Netherlands", age: 27, appearances: 42, goals: 10, assists: 9, cleanSheets: null, xG: 7.1, tacklesPer90: 0.8, passCompletion: 81, progressiveCarries: 2.5, form: 7.0, status: "injured", outSince: "2026-11-22", injuryNote: "Mon Dec 7, evening - Calf by Sports Mole's account, a foot issue by Read Liverpool's: still a major doubt for Porto, to be eased back carefully rather than rushed, Leeds the earliest date.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png",
     physical: { height: 189, weight: 82, pace: 80, acceleration: 82, sprintSpeed: 78 },
     career: [
       { years: "2007-2018", club: "PSV Academy", fee: null, type: "youth" },
@@ -395,8 +395,8 @@ export const TEAM_LOGOS = {
 //     and repoints `src` + `credit` + `generatedAt` at it.
 // `focus` is the one-line "most important focus of the latest edition."
 export const COVER_IMAGE = {
-  // Evening pass (Mon 7 December, cloud): NO MATCH since the morning edition, Tier 3; lead is Porto's Monday bulletin, Gimenez not travelling, two Porto B call-ups
-  // (Sport TV; Superportistas), with the FA Cup draw (Forest away) second. Not a photograph; plate carried, generatedAt re-stamped (STEP 7.5 not runnable in cloud).
+  // Evening pass (Mon 7 December, cloud): NO MATCH since the morning edition, Tier 3; lead (after the auditor's missed-lead finding) is the regulatory approval of 1892 Holdings'
+  // minority investment (Premier League; Hayters), with Gimenez not travelling (Sport TV) second. Not a photograph; plate carried, generatedAt re-stamped (STEP 7.5 not runnable in cloud).
   // Morning pass (Mon 7 December, cloud): NO MATCH since the evening edition, Tier 3; lead is Gravenberch's heel, more complex than first thought with a possible
   // return at Hull on Boxing Day (Sports Mole; Evening Standard via AOL). Not a photograph; plate carried, generatedAt re-stamped (STEP 7.5 not runnable in cloud).
   // Evening pass (Sun 6 December, cloud): NO MATCH since the morning edition, Tier 3; lead is Porto's afternoon verdict on the Santa Clara knocks, Veiga and William Gomes
@@ -1351,6 +1351,14 @@ export const STANDINGS_COMMENTARY = {
 export const DISPATCHES = [
   {
     "n": "01",
+    "headline": "Approved, Not Yet Complete.",
+    "byline": "Premier League / Hayters / The Thursday Times",
+    "dateline": "Anfield · 7 December",
+    "category": "Football News",
+    "body": "The club's statement on Monday ran to a single sentence: the strategic minority investment by 1892 Holdings 'has received the necessary regulatory approvals' (Premier League). Behind it sits a stake of about 38 per cent, a consortium led by Amit Bhatia, the former Queens Park Rangers chairman, with the Mittal family trusts, the Saverins' EE Capital and K5 Sports, whose lead investor is Jeff Bezos (Hayters). The Independent Football Regulator, the Premier League and WSL Football signed it off. FSG keep majority ownership and operational control, Bhatia is to become vice-chairman, and the deal now moves towards completion. Mike Gordon welcomed 'Amit and the consortium' (The Thursday Times)."
+  },
+  {
+    "n": "02",
     "headline": "Gimenez Stays Behind.",
     "byline": "Sport TV / Superportistas",
     "dateline": "Porto · 7 December",
@@ -1358,20 +1366,12 @@ export const DISPATCHES = [
     "body": "Porto's Monday bulletin settled what the weekend had left open. Santiago Gimenez, hurt at Santa Clara, will not travel to England; he is doing treatment only on an ankle contusion, the left by the club's account (Superportistas, citing fcporto.pt), the right by Record's on Sunday. Chris Smalling trains with the group on a conditioned basis, Vasco Sousa on his own programme, and Francesco Farioli has called up two Porto B players, the midfielder João Teixeira and the forward Eduardo Ferreira (Sport TV). The squad trains at 10.30 on Tuesday and flies at three. One striker fewer is not much, but it is something."
   },
   {
-    "n": "02",
+    "n": "03",
     "headline": "The City Ground In January.",
     "byline": "Premier League / Sky Sports / LFC Click",
     "dateline": "Nottingham · 7 December",
     "category": "Football News",
     "body": "The FA Cup draw came on Monday evening and sent Liverpool east. Nottingham Forest v Liverpool, at the City Ground, is one of six all-Premier League ties in the third round, which is played between Friday 8 and Monday 11 January (Premier League); LFC Click points to the weekend of Saturday 9 January, exact date and kick-off to be confirmed. Forest are fifteenth on fourteen points (ESPN). Elsewhere Chelsea host Manchester United (Sky Sports). For Liverpool it lands four days after Sunderland away, at the end of a holiday run that already looked crowded, and in a competition that ended in a 4-0 at City in April."
-  },
-  {
-    "n": "03",
-    "headline": "Five In Fourteen Days.",
-    "byline": "Liverpool Echo via Yahoo Sports / Goal",
-    "dateline": "Anfield · 7 December",
-    "category": "Manager",
-    "body": "Iraola has been talking about legs for a week. Before Chelsea he said his side had to 'refresh the legs, keep some players for the last minutes' (Completesports); after it, that 'we will need more players for this round of games' (Goal). Isak started at Stamford Bridge anyway, his fifth start in fourteen days and the first such run of his top-flight career (Premier League News Now). On Monday John Aldridge, in his Echo column, took the other side: 'I'm not having this idea that Alexander Isak needs a rest.' The manager answers on Wednesday, with his team sheet."
   },
   {
     "n": "04",
@@ -1392,8 +1392,13 @@ export const DISPATCHES = [
 ];
 export const NEWS_DIGEST = {
   "generatedAt": "2026-12-07T23:20:00Z",
-  "summary": "Monday evening, 7 December: Porto will come to Anfield without Santiago Gimenez, the club's Monday bulletin confirming that he stays behind for treatment on the ankle contusion he picked up at Santa Clara, while Chris Smalling and Vasco Sousa train under restriction and two Porto B players, midfielder João Teixeira and forward Eduardo Ferreira, are called up (Sport TV; Superportistas). Later in the evening the FA Cup third-round draw sent Liverpool to Nottingham Forest, at the City Ground on the weekend of 9 and 10 January (Premier League; Sky Sports; LFC Click). The first named Liverpool XIs for Wednesday have appeared, Premier League News Now and Khel Now both starting Ngumoha on the left and Isak through the middle, and John Aldridge argued in the Liverpool Echo that Isak, after five starts in fourteen days, does not need a rest. Frimpong's place is 'in the balance' (Read Liverpool), and Gravenberch's heel keeps him out towards Christmas (Sports Mole). Liverpool remain third on twenty-five, six behind Arsenal (ESPN).",
+  "summary": "Monday evening, 7 December: Liverpool confirmed that 1892 Holdings' strategic minority investment, a stake of about 38 per cent led by Amit Bhatia with Jeff Bezos the lead investor in its K5 Sports fund, has received the necessary regulatory approvals from the Independent Football Regulator, the Premier League and WSL Football; FSG keep majority ownership and operational control, Bhatia is to become vice-chairman, and the deal now moves towards completion (Premier League; Hayters; The Thursday Times). Porto, Wednesday's visitors, will come without Santiago Gimenez, the club's Monday bulletin confirming that he stays behind for treatment on his ankle, with two Porto B players, João Teixeira and Eduardo Ferreira, called up (Sport TV; Superportistas). The FA Cup third-round draw sent Liverpool to Nottingham Forest, the ties played between 8 and 11 January (Premier League; Sky Sports). The first named Liverpool XIs for Porto start Ngumoha on the left and keep Isak, whom John Aldridge says in the Liverpool Echo needs no rest after five starts in fourteen days, while Frimpong is 'in the balance' (Premier League News Now; Khel Now; Read Liverpool). Liverpool remain third on twenty-five, six behind Arsenal (ESPN).",
   "keyTopics": [
+    {
+      "title": "Regulators Clear 1892 Holdings' Minority Stake (Premier League; Hayters, today)",
+      "category": "general",
+      "detail": "Confirmed by the club on Monday: the investment has the necessary regulatory approvals and moves towards completion; Mike Gordon said FSG were pleased 'to formally welcome Amit and the consortium' (The Thursday Times), and FSG keep control (Hayters)."
+    },
     {
       "title": "Gimenez Will Not Travel To Anfield (Sport TV; Superportistas, today)",
       "category": "matches",
@@ -1425,28 +1430,23 @@ export const NEWS_DIGEST = {
       "detail": "Monday afternoon's list: his Porto availability depends on the next 24 to 48 hours; Gakpo more likely to be eased back carefully, Leeds his possible return; Leoni could make a matchday squad later this week."
     },
     {
-      "title": "Gravenberch's Heel Points Past Christmas (Sports Mole; Evening Standard via AOL, today)",
-      "category": "injuries",
-      "detail": "Monday's earlier lists, overnight and at breakfast, still hold: Hull on 26 December or Villa on 30 December the possible return, after an extended period of rest; Read Liverpool's afternoon list gives no date."
-    },
-    {
       "title": "Iraola: 'We Will Need More Players' (Goal, 1d ago)",
       "category": "general",
       "detail": "Relayed on Sunday from his post-Chelsea remarks: 'we will need more players for this round of games', with Mac Allister and Barcola banned for Leeds."
     }
   ],
   "sources": [
+    "Premier League",
+    "Hayters",
+    "The Thursday Times",
     "Sport TV",
     "Superportistas",
-    "Premier League",
     "Sky Sports",
     "LFC Click",
     "Premier League News Now",
     "Khel Now",
     "Liverpool Echo via Yahoo Sports",
     "Read Liverpool",
-    "Sports Mole",
-    "Evening Standard via AOL",
     "Goal",
     "ESPN"
   ]
@@ -2141,7 +2141,7 @@ export const SQUAD_LOAD = {
     },
     {
       "name": "Cody Gakpo",
-      "issue": "Calf, from international duty; five matches missed (Sports Mole)",
+      "issue": "Calf, from international duty, five matches missed (Sports Mole); Read Liverpool calls it a foot issue",
       "expected": "Major doubt for Porto; possible return Leeds, 12 December (Sports Mole), or Bournemouth, 16 December (Brit Brief)",
       "note": "Iraola: 'progressing well' (Sports Mole).",
       "source": "Sports Mole / Brit Brief"

@@ -101,7 +101,7 @@ const PLAYERS = [
   { id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 5, goals: 0, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Mon Dec 7, evening - Fit; Premier League News Now's Monday XI recalls him beside Mac Allister, and Brit Brief also expects him back in.", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A" },
 
   // ── Forwards ──────────────────────────────────────────────────────────────
-  { id: 22, name: "Cody Gakpo", number: 18, position: "FWD", nationality: "🇳🇱 Netherlands", age: 27, appearances: 42, goals: 10, assists: 9, cleanSheets: null, xG: 7.1, tacklesPer90: 0.8, passCompletion: 81, progressiveCarries: 2.5, form: 7.0, status: "injured", outSince: "2026-11-22", injuryNote: "Mon Dec 7, evening - Calf: still a major doubt for Porto; Read Liverpool expects him to be eased back carefully rather than rushed, Leeds the earliest date.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png" },
+  { id: 22, name: "Cody Gakpo", number: 18, position: "FWD", nationality: "🇳🇱 Netherlands", age: 27, appearances: 42, goals: 10, assists: 9, cleanSheets: null, xG: 7.1, tacklesPer90: 0.8, passCompletion: 81, progressiveCarries: 2.5, form: 7.0, status: "injured", outSince: "2026-11-22", injuryNote: "Mon Dec 7, evening - Calf by Sports Mole's account, a foot issue by Read Liverpool's: still a major doubt for Porto, to be eased back carefully rather than rushed, Leeds the earliest date.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png" },
   { id: 23, name: "Alexander Isak", number: 9, position: "FWD", nationality: "🇸🇪 Sweden", age: 27, appearances: 20, goals: 12, assists: 2, cleanSheets: null, xG: 9.6, tacklesPer90: 0.4, passCompletion: 76, progressiveCarries: 3.2, form: 7.5, status: "fit", injuryNote: "Mon Dec 7, evening - Fit; five starts in fourteen days for the first time as a top-flight player (Premier League News Now), and John Aldridge says in the Echo he does not need a rest.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png" },
   { id: 24, name: "Hugo Ekitike", number: 22, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 41, goals: 18, assists: 5, cleanSheets: null, xG: 14.2, tacklesPer90: 0.4, passCompletion: 78, progressiveCarries: 2.1, form: 7.3, status: "injured", outSince: "2026-04-15", injuryNote: "Mon Dec 7, evening - Achilles: Read Liverpool lists January, Sports Mole Crystal Palace on 16 January; his agent has denied any setback (Evening Standard via AOL).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8za47v1757087851.png" },
   { id: 25, name: "Rio Ngumoha", number: 48, position: "FWD", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 18, appearances: 13, goals: 2, assists: 2, cleanSheets: null, xG: 1.4, tacklesPer90: 0.3, passCompletion: 78, progressiveCarries: 3.5, form: 7.3, status: "fit", injuryNote: "Mon Dec 7, evening - Fit; on the left in both named Monday XIs for Porto (Premier League News Now; Khel Now), ahead of Munoz.", image: "https://r2.thesportsdb.com/images/media/player/cutout/ay5j761773955893.png" },
@@ -128,6 +128,8 @@ const RSS_FEEDS = [
 
 // ─── Latest News (sourced from LFC, BBC, Sky, TIA, EOTK, TAW) ─────────────
 const LATEST_NEWS = [
+  { source: "Premier League", title: "Strategic minority investment in Liverpool FC receives regulatory approvals", time: "today", category: "official" },
+  { source: "Hayters", title: "Liverpool confirm 38 percent stake sale to Bezos-backed consortium has received regulatory approval", time: "today", category: "major" },
   { source: "Sport TV", title: "Dragões seguem para Anfield com baixa de peso", time: "today", category: "major" },
   { source: "Premier League", title: "FA Cup draw: Premier League clubs discover third-round ties", time: "today", category: "official" },
   { source: "Sky Sports", title: "FA Cup third-round draw: Man Utd face Chelsea, Liverpool go to Nottingham Forest and non-League Barrow get Premier League opponents", time: "today", category: "major" },
@@ -139,9 +141,7 @@ const LATEST_NEWS = [
   { source: "Superportistas", title: "Santiago Gimenez faz tratamento no arranque da preparação para Anfield", time: "today", category: "fan" },
   { source: "Khel Now", title: "Liverpool vs FC Porto Preview, prediction, injury news & lineups", time: "today", category: "fan" },
   { source: "Anfield Index", title: "Liverpool Must Bounce Back as Porto Visit Anfield", time: "today", category: "fan" },
-  { source: "Brit Brief", title: "Liverpool face Porto with Araujo, Nyoni and Ngumoha changes likely", time: "today", category: "fan" },
   { source: "Sports Mole", title: "Liverpool injury, suspension list and return dates vs. Porto: Ryan Gravenberch, Cody Gakpo, Hugo Ekitike latest", time: "today", category: "major" },
-  { source: "Goal", title: "Andoni Iraola warns Liverpool to brace for brutal run across three competitions despite mounting injury crisis", time: "1d ago", category: "major" },
 ];
 
 // ─── Next Fixture ──────────────────────────────────────────────────────────
