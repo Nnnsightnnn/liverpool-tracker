@@ -3,7 +3,7 @@
   "generatedAt": "2026-10-01T12:00:00Z",
   "status": "OPEN",
   "tracker": "liverpool",
-  "leadStory": "Monday 7 December, morning: Ryan Gravenberch's heel is more complex than first thought, his rehabilitation altered, with a possible return at Hull on Boxing Day (Sports Mole; Evening Standard via AOL); Porto nearly at full strength for Anfield, only Santiago Gimenez in doubt (Record).",
+  "leadStory": "Monday 7 December, evening: Porto confirm Santiago Gimenez will not travel to Anfield, treatment only on his ankle, and call up two Porto B players, João Teixeira and Eduardo Ferreira (Sport TV; Superportistas); the FA Cup third-round draw sends Liverpool to Nottingham Forest in January (Premier League).",
   "action": "generate",
   "note": "Kenny asked for a better cover than the hand-drawn SVG plates. Generate ONE image per the prompt, save it at `output`, then set COVER_IMAGE.src to it, credit 'Illustration · Antigravity', a fresh generatedAt, and set this file's status to CLOSED. Evergreen on purpose: it should still be right after the City result.",
   "currentPlate": "/assets/cover/2026-10-01-anfield-after-dark.svg",

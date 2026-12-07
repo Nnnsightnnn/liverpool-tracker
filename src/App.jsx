@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Monday, and the news from the treatment room arrives quietly: Gravenberch's heel is more complicated than anyone
-          said, and the reporting now places his return after Christmas. Porto, meanwhile, come nearly whole. Liverpool sit
-          third on twenty-five, two days from Anfield, with a midfield still to be found.
+          Monday evening, and Porto's list is one name shorter: Santiago Gimenez stays at home with his ankle, and two
+          reserves travel in his place. Liverpool, third on twenty-five, have Porto at Anfield on Wednesday, Leeds on Saturday,
+          and now, since the draw, a January afternoon at the City Ground to think about.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Monday</span>,{" "}
-              and the midfield problem has acquired a calendar. Sports Mole now describes Gravenberch's heel as more complex than
-              first thought, his rehabilitation altered and his rest extended, and both it and the Evening Standard put his earliest
-              return around Boxing Day; the club has set no date. Porto, by Record's account this morning, are nearly at full
-              strength, Martim Fernandes, Veiga and William Gomes all ready and only Gimenez in real doubt. Gakpo is closer, Leeds
-              on Saturday his possible return, and Frimpong may be fit for Wednesday (Sports Mole; Brit Brief). On Tuesday the
-              Porto party, Villas-Boas leading it and Rute Cardoso with it, will stop first at the Forever 20 memorial (A Bola;
-              Record). It will be a week of remembering and of counting, and Liverpool need to be better at the second.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
+              the visitors are one fewer. Porto's Monday bulletin, relayed by Sport TV, says Santiago Gimenez will not travel, his
+              ankle still being treated after Santa Clara, and that Farioli has called up two Porto B players, João Teixeira and
+              Eduardo Ferreira, to fill the seats. Later in the evening the FA Cup draw sent Liverpool to Nottingham Forest for the
+              second weekend of January (Premier League). Closer to home, the first named elevens for Wednesday put Ngumoha on the
+              left and Isak, five starts in fourteen days behind him, still through the middle; John Aldridge, in the Echo, says he
+              needs no rest at all. Frimpong is in the balance, Gravenberch out until Christmas. Porto have lost a striker; Liverpool
+              are still looking for a midfield.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: the heel will decide; a stop at Forever 20;
-              almost whole again; not up to it; and four at home in ten days. Porto at Anfield kicks off at 8pm on
+              five dispatches from the writers who never clock off: Gimenez stays behind; the City Ground in January;
+              five in fourteen days; two elevens, one left wing; and in the balance. Porto at Anfield kicks off at 8pm on
               Wednesday, Leeds at 3pm on Saturday.
             </p>
           </div>
@@ -3831,7 +3831,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        A week for remembering, and for counting.
+        One striker fewer. Still one midfielder short.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
