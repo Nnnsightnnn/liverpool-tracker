@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Sunday evening, and Porto have their answer from the doctors: Gabri Veiga and William Gomes will travel, Santiago
-          Gimenez probably will not. Liverpool end the weekend third on twenty-five, six behind an Arsenal held at Tottenham,
-          with three days to put a midfield back together before Wednesday and a captain promising Barcola a quiet word.
+          Monday, and the news from the treatment room arrives quietly: Gravenberch's heel is more complicated than anyone
+          said, and the reporting now places his return after Christmas. Porto, meanwhile, come nearly whole. Liverpool sit
+          third on twenty-five, two days from Anfield, with a midfield still to be found.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
-              the Porto bulletin reads better for Farioli than it did this morning. Veiga, the club's top scorer, and William Gomes
-              have what Dia de Jogo calls small knocks and are listed available; Gimenez has a bruised right ankle and, by one
-              Portuguese account, will not make the trip (Dia de Jogo; Bola na Rede). Liverpool's own list has not moved: Iraola's
-              count, carried by Goal today, still reads Gravenberch and Gakpo out, Frimpong ill, Mac Allister and Barcola gone for
-              Leeds. Van Dijk says the players will sit down with Barcola and will probably meet on Monday to start on Porto (Futbol Chronicle via Yahoo
-              Sports). Arsenal's draw at Tottenham leaves the leaders six clear. Wednesday asks whether a side that was poor at
-              Chelsea can be organised at home.
+              <span style={{ fontStyle: "italic", color: T.red }}>Monday</span>,{" "}
+              and the midfield problem has acquired a calendar. Sports Mole now describes Gravenberch's heel as more complex than
+              first thought, his rehabilitation altered and his rest extended, and both it and the Evening Standard put his earliest
+              return around Boxing Day; the club has set no date. Porto, by Record's account this morning, are nearly at full
+              strength, Martim Fernandes, Veiga and William Gomes all ready and only Gimenez in real doubt. Gakpo is closer, Leeds
+              on Saturday his possible return, and Frimpong may be fit for Wednesday (Sports Mole; Brit Brief). On Tuesday the
+              Porto party, Villas-Boas leading it and Rute Cardoso with it, will stop first at the Forever 20 memorial (A Bola;
+              Record). It will be a week of remembering and of counting, and Liverpool need to be better at the second.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: two cleared, one grounded; a learning curve for all of us;
-              Ryan and Cody out; six points, not eight; and never beaten here. Porto at Anfield kicks off at 8pm on
+              five dispatches from the writers who never clock off: the heel will decide; a stop at Forever 20;
+              almost whole again; not up to it; and four at home in ten days. Porto at Anfield kicks off at 8pm on
               Wednesday, Leeds at 3pm on Saturday.
             </p>
           </div>
@@ -3831,7 +3831,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Two cleared, one grounded, Wednesday waits.
+        A week for remembering, and for counting.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
