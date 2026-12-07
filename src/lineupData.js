@@ -87,7 +87,7 @@ export const FORMATIONS = {
       LB: 7, // Kerkez (started at Chelsea, Liverpool FC)
       LCB: 3, // Van Dijk
       RCB: 11, // Jacquet
-      RB: 29, // Araujo (started at Chelsea; Frimpong 75% on FPL, The False 9)
+      RB: 29, // Araujo (started at Chelsea; Frimpong a minor doubt, Sports Mole 7 Dec)
       LCM: 13, // Mac Allister (banned for Leeds only, The False 9)
       CM: 15, // Szoboszlai
       RCM: 18, // Wirtz
@@ -595,7 +595,7 @@ export const SLOT_CONFIDENCE = {
 export const SLOT_RATIONALE = {
   LB: "Mon Dec 7, morning - Kerkez, with no new knock since Stamford Bridge; Tsimikas the cover if Iraola rotates across four home games. Medium.",
   LCB: "Mon Dec 7, morning - Van Dijk, who called for unity after Chelsea and praised Porto's season (A Bola). High.",
-  RCB: "Mon Dec 7, morning - Jacquet, Van Dijk's only fit senior partner while Araujo plays right-back; Gomez the cover. High.",
+  RCB: "Mon Dec 7, morning - Jacquet, Van Dijk's first-choice partner while Araujo plays right-back; Gomez the senior cover. High.",
   RB: "Mon Dec 7, morning - Araujo, Sports Mole's pick, with Frimpong a minor doubt after illness and possibly back for Leeds (Brit Brief). Medium.",
   LDM: "Mon Dec 7, morning - Szoboszlai, the fixed point now Gravenberch's possible return is Boxing Day (Sports Mole); Sports Mole even lists him as a right-back option. High.",
   RDM: "Mon Dec 7, morning - Mac Allister, free in Europe and banned for Leeds (dave.sport), so likelier to start here than on Saturday; Nyoni the alternative. Medium.",

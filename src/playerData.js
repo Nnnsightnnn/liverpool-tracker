@@ -1,4 +1,4 @@
-// ─── Liverpool FC Player Data (2026-27 Season · Updated 6 December 2026 (evening)) ──────
+// ─── Liverpool FC Player Data (2026-27 Season · Updated 7 December 2026 (morning)) ──────
 // Extracted from App.jsx — single source of truth for player, news, and RSS data
 
 // Statuses: "fit" | "injured" | "doubtful" | "recovering"
@@ -213,7 +213,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 25, name: "Rio Ngumoha", number: 48, position: "FWD", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 18, appearances: 13, goals: 2, assists: 2, cleanSheets: null, xG: 1.4, tacklesPer90: 0.3, passCompletion: 78, progressiveCarries: 3.5, form: 7.3, status: "fit", recentPlayedDates: ["2026-12-05", "2026-12-02", "2026-11-22", "2026-04-25", "2026-05-03", "2026-05-09", "2026-05-15"], injuryNote: "Mon Dec 7, morning - Fit; Barcola's likely replacement for Leeds and the alternative on the left against Porto.", image: "https://r2.thesportsdb.com/images/media/player/cutout/ay5j761773955893.png",
+    id: 25, name: "Rio Ngumoha", number: 48, position: "FWD", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 18, appearances: 13, goals: 2, assists: 2, cleanSheets: null, xG: 1.4, tacklesPer90: 0.3, passCompletion: 78, progressiveCarries: 3.5, form: 7.3, status: "fit", recentPlayedDates: ["2026-12-05", "2026-12-02", "2026-11-22", "2026-04-25", "2026-05-03", "2026-05-09", "2026-05-15"], injuryNote: "Mon Dec 7, morning - Fit; last started against Sunderland, and the natural stand-in on the left at Anfield on Saturday while Barcola serves his ban.", image: "https://r2.thesportsdb.com/images/media/player/cutout/ay5j761773955893.png",
     physical: { height: 175, weight: 68, pace: 85, acceleration: 88, sprintSpeed: 83 },
     career: [
       { years: "2019-2024", club: "Chelsea Academy", fee: null, type: "youth" },
@@ -1351,7 +1351,7 @@ export const DISPATCHES = [
     "byline": "Sports Mole / Evening Standard via AOL",
     "dateline": "Kirkby · 7 December",
     "category": "Injuries",
-    "body": "Gravenberch's heel was supposed to be a matter of days. On Monday morning it looked like a matter of weeks. Sports Mole now describes the problem as more complex than first thought, his rehabilitation altered and his rest extended, and puts his possible return at Hull on Boxing Day; the Evening Standard, writing a few hours later, says 26 or 30 December. Iraola's own words, quoted there, were modest: 'a little bit more rest, see if this helps.' The club has set no date. What it means is plain enough. The midfielder who held the season together will probably watch December from the stand."
+    "body": "Gravenberch's heel was supposed to be over by now. On Monday morning it looked like a matter of weeks more. Sports Mole now describes the problem as more complex than first thought, his rehabilitation altered and his rest extended, and puts his possible return at Hull on Boxing Day; the Evening Standard, writing a few hours later, says 26 or 30 December. Iraola's own words, quoted there, were modest: 'a little bit more rest, see if this helps.' The club has set no date. What it means is plain enough. The midfielder who held the season together will probably watch December from the stand."
   },
   {
     "n": "02",
@@ -1574,7 +1574,7 @@ export const OPPOSITION = {
       "note": "Taca de Portugal; through 3-1 on penalties (ESPN)."
     }
   ],
-  "liverpoolAngle": "A near full-strength Porto (Record) brings the counter Portugoal describes, Veiga between the lines and William Gomes wide, against the problem Liverpool showed at Stamford Bridge: out-numbered in midfield (Football365), held to 0.65 expected goals (beIN Sports), and opened up by a turnover and a run down the right for Chelsea's third (beIN Sports). That midfield will now be without Gravenberch into the Christmas fixtures, his heel more complex than first thought (Sports Mole), leaving Szoboszlai, Mac Allister and Nyoni. The defensive risk this board marks critical stays: Van Dijk and Jacquet the one fit senior centre-back pair once Araujo plays right-back, which Sports Mole expects while Frimpong, a minor doubt after illness, recovers. Endo and Chiesa are not on the Champions League list (SI, 4 Sep), and Porto, twenty-second, need the points more than Liverpool, fifth (Dongqiudi).",
+  "liverpoolAngle": "A near full-strength Porto (Record) brings the counter Portugoal describes, Veiga between the lines and William Gomes wide, against the problem Liverpool showed at Stamford Bridge: out-numbered in midfield (Football365), held to 0.65 expected goals (beIN Sports), and opened up by a turnover and a run down the right for Chelsea's third (beIN Sports). That midfield will now be without Gravenberch into the Christmas fixtures, his heel more complex than first thought (Sports Mole), leaving Szoboszlai, Mac Allister and Nyoni. The defensive risk this board marks critical stays: Van Dijk and Jacquet the first-choice centre-back pair once Araujo plays right-back, Gomez the only senior cover, which Sports Mole expects while Frimpong, a minor doubt after illness, recovers. Endo and Chiesa are not on the Champions League list (SI, 4 Sep), and Porto, twenty-second, need the points more than Liverpool, fifth (Dongqiudi).",
   "modelLine": {
     "source": "Dongqiudi (average of three statistical models)",
     "liverpool": 39,
@@ -2233,7 +2233,7 @@ export const SQUAD_LOAD = {
     {
       "position": "Centre-back",
       "level": "critical",
-      "detail": "Critical. Van Dijk and Jacquet the only fit senior pair once Araujo plays right-back, and Jacquet needed early treatment at Stamford Bridge (Goal); Gomez the bench cover, Leoni at Under-21 level."
+      "detail": "Critical. Van Dijk and Jacquet the first-choice pair once Araujo plays right-back, three fit senior centre-backs in all, and Jacquet needed early treatment at Stamford Bridge (Goal); Gomez the bench cover, Leoni at Under-21 level."
     },
     {
       "position": "Central midfield",
