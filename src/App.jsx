@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Monday evening, and the club has new partners in waiting: the regulators have cleared 1892 Holdings' minority
-          stake, FSG still in control. On the pitch Porto arrive without Santiago Gimenez, and Liverpool, third on twenty-five,
-          have Wednesday at Anfield, Leeds on Saturday and, since the draw, a January trip to the City Ground.
+          Tuesday morning, the eve of Porto, and the argument is about the middle of the pitch: Gerrard doubts the Mac
+          Allister and Szoboszlai pairing, and Iraola speaks at 1.30pm. Liverpool, third on twenty-five, host Porto tomorrow
+          night at eight and Leeds on Saturday, and need the midfield to hold for both.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,23 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
-              the boardroom moved before the dressing room did. Liverpool confirmed on Monday that 1892 Holdings' strategic
-              minority investment, about 38 per cent, led by Amit Bhatia and backed by Jeff Bezos's K5 Sports, has the approvals it
-              needed; FSG keep control, Bhatia is to be vice-chairman, and completion comes next (Premier League; Hayters). Porto's
-              own bulletin, relayed by Sport TV, says Santiago Gimenez will not travel, two Porto B players called up in his place,
-              and the FA Cup draw sent Liverpool to Nottingham Forest in January. The first named elevens for Wednesday put Ngumoha
-              on the left and keep Isak through the middle; Frimpong is in the balance, Gravenberch out until Christmas. The club
-              has found new money; the team is still looking for a midfield.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tuesday</span>,{" "}
+              the eve of Porto, and the loudest voice is a former captain's. Steven Gerrard, on The Overlap, is 'not sure' Mac
+              Allister and Szoboszlai are the right pair in a two for every game, and calls Stamford Bridge Iraola's worst afternoon
+              yet (Mirror via AOL). Iraola answers questions at 1.30pm, with Frimpong's illness and Gakpo's fitness still unresolved.
+              Porto fly in this afternoon without Santiago Gimenez and will stop, on their way, at the memorial to Diogo Jota and
+              his brother. Opta makes Liverpool sixty-one per cent favourites; the Anfield record says sixteen wins in seventeen.
+              The numbers like Wednesday more than Saturday did. The midfield has one night to agree with them.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: approved, not yet complete; Gimenez stays behind;
-              the City Ground in January; two elevens, one left wing; and in the balance. Porto at Anfield kicks off at 8pm on
-              Wednesday, Leeds at 3pm on Saturday.
+              five dispatches from the writers who never clock off: the pair, questioned; sixty-one per cent; a striker
+              short, a plane to catch; not Torres, not Suarez; and the second goalkeeper's winter. Porto at Anfield kicks off at
+              8pm on Wednesday, Leeds at 3pm on Saturday.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3831,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        New money upstairs. Same midfield downstairs.
+        One night for the pair to answer.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",

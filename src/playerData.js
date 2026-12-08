@@ -14,7 +14,7 @@
 export const PLAYERS = [
   // ── Goalkeepers ───────────────────────────────────────────────────────────
   {
-    id: 1, name: "Alisson Becker", number: 1, position: "GK", nationality: "🇧🇷 Brazil", age: 34, appearances: 32, goals: 0, assists: 0, cleanSheets: 10, xG: 0, tacklesPer90: 0, passCompletion: 82, progressiveCarries: 0.2, form: 6.5, status: "fit", injuryNote: "Mon Dec 7, evening - Fit; in goal in both named Porto XIs published on Monday (Premier League News Now; Khel Now).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8amq961757087569.png",
+    id: 1, name: "Alisson Becker", number: 1, position: "GK", nationality: "🇧🇷 Brazil", age: 34, appearances: 32, goals: 0, assists: 0, cleanSheets: 10, xG: 0, tacklesPer90: 0, passCompletion: 82, progressiveCarries: 0.2, form: 6.5, status: "fit", injuryNote: "Tue Dec 8, morning - Fit; the eleven Opta favours at 61 per cent starts with him, though GiveMeSport argued on Monday for a European night for Mamardashvili.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8amq961757087569.png",
     physical: { height: 191, weight: 91, pace: 48, acceleration: 45, sprintSpeed: 50 },
     career: [
       { years: "2008-2013", club: "Internacional", fee: null, type: "youth" },
@@ -24,7 +24,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 2, name: "Giorgi Mamardashvili", number: 25, position: "GK", nationality: "🇬🇪 Georgia", age: 26, appearances: 19, goals: 0, assists: 0, cleanSheets: 5, xG: 0, tacklesPer90: 0, passCompletion: 76, progressiveCarries: 0.1, form: 6.2, status: "fit", injuryNote: "Mon Dec 7, evening - Fit; on the bench for Wednesday, Woodman behind him.", image: "https://r2.thesportsdb.com/images/media/player/cutout/3yoja81757088527.png",
+    id: 2, name: "Giorgi Mamardashvili", number: 25, position: "GK", nationality: "🇬🇪 Georgia", age: 26, appearances: 19, goals: 0, assists: 0, cleanSheets: 5, xG: 0, tacklesPer90: 0, passCompletion: 76, progressiveCarries: 0.1, form: 6.2, status: "fit", injuryNote: "Tue Dec 8, morning - Fit; reserve behind Alisson, with Forest said to be ready to pay £20m in January (GiveMeSport, relaying Alan Nixon), unconfirmed.", image: "https://r2.thesportsdb.com/images/media/player/cutout/3yoja81757088527.png",
     physical: { height: 197, weight: 93, pace: 42, acceleration: 40, sprintSpeed: 44 },
     career: [
       { years: "2017-2021", club: "Dinamo Tbilisi", fee: null, type: "youth" },
@@ -36,7 +36,7 @@ export const PLAYERS = [
 
   // ── Defenders ─────────────────────────────────────────────────────────────
   {
-    id: 3, name: "Virgil van Dijk", number: 4, position: "DEF", nationality: "🇳🇱 Netherlands", age: 35, appearances: 43, goals: 6, assists: 1, cleanSheets: 11, xG: 3.2, tacklesPer90: 1.2, passCompletion: 92, progressiveCarries: 0.8, form: 7.4, status: "fit", injuryNote: "Mon Dec 7, evening - Fit; at left centre-back in Premier League News Now's and Khel Now's Monday XIs, the fixed point of a back four still changing at its edges.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p97032.png",
+    id: 3, name: "Virgil van Dijk", number: 4, position: "DEF", nationality: "🇳🇱 Netherlands", age: 35, appearances: 43, goals: 6, assists: 1, cleanSheets: 11, xG: 3.2, tacklesPer90: 1.2, passCompletion: 92, progressiveCarries: 0.8, form: 7.4, status: "fit", injuryNote: "Tue Dec 8, morning - Fit; captain at left centre-back in The Stats Zone's and Flashscore's Liverpool XIs, the one defensive name nobody disputes.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p97032.png",
     physical: { height: 193, weight: 92, pace: 72, acceleration: 68, sprintSpeed: 75 },
     career: [
       { years: "2011-2013", club: "Groningen", fee: null, type: "youth" },
@@ -46,7 +46,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 5, name: "Joe Gomez", number: 2, position: "DEF", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 19, goals: 0, assists: 1, cleanSheets: 5, xG: 0.2, tacklesPer90: 1.3, passCompletion: 88, progressiveCarries: 1.5, form: 5.9, status: "fit", injuryNote: "Mon Dec 7, evening - Fit; Anfield Index's Monday sheet starts him at right-back, though both other named XIs keep Araujo there.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p171287.png",
+    id: 5, name: "Joe Gomez", number: 2, position: "DEF", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 19, goals: 0, assists: 1, cleanSheets: 5, xG: 0.2, tacklesPer90: 1.3, passCompletion: 88, progressiveCarries: 1.5, form: 5.9, status: "fit", injuryNote: "Tue Dec 8, morning - Fit; the senior centre-back cover, and Anfield Index's outlier pick at right-back.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p171287.png",
     physical: { height: 188, weight: 80, pace: 76, acceleration: 78, sprintSpeed: 74 },
     career: [
       { years: "2012-2015", club: "Charlton Athletic", fee: null, type: "youth" },
@@ -54,7 +54,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 7, name: "Milos Kerkez", number: 6, position: "DEF", nationality: "🇭🇺 Hungary", age: 22, appearances: 38, goals: 2, assists: 2, cleanSheets: 7, xG: 0.4, tacklesPer90: 2.0, passCompletion: 80, progressiveCarries: 4.8, form: 6.8, status: "fit", injuryNote: "Mon Dec 7, evening - Fit; Khel Now keeps him at left-back for Porto, while Premier League News Now prefers Tsimikas after Stamford Bridge.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p544877.png",
+    id: 7, name: "Milos Kerkez", number: 6, position: "DEF", nationality: "🇭🇺 Hungary", age: 22, appearances: 38, goals: 2, assists: 2, cleanSheets: 7, xG: 0.4, tacklesPer90: 2.0, passCompletion: 80, progressiveCarries: 4.8, form: 6.8, status: "fit", injuryNote: "Tue Dec 8, morning - Fit; left-back in The Stats Zone's and Flashscore's Monday XIs, back from the shoulder knock.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p544877.png",
     physical: { height: 185, weight: 78, pace: 82, acceleration: 84, sprintSpeed: 80 },
     career: [
       { years: "2018-2021", club: "Györ", fee: null, type: "youth" },
@@ -65,7 +65,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 8, name: "Conor Bradley", number: 12, position: "DEF", nationality: "🇬🇧 N. Ireland", age: 23, appearances: 16, goals: 0, assists: 2, cleanSheets: 4, xG: 0.8, tacklesPer90: 2.6, passCompletion: 84, progressiveCarries: 5.1, form: 7.3, status: "injured", outSince: "2026-01-09", injuryNote: "Mon Dec 7, evening - Knee: still in the last part of his rehab (Premier League News Now); Khel Now thinks he might be involved in the squad, Sports Mole still points to Coventry on 2 January.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p492777.png",
+    id: 8, name: "Conor Bradley", number: 12, position: "DEF", nationality: "🇬🇧 N. Ireland", age: 23, appearances: 16, goals: 0, assists: 2, cleanSheets: 4, xG: 0.8, tacklesPer90: 2.6, passCompletion: 84, progressiveCarries: 5.1, form: 7.3, status: "injured", outSince: "2026-01-09", injuryNote: "Tue Dec 8, morning - Knee: in the final stage of rehab with Under-21 minutes the next step; Sports Mole points to Coventry on 2 January.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p492777.png",
     physical: { height: 180, weight: 72, pace: 83, acceleration: 85, sprintSpeed: 82 },
     career: [
       { years: "2019-2022", club: "Liverpool Academy", fee: null, type: "youth" },
@@ -74,7 +74,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 9, name: "Jeremie Frimpong", number: 30, position: "DEF", nationality: "🇳🇱 Netherlands", age: 25, appearances: 35, goals: 2, assists: 6, cleanSheets: 7, xG: 0.9, tacklesPer90: 2.2, passCompletion: 83, progressiveCarries: 3.8, form: 6.4, status: "doubtful", injuryNote: "Mon Dec 7, evening - Illness: Read Liverpool calls his Porto availability 'in the balance', depending on the next 24 to 48 hours; Premier League News Now would not risk him from the start.", image: "https://r2.thesportsdb.com/images/media/player/cutout/ehf7fi1757088020.png",
+    id: 9, name: "Jeremie Frimpong", number: 30, position: "DEF", nationality: "🇳🇱 Netherlands", age: 25, appearances: 35, goals: 2, assists: 6, cleanSheets: 7, xG: 0.9, tacklesPer90: 2.2, passCompletion: 83, progressiveCarries: 3.8, form: 6.4, status: "doubtful", injuryNote: "Tue Dec 8, morning - Illness: a doubt for Porto by The Stats Zone's list, still 'in the balance' by Read Liverpool's; Iraola's 1.30pm press conference should settle it.", image: "https://r2.thesportsdb.com/images/media/player/cutout/ehf7fi1757088020.png",
     physical: { height: 171, weight: 66, pace: 91, acceleration: 93, sprintSpeed: 89 },
     career: [
       { years: "2017-2019", club: "Manchester City Academy", fee: null, type: "youth" },
@@ -84,7 +84,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 10, name: "Giovanni Leoni", number: 15, position: "DEF", nationality: "🇮🇹 Italy", age: 19, appearances: 1, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 0, status: "injured", outSince: "2025-09-23", injuryNote: "Mon Dec 7, evening - Knee: Read Liverpool says a senior matchday squad is possible later this week after his 45 Under-21 minutes; Sports Mole still marks Tottenham on 19 December.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8aws9t1766829004.png",
+    id: 10, name: "Giovanni Leoni", number: 15, position: "DEF", nationality: "🇮🇹 Italy", age: 19, appearances: 1, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 0, status: "injured", outSince: "2025-09-23", injuryNote: "Tue Dec 8, morning - Knee: listed unavailable for Porto by The Stats Zone; after 45 Under-21 minutes Sports Mole marks Tottenham on 19 December.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8aws9t1766829004.png",
     physical: { height: 190, weight: 82, pace: 70, acceleration: 68, sprintSpeed: 72 },
     career: [
       { years: "2020-2023", club: "Padova", fee: null, type: "youth" },
@@ -94,7 +94,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 11, name: "Jérémy Jacquet", number: 23, position: "DEF", nationality: "🇫🇷 France", age: 21, appearances: 7, goals: 1, assists: 0, cleanSheets: 3, xG: 0.2, tacklesPer90: 1.6, passCompletion: 86, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Mon Dec 7, evening - Fit; the one centre-back named in every Liverpool XI published on Monday (Premier League News Now; Khel Now; Anfield Index).", image: "https://r2.thesportsdb.com/images/media/player/cutout/d6qx171766136993.png",
+    id: 11, name: "Jérémy Jacquet", number: 23, position: "DEF", nationality: "🇫🇷 France", age: 21, appearances: 7, goals: 1, assists: 0, cleanSheets: 3, xG: 0.2, tacklesPer90: 1.6, passCompletion: 86, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Tue Dec 8, morning - Fit; in every published Liverpool XI for Porto, beside Van Dijk.", image: "https://r2.thesportsdb.com/images/media/player/cutout/d6qx171766136993.png",
     physical: { height: 184, weight: 76, pace: 74, acceleration: 72, sprintSpeed: 75 },
     career: [
       { years: "2019-2024", club: "Rennes Academy", fee: null, type: "youth" },
@@ -103,7 +103,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 12, name: "Ifeanyi Ndukwe", number: 53, position: "DEF", nationality: "🇳🇬 Nigeria", age: 19, appearances: 2, goals: 0, assists: 0, cleanSheets: 1, xG: 0, tacklesPer90: 1.2, passCompletion: 82, progressiveCarries: 0.8, form: 6.3, status: "fit", injuryNote: "Mon Dec 7, evening - On loan at Levante; no part in the Porto week.", image: "https://r2.thesportsdb.com/images/media/player/cutout/iagott1769030864.png",
+    id: 12, name: "Ifeanyi Ndukwe", number: 53, position: "DEF", nationality: "🇳🇬 Nigeria", age: 19, appearances: 2, goals: 0, assists: 0, cleanSheets: 1, xG: 0, tacklesPer90: 1.2, passCompletion: 82, progressiveCarries: 0.8, form: 6.3, status: "fit", injuryNote: "Tue Dec 8, morning - On loan at Levante; not involved this week.", image: "https://r2.thesportsdb.com/images/media/player/cutout/iagott1769030864.png",
     physical: { height: 186, weight: 78, pace: 72, acceleration: 70, sprintSpeed: 73 },
     career: [
       { years: "2021-2025", club: "Liverpool Academy", fee: null, type: "youth" },
@@ -111,7 +111,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 32, name: "Kostas Tsimikas", number: 21, position: "DEF", nationality: "🇬🇷 Greece", age: 30, appearances: 6, goals: 0, assists: 3, cleanSheets: 1, xG: 0.2, tacklesPer90: 1.7, passCompletion: 79, progressiveCarries: 3.1, form: 5.8, status: "fit", injuryNote: "Mon Dec 7, evening - Fit; Premier League News Now starts him at left-back for Porto in place of Kerkez.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p214285.png",
+    id: 32, name: "Kostas Tsimikas", number: 21, position: "DEF", nationality: "🇬🇷 Greece", age: 30, appearances: 6, goals: 0, assists: 3, cleanSheets: 1, xG: 0.2, tacklesPer90: 1.7, passCompletion: 79, progressiveCarries: 3.1, form: 5.8, status: "fit", injuryNote: "Tue Dec 8, morning - Fit; the alternative at left-back, picked by Premier League News Now and Anfield Index.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p214285.png",
     physical: { height: 178, weight: 76, pace: 79, acceleration: 80, sprintSpeed: 78 },
     career: [
       { years: "2017-2020", club: "Olympiacos", fee: null, type: "senior" },
@@ -122,7 +122,7 @@ export const PLAYERS = [
 
   // ── Midfielders ───────────────────────────────────────────────────────────
   {
-    id: 13, name: "Alexis Mac Allister", number: 10, position: "MID", nationality: "🇦🇷 Argentina", age: 27, appearances: 41, goals: 2, assists: 4, cleanSheets: null, xG: 1.9, tacklesPer90: 1.9, passCompletion: 90, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Mon Dec 7, evening - In every named Liverpool XI for Porto on Monday; the Leeds ban (dave.sport) makes Wednesday his only game of the week.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243016.png",
+    id: 13, name: "Alexis Mac Allister", number: 10, position: "MID", nationality: "🇦🇷 Argentina", age: 27, appearances: 41, goals: 2, assists: 4, cleanSheets: null, xG: 1.9, tacklesPer90: 1.9, passCompletion: 90, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Tue Dec 8, morning - Fit for Porto, banned for Leeds; Gerrard on Tuesday questioned him and Szoboszlai as 'the right pair in a two for every game' (Mirror via AOL).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243016.png",
     physical: { height: 174, weight: 72, pace: 68, acceleration: 70, sprintSpeed: 66 },
     career: [
       { years: "2013-2019", club: "Argentinos Juniors", fee: null, type: "youth" },
@@ -131,7 +131,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 14, name: "Ryan Gravenberch", number: 38, position: "MID", nationality: "🇳🇱 Netherlands", age: 24, appearances: 41, goals: 6, assists: 5, cleanSheets: null, xG: 3.1, tacklesPer90: 2.8, passCompletion: 91, progressiveCarries: 3.2, form: 7.2, status: "injured", outSince: "2026-11-03", injuryNote: "Mon Dec 7, evening - Heel: still out, Read Liverpool listing no return date while Sports Mole and the Evening Standard (via AOL) look to Hull on Boxing Day or Villa on 30 December.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p441266.png",
+    id: 14, name: "Ryan Gravenberch", number: 38, position: "MID", nationality: "🇳🇱 Netherlands", age: 24, appearances: 41, goals: 6, assists: 5, cleanSheets: null, xG: 3.1, tacklesPer90: 2.8, passCompletion: 91, progressiveCarries: 3.2, form: 7.2, status: "injured", outSince: "2026-11-03", injuryNote: "Tue Dec 8, morning - Heel: no date from the club; the projections are Hull on Boxing Day or Villa on 30 December (Sports Mole; Evening Standard via AOL).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p441266.png",
     physical: { height: 190, weight: 80, pace: 74, acceleration: 76, sprintSpeed: 72 },
     career: [
       { years: "2010-2018", club: "Ajax Academy", fee: null, type: "youth" },
@@ -141,7 +141,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 15, name: "Dominik Szoboszlai", number: 8, position: "MID", nationality: "🇭🇺 Hungary", age: 25, appearances: 49, goals: 13, assists: 9, cleanSheets: null, xG: 6.2, tacklesPer90: 2.1, passCompletion: 86, progressiveCarries: 2.8, form: 7.6, status: "fit", injuryNote: "Mon Dec 7, evening - Fit; Khel Now pairs him with Mac Allister for Porto, Premier League News Now rests him for Nyoni.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p424876.png",
+    id: 15, name: "Dominik Szoboszlai", number: 8, position: "MID", nationality: "🇭🇺 Hungary", age: 25, appearances: 49, goals: 13, assists: 9, cleanSheets: null, xG: 6.2, tacklesPer90: 2.1, passCompletion: 86, progressiveCarries: 2.8, form: 7.6, status: "fit", injuryNote: "Tue Dec 8, morning - Fit; in The Stats Zone's and Flashscore's Porto XIs, and the other half of the pairing Gerrard doubts (Mirror via AOL).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p424876.png",
     physical: { height: 186, weight: 79, pace: 76, acceleration: 78, sprintSpeed: 74 },
     career: [
       { years: "2015-2018", club: "Liefering", fee: null, type: "youth" },
@@ -151,7 +151,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 17, name: "Wataru Endo", number: 3, position: "MID", nationality: "🇯🇵 Japan", age: 33, appearances: 14, goals: 0, assists: 1, cleanSheets: null, xG: 0.3, tacklesPer90: 3.1, passCompletion: 87, progressiveCarries: 1.2, form: 6.2, status: "fit", injuryNote: "Mon Dec 7, evening - Not eligible for Porto (SI, 4 Sep); a Leeds option with Mac Allister banned.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p158983.png",
+    id: 17, name: "Wataru Endo", number: 3, position: "MID", nationality: "🇯🇵 Japan", age: 33, appearances: 14, goals: 0, assists: 1, cleanSheets: null, xG: 0.3, tacklesPer90: 3.1, passCompletion: 87, progressiveCarries: 1.2, form: 6.2, status: "fit", injuryNote: "Tue Dec 8, morning - Off the Champions League list (SI, 4 Sep); a Saturday option against Leeds with Mac Allister banned.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p158983.png",
     physical: { height: 178, weight: 76, pace: 60, acceleration: 58, sprintSpeed: 62 },
     career: [
       { years: "2010-2012", club: "Yokohama F. Marinos", fee: null, type: "youth" },
@@ -163,7 +163,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 18, name: "Florian Wirtz", number: 7, position: "MID", nationality: "🇩🇪 Germany", age: 23, appearances: 33, goals: 6, assists: 7, cleanSheets: null, xG: 4.9, tacklesPer90: 1.0, passCompletion: 87, progressiveCarries: 4.1, form: 7.1, status: "fit", injuryNote: "Mon Dec 7, evening - Fit; at ten in both named Monday XIs, between Ngumoha and Barcola.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8t6bzo1757088899.png",
+    id: 18, name: "Florian Wirtz", number: 7, position: "MID", nationality: "🇩🇪 Germany", age: 23, appearances: 33, goals: 6, assists: 7, cleanSheets: null, xG: 4.9, tacklesPer90: 1.0, passCompletion: 87, progressiveCarries: 4.1, form: 7.1, status: "fit", injuryNote: "Tue Dec 8, morning - Fit; at ten in every named XI, and top of the FPL form chart at 9.2 after Tuesday's price rise to £8.0m (The False 9).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8t6bzo1757088899.png",
     physical: { height: 176, weight: 70, pace: 78, acceleration: 82, sprintSpeed: 75 },
     career: [
       { years: "2015-2020", club: "1. FC Köln Academy", fee: null, type: "youth" },
@@ -172,7 +172,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 5, goals: 0, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Mon Dec 7, evening - Fit; Premier League News Now's Monday XI recalls him beside Mac Allister, and Brit Brief also expects him back in.", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
+    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 5, goals: 0, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Tue Dec 8, morning - Fit; SportsJOE's Monday case is for him to start in midfield, and Flashscore's XI pairs him with Szoboszlai.", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
     physical: { height: 178, weight: 68, pace: 74, acceleration: 76, sprintSpeed: 72 },
     career: [
       { years: "2020-2023", club: "Leicester City Academy", fee: null, type: "youth" },
@@ -182,7 +182,7 @@ export const PLAYERS = [
 
   // ── Forwards ──────────────────────────────────────────────────────────────
   {
-    id: 22, name: "Cody Gakpo", number: 18, position: "FWD", nationality: "🇳🇱 Netherlands", age: 27, appearances: 42, goals: 10, assists: 9, cleanSheets: null, xG: 7.1, tacklesPer90: 0.8, passCompletion: 81, progressiveCarries: 2.5, form: 7.0, status: "injured", outSince: "2026-11-22", injuryNote: "Mon Dec 7, evening - Calf by Sports Mole's account, a foot issue by Read Liverpool's: still a major doubt for Porto, to be eased back carefully rather than rushed, Leeds the earliest date.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png",
+    id: 22, name: "Cody Gakpo", number: 18, position: "FWD", nationality: "🇳🇱 Netherlands", age: 27, appearances: 42, goals: 10, assists: 9, cleanSheets: null, xG: 7.1, tacklesPer90: 0.8, passCompletion: 81, progressiveCarries: 2.5, form: 7.0, status: "injured", outSince: "2026-11-22", injuryNote: "Tue Dec 8, morning - Calf (Sports Mole) or foot (Read Liverpool): listed questionable by The Stats Zone, Leeds the earliest projected return.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png",
     physical: { height: 189, weight: 82, pace: 80, acceleration: 82, sprintSpeed: 78 },
     career: [
       { years: "2007-2018", club: "PSV Academy", fee: null, type: "youth" },
@@ -191,7 +191,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 23, name: "Alexander Isak", number: 9, position: "FWD", nationality: "🇸🇪 Sweden", age: 27, appearances: 20, goals: 12, assists: 2, cleanSheets: null, xG: 9.6, tacklesPer90: 0.4, passCompletion: 76, progressiveCarries: 3.2, form: 7.5, status: "fit", injuryNote: "Mon Dec 7, evening - Fit; five starts in fourteen days for the first time as a top-flight player (Premier League News Now), and John Aldridge says in the Echo he does not need a rest.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
+    id: 23, name: "Alexander Isak", number: 9, position: "FWD", nationality: "🇸🇪 Sweden", age: 27, appearances: 20, goals: 12, assists: 2, cleanSheets: null, xG: 9.6, tacklesPer90: 0.4, passCompletion: 76, progressiveCarries: 3.2, form: 7.5, status: "fit", injuryNote: "Tue Dec 8, morning - Fit; no league goal in four, sold by 90,470 FPL managers before Tuesday's fall to £9.4m (The False 9), and Djibril Cisse is 'not a big fan' of the Torres and Suarez comparisons (Liverpool Echo via Yahoo Sports).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
     physical: { height: 192, weight: 80, pace: 82, acceleration: 80, sprintSpeed: 84 },
     career: [
       { years: "2014-2017", club: "AIK", fee: null, type: "youth" },
@@ -202,7 +202,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 24, name: "Hugo Ekitike", number: 22, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 41, goals: 18, assists: 5, cleanSheets: null, xG: 14.2, tacklesPer90: 0.4, passCompletion: 78, progressiveCarries: 2.1, form: 7.3, status: "injured", outSince: "2026-04-15", injuryNote: "Mon Dec 7, evening - Achilles: Read Liverpool lists January, Sports Mole Crystal Palace on 16 January; his agent has denied any setback (Evening Standard via AOL).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8za47v1757087851.png",
+    id: 24, name: "Hugo Ekitike", number: 22, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 41, goals: 18, assists: 5, cleanSheets: null, xG: 14.2, tacklesPer90: 0.4, passCompletion: 78, progressiveCarries: 2.1, form: 7.3, status: "injured", outSince: "2026-04-15", injuryNote: "Tue Dec 8, morning - Achilles: listed unavailable by The Stats Zone; January remains the target, Sports Mole marking Crystal Palace on 16 January.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8za47v1757087851.png",
     physical: { height: 190, weight: 78, pace: 83, acceleration: 85, sprintSpeed: 82 },
     career: [
       { years: "2016-2020", club: "Reims Academy", fee: null, type: "youth" },
@@ -213,7 +213,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 25, name: "Rio Ngumoha", number: 48, position: "FWD", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 18, appearances: 13, goals: 2, assists: 2, cleanSheets: null, xG: 1.4, tacklesPer90: 0.3, passCompletion: 78, progressiveCarries: 3.5, form: 7.3, status: "fit", recentPlayedDates: ["2026-12-05", "2026-12-02", "2026-11-22", "2026-04-25", "2026-05-03", "2026-05-09", "2026-05-15"], injuryNote: "Mon Dec 7, evening - Fit; on the left in both named Monday XIs for Porto (Premier League News Now; Khel Now), ahead of Munoz.", image: "https://r2.thesportsdb.com/images/media/player/cutout/ay5j761773955893.png",
+    id: 25, name: "Rio Ngumoha", number: 48, position: "FWD", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 18, appearances: 13, goals: 2, assists: 2, cleanSheets: null, xG: 1.4, tacklesPer90: 0.3, passCompletion: 78, progressiveCarries: 3.5, form: 7.3, status: "fit", recentPlayedDates: ["2026-12-05", "2026-12-02", "2026-11-22", "2026-04-25", "2026-05-03", "2026-05-09", "2026-05-15"], injuryNote: "Tue Dec 8, morning - Fit; on the left in The Stats Zone's XI but left out of Flashscore's, which prefers Munoz and Barcola wide.", image: "https://r2.thesportsdb.com/images/media/player/cutout/ay5j761773955893.png",
     physical: { height: 175, weight: 68, pace: 85, acceleration: 88, sprintSpeed: 83 },
     career: [
       { years: "2019-2024", club: "Chelsea Academy", fee: null, type: "youth" },
@@ -221,7 +221,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 31, name: "Lewis Koumas", number: 67, position: "FWD", nationality: "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales", age: 21, appearances: 17, goals: 2, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.3, passCompletion: 77, progressiveCarries: 1.8, form: 6.3, status: "fit", injuryNote: "Mon Dec 7, evening - Fit; Anfield Index's Monday sheet starts him up front, though its own text has Isak leading the line; Brit Brief sees him starting only if Gakpo is unfit.", image: "",
+    id: 31, name: "Lewis Koumas", number: 67, position: "FWD", nationality: "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales", age: 21, appearances: 17, goals: 2, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.3, passCompletion: 77, progressiveCarries: 1.8, form: 6.3, status: "fit", injuryNote: "Tue Dec 8, morning - Fit; the only other senior nine, named up front only on Anfield Index's sheet.", image: "",
     physical: { height: 180, weight: 73, pace: 80, acceleration: 81, sprintSpeed: 79 },
     career: [
       { years: "2013-", club: "Liverpool", fee: null, type: "youth" },
@@ -231,7 +231,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 26, name: "Federico Chiesa", number: 14, position: "FWD", nationality: "🇮🇹 Italy", age: 28, appearances: 12, goals: 1, assists: 1, cleanSheets: null, xG: 1.5, tacklesPer90: 0.6, passCompletion: 80, progressiveCarries: 2.2, form: 6.0, status: "fit", injuryNote: "Mon Dec 7, evening - Registered for domestic games only (SI, 4 Sep); not part of Wednesday, a wide option for Saturday.", image: "https://r2.thesportsdb.com/images/media/player/cutout/idecla1757087689.png",
+    id: 26, name: "Federico Chiesa", number: 14, position: "FWD", nationality: "🇮🇹 Italy", age: 28, appearances: 12, goals: 1, assists: 1, cleanSheets: null, xG: 1.5, tacklesPer90: 0.6, passCompletion: 80, progressiveCarries: 2.2, form: 6.0, status: "fit", injuryNote: "Tue Dec 8, morning - Domestic registration only (SI, 4 Sep); available for Leeds, not for Wednesday.", image: "https://r2.thesportsdb.com/images/media/player/cutout/idecla1757087689.png",
     physical: { height: 175, weight: 70, pace: 84, acceleration: 86, sprintSpeed: 82 },
     career: [
       { years: "2016-2020", club: "Fiorentina", fee: null, type: "senior" },
@@ -242,7 +242,7 @@ export const PLAYERS = [
 
   // ── Late additions ────────────────────────────────────────────────────────
   {
-    id: 27, name: "Freddie Woodman", number: 28, position: "GK", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 2, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 78, progressiveCarries: 0.1, form: 7.4, status: "fit", recentPlayedDates: ["2026-04-25", "2026-05-03"], injuryNote: "Mon Dec 7, evening - Third choice in goal; no change.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p155503.png",
+    id: 27, name: "Freddie Woodman", number: 28, position: "GK", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 2, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 78, progressiveCarries: 0.1, form: 7.4, status: "fit", recentPlayedDates: ["2026-04-25", "2026-05-03"], injuryNote: "Tue Dec 8, morning - Third choice in goal; no change this week.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p155503.png",
     physical: { height: 188, weight: 82, pace: 47, acceleration: 45, sprintSpeed: 50 },
     career: [
       { years: "2009-2013", club: "Crystal Palace Academy", fee: null, type: "youth" },
@@ -259,7 +259,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 28, name: "Victor Munoz", number: 21, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 3, goals: 3, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "fit", recentPlayedDates: ["2026-12-05", "2026-12-02", "2026-11-29"], injuryNote: "Mon Dec 7, evening - Fit; drops to the alternative on the left after both named Monday XIs chose Ngumoha (Premier League News Now; Khel Now).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
+    id: 28, name: "Victor Munoz", number: 21, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 3, goals: 3, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "fit", recentPlayedDates: ["2026-12-05", "2026-12-02", "2026-11-29"], injuryNote: "Tue Dec 8, morning - Fit; The Stats Zone and Flashscore both start him wide, where Monday's earlier XIs had preferred Ngumoha.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
     physical: { height: 178, weight: 71, pace: 86, acceleration: 88, sprintSpeed: 84 },
     career: [
       { years: "2018-2023", club: "Osasuna Academy", fee: null, type: "youth" },
@@ -269,7 +269,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 29, name: "Ronald Araujo", number: 33, position: "DEF", nationality: "🇺🇾 Uruguay", age: 27, appearances: 3, goals: 1, assists: 0, cleanSheets: 1, xG: 0.1, tacklesPer90: 1.8, passCompletion: 87, progressiveCarries: 1.1, form: 7.7, status: "fit", recentPlayedDates: ["2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Mon Dec 7, evening - Fit; right-back in Premier League News Now's and Khel Now's Monday XIs, with Frimpong's illness still 'in the balance' (Read Liverpool).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg/330px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg",
+    id: 29, name: "Ronald Araujo", number: 33, position: "DEF", nationality: "🇺🇾 Uruguay", age: 27, appearances: 3, goals: 1, assists: 0, cleanSheets: 1, xG: 0.1, tacklesPer90: 1.8, passCompletion: 87, progressiveCarries: 1.1, form: 7.7, status: "fit", recentPlayedDates: ["2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Tue Dec 8, morning - Fit; right-back in The Stats Zone's and Flashscore's XIs while Frimpong's illness is unresolved.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg/330px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg",
     physical: { height: 188, weight: 79, pace: 78, acceleration: 74, sprintSpeed: 80 },
     career: [
       { years: "2016-2018", club: "Rentistas", fee: null, type: "youth" },
@@ -279,7 +279,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 30, name: "Bradley Barcola", number: 29, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 7, goals: 4, assists: 0, cleanSheets: null, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 6.0, status: "fit", injuryNote: "Mon Dec 7, evening - Free for Porto and on the right in both named Monday XIs; John Aldridge, in the Echo, says Iraola should have taken him off before his red card.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/330px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg",
+    id: 30, name: "Bradley Barcola", number: 29, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 7, goals: 4, assists: 0, cleanSheets: null, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 6.0, status: "fit", injuryNote: "Tue Dec 8, morning - Free to play Porto after the Chelsea red, then banned for Leeds; Flashscore starts him on the left, The Stats Zone leaves him out.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/330px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg",
     physical: { height: 182, weight: 72, pace: 91, acceleration: 92, sprintSpeed: 90 },
     career: [
       { years: "2010-2020", club: "Lyon Academy", fee: null, type: "youth" },
@@ -395,6 +395,8 @@ export const TEAM_LOGOS = {
 //     and repoints `src` + `credit` + `generatedAt` at it.
 // `focus` is the one-line "most important focus of the latest edition."
 export const COVER_IMAGE = {
+  // Morning pass (Tue 8 December, cloud): NO MATCH since the evening edition, Tier 3; lead is Gerrard's doubt about the Mac Allister-Szoboszlai pair on the eve of Porto
+  // (Mirror via AOL), with Iraola's 1.30pm presser and Opta's 61 per cent behind it. Not a photograph; plate carried, generatedAt re-stamped (STEP 7.5 not runnable in cloud).
   // Evening pass (Mon 7 December, cloud): NO MATCH since the morning edition, Tier 3; lead (after the auditor's missed-lead finding) is the regulatory approval of 1892 Holdings'
   // minority investment (Premier League; Hayters), with Gimenez not travelling (Sport TV) second. Not a photograph; plate carried, generatedAt re-stamped (STEP 7.5 not runnable in cloud).
   // Morning pass (Mon 7 December, cloud): NO MATCH since the evening edition, Tier 3; lead is Gravenberch's heel, more complex than first thought with a possible
@@ -449,7 +451,7 @@ export const COVER_IMAGE = {
   alt: "Editorial plate: an empty pitch under floodlights seen from the gantry, the white lines drawn in perspective through a low mist, the stand beyond in shadow.",
   focus: "Anfield, after dark",
   credit: "Editorial plate",
-  generatedAt: "2026-12-07T23:20:00Z",
+  generatedAt: "2026-12-08T09:20:00Z",
   // Evening pass (Sat 5 December, cloud): MATCH PLAYED, Chelsea 3-0 Liverpool (Sports Mole; Liverpool FC; beIN Sports), Tier 2; Barcola sent off on 60, Mac Allister and Barcola banned for Leeds.
   // A photographable moment, but STEP 7.5 cannot run in the cloud, so the evergreen plate is carried and only generatedAt is re-stamped.
   // Morning pass (Sat 5 December, cloud): matchday, NO MATCH since the evening edition, Tier 3; lead is the Saturday-morning team news, one Liverpool eleven
@@ -1292,6 +1294,7 @@ export const RESULTS = [
 // Refresh 2026-12-06 (Sunday evening pass, cloud). Re-fetched from ESPN after Sunday closed matchweek fourteen: Tottenham 1-1 Arsenal, Newcastle 0-1 Sunderland, Everton 2-2 Fulham. Arsenal top on thirty-one, Sunderland up to eighteenth, Manchester United nineteenth. LIVERPOOL THIRD (highlighted) on twenty-five; every side has now played fourteen.
 // Refresh 2026-12-07 (Monday morning pass, cloud). Re-fetched from ESPN: byte-identical to Sunday evening; no league game since. LIVERPOOL THIRD on twenty-five, Porto at Anfield on Wednesday.
 // Refresh 2026-12-07 (Monday evening pass, cloud). Re-fetched from ESPN: byte-identical to the morning; no league game on Monday. LIVERPOOL THIRD on twenty-five; FA Cup third round drawn, Nott'm Forest v Liverpool.
+// Refresh 2026-12-08 (Tuesday morning pass, cloud). Re-fetched from ESPN: byte-identical to Monday evening; no league game until Saturday. LIVERPOOL THIRD on twenty-five, Porto at Anfield on Wednesday.
 export const STANDINGS = [
   { pos: 1, team: "Arsenal", p: 14, w: 9, d: 4, l: 1, gd: 10, pts: 31, qualification: "UCL" },
   { pos: 2, team: "Manchester City", p: 14, w: 8, d: 3, l: 3, gd: 10, pts: 27, qualification: "UCL" },
@@ -1324,14 +1327,14 @@ export const STANDINGS_COMMENTARY = {
   "source": "ESPN",
   "sourceUrl": "https://www.espn.com/soccer/table/_/league/eng.1",
   "matchweek": 14,
-  "generatedAt": "2026-12-07T23:20:00Z",
-  "overview": "Monday's FA Cup draw sends Liverpool to fifteenth-placed Nottingham Forest in January, but the league table itself has not moved since Sunday: Liverpool third on twenty-five, two behind Manchester City and six behind Arsenal, every side on fourteen (ESPN). Brighton, fourth on twenty-four, hold the last Champions League place a point back, and Leeds, fifth on twenty-three, are at Anfield on Saturday. Brentford, Chelsea and Bournemouth, all on twenty-two, sit three behind. At the foot Crystal Palace are on eight, three below Manchester United.",
+  "generatedAt": "2026-12-08T09:20:00Z",
+  "overview": "A table frozen for midweek Europe: nobody in the Premier League plays again until Saturday, so the order Liverpool take into Porto is the one they will take into Leeds, third on twenty-five from fourteen (ESPN). The gap that matters runs both ways, six to Arsenal at the top and only a point to Brighton in fourth, with Leeds, Saturday's visitors to Anfield, two further back in fifth. Behind them a knot of three, Brentford, Chelsea and Bournemouth, all on twenty-two. The bottom three are unchanged, Sunderland, Manchester United and Crystal Palace, with Palace four points from Ipswich in seventeenth.",
   "teams": {
     "Arsenal": "Top on thirty-one, unbeaten in all but one of fourteen (ESPN); Bradford away in the FA Cup third round (Sky Sports).",
     "Manchester City": "Second on twenty-seven, two above Liverpool (ESPN); drawn at Exeter in the FA Cup (Sky Sports).",
-    "Liverpool": "Third on twenty-five (ESPN); Porto on Wednesday and Leeds on Saturday, both at Anfield, then Forest away in the FA Cup in January (Premier League).",
+    "Liverpool": "Third on twenty-five, a point above fourth (ESPN); Porto at Anfield on Wednesday night, Leeds there on Saturday.",
     "Brighton": "Fourth on twenty-four, the last Champions League place, a point behind Liverpool (ESPN); Fulham away in the FA Cup (Premier League).",
-    "Leeds": "Fifth on twenty-three, two behind Liverpool, and at Anfield on Saturday, when Mac Allister and Barcola are banned (dave.sport).",
+    "Leeds": "Fifth on twenty-three (ESPN); Saturday's visitors to Anfield, where Liverpool will be without the banned Mac Allister and Barcola (dave.sport).",
     "Brentford": "Sixth on twenty-two, with seven draws in fourteen (ESPN).",
     "Chelsea": "Seventh on twenty-two; host Manchester United in the FA Cup third round (Sky Sports).",
     "Bournemouth": "Eighth on twenty-two; Carabao Cup quarter-final visitors to Anfield on 16 December (dave.sport).",
@@ -1351,104 +1354,108 @@ export const STANDINGS_COMMENTARY = {
 export const DISPATCHES = [
   {
     "n": "01",
-    "headline": "Approved, Not Yet Complete.",
-    "byline": "Premier League / Hayters / The Thursday Times",
-    "dateline": "Anfield · 7 December",
-    "category": "Football News",
-    "body": "The club's statement on Monday ran to a single sentence: the strategic minority investment by 1892 Holdings 'has received the necessary regulatory approvals' (Premier League). Behind it sits a stake of about 38 per cent, a consortium led by Amit Bhatia, the former Queens Park Rangers chairman, with the Mittal family trusts, the Saverins' EE Capital and K5 Sports, whose lead investor is Jeff Bezos (Hayters). The Independent Football Regulator, the Premier League and WSL Football signed it off. FSG keep majority ownership and operational control, Bhatia is to become vice-chairman, and the deal now moves towards completion. Mike Gordon welcomed 'Amit and the consortium' (The Thursday Times)."
+    "headline": "The Pair, Questioned.",
+    "byline": "Mirror via AOL / SportsJOE",
+    "dateline": "Anfield · 8 December",
+    "category": "Tactics",
+    "body": "The eve of Porto opened with a former captain doubting the midfield. Steven Gerrard, on The Overlap, said of Mac Allister and Szoboszlai: 'I'm just not sure they're the right pair in a two for every game,' and called Stamford Bridge Iraola's 'worst one so far' (Mirror via AOL, Tuesday). Iraola's own defence of the shape was about balance, that Liverpool cannot go from sending people forward to keeping everyone back. SportsJOE had already made the case for Trey Nyoni on Monday. Gravenberch has no date and Mac Allister misses Leeds, so Wednesday may answer Gerrard by necessity rather than by choice."
   },
   {
     "n": "02",
-    "headline": "Gimenez Stays Behind.",
-    "byline": "Sport TV / Superportistas",
-    "dateline": "Porto · 7 December",
+    "headline": "Sixty-One Per Cent.",
+    "byline": "Opta Analyst / The Stats Zone",
+    "dateline": "London · 7 December",
     "category": "Football News",
-    "body": "Porto's Monday bulletin settled what the weekend had left open. Santiago Gimenez, hurt at Santa Clara, will not travel to England; he is doing treatment only on an ankle contusion, the left by the club's account (Superportistas, citing fcporto.pt), the right by Record's on Sunday. Chris Smalling trains with the group on a conditioned basis, Vasco Sousa on his own programme, and Francesco Farioli has called up two Porto B players, the midfielder João Teixeira and the forward Eduardo Ferreira (Sport TV). The squad trains at 10.30 on Tuesday and flies at three. One striker fewer is not much, but it is something."
+    "body": "The Opta supercomputer gives Liverpool a 61.0 per cent chance of beating Porto and Porto 19.1 per cent, the remainder the draw (Opta Analyst). It notes that Farioli's side lost their first three games of the league phase and won the last two, and that Liverpool have won seven of the ten previous meetings and drawn the other three. The Stats Zone adds the Anfield record, sixteen wins in the last seventeen Champions League games there, and Porto's away record against English clubs, one win in twenty-five. The numbers are generous to a side that lost 3-0 on Saturday. They usually are at Anfield."
   },
   {
     "n": "03",
-    "headline": "The City Ground In January.",
-    "byline": "Premier League / Sky Sports / LFC Click",
-    "dateline": "Nottingham · 7 December",
+    "headline": "A Striker Short, A Plane To Catch.",
+    "byline": "Sport TV / World of Sports",
+    "dateline": "Porto · 8 December",
     "category": "Football News",
-    "body": "The FA Cup draw came on Monday evening and sent Liverpool east. Nottingham Forest v Liverpool, at the City Ground, is one of six all-Premier League ties in the third round, which is played between Friday 8 and Monday 11 January (Premier League); LFC Click points to the weekend of Saturday 9 January, exact date and kick-off to be confirmed. Forest are fifteenth on fourteen points (ESPN). Elsewhere Chelsea host Manchester United (Sky Sports). For Liverpool it lands four days after Sunderland away, at the end of a holiday run that already looked crowded, and in a competition that ended in a 4-0 at City in April."
+    "body": "Porto train on Tuesday morning and fly to England in the afternoon, Santiago Gimenez left behind for treatment on his ankle (Sport TV; World of Sports). Two Porto B players, João Teixeira and Eduardo Ferreira, travel in his place. Farioli's worries after the Azores were three, Veiga, William Gomes and Gimenez, and only Gimenez turned out to be injured (Sport TV). Smalling and Vasco Sousa remain on the clinical bulletin. The party plans to stop at the Forever 20 memorial near Anfield, the tribute to Diogo Jota and his brother André Silva (World of Sports)."
   },
   {
     "n": "04",
-    "headline": "Two Elevens, One Left Wing.",
-    "byline": "Premier League News Now / Khel Now",
-    "dateline": "Anfield · 7 December",
-    "category": "Tactics",
-    "body": "The first named Liverpool elevens for Porto arrived on Monday afternoon and agreed on more than they disputed. Khel Now's is Alisson; Araujo, Jacquet, Van Dijk, Kerkez; Szoboszlai, Mac Allister; Ngumoha, Wirtz, Barcola; Isak. Premier League News Now's differs in two places, Tsimikas at left-back and Nyoni in the pivot. Both drop Munoz, who started on the left at Chelsea, for Ngumoha, and both keep Isak. Anfield Index's sheet is the outlier, Gomez at right-back and Koumas up front, though its own text has Isak leading the line. The consensus is a team that looks like Saturday's with one winger changed."
+    "headline": "Not Torres, Not Suarez.",
+    "byline": "Liverpool Echo via Yahoo Sports / The False 9",
+    "dateline": "Liverpool · 8 December",
+    "category": "Football News",
+    "body": "Djibril Cisse was asked on Tuesday whether Alexander Isak belongs alongside Torres and Suarez and gave a one-word answer: 'No.' He is 'not a big fan' of the comparison (Liverpool Echo via Yahoo Sports). It lands in a week when Isak, without a league goal in four, has started five games in fourteen days and lost his place in plenty of fantasy squads: 90,470 managers sold him before Tuesday's price change, which took him down to £9.4m, while Wirtz rose to £8.0m on a form rating of 9.2, the best in the game (The False 9). One forward is being measured against legends, the other against everybody."
   },
   {
     "n": "05",
-    "headline": "In The Balance.",
-    "byline": "Read Liverpool / Sports Mole",
-    "dateline": "Kirkby · 7 December",
-    "category": "Injuries",
-    "body": "Read Liverpool's Monday list puts Frimpong's place against Porto 'in the balance', dependent on the next day or two after the illness that kept him from Stamford Bridge; Sports Mole calls him a minor doubt. Gakpo, out since the November break, is more likely to be eased back than hurried, Leeds the earliest date. Leoni, after 45 Under-21 minutes, could make a senior matchday squad later in the week, and Bradley is in the last part of his rehab (Premier League News Now). Gravenberch has no date at all. The list is long; the names on it are mostly the same as last week."
+    "headline": "The Second Goalkeeper's Winter.",
+    "byline": "GiveMeSport / The L Files",
+    "dateline": "Liverpool · 7 December",
+    "category": "Transfers",
+    "body": "Giorgi Mamardashvili has spent the autumn behind Alisson, and GiveMeSport, relaying Alan Nixon, says Nottingham Forest are prepared to pay £20 million for him in January. Nothing has been offered or confirmed, and the window is shut for three more weeks. The argument made on Monday was that a European night is the place to remind people he exists; Alisson's contract runs out at the end of the season. Elsewhere the club's quieter business went on: the Forever Reds Christmas lunch raised more than £77,000, The L Files reported, on the same day the 1892 Holdings stake was approved."
   }
 ];
 export const NEWS_DIGEST = {
-  "generatedAt": "2026-12-07T23:20:00Z",
-  "summary": "Monday evening, 7 December: Liverpool confirmed that 1892 Holdings' strategic minority investment, a stake of about 38 per cent led by Amit Bhatia with Jeff Bezos the lead investor in its K5 Sports fund, has received the necessary regulatory approvals from the Independent Football Regulator, the Premier League and WSL Football; FSG keep majority ownership and operational control, Bhatia is to become vice-chairman, and the deal now moves towards completion (Premier League; Hayters; The Thursday Times). Porto, Wednesday's visitors, will come without Santiago Gimenez, the club's Monday bulletin confirming that he stays behind for treatment on his ankle, with two Porto B players, João Teixeira and Eduardo Ferreira, called up (Sport TV; Superportistas). The FA Cup third-round draw sent Liverpool to Nottingham Forest, the ties played between 8 and 11 January (Premier League; Sky Sports). The first named Liverpool XIs for Porto start Ngumoha on the left and keep Isak, whom John Aldridge says in the Liverpool Echo needs no rest after five starts in fourteen days, while Frimpong is 'in the balance' (Premier League News Now; Khel Now; Read Liverpool). Liverpool remain third on twenty-five, six behind Arsenal (ESPN).",
+  "generatedAt": "2026-12-08T09:20:00Z",
+  "summary": "Tuesday morning, 8 December, the eve of Porto at Anfield: Steven Gerrard has questioned the midfield Iraola is likely to pick, saying of Mac Allister and Szoboszlai, 'I'm just not sure they're the right pair in a two for every game,' and calling the 3-0 at Chelsea Iraola's 'worst one so far' (Mirror via AOL). Iraola faces the press at 1.30pm GMT (Liverpool FC), and the Opta supercomputer makes Liverpool 61.0 per cent favourites, Porto 19.1 (Opta Analyst). Porto fly in this afternoon without Santiago Gimenez, two Porto B players called up and a stop planned at the Forever 20 memorial (Sport TV; World of Sports). Monday's confirmation that 1892 Holdings' minority stake has regulatory approval still frames the week off the pitch (The L Files), and Liverpool remain third on twenty-five, a point above Brighton (ESPN).",
   "keyTopics": [
     {
-      "title": "Regulators Clear 1892 Holdings' Minority Stake (Premier League; Hayters, today)",
-      "category": "general",
-      "detail": "Confirmed by the club on Monday: the investment has the necessary regulatory approvals and moves towards completion; Mike Gordon said FSG were pleased 'to formally welcome Amit and the consortium' (The Thursday Times), and FSG keep control (Hayters)."
-    },
-    {
-      "title": "Gimenez Will Not Travel To Anfield (Sport TV; Superportistas, today)",
-      "category": "matches",
-      "detail": "Confirmed on Monday afternoon from Porto's clinical bulletin: Gimenez stays in Porto, treatment only on an ankle contusion from Santa Clara; Smalling is in conditioned integrated training and Vasco Sousa in conditioned training (Sport TV)."
-    },
-    {
-      "title": "Forest Away In The FA Cup Third Round (Premier League; Sky Sports, today)",
-      "category": "matches",
-      "detail": "Drawn on Monday evening: Nottingham Forest v Liverpool, one of six all-Premier League ties, with the round played between 8 and 11 January (Premier League) and the City Ground the venue (LFC Click)."
-    },
-    {
-      "title": "Two Porto B Players Called Up (Sport TV, today)",
-      "category": "matches",
-      "detail": "Named on Monday: Farioli adds midfielder João Teixeira and forward Eduardo Ferreira; Porto train at 10.30 on Tuesday, fly at 3pm, inspect Anfield at 6.45pm and hold their press conference at 7pm (Sport TV)."
-    },
-    {
-      "title": "The First Named Liverpool XIs (Premier League News Now; Khel Now, today)",
+      "title": "Gerrard Doubts The Mac Allister-Szoboszlai Pair (Mirror via AOL, today)",
       "category": "tactics",
-      "detail": "Published on Monday afternoon: both start Ngumoha on the left in place of Munoz and keep Isak; Premier League News Now has Tsimikas and Nyoni where Khel Now has Kerkez and Szoboszlai."
+      "detail": "Published early on Tuesday from The Overlap: Gerrard is 'not sure they're the right pair in a two for every game' and says Chelsea was Iraola's 'worst one so far'; Iraola's line is that there is 'a balance' between numbers forward and numbers back."
     },
     {
-      "title": "Aldridge: Isak Does Not Need A Rest (Liverpool Echo via Yahoo Sports, today)",
+      "title": "Iraola's Pre-Porto Press Conference (Liverpool FC, today)",
+      "category": "matches",
+      "detail": "Scheduled for 1.30pm GMT on Tuesday, with a player alongside him (Liverpool FC); this edition went to press before it, so Frimpong's and Gakpo's status still rests on Monday's reporting."
+    },
+    {
+      "title": "Cisse Rejects The Isak Comparisons (Liverpool Echo via Yahoo Sports, today)",
       "category": "general",
-      "detail": "Monday's Echo column: 'I'm not having this idea that Alexander Isak needs a rest'; Aldridge also says Iraola should have taken Barcola off before his red card."
+      "detail": "Published on Tuesday morning: asked whether Isak stands with Torres and Suarez, Djibril Cisse said 'No' and that he is 'not a big fan of that'; Isak is without a league goal in four."
     },
     {
-      "title": "Frimpong 'In The Balance' (Read Liverpool, today)",
-      "category": "injuries",
-      "detail": "Monday afternoon's list: his Porto availability depends on the next 24 to 48 hours; Gakpo more likely to be eased back carefully, Leeds his possible return; Leoni could make a matchday squad later this week."
-    },
-    {
-      "title": "Iraola: 'We Will Need More Players' (Goal, 1d ago)",
+      "title": "Wirtz Top Of The Form Chart (The False 9, today)",
       "category": "general",
-      "detail": "Relayed on Sunday from his post-Chelsea remarks: 'we will need more players for this round of games', with Mac Allister and Barcola banned for Leeds."
+      "detail": "Tuesday's FPL price changes took Wirtz up to £8.0m on a form rating of 9.2, the highest in the game, while 90,470 managers sold Isak, down to £9.4m."
+    },
+    {
+      "title": "Opta Makes Liverpool 61 Per Cent (Opta Analyst, 1d ago)",
+      "category": "matches",
+      "detail": "Published on Monday: 61.0 per cent Liverpool, 19.1 per cent Porto; Liverpool unbeaten in ten meetings, seven wins; Porto lost their first three league-phase games and won the next two."
+    },
+    {
+      "title": "Porto Travel With Gimenez Left At Home (Sport TV; World of Sports, 1d ago)",
+      "category": "matches",
+      "detail": "Reported on Monday night: of Farioli's three post-Azores worries, only Gimenez is injured; Porto fly on Tuesday and plan to visit the Forever 20 memorial to Diogo Jota and André Silva."
+    },
+    {
+      "title": "Anfield Record Against Porto's Away Record (The Stats Zone, 1d ago)",
+      "category": "matches",
+      "detail": "Monday evening's preview: Liverpool have won sixteen of their last seventeen Champions League games at Anfield; Porto have won one of twenty-five away games against English clubs in Europe."
+    },
+    {
+      "title": "Forest's £20m Mamardashvili Interest (GiveMeSport, 1d ago)",
+      "category": "transfers",
+      "detail": "Reported on Monday, relaying Alan Nixon: Nottingham Forest are prepared to pay £20 million for the reserve goalkeeper in January; unconfirmed, and nothing can happen before the window opens."
+    },
+    {
+      "title": "The Case For Nyoni (SportsJOE, 1d ago)",
+      "category": "tactics",
+      "detail": "Argued on Monday: after Chelsea, where Iraola said 'they were winning the duels', SportsJOE wants Nyoni in the middle against Porto, with Mac Allister banned for Leeds and Gravenberch out."
     }
   ],
   "sources": [
-    "Premier League",
-    "Hayters",
-    "The Thursday Times",
+    "Mirror via AOL",
+    "Liverpool FC",
+    "Opta Analyst",
     "Sport TV",
-    "Superportistas",
-    "Sky Sports",
-    "LFC Click",
-    "Premier League News Now",
-    "Khel Now",
+    "World of Sports",
+    "The L Files",
+    "ESPN",
     "Liverpool Echo via Yahoo Sports",
-    "Read Liverpool",
-    "Goal",
-    "ESPN"
+    "The False 9",
+    "The Stats Zone",
+    "GiveMeSport",
+    "SportsJOE"
   ]
 };
 // ─────────────────────────────────────────────────────────────────────────────
@@ -1469,7 +1476,7 @@ export const NEWS_DIGEST = {
 // next edition and then into the auditor's blind spot.
 
 export const OPPOSITION = {
-  "generatedAt": "2026-12-07T23:20:00Z",
+  "generatedAt": "2026-12-08T09:20:00Z",
   "opponent": "Porto",
   "shortName": "Porto",
   "fixture": {
@@ -1482,7 +1489,7 @@ export const OPPOSITION = {
   "manager": "Francesco Farioli (Portugoal; YSScores)",
   "formation": "4-3-3 (YSScores; ESPN, the XI at Santa Clara)",
   "leaguePosition": 1,
-  "summary": "Porto will arrive without Santiago Gimenez: the club's Monday bulletin, reported by Sport TV and Superportistas, says he will not travel to England and is having treatment on the ankle contusion he took at Santa Clara, the left ankle by the club's account where Record had reported the right. Farioli has called up two Porto B players, the midfielder João Teixeira and the forward Eduardo Ferreira, while Chris Smalling trains with the group on a conditioned basis and Vasco Sousa on his own (Sport TV). Martim Fernandes, Gabri Veiga and William Gomes are ready (Record). Saturday's 2-2 at Santa Clara, from two up, ended twelve straight league wins (Observador), though they remain top in Portugal. In Europe they are twenty-second on six points (Portugoal) and have never beaten Liverpool (Anfield Index via Yahoo Sports). The squad trains on Tuesday morning and flies at 3pm, with Farioli's press conference at Anfield at 7pm (Sport TV); no ruling, sanction or other off-field story about the club surfaced in this run's searches.",
+  "summary": "Porto are the travelling side today: they train on Tuesday morning, fly to England in the afternoon and hold Farioli's press conference at Anfield in the evening (Sport TV), with a stop planned at the Forever 20 memorial to Diogo Jota and André Silva (World of Sports). Of the three players Farioli worried about after the Azores, Veiga, William Gomes and Gimenez, only Gimenez is injured (Sport TV), and he stays at home; João Teixeira and Eduardo Ferreira come up from Porto B, Smalling and Vasco Sousa remain on the clinical bulletin. Saturday's 2-2 at Santa Clara ended twelve straight league wins (Observador), but they are still top in Portugal. In Europe Opta notes they lost their first three league-phase games and won the next two (Opta Analyst); they are twenty-second on six points (Portugoal), have won one of twenty-five away games against English clubs (The Stats Zone) and have never beaten Liverpool. No ruling, sanction or other off-field story about the club surfaced in this run's searches.",
   "shape": "Farioli's 4-3-3 at Santa Clara put a back four of Martim Fernandes, Bednarek, Kiwior and Zaidu in front of Diogo Costa, Rosario holding with Veiga and Froholdt beside him, and Pepe, Samu Aghehowa and William Gomes across the front, with Sainz on the bench (YSScores; ESPN). Portugoal's reading is a compact block that breaks quickly, which is the pattern that hurt Liverpool at Stamford Bridge, where Chelsea's third came from a turnover on halfway and a run down the right (beIN Sports).",
   "keyPlayers": [
     {
@@ -1523,7 +1530,7 @@ export const OPPOSITION = {
     "Samu",
     "William Gomes"
   ],
-  "predictedXISource": "The eleven that started at Santa Clara on 5 December (YSScores; ESPN), kept as the best guide because Record reported on Monday that Martim Fernandes, Veiga and William Gomes are all ready. Khel Now published a named Porto XI on Monday that differs in two places, Alberto Costa at right-back and Pietuszewski on the left in place of Martim Fernandes and William Gomes; it is noted here, not adopted. Gimenez, a substitute at Santa Clara, does not travel (Sport TV), so this eleven is unaffected.",
+  "predictedXISource": "The eleven that started at Santa Clara on 5 December (YSScores; ESPN), kept as the best guide because Record reported on Monday that Martim Fernandes, Veiga and William Gomes are all ready. Khel Now and Flashscore both published a Porto XI on Monday that differs in two places, Alberto Costa at right-back and Pietuszewski on the left in place of Martim Fernandes and William Gomes (Flashscore says William Gomes was hurt in the warm-up at Santa Clara and went off at half-time); noted here, not adopted, because Sport TV reported on Monday night that only Gimenez is actually injured. Gimenez, a substitute at Santa Clara, does not travel (Sport TV), so this eleven is unaffected.",
   "absentees": [
     {
       "name": "Santiago Gimenez",
@@ -1575,13 +1582,13 @@ export const OPPOSITION = {
       "note": "Taca de Portugal; through 3-1 on penalties (ESPN)."
     }
   ],
-  "liverpoolAngle": "Losing Gimenez (Sport TV) costs Porto a substitute, not a starter, so the threat is the one Portugoal describes: a compact block that breaks quickly, Veiga between the lines and William Gomes wide. That is aimed at the problem Liverpool showed at Stamford Bridge, out-numbered in midfield (Football365), held to 0.65 expected goals and opened up by a turnover and a run down the right for Chelsea's third (beIN Sports). The midfield goes into it without Gravenberch until after Christmas (Sports Mole), leaving Szoboszlai, Mac Allister and Nyoni, and the first named elevens split on which two of those start (Premier League News Now; Khel Now). The defensive risk this board marks critical stays: Van Dijk and Jacquet the first-choice pair once Araujo plays right-back, Gomez the senior cover, with Frimpong's return 'in the balance' (Read Liverpool). Endo and Chiesa are not on the Champions League list (SI, 4 Sep).",
+  "liverpoolAngle": "Gerrard's complaint on Tuesday, that Mac Allister and Szoboszlai may not be 'the right pair in a two for every game' (Mirror via AOL), points at the same place Porto are built to hit. Losing Gimenez (Sport TV) costs them a substitute, not a starter, so the threat is the one Portugoal describes: a compact block that breaks quickly, Veiga between the lines and William Gomes wide. That is aimed at the problem Liverpool showed at Stamford Bridge, out-numbered in midfield (Football365), held to 0.65 expected goals and opened up by a turnover and a run down the right for Chelsea's third (beIN Sports). The midfield goes into it without Gravenberch until after Christmas (Sports Mole), leaving Szoboszlai, Mac Allister and Nyoni, and the first named elevens split on which two of those start (Premier League News Now; Khel Now). The defensive risk this board marks critical stays: Van Dijk and Jacquet the first-choice pair once Araujo plays right-back, Gomez the senior cover, with Frimpong's return 'in the balance' (Read Liverpool). Endo and Chiesa are not on the Champions League list (SI, 4 Sep).",
   "modelLine": {
-    "source": "Dongqiudi (average of three statistical models)",
-    "liverpool": 39,
-    "draw": 27,
-    "opponent": 34,
-    "note": "Dongqiudi labels these statistical-model probabilities, not betting odds; its page title rounds them to 40-27-33, and the preview is undated, so it may predate Saturday's results. Fipster's AI model headline of 85 per cent contradicts the 39 per cent on its own page and is not used."
+    "source": "Opta Analyst (Opta supercomputer, published 7 December)",
+    "liverpool": 61.0,
+    "draw": 19.9,
+    "opponent": 19.1,
+    "note": "Opta publishes the Liverpool (61.0) and Porto (19.1) win probabilities; the draw figure is the arithmetic remainder, not a published number. This replaces Dongqiudi's undated 39-27-34 statistical-model line used in earlier editions. Betting-preview percentages (The Football Faithful) are not used."
   },
   "sources": [
     "News Minimalist",
@@ -1609,14 +1616,19 @@ export const OPPOSITION = {
     "Superportistas",
     "Khel Now",
     "Premier League News Now",
-    "Read Liverpool"
+    "Read Liverpool",
+    "Opta Analyst",
+    "The Stats Zone",
+    "World of Sports",
+    "Flashscore",
+    "Mirror via AOL"
   ]
 };
 export const FORM_TRENDS = {
-  "generatedAt": "2026-12-07T23:20:00Z",
+  "generatedAt": "2026-12-08T09:20:00Z",
   "competition": "PL",
   "played": 14,
-  "headline": "The numbers have not changed since Saturday, but Monday's argument was about the man at the end of them. Isak has started five games in fourteen days, a first in his top-flight career (Premier League News Now), and John Aldridge says he needs no rest (Liverpool Echo via Yahoo Sports); the cards say Liverpool's problem is conversion more than creation, twenty-one league goals from 23.92 expected, with 17.61 conceded against fifteen allowed in. Chelsea's 2.73 to 0.65 (beIN Sports) remains the one game in which the chances were not there at all. In Europe Liverpool have scored seventeen and conceded ten in five (Dongqiudi).",
+  "headline": "Tuesday's split verdict on the attack, Wirtz top of the fantasy form chart at 9.2 and Isak sold by 90,470 managers (The False 9), is the same split the cards show. Liverpool have twenty-one league goals from 23.92 expected and have conceded fifteen from 17.61, so the shortfall sits at the finishing end, and Isak has gone four league games without scoring (Liverpool Echo via Yahoo Sports). The one game in which the chances themselves dried up was Chelsea, 0.65 to 2.73 (beIN Sports), the match that started Gerrard's argument about the midfield (Mirror via AOL). Opta makes Liverpool 61 per cent to beat Porto (Opta Analyst).",
   "diagnosis": [
     {
       "label": "Out-numbered in midfield",
@@ -1982,12 +1994,13 @@ export const FORM_TRENDS = {
     "note": "Premier League only, fourteen games. xG for is 0.65 (Chelsea, beIN Sports) plus 2.79 (Sunderland, The False 9) plus 1.49 (Everton, ESPN) plus 4.38 (United, Opta Analyst) plus 2.73 (Newcastle) plus 1.61 (Forest) plus 0.53 (Ipswich) plus 1.13 (Fulham) plus 1.57 (Bournemouth) plus 0.86 (City) plus 1.51 (Brentford) plus 0.87 (Brighton) plus 1.15 (Arsenal) plus 2.65 (Palace); xG against is 2.73 plus 0.76 plus 0.71 plus 0.64 plus 1.43 plus 2.30 plus 0.72 plus 0.71 plus 0.76 plus 1.30 plus 0.85 plus 1.35 plus 0.96 plus 2.39. The Everton figures are ESPN's team-stats page, the Palace figures are The Transfer Hub's (2.39 being its 1.60 non-penalty figure plus its 0.79 for the penalty), the Brentford and Brighton figures are FotMob's, reported by SI, the City card's 1.30 is Sofascore's and the Arsenal card is LiveScore's; Opta's own figures replace them when published. Provenance caveat from 21 September stands: Opta's published season expected-goals-against figure through five games was 6.12 rather than the 5.92 those per-match cards summed to. Champions League and Carabao Cup cards are shown but not aggregated. First-half splits exist only for Forest and City among the league cards (and for the Tottenham Carabao Cup card) and are not aggregated."
   },
   "optaFacts": [
-    "Isak started five games in fourteen days before Porto, the first time he has done so as a top-flight player (Premier League News Now; Brit Brief).",
-    "Liverpool's FA Cup third-round tie is Nottingham Forest v Liverpool, one of six all-Premier League ties, played between 8 and 11 January (Premier League).",
-    "Porto have called up two Porto B players, midfielder João Teixeira and forward Eduardo Ferreira, for Anfield (Sport TV).",
-    "Gakpo has missed Liverpool's last five matches with a calf injury from international duty (Sports Mole)."
+    "Liverpool have won seven and drawn three of their ten previous meetings with Porto (Opta Analyst).",
+    "Liverpool have won sixteen of their last seventeen Champions League games at Anfield (The Stats Zone).",
+    "Porto have won one of their twenty-five away games against English clubs in UEFA competition, drawing three and losing twenty-one (The Stats Zone).",
+    "Wirtz's FPL form rating of 9.2 is the highest in the game going into Gameweek 15 (The False 9)."
   ],
   "sources": [
+    "Mirror via AOL",
     "The Stats Zone",
     "Marca via CaughtOffside",
     "RotoWire",
@@ -2128,8 +2141,8 @@ export const FORM_TRENDS = {
   ]
 };
 export const SQUAD_LOAD = {
-  "generatedAt": "2026-12-07T23:20:00Z",
-  "headline": "Monday evening's question is selection, not injury. The first named elevens for Porto both bring Ngumoha in on the left for Munoz and keep Isak despite five starts in fourteen days (Premier League News Now; Khel Now), and they split between Kerkez and Tsimikas and between Szoboszlai and Nyoni. Frimpong's return from illness is 'in the balance' (Read Liverpool); Gakpo is a major doubt, Gravenberch out until after Christmas (Sports Mole). Mac Allister and Barcola play Porto and miss Leeds, Endo and Chiesa cannot play in Europe (SI, 4 Sep), and the squad stays closed until January.",
+  "generatedAt": "2026-12-08T09:20:00Z",
+  "headline": "The midfield is where the closed squad pinches hardest this week. Gerrard doubts Mac Allister and Szoboszlai as a pair for every game (Mirror via AOL), but with Gravenberch out until after Christmas (Sports Mole) and Endo not on the Champions League list (SI, 4 Sep), Nyoni is the first alternative for Porto, McConnell the next, and Mac Allister then misses Leeds. Iraola's 1.30pm press conference (Liverpool FC) should settle Frimpong, 'in the balance' after illness (Read Liverpool), and Gakpo, a major doubt. Nothing can be added until January.",
   "minutesNote": "Premier League minutes are not published here yet. Fourteen league games, five Champions League games and two Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated; FPL percentages are quoted as the site publishes them, via The False 9.",
   "unavailable": [
     {
@@ -2419,13 +2432,13 @@ export const SQUAD_LOAD = {
   ]
 };
 export const SEASON_PROJECTION = {
-  "generatedAt": "2026-12-07T23:20:00Z",
+  "generatedAt": "2026-12-08T09:20:00Z",
   "played": 14,
   "points": 25,
   "pointsPerGame": 1.79,
   "projectedPoints": 68,
   "projectedFinish": "Exactly on Champions League par on current pace; third, two behind City, six behind Arsenal and a point above Brighton",
-  "headline": "Monday evening adds a fixture rather than a result: Forest away in the FA Cup in January (Premier League). The league pace is unchanged, twenty-five from fourteen (ESPN), 1.79 a game and sixty-eight over a season, level with the historical Champions League par. Brighton are a point behind and Leeds, Saturday's visitors, two, so the margin either side of fourth is still a single result, and fourteen games remain a small sample.",
+  "headline": "Nothing moves in the league until Saturday, so the pace Liverpool carry into Porto is the one they left Stamford Bridge with: twenty-five from fourteen (ESPN), 1.79 a game, sixty-eight over a season, level with the historical Champions League par. A point covers third to fourth and two covers third to fifth, which is why Leeds at Anfield matters more to this projection than anything that happens on Wednesday. Fourteen games is still a small sample.",
   "thresholds": [
     {
       "label": "Champions League (top 4)",
@@ -2503,7 +2516,7 @@ export const SEASON_PROJECTION = {
       "difficulty": "easy"
     }
   ],
-  "runInVerdict": "The next two league games are at Anfield: Leeds on Saturday, without Mac Allister and Barcola (dave.sport), and Tottenham a week later, before Hull away on Boxing Day. Three wins from Leeds, Tottenham and Hull would make thirty-four from seventeen, a seventy-six-point pace; two wins and a draw thirty-two and seventy-two; a Leeds defeat with two wins thirty-one and sixty-nine, barely above the par. Villa, Coventry and Sunderland follow by 5 January, and the FA Cup trip to Forest comes on the weekend after (Premier League).",
+  "runInVerdict": "Porto is the last game before the league resumes at Anfield, Leeds on Saturday without Mac Allister and Barcola (dave.sport), Tottenham a week later and then Hull away on Boxing Day. Three wins from Leeds, Tottenham and Hull would make thirty-four from seventeen, a seventy-six-point pace; two wins and a draw thirty-two and seventy-two; a Leeds defeat with two wins thirty-one and sixty-nine, barely above the par. Villa, Coventry and Sunderland follow by 5 January, and the FA Cup trip to Forest comes on the weekend after (Premier League).",
   "sources": [
     "ESPN",
     "SI",
