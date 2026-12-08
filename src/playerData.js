@@ -14,7 +14,7 @@
 export const PLAYERS = [
   // ── Goalkeepers ───────────────────────────────────────────────────────────
   {
-    id: 1, name: "Alisson Becker", number: 1, position: "GK", nationality: "🇧🇷 Brazil", age: 34, appearances: 32, goals: 0, assists: 0, cleanSheets: 10, xG: 0, tacklesPer90: 0, passCompletion: 82, progressiveCarries: 0.2, form: 6.5, status: "fit", injuryNote: "Tue Dec 8, morning - Fit; the eleven Opta favours at 61 per cent starts with him, though GiveMeSport argued on Monday for a European night for Mamardashvili.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8amq961757087569.png",
+    id: 1, name: "Alisson Becker", number: 1, position: "GK", nationality: "🇧🇷 Brazil", age: 34, appearances: 32, goals: 0, assists: 0, cleanSheets: 10, xG: 0, tacklesPer90: 0, passCompletion: 82, progressiveCarries: 0.2, form: 6.5, status: "fit", injuryNote: "Tue Dec 8, morning - Fit; in every named Porto XI, though GiveMeSport argued on Monday for a European night for Mamardashvili.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8amq961757087569.png",
     physical: { height: 191, weight: 91, pace: 48, acceleration: 45, sprintSpeed: 50 },
     career: [
       { years: "2008-2013", club: "Internacional", fee: null, type: "youth" },
@@ -1358,7 +1358,7 @@ export const DISPATCHES = [
     "byline": "Mirror via AOL / SportsJOE",
     "dateline": "Anfield · 8 December",
     "category": "Tactics",
-    "body": "The eve of Porto opened with a former captain doubting the midfield. Steven Gerrard, on The Overlap, said of Mac Allister and Szoboszlai: 'I'm just not sure they're the right pair in a two for every game,' and called Stamford Bridge Iraola's 'worst one so far' (Mirror via AOL, Tuesday). Iraola's own defence of the shape was about balance, that Liverpool cannot go from sending people forward to keeping everyone back. SportsJOE had already made the case for Trey Nyoni on Monday. Gravenberch has no date and Mac Allister misses Leeds, so Wednesday may answer Gerrard by necessity rather than by choice."
+    "body": "The eve of Porto opened with a former captain doubting the midfield. Steven Gerrard, on The Overlap, said of Mac Allister and Szoboszlai: 'I'm just not sure they're the right pair in a two for every game,' and called Stamford Bridge Iraola's 'worst one so far' (Mirror via AOL, Tuesday). Iraola's own defence of the shape was about balance, that Liverpool cannot go from sending people forward to keeping everyone back. SportsJOE had already made the case for Trey Nyoni on Monday. Gravenberch has no date and Mac Allister misses Leeds, so Saturday may answer Gerrard by necessity rather than by choice."
   },
   {
     "n": "02",
@@ -1390,12 +1390,12 @@ export const DISPATCHES = [
     "byline": "GiveMeSport / The L Files",
     "dateline": "Liverpool · 7 December",
     "category": "Transfers",
-    "body": "Giorgi Mamardashvili has spent the autumn behind Alisson, and GiveMeSport, relaying Alan Nixon, says Nottingham Forest are prepared to pay £20 million for him in January. Nothing has been offered or confirmed, and the window is shut for three more weeks. The argument made on Monday was that a European night is the place to remind people he exists; Alisson's contract runs out at the end of the season. Elsewhere the club's quieter business went on: the Forever Reds Christmas lunch raised more than £77,000, The L Files reported, on the same day the 1892 Holdings stake was approved."
+    "body": "Giorgi Mamardashvili has spent the autumn behind Alisson, and GiveMeSport, relaying Alan Nixon, says Nottingham Forest are prepared to pay £20 million for him in January. Nothing has been offered or confirmed, and the window is shut for three more weeks. The argument made on Monday was that a European night is the place to remind people he exists; Alisson's contract runs out at the end of the season, GiveMeSport notes. Elsewhere the club's quieter business went on: the Forever Reds Christmas lunch raised more than £77,000, The L Files reported, on the same day the 1892 Holdings stake was approved."
   }
 ];
 export const NEWS_DIGEST = {
   "generatedAt": "2026-12-08T09:20:00Z",
-  "summary": "Tuesday morning, 8 December, the eve of Porto at Anfield: Steven Gerrard has questioned the midfield Iraola is likely to pick, saying of Mac Allister and Szoboszlai, 'I'm just not sure they're the right pair in a two for every game,' and calling the 3-0 at Chelsea Iraola's 'worst one so far' (Mirror via AOL). Iraola faces the press at 1.30pm GMT (Liverpool FC), and the Opta supercomputer makes Liverpool 61.0 per cent favourites, Porto 19.1 (Opta Analyst). Porto fly in this afternoon without Santiago Gimenez, two Porto B players called up and a stop planned at the Forever 20 memorial (Sport TV; World of Sports). Monday's confirmation that 1892 Holdings' minority stake has regulatory approval still frames the week off the pitch (The L Files), and Liverpool remain third on twenty-five, a point above Brighton (ESPN).",
+  "summary": "Tuesday morning, 8 December, the eve of Porto at Anfield: Steven Gerrard has questioned the midfield Iraola is likely to pick, saying of Mac Allister and Szoboszlai, 'I'm just not sure they're the right pair in a two for every game,' and calling the 3-0 at Chelsea Iraola's 'worst one so far' (Mirror via AOL). Iraola faces the press at 1.30pm GMT (Liverpool FC), and the Opta supercomputer makes Liverpool 61.0 per cent favourites, Porto 19.1 (Opta Analyst). Porto fly in this afternoon and plan a stop at the Forever 20 memorial to Diogo Jota and André Silva, Santiago Gimenez left at home (World of Sports; Sport TV). Monday's confirmation that 1892 Holdings' minority stake has regulatory approval still frames the week off the pitch (The L Files), and Liverpool remain third on twenty-five, a point above Brighton (ESPN).",
   "keyTopics": [
     {
       "title": "Gerrard Doubts The Mac Allister-Szoboszlai Pair (Mirror via AOL, today)",
@@ -2142,7 +2142,7 @@ export const FORM_TRENDS = {
 };
 export const SQUAD_LOAD = {
   "generatedAt": "2026-12-08T09:20:00Z",
-  "headline": "The midfield is where the closed squad pinches hardest this week. Gerrard doubts Mac Allister and Szoboszlai as a pair for every game (Mirror via AOL), but with Gravenberch out until after Christmas (Sports Mole) and Endo not on the Champions League list (SI, 4 Sep), Nyoni is the first alternative for Porto, McConnell the next, and Mac Allister then misses Leeds. Iraola's 1.30pm press conference (Liverpool FC) should settle Frimpong, 'in the balance' after illness (Read Liverpool), and Gakpo, a major doubt. Nothing can be added until January.",
+  "headline": "The midfield is where the closed squad pinches hardest this week. Gerrard doubts Mac Allister and Szoboszlai as a pair for every game (Mirror via AOL), but with Gravenberch out until after Christmas (Sports Mole) and Endo not on the Champions League list (SI, 4 Sep), Nyoni is the first alternative for Porto, and Mac Allister then misses Leeds. Iraola's 1.30pm press conference (Liverpool FC) should settle Frimpong, 'in the balance' after illness (Read Liverpool), and Gakpo, a major doubt. Nothing can be added until January.",
   "minutesNote": "Premier League minutes are not published here yet. Fourteen league games, five Champions League games and two Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated; FPL percentages are quoted as the site publishes them, via The False 9.",
   "unavailable": [
     {

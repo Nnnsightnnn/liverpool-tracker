@@ -611,7 +611,7 @@ function CoverView({ onJump }) {
               yet (Mirror via AOL). Iraola answers questions at 1.30pm, with Frimpong's illness and Gakpo's fitness still unresolved.
               Porto fly in this afternoon without Santiago Gimenez and will stop, on their way, at the memorial to Diogo Jota and
               his brother. Opta makes Liverpool sixty-one per cent favourites; the Anfield record says sixteen wins in seventeen.
-              The numbers like Wednesday more than Saturday did. The midfield has one night to agree with them.
+              The numbers like Wednesday more than Stamford Bridge did. The midfield has one night to agree with them.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,

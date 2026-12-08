@@ -286,7 +286,7 @@ export const FORMATIONS = {
 // Sat Dec 5 (morning, matchday): all 27 refreshed for the Saturday-morning XIs (The Standard via KhanList; Brit Brief; Anfield Index via Yahoo Sports) and beIN Sports' Opta numbers.
 // Sun Dec 6 (evening): all 27 refreshed for Van Dijk's Barcola comments (Futbol Chronicle via Yahoo Sports), Iraola's post-match count (Goal via Yahoo Sports) and Porto's Sunday medical news (Dia de Jogo; Bola na Rede).
 export const PLAYER_EVIDENCE = {
-  1:  "In goal in all four named XIs",
+  1:  "In goal in every named XI",
   2:  "Forest £20m link (GiveMeSport)",
   3:  "LCB in every named Porto XI",
   5:  "Senior CB cover · AI's RB",
@@ -305,11 +305,11 @@ export const PLAYER_EVIDENCE = {
   22: "Questionable · Leeds earliest",
   23: "No league goal in four",
   24: "Achilles · mid-January",
-  25: "In three of four named XIs",
+  25: "In four of five named XIs",
   26: "Domestic registration only",
   27: "Third choice in goal",
   28: "Wide in Stats Zone, Flashscore",
-  29: "RB in four of four XIs",
+  29: "RB in four of five named XIs",
   30: "Plays Porto · banned for Leeds",
   31: "Only other senior nine",
   32: "Alternative at left-back",
@@ -600,11 +600,11 @@ export const SLOT_CONFIDENCE = {
 export const SLOT_RATIONALE = {
   LB: "Tue Dec 8, morning - Kerkez, at left-back in The Stats Zone's and Flashscore's XIs as well as Khel Now's; Tsimikas the alternative. Medium.",
   LCB: "Tue Dec 8, morning - Van Dijk, captain and the fixed point at left centre-back in every published XI. High.",
-  RCB: "Tue Dec 8, morning - Jacquet, beside Van Dijk in all four named XIs; Gomez the senior cover. High.",
-  RB: "Tue Dec 8, morning - Araujo, right-back in all four named XIs while Frimpong is listed doubtful with illness (The Stats Zone); Iraola's 1.30pm press conference may change it. Medium.",
+  RCB: "Tue Dec 8, morning - Jacquet, in every named XI; Gomez the senior cover. High.",
+  RB: "Tue Dec 8, morning - Araujo, right-back in four of five named XIs (Anfield Index has Gomez) while Frimpong is listed doubtful with illness (The Stats Zone); Iraola's 1.30pm press conference may change it. Medium.",
   LDM: "Tue Dec 8, morning - Szoboszlai, in three of the four named pivots; Gerrard's Tuesday doubt about him and Mac Allister as a pair (Mirror via AOL) is the case for Nyoni. Medium.",
   RDM: "Tue Dec 8, morning - Mac Allister, in three of four XIs; Flashscore picks Nyoni beside Szoboszlai instead, and Mac Allister misses Leeds either way. Medium.",
-  LAM: "Tue Dec 8, morning - Ngumoha, in three of four named XIs (The Stats Zone, Khel Now, Premier League News Now); Munoz starts wide in The Stats Zone's and Flashscore's. Medium.",
+  LAM: "Tue Dec 8, morning - Ngumoha, in four of five named XIs (all but Flashscore's); Munoz starts wide in The Stats Zone's and Flashscore's. Medium.",
   CAM: "Tue Dec 8, morning - Wirtz, the ten in every XI and top of the FPL form chart at 9.2 (The False 9). High.",
   RAM: "Tue Dec 8, morning - Barcola, in three of four XIs before his Leeds ban; The Stats Zone uses Munoz and Ngumoha wide instead. Medium.",
   ST: "Tue Dec 8, morning - Isak, in every XI but Anfield Index's, without a league goal in four (Liverpool Echo via Yahoo Sports); Koumas the alternative. Medium.",
@@ -634,6 +634,6 @@ export const ALTERNATIVES = {
 export const PREDICTION_NOTE = {
   level: "Medium",
   generated_at: "2026-12-08T09:20:00Z",
-  reason: "Tue Dec 8, morning. Four named XIs now: Khel Now's matches this sheet, Premier League News Now's differs at left-back and in the pivot, The Stats Zone's at right wing (Munoz for Barcola) and Flashscore's in the pivot (Nyoni) and on the left (Munoz). Ten of the eleven started at Chelsea. Iraola speaks at 1.30pm GMT (Liverpool FC), before which Frimpong and Gakpo remain doubts, so the chip stays Medium.",
+  reason: "Tue Dec 8, morning. Five named XIs now, Anfield Index's the outlier (Gomez, Tsimikas, Koumas); of the other four, Khel Now's matches this sheet, Premier League News Now's differs at left-back and in the pivot, The Stats Zone's at right wing (Munoz for Barcola) and Flashscore's in the pivot (Nyoni) and on the left (Munoz). Ten of the eleven started at Chelsea. Iraola speaks at 1.30pm GMT (Liverpool FC), before which Frimpong and Gakpo remain doubts, so the chip stays Medium.",
 };
 
