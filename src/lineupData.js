@@ -82,14 +82,15 @@ export const FORMATIONS = {
     // Sat Dec 5 (morning, matchday): no personnel change; every Saturday-morning XI read (The Standard; Brit Brief; Anfield Index via Yahoo Sports) names these eleven.
     // Sat Dec 5 (evening): Chelsea played, Liverpool lost 3-0. Re-pointed at PORTO AT HOME (UCL, Wed 9 Dec, 8pm GMT) on the eleven that started at Stamford Bridge (Liverpool FC):
     //   ONE change from the morning sheet, Munoz for Ngumoha on the left. Mac Allister and Barcola are banned for Leeds, not for Europe. No Porto-week preview yet; confidence Low.
+    // Tue Dec 8 (evening): TWO personnel changes to match all three Tuesday XIs (The False 9; Evening Standard via Yahoo Sports; Brit Brief): Tsimikas for Kerkez, Nyoni for Szoboszlai.
     defaultXI: {
       GK: 1, // Alisson (seven saves at Chelsea, Goal)
-      LB: 7, // Kerkez (started at Chelsea, Liverpool FC)
+      LB: 32, // Tsimikas (left-back in all three Tuesday XIs)
       LCB: 3, // Van Dijk
       RCB: 11, // Jacquet
       RB: 29, // Araujo (started at Chelsea; Frimpong a minor doubt, Sports Mole 7 Dec)
       LCM: 13, // Mac Allister (banned for Leeds only, The False 9)
-      CM: 15, // Szoboszlai
+      CM: 20, // Nyoni (beside Mac Allister in all three Tuesday XIs; Iraola named him as an option, Liverpool FC)
       RCM: 18, // Wirtz
       LW: 25, // Ngumoha (left wing in Premier League News Now's and Khel Now's Monday XIs; Munoz the alternative)
       ST: 23, // Isak
@@ -155,13 +156,15 @@ export const FORMATIONS = {
     // Sat Dec 5 (morning, matchday): no personnel change; The Standard (via KhanList), Brit Brief and Anfield Index (via Yahoo Sports) all name this exact 4-2-3-1.
     // Sat Dec 5 (evening): Chelsea played, Liverpool lost 3-0. Re-pointed at PORTO AT HOME (UCL, Wed 9 Dec, 8pm GMT) on the eleven that started at Stamford Bridge
     //   (Liverpool FC): Munoz for Ngumoha at LAM. Endo and Chiesa are not on the Champions League list (SI, 4 Sep). No Porto-week preview yet; overall Low.
+    // Tue Dec 8 (evening): after Iraola's presser, TWO personnel changes to match all three Tuesday XIs (The False 9; Evening Standard via Yahoo Sports; Brit Brief):
+    //   Tsimikas for Kerkez at LB, Nyoni for Szoboszlai at LDM. RB stays Araujo (two of three; The False 9 has Gomez). Gakpo trained Tuesday, not in any XI.
     defaultXI: {
       GK: 1, // Alisson (seven saves at Chelsea, Goal)
-      LB: 7, // Kerkez (started at Chelsea, Liverpool FC)
+      LB: 32, // Tsimikas (all three Tuesday XIs)
       LCB: 3, // Van Dijk
       RCB: 11, // Jacquet
-      RB: 29, // Araujo (started at Chelsea; Frimpong ill)
-      LDM: 15, // Szoboszlai
+      RB: 29, // Araujo (Evening Standard; Brit Brief; Frimpong back for the MD-1 session, Liverpool FC)
+      LDM: 20, // Nyoni (all three Tuesday XIs pair him with Mac Allister)
       RDM: 13, // Mac Allister (banned for Leeds, eligible for Porto)
       LAM: 25, // Ngumoha (both named Monday XIs; Munoz started at Chelsea)
       CAM: 18, // Wirtz
@@ -207,14 +210,15 @@ export const FORMATIONS = {
     // Thu 3 Dec (evening): unchanged; Araujo still a suspected hamstring (Football365), Gomez inside by elimination.
     // Sat 5 Dec (morning, matchday): unchanged; Araujo inside, Frimpong at wing-back, the Saturday previews' players otherwise.
     // Sat 5 Dec (evening): re-pointed at Porto at home (UCL); Munoz left for Ngumoha, as at Chelsea. Araujo to wing-back and Gomez inside, Frimpong doubtful after missing Chelsea ill (auditor fix).
+    // Tue 8 Dec (evening): Tsimikas for Kerkez at LWB and Nyoni for Szoboszlai, matching the back-four shapes and Tuesday's three XIs.
     defaultXI: {
       GK: 1, // Alisson
       LCB: 3, // Van Dijk
       CCB: 11, // Jacquet
       RCB: 5, // Gomez (inside so Araujo can play wing-back, as at right-back at Chelsea)
-      LWB: 7, // Kerkez
+      LWB: 32, // Tsimikas
       LCM: 13, // Mac Allister
-      RCM: 15, // Szoboszlai
+      RCM: 20, // Nyoni
       RWB: 29, // Araujo (Frimpong doubtful, illness)
       LW: 25, // Ngumoha (Mon 7 Dec evening, both named XIs)
       ST: 23, // Isak
@@ -286,33 +290,33 @@ export const FORMATIONS = {
 // Sat Dec 5 (morning, matchday): all 27 refreshed for the Saturday-morning XIs (The Standard via KhanList; Brit Brief; Anfield Index via Yahoo Sports) and beIN Sports' Opta numbers.
 // Sun Dec 6 (evening): all 27 refreshed for Van Dijk's Barcola comments (Futbol Chronicle via Yahoo Sports), Iraola's post-match count (Goal via Yahoo Sports) and Porto's Sunday medical news (Dia de Jogo; Bola na Rede).
 export const PLAYER_EVIDENCE = {
-  1:  "In goal in every named XI",
-  2:  "Forest £20m link (GiveMeSport)",
-  3:  "LCB in every named Porto XI",
-  5:  "Senior CB cover · AI's RB",
-  7:  "LB in Stats Zone, Flashscore XIs",
-  8:  "Knee · U21 minutes next",
-  9:  "Ill · doubt (Stats Zone)",
-  10: "Knee · Spurs 19 Dec target",
+  1:  "Talks open · 'my will is to stay'",
+  2:  "Reserve · Forest link unconfirmed",
+  3:  "LCB in all three Tuesday XIs",
+  5:  "False 9's RB · senior CB cover",
+  7:  "Benched in Tuesday's XIs",
+  8:  "Knee · still in recovery",
+  9:  "Back for MD-1 session · doubt",
+  10: "Knee · an hour for the U21s",
   11: "Beside Van Dijk in every XI",
   12: "On loan at Levante",
-  13: "Porto only · Gerrard doubts pair",
-  14: "Heel · Boxing Day at earliest",
-  15: "In every pivot but one",
-  17: "Off the UCL list",
-  18: "FPL form 9.2 · the ten",
-  20: "Flashscore's pivot pick",
-  22: "Questionable · Leeds earliest",
-  23: "No league goal in four",
-  24: "Achilles · mid-January",
-  25: "In four of five named XIs",
-  26: "Domestic registration only",
+  13: "Plays Porto · banned for Leeds",
+  14: "Heel · not training (Iraola)",
+  15: "Out of all three Tuesday XIs",
+  17: "Ineligible in Europe",
+  18: "The ten in every XI",
+  20: "In all three Tuesday pivots",
+  22: "Trained Tuesday · could feature",
+  23: "Leads the line in every XI",
+  24: "Achilles · setback reported",
+  25: "Wide in all three Tuesday XIs",
+  26: "Ineligible in Europe",
   27: "Third choice in goal",
-  28: "Wide in Stats Zone, Flashscore",
-  29: "RB in four of five named XIs",
+  28: "Off Tuesday's three XIs",
+  29: "RB in two of three XIs",
   30: "Plays Porto · banned for Leeds",
   31: "Only other senior nine",
-  32: "Alternative at left-back",
+  32: "LB in all three Tuesday XIs",
 };
 // Default formation when entering the view: the 4-2-3-1 Iraola has used in every league game,
 // now pointed at Manchester City at home on Sunday 11 October, 4.30pm at Anfield. This is no
@@ -577,19 +581,20 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 // Sat Dec 5 (morning): GK, LDM, RDM, LAM, RAM Medium to High; every Saturday-morning XI read names the same eleven in the same slots.
 // Sat Dec 5 (evening): re-pointed at Porto (UCL, Wed 9 Dec) after Chelsea 3-0 Liverpool. No preview yet: LB, RB, RDM, RAM, ST High to Medium, LAM High to Low (Munoz or Ngumoha).
 // Mon Dec 7 (evening): first named XIs (Khel Now; Premier League News Now): LDM High to Medium (split Szoboszlai/Nyoni), RDM Medium to High, LAM Low to Medium (Ngumoha in), RAM Medium to High.
+// Tue Dec 8 (evening): three Tuesday XIs agree everywhere but RB: LB Medium to High (Tsimikas), LDM Medium to High (Nyoni), RDM Medium to High, LAM, RAM Medium to High; RB stays Medium; ST Medium to High.
 // Tue Dec 8 (morning): two more named XIs (The Stats Zone; Flashscore): RDM High to Medium (Flashscore pairs Szoboszlai with Nyoni), RAM High to Medium (The Stats Zone omits Barcola). No personnel change.
 export const SLOT_CONFIDENCE = {
   GK: "High",
-  LB: "Medium",
+  LB: "High",
   LCB: "High",
   RCB: "High",
   RB: "Medium",
-  LDM: "Medium",
-  RDM: "Medium",
-  LAM: "Medium",
+  LDM: "High",
+  RDM: "High",
+  LAM: "High",
   CAM: "High",
-  RAM: "Medium",
-  ST: "Medium",
+  RAM: "High",
+  ST: "High",
 };
 
 
@@ -598,16 +603,16 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, is the target.
 export const SLOT_RATIONALE = {
-  LB: "Tue Dec 8, morning - Kerkez, at left-back in The Stats Zone's and Flashscore's XIs as well as Khel Now's; Tsimikas the alternative. Medium.",
-  LCB: "Tue Dec 8, morning - Van Dijk, captain and the fixed point at left centre-back in every published XI. High.",
-  RCB: "Tue Dec 8, morning - Jacquet, in every named XI; Gomez the senior cover. High.",
-  RB: "Tue Dec 8, morning - Araujo, right-back in four of five named XIs (Anfield Index has Gomez) while Frimpong is listed doubtful with illness (The Stats Zone); Iraola's 1.30pm press conference may change it. Medium.",
-  LDM: "Tue Dec 8, morning - Szoboszlai, in three of the four named pivots; Gerrard's Tuesday doubt about him and Mac Allister as a pair (Mirror via AOL) is the case for Nyoni. Medium.",
-  RDM: "Tue Dec 8, morning - Mac Allister, in three of four XIs; Flashscore picks Nyoni beside Szoboszlai instead, and Mac Allister misses Leeds either way. Medium.",
-  LAM: "Tue Dec 8, morning - Ngumoha, in four of five named XIs (all but Flashscore's); Munoz starts wide in The Stats Zone's and Flashscore's. Medium.",
-  CAM: "Tue Dec 8, morning - Wirtz, the ten in every XI and top of the FPL form chart at 9.2 (The False 9). High.",
-  RAM: "Tue Dec 8, morning - Barcola, in three of four XIs before his Leeds ban; The Stats Zone uses Munoz and Ngumoha wide instead. Medium.",
-  ST: "Tue Dec 8, morning - Isak, in every XI but Anfield Index's, without a league goal in four (Liverpool Echo via Yahoo Sports); Koumas the alternative. Medium.",
+  LB: "Tue Dec 8, evening - Tsimikas, the left-back in all three of Tuesday's XIs (The False 9; Evening Standard via Yahoo Sports; Brit Brief); Kerkez, who started at Chelsea, the alternative. High.",
+  LCB: "Tue Dec 8, evening - Van Dijk, unchanged in every Tuesday XI. High.",
+  RCB: "Tue Dec 8, evening - Jacquet, beside Van Dijk in all three Tuesday XIs; Gomez the senior cover. High.",
+  RB: "Tue Dec 8, evening - Araujo, as in the Evening Standard's and Brit Brief's XIs; The False 9 prefers Gomez, and Frimpong was back for the matchday-minus-one session (Liverpool FC). Medium.",
+  LDM: "Tue Dec 8, evening - Nyoni, in all three Tuesday pivots, and named by Iraola as a young option (Liverpool FC); Szoboszlai the alternative. High.",
+  RDM: "Tue Dec 8, evening - Mac Allister, free for Porto and banned for Leeds; Iraola would like him 'at the weekend but it is not going to be possible' (Liverpool FC). High.",
+  LAM: "Tue Dec 8, evening - Ngumoha, wide in all three Tuesday XIs; Gakpo trained on Tuesday and could be available (Liverpool FC). High.",
+  CAM: "Tue Dec 8, evening - Wirtz, the ten in every Tuesday XI. High.",
+  RAM: "Tue Dec 8, evening - Barcola, in all three Tuesday XIs; the Evening Standard says it 'makes sense to start the Frenchman' before his Leeds ban. High.",
+  ST: "Tue Dec 8, evening - Isak, leading the line in all three Tuesday XIs; Koumas the alternative. High.",
 };
 
 // ─── Alternatives per slot ──────────────────────────────────────────────────
@@ -616,24 +621,23 @@ export const SLOT_RATIONALE = {
 // 4-2-3-1 (the season-closing baseline shape).
 export const ALTERNATIVES = {
   GK:  [{ playerId: 2, reason: "Mamardashvili · No. 2" }, { playerId: 27, reason: "Woodman · third-choice" }],
-  LB:  [{ playerId: 32, reason: "Tsimikas · PLNN's pick" }],
+  LB:  [{ playerId: 7, reason: "Kerkez · started at Chelsea" }],
   LCB: [{ playerId: 5, reason: "Gomez · senior cover" }],
   RCB: [{ playerId: 5, reason: "Gomez · senior cover" }],
-  RB:  [{ playerId: 5, reason: "Gomez · on at 83' at Chelsea" }, { playerId: 9, reason: "Frimpong · if over his illness" }],
-  LDM: [{ playerId: 20, reason: "Nyoni · PLNN's pick" }],
-  RDM: [{ playerId: 20, reason: "Nyoni · likely Leeds starter" }],
-  LAM: [{ playerId: 28, reason: "Munoz · started at Chelsea" }],
-  CAM: [{ playerId: 20, reason: "Nyoni · if Wirtz is rested" }],
+  RB:  [{ playerId: 5, reason: "Gomez · The False 9's pick" }, { playerId: 9, reason: "Frimpong · back for MD-1 session" }],
+  LDM: [{ playerId: 15, reason: "Szoboszlai · started at Chelsea" }],
+  RDM: [{ playerId: 15, reason: "Szoboszlai · the Leeds starter" }],
+  LAM: [{ playerId: 22, reason: "Gakpo · trained Tuesday" }, { playerId: 28, reason: "Munoz · started at Chelsea" }],
+  CAM: [{ playerId: 15, reason: "Szoboszlai · if Wirtz is rested" }],
   RAM: [{ playerId: 28, reason: "Munoz · either flank" }],
-  ST:  [{ playerId: 31, reason: "Koumas · Anfield Index's nine" }],
+  ST:  [{ playerId: 31, reason: "Koumas · the only other nine" }],
 };
 
 // ─── Prediction confidence & metadata ───────────────────────────────────────
 // Overall confidence chip shown above the pitch. Enriched with predictor
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
-  level: "Medium",
-  generated_at: "2026-12-08T09:20:00Z",
-  reason: "Tue Dec 8, morning. Five named XIs now, Anfield Index's the outlier (Gomez, Tsimikas, Koumas); of the other four, Khel Now's matches this sheet, Premier League News Now's differs at left-back and in the pivot, The Stats Zone's at right wing (Munoz for Barcola) and Flashscore's in the pivot (Nyoni) and on the left (Munoz). Ten of the eleven started at Chelsea. Iraola speaks at 1.30pm GMT (Liverpool FC), before which Frimpong and Gakpo remain doubts, so the chip stays Medium.",
+  level: "High",
+  generated_at: "2026-12-08T21:20:00Z",
+  reason: "Tue Dec 8, evening. After Iraola's presser, three named XIs (The False 9; Evening Standard via Yahoo Sports; Brit Brief) agree on ten slots and split only at right-back (Araujo or Gomez); two changes from Chelsea, Tsimikas and Nyoni in for Kerkez and Szoboszlai. Gakpo trained on Tuesday and could be available, Frimpong was back for the final session, Gravenberch is out (Liverpool FC).",
 };
-

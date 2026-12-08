@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Tuesday morning, the eve of Porto, and the argument is about the middle of the pitch: Gerrard doubts the Mac
-          Allister and Szoboszlai pairing, and Iraola speaks at 1.30pm. Liverpool, third on twenty-five, host Porto tomorrow
-          night at eight and Leeds on Saturday, and need the midfield to hold for both.
+          Tuesday evening, and the goalkeeper has spoken first: Alisson, out of contract in the summer, says his will is to
+          stay and that the talks are under way. Gakpo trained with the squad tonight, Frimpong was back for the last session,
+          and Porto have landed. Third on twenty-five, Liverpool need a response at eight tomorrow.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tuesday</span>,{" "}
-              the eve of Porto, and the loudest voice is a former captain's. Steven Gerrard, on The Overlap, is 'not sure' Mac
-              Allister and Szoboszlai are the right pair in a two for every game, and calls Stamford Bridge Iraola's worst afternoon
-              yet (Mirror via AOL). Iraola answers questions at 1.30pm, with Frimpong's illness and Gakpo's fitness still unresolved.
-              Porto fly in this afternoon without Santiago Gimenez and will stop, on their way, at the memorial to Diogo Jota and
-              his brother. Opta makes Liverpool sixty-one per cent favourites; the Anfield record says sixteen wins in seventeen.
-              The numbers like Wednesday more than Stamford Bridge did. The midfield has one night to agree with them.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
+              the man who sat beside Iraola was the one whose future is least settled. Alisson, thirty-four, his deal running out
+              at the end of the season, said 'my will is to stay' and that the club is showing it wants him to, though he does not
+              know how long the talks will take (Goal; Hayters). Iraola, for his part, brought back Gakpo, who trained with the squad
+              on Tuesday, and kept Gravenberch's heel on the list (Liverpool FC). Frimpong took part in the matchday-minus-one session.
+              Porto arrived with twenty-four players and a tribute to Diogo Jota, Smalling left behind. After Stamford Bridge Alisson
+              asked for 'a response, immediately'. A goalkeeper negotiating his future has chosen to talk about tomorrow.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: the pair, questioned; sixty-one per cent; a striker
-              short, a plane to catch; not Torres, not Suarez; and the second goalkeeper's winter. Porto at Anfield kicks off at
+              five dispatches from the writers who never clock off: the will to stay; Gakpo, back on the grass; no
+              shortcuts; twenty-four and a tribute; and three games left. Porto at Anfield kicks off at
               8pm on Wednesday, Leeds at 3pm on Saturday.
             </p>
           </div>
@@ -3830,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        One night for the pair to answer.
+        His will is to stay. Tomorrow first.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
