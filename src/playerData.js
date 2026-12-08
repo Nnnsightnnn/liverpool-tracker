@@ -1078,7 +1078,7 @@ export const NEXT_MATCH = {
   date: "2026-12-09T20:00:00",
   competition: "UCL",
   venue: "Anfield, Liverpool",
-  broadcast: "Champions League league phase, matchday six, Wednesday 9 December, 8pm GMT (3pm ET), Anfield (Fipster; Portugoal); TNT Sports or Amazon Prime Video in the UK and Paramount+ in the US per Dongqiudi's listing, to be confirmed",
+  broadcast: "Champions League league phase, matchday six, Wednesday 9 December, 8pm GMT (3pm ET), Anfield (Fipster; Portugoal); TNT Sports in the UK (The False 9; Evening Standard via Yahoo Sports); Paramount+ in the US per Dongqiudi's listing",
 };
 // ─── Match Results (sourced from ESPN, BBC, PL) ────────────────────────────
 // result: "W" | "D" | "L"
@@ -1398,10 +1398,10 @@ export const DISPATCHES = [
 ];
 export const NEWS_DIGEST = {
   "generatedAt": "2026-12-08T21:20:00Z",
-  "summary": "Tuesday evening, 8 December, the night before Porto: Alisson Becker, whose contract runs out at the end of the season, sat beside Iraola at the pre-match press conference and confirmed talks over a new deal, saying 'my will is to stay' and 'the club is showing that they want me to stay', though 'I don't know how long it's going to take' (Goal; Hayters). Iraola had better news on Cody Gakpo, who trained with the squad on Tuesday evening and could be available, while Gravenberch's heel keeps him out and Frimpong was involved in the matchday-minus-one session (Liverpool FC). Porto arrived with twenty-four players, without Gimenez, Smalling or Vasco Sousa, and Farioli promised 'a team that knows no shortcuts' (Record; Dia de Jogo). Kick-off is 8pm GMT on Wednesday on TNT Sports (The False 9), with Liverpool fifth in the league phase on twelve points (KopTalk) and third in the Premier League on twenty-five (ESPN).",
+  "summary": "Tuesday evening, 8 December, the night before Porto: Alisson Becker, whose contract runs out at the end of the season, sat beside Iraola at the pre-match press conference and said talks over a new deal are ongoing, repeating 'my will is to stay' and 'the club is showing that they want me to stay', though 'I don't know how long it's going to take' (Goal; Hayters). Iraola had better news on Cody Gakpo, who trained with the squad on Tuesday evening and could be available, while Gravenberch's heel keeps him out and Frimpong was involved in the matchday-minus-one session (Liverpool FC). Porto arrived with twenty-four players, without Gimenez, Smalling or Vasco Sousa, and Farioli promised 'a team that knows no shortcuts' (Record; Dia de Jogo). Kick-off is 8pm GMT on Wednesday on TNT Sports (The False 9), with Liverpool fifth in the league phase on twelve points (KopTalk) and third in the Premier League on twenty-five (ESPN).",
   "keyTopics": [
     {
-      "title": "Alisson Confirms Contract Talks: 'My Will Is To Stay' (Goal; Hayters, this evening)",
+      "title": "Alisson: Talks Ongoing, 'My Will Is To Stay' (Goal; Hayters, this evening)",
       "category": "general",
       "detail": "Said at Tuesday afternoon's pre-Porto press conference: the 34-year-old, out of contract at the end of the season, said 'we are talking about this, about having something for the future' and that he wants to play into his forties, but warned 'we can get to a point that we're not going to reach an agreement' (Goal)."
     },
@@ -1431,7 +1431,7 @@ export const NEWS_DIGEST = {
       "detail": "Porto's 24-man squad, published on Tuesday, adds Porto B midfielder João Teixeira; Gimenez stays home injured, and Record says Smalling and Vasco Sousa are not registered with UEFA, while the club's opposition lowdown cites a knee injury for Smalling."
     },
     {
-      "title": "Three XIs Agree On Nyoni, Split On Right-Back (The False 9; Evening Standard via Yahoo Sports, this evening)",
+      "title": "Three XIs Agree On Nyoni, Split On Right-Back (The False 9; Evening Standard via Yahoo Sports; Brit Brief, this evening)",
       "category": "tactics",
       "detail": "Tuesday's previews all start Tsimikas, Nyoni beside Mac Allister and Barcola wide; The False 9 picks Gomez at right-back, the Evening Standard and Brit Brief Araujo."
     },
@@ -1462,7 +1462,8 @@ export const NEWS_DIGEST = {
     "KopTalk",
     "ESPN",
     "DAZN",
-    "Evening Standard via Yahoo Sports"
+    "Evening Standard via Yahoo Sports",
+    "Brit Brief"
   ]
 };
 // ─────────────────────────────────────────────────────────────────────────────
@@ -1491,7 +1492,7 @@ export const OPPOSITION = {
     "venue": "Anfield, Liverpool",
     "home": true,
     "competition": "UCL",
-    "broadcast": "Champions League league phase, matchday six, Wednesday 9 December, 8pm GMT (3pm ET), Anfield (Fipster; Portugoal); TNT Sports or Amazon Prime Video in the UK and Paramount+ in the US per Dongqiudi's listing, to be confirmed"
+    "broadcast": "Champions League league phase, matchday six, Wednesday 9 December, 8pm GMT (3pm ET), Anfield (Fipster; Portugoal); TNT Sports in the UK (The False 9; Evening Standard via Yahoo Sports); Paramount+ in the US per Dongqiudi's listing"
   },
   "manager": "Francesco Farioli (Portugoal; YSScores)",
   "formation": "4-3-3 (YSScores; ESPN, the XI at Santa Clara)",

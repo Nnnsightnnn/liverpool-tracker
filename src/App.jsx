@@ -606,7 +606,7 @@ function CoverView({ onJump }) {
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
               <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
-              the man who sat beside Iraola was the one whose future is least settled. Alisson, thirty-four, his deal running out
+              the talk is of the man who sat beside Iraola this afternoon, the one whose future is least settled. Alisson, thirty-four, his deal running out
               at the end of the season, said 'my will is to stay' and that the club is showing it wants him to, though he does not
               know how long the talks will take (Goal; Hayters). Iraola, for his part, brought back Gakpo, who trained with the squad
               on Tuesday, and kept Gravenberch's heel on the list (Liverpool FC). Frimpong took part in the matchday-minus-one session.

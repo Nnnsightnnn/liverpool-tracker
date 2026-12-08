@@ -140,7 +140,6 @@ const LATEST_NEWS = [
   { source: "DAZN", title: "Iraola explains what Liverpool are up against in Porto clash", time: "today", category: "major" },
   { source: "Liverpool FC", title: "The opposition lowdown: FC Porto", time: "today", category: "official" },
   { source: "The False 9", title: "Liverpool vs Porto Lineups and Team News: Frimpong a Doubt, Barcola to Start", time: "today", category: "fan" },
-  { source: "KopTalk", title: "Liverpool FC Morning Briefing: Iraola to preview Porto clash as Quansah talk grows", time: "today", category: "fan" },
   { source: "Evening Standard via Yahoo Sports", title: "Hugo Ekitike: Liverpool 'dealt major injury blow' as star suffers significant setback", time: "1w ago", category: "major" },
 ];
 
@@ -152,7 +151,7 @@ const NEXT_MATCH = {
   date: "2026-12-09T20:00:00",
   competition: "UCL",
   venue: "Anfield, Liverpool",
-  broadcast: "Champions League league phase, matchday six, Wednesday 9 December, 8pm GMT (3pm ET), Anfield (Fipster; Portugoal); TNT Sports or Amazon Prime Video in the UK and Paramount+ in the US per Dongqiudi's listing, to be confirmed",
+  broadcast: "Champions League league phase, matchday six, Wednesday 9 December, 8pm GMT (3pm ET), Anfield (Fipster; Portugoal); TNT Sports in the UK (The False 9; Evening Standard via Yahoo Sports); Paramount+ in the US per Dongqiudi's listing",
 };
 
 // ─── Match Results (sourced from ESPN, BBC, PL) ────────────────────────────
