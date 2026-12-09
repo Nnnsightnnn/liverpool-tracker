@@ -14,7 +14,7 @@
 export const PLAYERS = [
   // ── Goalkeepers ───────────────────────────────────────────────────────────
   {
-    id: 1, name: "Alisson Becker", number: 1, position: "GK", nationality: "🇧🇷 Brazil", age: 34, appearances: 32, goals: 0, assists: 0, cleanSheets: 10, xG: 0, tacklesPer90: 0, passCompletion: 82, progressiveCarries: 0.2, form: 6.5, status: "fit", injuryNote: "Wed Dec 9, morning - Fit; in goal in every Porto preview read, and before kick-off the captains hand Jota shirts to Rute Cardoso, a night he said 'means everything' (dpa via Yahoo Sports).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8amq961757087569.png",
+    id: 1, name: "Alisson Becker", number: 1, position: "GK", nationality: "🇧🇷 Brazil", age: 34, appearances: 32, goals: 0, assists: 0, cleanSheets: 10, xG: 0, tacklesPer90: 0, passCompletion: 82, progressiveCarries: 0.2, form: 6.5, status: "fit", injuryNote: "Wed Dec 9, evening - Fit; parried Sainz's first effort in the 89th minute but the rebound went through his hands for Porto's winner (101 Great Goals; Liverpool FC), and The False 9 rated him 4.5.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8amq961757087569.png",
     physical: { height: 191, weight: 91, pace: 48, acceleration: 45, sprintSpeed: 50 },
     career: [
       { years: "2008-2013", club: "Internacional", fee: null, type: "youth" },
@@ -24,7 +24,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 2, name: "Giorgi Mamardashvili", number: 25, position: "GK", nationality: "🇬🇪 Georgia", age: 26, appearances: 19, goals: 0, assists: 0, cleanSheets: 5, xG: 0, tacklesPer90: 0, passCompletion: 76, progressiveCarries: 0.1, form: 6.2, status: "fit", injuryNote: "Wed Dec 9, morning - Fit; the bench keeper tonight, his January future called 'uncertain' with Forest interested (CaughtOffside; AnfieldWatch, both via LiveScore).", image: "https://r2.thesportsdb.com/images/media/player/cutout/3yoja81757088527.png",
+    id: 2, name: "Giorgi Mamardashvili", number: 25, position: "GK", nationality: "🇬🇪 Georgia", age: 26, appearances: 19, goals: 0, assists: 0, cleanSheets: 5, xG: 0, tacklesPer90: 0, passCompletion: 76, progressiveCarries: 0.1, form: 6.2, status: "fit", injuryNote: "Wed Dec 9, evening - Fit; an unused substitute against Porto (Liverpool FC), still the No. 2 behind Alisson for Leeds.", image: "https://r2.thesportsdb.com/images/media/player/cutout/3yoja81757088527.png",
     physical: { height: 197, weight: 93, pace: 42, acceleration: 40, sprintSpeed: 44 },
     career: [
       { years: "2017-2021", club: "Dinamo Tbilisi", fee: null, type: "youth" },
@@ -36,7 +36,7 @@ export const PLAYERS = [
 
   // ── Defenders ─────────────────────────────────────────────────────────────
   {
-    id: 3, name: "Virgil van Dijk", number: 4, position: "DEF", nationality: "🇳🇱 Netherlands", age: 35, appearances: 43, goals: 6, assists: 1, cleanSheets: 11, xG: 3.2, tacklesPer90: 1.2, passCompletion: 92, progressiveCarries: 0.8, form: 7.4, status: "fit", injuryNote: "Wed Dec 9, morning - Fit; kept out of Tuesday evening's session for load management, not injury, per The Athletic's Andy Jones (Anfield Index); Read Liverpool still expects him to start.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p97032.png",
+    id: 3, name: "Virgil van Dijk", number: 4, position: "DEF", nationality: "🇳🇱 Netherlands", age: 35, appearances: 43, goals: 6, assists: 1, cleanSheets: 11, xG: 3.2, tacklesPer90: 1.2, passCompletion: 92, progressiveCarries: 0.8, form: 7.4, status: "fit", injuryNote: "Wed Dec 9, evening - Fit; left out against Porto for workload rather than injury (Athlon Sports), Gomez captaining in his place (Liverpool FC); Athlon expects him back for Leeds on Saturday.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p97032.png",
     physical: { height: 193, weight: 92, pace: 72, acceleration: 68, sprintSpeed: 75 },
     career: [
       { years: "2011-2013", club: "Groningen", fee: null, type: "youth" },
@@ -46,7 +46,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 5, name: "Joe Gomez", number: 2, position: "DEF", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 19, goals: 0, assists: 1, cleanSheets: 5, xG: 0.2, tacklesPer90: 1.3, passCompletion: 88, progressiveCarries: 1.5, form: 5.9, status: "fit", injuryNote: "Wed Dec 9, morning - Fit; trained on Tuesday evening (DaveOCKOP), and Iraola has said of him: 'If he has to play, I know he is ready to go' (The False 9).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p171287.png",
+    id: 5, name: "Joe Gomez", number: 2, position: "DEF", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 19, goals: 0, assists: 1, cleanSheets: 5, xG: 0.2, tacklesPer90: 1.3, passCompletion: 88, progressiveCarries: 1.5, form: 5.9, status: "fit", injuryNote: "Wed Dec 9, evening - Fit; captained Liverpool against Porto in Van Dijk's absence (Liverpool FC) and came within a deflection of a first Liverpool goal (The False 9).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p171287.png",
     physical: { height: 188, weight: 80, pace: 76, acceleration: 78, sprintSpeed: 74 },
     career: [
       { years: "2012-2015", club: "Charlton Athletic", fee: null, type: "youth" },
@@ -54,7 +54,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 7, name: "Milos Kerkez", number: 6, position: "DEF", nationality: "🇭🇺 Hungary", age: 22, appearances: 38, goals: 2, assists: 2, cleanSheets: 7, xG: 0.4, tacklesPer90: 2.0, passCompletion: 80, progressiveCarries: 4.8, form: 6.8, status: "fit", injuryNote: "Wed Dec 9, morning - Fit; still The Stats Zone's left-back in its updated preview, where The Liverpool Offside picks Tsimikas (Yahoo Sports).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p544877.png",
+    id: 7, name: "Milos Kerkez", number: 6, position: "DEF", nationality: "🇭🇺 Hungary", age: 22, appearances: 38, goals: 2, assists: 2, cleanSheets: 7, xG: 0.4, tacklesPer90: 2.0, passCompletion: 80, progressiveCarries: 4.8, form: 6.8, status: "fit", injuryNote: "Wed Dec 9, evening - Fit; on for Tsimikas at 84 minutes against Porto (Liverpool FC) and blamed by the Express (via AOL) for the cross before Sainz's winner, rated 4.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p544877.png",
     physical: { height: 185, weight: 78, pace: 82, acceleration: 84, sprintSpeed: 80 },
     career: [
       { years: "2018-2021", club: "Györ", fee: null, type: "youth" },
@@ -65,7 +65,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 8, name: "Conor Bradley", number: 12, position: "DEF", nationality: "🇬🇧 N. Ireland", age: 23, appearances: 16, goals: 0, assists: 2, cleanSheets: 4, xG: 0.8, tacklesPer90: 2.6, passCompletion: 84, progressiveCarries: 5.1, form: 7.3, status: "injured", outSince: "2026-01-09", injuryNote: "Wed Dec 9, morning - Knee: no change overnight, still in his own recovery process (Liverpool FC); The False 9 does not expect him to be involved.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p492777.png",
+    id: 8, name: "Conor Bradley", number: 12, position: "DEF", nationality: "🇬🇧 N. Ireland", age: 23, appearances: 16, goals: 0, assists: 2, cleanSheets: 4, xG: 0.8, tacklesPer90: 2.6, passCompletion: 84, progressiveCarries: 5.1, form: 7.3, status: "injured", outSince: "2026-01-09", injuryNote: "Wed Dec 9, evening - Knee: not involved against Porto; 'in the last part of his rehab' (Yorkshire Evening Post), still in his own recovery process (Liverpool FC).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p492777.png",
     physical: { height: 180, weight: 72, pace: 83, acceleration: 85, sprintSpeed: 82 },
     career: [
       { years: "2019-2022", club: "Liverpool Academy", fee: null, type: "youth" },
@@ -74,7 +74,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 9, name: "Jeremie Frimpong", number: 30, position: "DEF", nationality: "🇳🇱 Netherlands", age: 25, appearances: 35, goals: 2, assists: 6, cleanSheets: 7, xG: 0.9, tacklesPer90: 2.2, passCompletion: 83, progressiveCarries: 3.8, form: 6.4, status: "doubtful", injuryNote: "Wed Dec 9, morning - Illness, easing: among the nineteen outfield players on Tuesday evening (DaveOCKOP), and The Liverpool Offside starts him at right-back (Yahoo Sports); FPL had him at 75 per cent (The False 9).", image: "https://r2.thesportsdb.com/images/media/player/cutout/ehf7fi1757088020.png",
+    id: 9, name: "Jeremie Frimpong", number: 30, position: "DEF", nationality: "🇳🇱 Netherlands", age: 25, appearances: 35, goals: 2, assists: 6, cleanSheets: 7, xG: 0.9, tacklesPer90: 2.2, passCompletion: 83, progressiveCarries: 3.8, form: 6.4, status: "fit", injuryNote: "Wed Dec 9, evening - Illness behind him: an unused substitute against Porto (Liverpool FC), back in a matchday squad after missing Chelsea.", image: "https://r2.thesportsdb.com/images/media/player/cutout/ehf7fi1757088020.png",
     physical: { height: 171, weight: 66, pace: 91, acceleration: 93, sprintSpeed: 89 },
     career: [
       { years: "2017-2019", club: "Manchester City Academy", fee: null, type: "youth" },
@@ -84,7 +84,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 10, name: "Giovanni Leoni", number: 15, position: "DEF", nationality: "🇮🇹 Italy", age: 19, appearances: 1, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 0, status: "injured", outSince: "2025-09-23", injuryNote: "Wed Dec 9, morning - Knee: Tuesday's hour for the Under-21s was the latest step (Liverpool FC); The Stats Zone still lists him injured.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8aws9t1766829004.png",
+    id: 10, name: "Giovanni Leoni", number: 15, position: "DEF", nationality: "🇮🇹 Italy", age: 19, appearances: 1, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 0, status: "injured", outSince: "2025-09-23", injuryNote: "Wed Dec 9, evening - Knee: not in the Porto squad (Liverpool FC); the Yorkshire Evening Post still lists him out for Leeds after his Under-21 minutes.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8aws9t1766829004.png",
     physical: { height: 190, weight: 82, pace: 70, acceleration: 68, sprintSpeed: 72 },
     career: [
       { years: "2020-2023", club: "Padova", fee: null, type: "youth" },
@@ -94,7 +94,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 11, name: "Jérémy Jacquet", number: 23, position: "DEF", nationality: "🇫🇷 France", age: 21, appearances: 7, goals: 1, assists: 0, cleanSheets: 3, xG: 0.2, tacklesPer90: 1.6, passCompletion: 86, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Wed Dec 9, morning - Fit; trained on Tuesday evening (DaveOCKOP), in four of the five XIs read, and ranked third among under-22 centre-backs by CIES (AnfieldWatch via LiveScore); Araujo could partner him if Van Dijk is rested (Read Liverpool).", image: "https://r2.thesportsdb.com/images/media/player/cutout/d6qx171766136993.png",
+    id: 11, name: "Jérémy Jacquet", number: 23, position: "DEF", nationality: "🇫🇷 France", age: 21, appearances: 7, goals: 1, assists: 0, cleanSheets: 3, xG: 0.2, tacklesPer90: 1.6, passCompletion: 86, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Wed Dec 9, evening - Fit; started against Porto, booked on 16 minutes (SI; The False 9), and survived a second-half penalty appeal that the referee and VAR waved away (Liverpool FC).", image: "https://r2.thesportsdb.com/images/media/player/cutout/d6qx171766136993.png",
     physical: { height: 184, weight: 76, pace: 74, acceleration: 72, sprintSpeed: 75 },
     career: [
       { years: "2019-2024", club: "Rennes Academy", fee: null, type: "youth" },
@@ -103,7 +103,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 12, name: "Ifeanyi Ndukwe", number: 53, position: "DEF", nationality: "🇳🇬 Nigeria", age: 19, appearances: 2, goals: 0, assists: 0, cleanSheets: 1, xG: 0, tacklesPer90: 1.2, passCompletion: 82, progressiveCarries: 0.8, form: 6.3, status: "fit", injuryNote: "Wed Dec 9, morning - On loan at Levante; not involved in Porto week.", image: "https://r2.thesportsdb.com/images/media/player/cutout/iagott1769030864.png",
+    id: 12, name: "Ifeanyi Ndukwe", number: 53, position: "DEF", nationality: "🇳🇬 Nigeria", age: 19, appearances: 2, goals: 0, assists: 0, cleanSheets: 1, xG: 0, tacklesPer90: 1.2, passCompletion: 82, progressiveCarries: 0.8, form: 6.3, status: "fit", injuryNote: "Wed Dec 9, evening - On loan at Levante; no part in the Porto defeat.", image: "https://r2.thesportsdb.com/images/media/player/cutout/iagott1769030864.png",
     physical: { height: 186, weight: 78, pace: 72, acceleration: 70, sprintSpeed: 73 },
     career: [
       { years: "2021-2025", club: "Liverpool Academy", fee: null, type: "youth" },
@@ -111,7 +111,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 32, name: "Kostas Tsimikas", number: 21, position: "DEF", nationality: "🇬🇷 Greece", age: 30, appearances: 6, goals: 0, assists: 3, cleanSheets: 1, xG: 0.2, tacklesPer90: 1.7, passCompletion: 79, progressiveCarries: 3.1, form: 5.8, status: "fit", injuryNote: "Wed Dec 9, morning - Fit; The Liverpool Offside's left-back too (Yahoo Sports), the fourth preview read to pick him for Porto.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p214285.png",
+    id: 32, name: "Kostas Tsimikas", number: 21, position: "DEF", nationality: "🇬🇷 Greece", age: 30, appearances: 6, goals: 0, assists: 3, cleanSheets: 1, xG: 0.2, tacklesPer90: 1.7, passCompletion: 79, progressiveCarries: 3.1, form: 5.8, status: "fit", injuryNote: "Wed Dec 9, evening - Fit; started at left-back against Porto and came off at 84 (Liverpool FC); The False 9 rated him 4 for the cross that was not dealt with before Pepe's equaliser.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p214285.png",
     physical: { height: 178, weight: 76, pace: 79, acceleration: 80, sprintSpeed: 78 },
     career: [
       { years: "2017-2020", club: "Olympiacos", fee: null, type: "senior" },
@@ -122,7 +122,7 @@ export const PLAYERS = [
 
   // ── Midfielders ───────────────────────────────────────────────────────────
   {
-    id: 13, name: "Alexis Mac Allister", number: 10, position: "MID", nationality: "🇦🇷 Argentina", age: 27, appearances: 41, goals: 2, assists: 4, cleanSheets: null, xG: 1.9, tacklesPer90: 1.9, passCompletion: 90, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Wed Dec 9, morning - Plays tonight, misses Leeds; Iraola: 'There will be moments to rest and, even if we don't want it, that will be at the weekend for them' (Liverpool FC).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243016.png",
+    id: 13, name: "Alexis Mac Allister", number: 10, position: "MID", nationality: "🇦🇷 Argentina", age: 27, appearances: 41, goals: 2, assists: 4, cleanSheets: null, xG: 1.9, tacklesPer90: 1.9, passCompletion: 90, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Wed Dec 9, evening - Suspended for Leeds after his fifth league booking; started against Porto, began the counter for Wirtz's goal and came off at 84 (Liverpool FC).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243016.png",
     physical: { height: 174, weight: 72, pace: 68, acceleration: 70, sprintSpeed: 66 },
     career: [
       { years: "2013-2019", club: "Argentinos Juniors", fee: null, type: "youth" },
@@ -131,7 +131,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 14, name: "Ryan Gravenberch", number: 38, position: "MID", nationality: "🇳🇱 Netherlands", age: 24, appearances: 41, goals: 6, assists: 5, cleanSheets: null, xG: 3.1, tacklesPer90: 2.8, passCompletion: 91, progressiveCarries: 3.2, form: 7.2, status: "injured", outSince: "2026-11-03", injuryNote: "Wed Dec 9, morning - Heel: out of Porto and 'remains unavailable' (TEAMtalk via LiveScore; Liverpool FC); Sports Mole's earliest return is Hull on Boxing Day.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p441266.png",
+    id: 14, name: "Ryan Gravenberch", number: 38, position: "MID", nationality: "🇳🇱 Netherlands", age: 24, appearances: 41, goals: 6, assists: 5, cleanSheets: null, xG: 3.1, tacklesPer90: 2.8, passCompletion: 91, progressiveCarries: 3.2, form: 7.2, status: "injured", outSince: "2026-11-03", injuryNote: "Wed Dec 9, evening - Heel: missed Porto and is listed out for Leeds (Forza Football); Sports Mole's earliest return remains Hull on Boxing Day.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p441266.png",
     physical: { height: 190, weight: 80, pace: 74, acceleration: 76, sprintSpeed: 72 },
     career: [
       { years: "2010-2018", club: "Ajax Academy", fee: null, type: "youth" },
@@ -141,7 +141,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 15, name: "Dominik Szoboszlai", number: 8, position: "MID", nationality: "🇭🇺 Hungary", age: 25, appearances: 49, goals: 13, assists: 9, cleanSheets: null, xG: 6.2, tacklesPer90: 2.1, passCompletion: 86, progressiveCarries: 2.8, form: 7.6, status: "fit", injuryNote: "Wed Dec 9, morning - Fit; back in The Liverpool Offside's XI in a three-man midfield (Yahoo Sports), against the Nyoni-Mac Allister pivot in most previews.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p424876.png",
+    id: 15, name: "Dominik Szoboszlai", number: 8, position: "MID", nationality: "🇭🇺 Hungary", age: 25, appearances: 49, goals: 13, assists: 9, cleanSheets: null, xG: 6.2, tacklesPer90: 2.1, passCompletion: 86, progressiveCarries: 2.8, form: 7.6, status: "fit", injuryNote: "Wed Dec 9, evening - Fit; on for Mac Allister at 84 minutes against Porto (Liverpool FC), the obvious midfield starter for Leeds with Mac Allister banned.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p424876.png",
     physical: { height: 186, weight: 79, pace: 76, acceleration: 78, sprintSpeed: 74 },
     career: [
       { years: "2015-2018", club: "Liefering", fee: null, type: "youth" },
@@ -151,7 +151,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 17, name: "Wataru Endo", number: 3, position: "MID", nationality: "🇯🇵 Japan", age: 33, appearances: 14, goals: 0, assists: 1, cleanSheets: null, xG: 0.3, tacklesPer90: 3.1, passCompletion: 87, progressiveCarries: 1.2, form: 6.2, status: "fit", injuryNote: "Wed Dec 9, morning - Ineligible tonight, off the league-phase list (Liverpool FC); midfield cover for Leeds with Mac Allister banned.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p158983.png",
+    id: 17, name: "Wataru Endo", number: 3, position: "MID", nationality: "🇯🇵 Japan", age: 33, appearances: 14, goals: 0, assists: 1, cleanSheets: null, xG: 0.3, tacklesPer90: 3.1, passCompletion: 87, progressiveCarries: 1.2, form: 6.2, status: "fit", injuryNote: "Wed Dec 9, evening - Not on the UEFA list, so absent against Porto (Liverpool FC); available for Leeds as midfield cover with Mac Allister banned.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p158983.png",
     physical: { height: 178, weight: 76, pace: 60, acceleration: 58, sprintSpeed: 62 },
     career: [
       { years: "2010-2012", club: "Yokohama F. Marinos", fee: null, type: "youth" },
@@ -163,7 +163,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 18, name: "Florian Wirtz", number: 7, position: "MID", nationality: "🇩🇪 Germany", age: 23, appearances: 33, goals: 6, assists: 7, cleanSheets: null, xG: 4.9, tacklesPer90: 1.0, passCompletion: 87, progressiveCarries: 4.1, form: 7.1, status: "fit", injuryNote: "Wed Dec 9, morning - Fit; the ten in four of the five XIs read, The Stats Zone's update included; The Liverpool Offside's eleven leaves him out (Yahoo Sports).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8t6bzo1757088899.png",
+    id: 18, name: "Florian Wirtz", number: 7, position: "MID", nationality: "🇩🇪 Germany", age: 23, appearances: 33, goals: 7, assists: 7, cleanSheets: null, xG: 4.9, tacklesPer90: 1.0, passCompletion: 87, progressiveCarries: 4.1, form: 7.1, status: "fit", injuryNote: "Wed Dec 9, evening - Fit; curled in the opener on the hour from Barcola's pass (UEFA.com; Liverpool FC), rated 8.9 by FotMob via SI, the best player on the losing side.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8t6bzo1757088899.png",
     physical: { height: 176, weight: 70, pace: 78, acceleration: 82, sprintSpeed: 75 },
     career: [
       { years: "2015-2020", club: "1. FC Köln Academy", fee: null, type: "youth" },
@@ -172,7 +172,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 5, goals: 0, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Wed Dec 9, morning - Fit; in The Liverpool Offside's midfield as well (Yahoo Sports), and the likely starter again at Leeds.", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
+    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 5, goals: 0, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Wed Dec 9, evening - Fit; started in midfield against Porto and was rated 8 by the Express (via AOL), though Pepe's equaliser deflected off him (UEFA.com).", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
     physical: { height: 178, weight: 68, pace: 74, acceleration: 76, sprintSpeed: 72 },
     career: [
       { years: "2020-2023", club: "Leicester City Academy", fee: null, type: "youth" },
@@ -182,7 +182,7 @@ export const PLAYERS = [
 
   // ── Forwards ──────────────────────────────────────────────────────────────
   {
-    id: 22, name: "Cody Gakpo", number: 18, position: "FWD", nationality: "🇳🇱 Netherlands", age: 27, appearances: 42, goals: 10, assists: 9, cleanSheets: null, xG: 7.1, tacklesPer90: 0.8, passCompletion: 81, progressiveCarries: 2.5, form: 7.0, status: "doubtful", outSince: "2026-11-22", injuryNote: "Wed Dec 9, morning - Muscle: back in the nineteen-man outfield group on Tuesday evening (DaveOCKOP); SportsJOE notes training does not confirm a start or a place on the bench.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png",
+    id: 22, name: "Cody Gakpo", number: 18, position: "FWD", nationality: "🇳🇱 Netherlands", age: 27, appearances: 42, goals: 10, assists: 9, cleanSheets: null, xG: 7.1, tacklesPer90: 0.8, passCompletion: 81, progressiveCarries: 2.5, form: 7.0, status: "fit", injuryNote: "Wed Dec 9, evening - Muscle injury behind him: on for Barcola at 73 minutes against Porto, his first appearance since November (Liverpool FC; The False 9).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png",
     physical: { height: 189, weight: 82, pace: 80, acceleration: 82, sprintSpeed: 78 },
     career: [
       { years: "2007-2018", club: "PSV Academy", fee: null, type: "youth" },
@@ -191,7 +191,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 23, name: "Alexander Isak", number: 9, position: "FWD", nationality: "🇸🇪 Sweden", age: 27, appearances: 20, goals: 12, assists: 2, cleanSheets: null, xG: 9.6, tacklesPer90: 0.4, passCompletion: 76, progressiveCarries: 3.2, form: 7.5, status: "fit", injuryNote: "Wed Dec 9, morning - Fit; up front in every preview read, The Liverpool Offside's and The Stats Zone's included.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
+    id: 23, name: "Alexander Isak", number: 9, position: "FWD", nationality: "🇸🇪 Sweden", age: 27, appearances: 20, goals: 12, assists: 2, cleanSheets: null, xG: 9.6, tacklesPer90: 0.4, passCompletion: 76, progressiveCarries: 3.2, form: 7.5, status: "fit", injuryNote: "Wed Dec 9, evening - Fit; on for Koumas at 65 minutes and shot just wide within seconds (Liverpool FC); seven league goals before Leeds (Forza Football).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
     physical: { height: 192, weight: 80, pace: 82, acceleration: 80, sprintSpeed: 84 },
     career: [
       { years: "2014-2017", club: "AIK", fee: null, type: "youth" },
@@ -202,7 +202,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 24, name: "Hugo Ekitike", number: 22, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 41, goals: 18, assists: 5, cleanSheets: null, xG: 14.2, tacklesPer90: 0.4, passCompletion: 78, progressiveCarries: 2.1, form: 7.3, status: "injured", outSince: "2026-04-15", injuryNote: "Wed Dec 9, morning - Achilles: listed out by The Stats Zone and The False 9; the club says he is in his own recovery process (Liverpool FC).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8za47v1757087851.png",
+    id: 24, name: "Hugo Ekitike", number: 22, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 41, goals: 18, assists: 5, cleanSheets: null, xG: 14.2, tacklesPer90: 0.4, passCompletion: 78, progressiveCarries: 2.1, form: 7.3, status: "injured", outSince: "2026-04-15", injuryNote: "Wed Dec 9, evening - Achilles: not involved against Porto; Forza Football and the Yorkshire Evening Post both list him out for Leeds, January the target.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8za47v1757087851.png",
     physical: { height: 190, weight: 78, pace: 83, acceleration: 85, sprintSpeed: 82 },
     career: [
       { years: "2016-2020", club: "Reims Academy", fee: null, type: "youth" },
@@ -213,7 +213,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 25, name: "Rio Ngumoha", number: 48, position: "FWD", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 18, appearances: 13, goals: 2, assists: 2, cleanSheets: null, xG: 1.4, tacklesPer90: 0.3, passCompletion: 78, progressiveCarries: 3.5, form: 7.3, status: "fit", recentPlayedDates: ["2026-12-05", "2026-12-02", "2026-11-22", "2026-04-25", "2026-05-03", "2026-05-09", "2026-05-15"], injuryNote: "Wed Dec 9, morning - Fit; on the left in The Liverpool Offside's and The Stats Zone's XIs alike (Yahoo Sports; The Stats Zone).", image: "https://r2.thesportsdb.com/images/media/player/cutout/ay5j761773955893.png",
+    id: 25, name: "Rio Ngumoha", number: 48, position: "FWD", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 18, appearances: 13, goals: 2, assists: 2, cleanSheets: null, xG: 1.4, tacklesPer90: 0.3, passCompletion: 78, progressiveCarries: 3.5, form: 7.3, status: "fit", recentPlayedDates: ["2026-12-05", "2026-12-02", "2026-11-22", "2026-04-25", "2026-05-03", "2026-05-09", "2026-05-15"], injuryNote: "Wed Dec 9, evening - Fit; started wide against Porto and came off for Munoz at 65 minutes (Liverpool FC); rated 5 by the Express (via AOL).", image: "https://r2.thesportsdb.com/images/media/player/cutout/ay5j761773955893.png",
     physical: { height: 175, weight: 68, pace: 85, acceleration: 88, sprintSpeed: 83 },
     career: [
       { years: "2019-2024", club: "Chelsea Academy", fee: null, type: "youth" },
@@ -221,7 +221,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 31, name: "Lewis Koumas", number: 67, position: "FWD", nationality: "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales", age: 21, appearances: 17, goals: 2, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.3, passCompletion: 77, progressiveCarries: 1.8, form: 6.3, status: "fit", injuryNote: "Wed Dec 9, morning - Fit; named by The Liverpool Offside among Iraola's options (Yahoo Sports), the cover at nine.", image: "",
+    id: 31, name: "Lewis Koumas", number: 67, position: "FWD", nationality: "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales", age: 21, appearances: 17, goals: 2, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.3, passCompletion: 77, progressiveCarries: 1.8, form: 6.3, status: "fit", injuryNote: "Wed Dec 9, evening - Fit; started up front against Porto and volleyed wide of an open goal on 37 minutes (101 Great Goals), a chance FotMob put at 0.66 xG (SI); off at 65.", image: "",
     physical: { height: 180, weight: 73, pace: 80, acceleration: 81, sprintSpeed: 79 },
     career: [
       { years: "2013-", club: "Liverpool", fee: null, type: "youth" },
@@ -231,7 +231,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 26, name: "Federico Chiesa", number: 14, position: "FWD", nationality: "🇮🇹 Italy", age: 28, appearances: 12, goals: 1, assists: 1, cleanSheets: null, xG: 1.5, tacklesPer90: 0.6, passCompletion: 80, progressiveCarries: 2.2, form: 6.0, status: "fit", injuryNote: "Wed Dec 9, morning - Ineligible for Europe (Liverpool FC); a Leeds option on Saturday with Barcola banned.", image: "https://r2.thesportsdb.com/images/media/player/cutout/idecla1757087689.png",
+    id: 26, name: "Federico Chiesa", number: 14, position: "FWD", nationality: "🇮🇹 Italy", age: 28, appearances: 12, goals: 1, assists: 1, cleanSheets: null, xG: 1.5, tacklesPer90: 0.6, passCompletion: 80, progressiveCarries: 2.2, form: 6.0, status: "fit", injuryNote: "Wed Dec 9, evening - Not on the UEFA list, so absent against Porto (Liverpool FC); a wide option for Leeds on Saturday with Barcola banned.", image: "https://r2.thesportsdb.com/images/media/player/cutout/idecla1757087689.png",
     physical: { height: 175, weight: 70, pace: 84, acceleration: 86, sprintSpeed: 82 },
     career: [
       { years: "2016-2020", club: "Fiorentina", fee: null, type: "senior" },
@@ -242,7 +242,7 @@ export const PLAYERS = [
 
   // ── Late additions ────────────────────────────────────────────────────────
   {
-    id: 27, name: "Freddie Woodman", number: 28, position: "GK", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 2, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 78, progressiveCarries: 0.1, form: 7.4, status: "fit", recentPlayedDates: ["2026-04-25", "2026-05-03"], injuryNote: "Wed Dec 9, morning - Third choice in goal; no change.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p155503.png",
+    id: 27, name: "Freddie Woodman", number: 28, position: "GK", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 2, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 78, progressiveCarries: 0.1, form: 7.4, status: "fit", recentPlayedDates: ["2026-04-25", "2026-05-03"], injuryNote: "Wed Dec 9, evening - An unused substitute against Porto (Liverpool FC); third choice in goal.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p155503.png",
     physical: { height: 188, weight: 82, pace: 47, acceleration: 45, sprintSpeed: 50 },
     career: [
       { years: "2009-2013", club: "Crystal Palace Academy", fee: null, type: "youth" },
@@ -259,7 +259,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 28, name: "Victor Munoz", number: 21, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 3, goals: 3, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "fit", recentPlayedDates: ["2026-12-05", "2026-12-02", "2026-11-29"], injuryNote: "Wed Dec 9, morning - Fit; The Stats Zone's updated XI keeps him wide, the only preview read that does; The Liverpool Offside names him among the options.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
+    id: 28, name: "Victor Munoz", number: 21, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 3, goals: 3, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "fit", recentPlayedDates: ["2026-12-05", "2026-12-02", "2026-11-29"], injuryNote: "Wed Dec 9, evening - Fit; on for Ngumoha at 65 minutes against Porto (Liverpool FC); Forza Football starts him on the right against Leeds.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
     physical: { height: 178, weight: 71, pace: 86, acceleration: 88, sprintSpeed: 84 },
     career: [
       { years: "2018-2023", club: "Osasuna Academy", fee: null, type: "youth" },
@@ -269,7 +269,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 29, name: "Ronald Araujo", number: 33, position: "DEF", nationality: "🇺🇾 Uruguay", age: 27, appearances: 3, goals: 1, assists: 0, cleanSheets: 1, xG: 0.1, tacklesPer90: 1.8, passCompletion: 87, progressiveCarries: 1.1, form: 7.7, status: "fit", recentPlayedDates: ["2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Wed Dec 9, morning - Fit; trained on Tuesday evening (DaveOCKOP); centre-back cover if Van Dijk is rested (Read Liverpool), right-back in The Stats Zone's XI.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg/330px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg",
+    id: 29, name: "Ronald Araujo", number: 33, position: "DEF", nationality: "🇺🇾 Uruguay", age: 27, appearances: 3, goals: 1, assists: 0, cleanSheets: 1, xG: 0.1, tacklesPer90: 1.8, passCompletion: 87, progressiveCarries: 1.1, form: 7.7, status: "fit", recentPlayedDates: ["2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Wed Dec 9, evening - Fit; played centre-back beside Jacquet against Porto (Liverpool FC), rated 7 by both the Express (via AOL) and The False 9.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg/330px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg",
     physical: { height: 188, weight: 79, pace: 78, acceleration: 74, sprintSpeed: 80 },
     career: [
       { years: "2016-2018", club: "Rentistas", fee: null, type: "youth" },
@@ -279,7 +279,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 30, name: "Bradley Barcola", number: 29, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 7, goals: 4, assists: 0, cleanSheets: null, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 6.0, status: "fit", injuryNote: "Wed Dec 9, morning - Free tonight, banned on Saturday; in The Liverpool Offside's XI (Yahoo Sports) after The Stats Zone left him out.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/330px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg",
+    id: 30, name: "Bradley Barcola", number: 29, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 7, goals: 4, assists: 1, cleanSheets: null, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 6.0, status: "fit", injuryNote: "Wed Dec 9, evening - Suspended for Leeds after his red card at Chelsea; made Wirtz's goal against Porto with a run past two defenders (101 Great Goals), off at 73.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/330px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg",
     physical: { height: 182, weight: 72, pace: 91, acceleration: 92, sprintSpeed: 90 },
     career: [
       { years: "2010-2020", club: "Lyon Academy", fee: null, type: "youth" },
@@ -395,6 +395,8 @@ export const TEAM_LOGOS = {
 //     and repoints `src` + `credit` + `generatedAt` at it.
 // `focus` is the one-line "most important focus of the latest edition."
 export const COVER_IMAGE = {
+  // Evening pass (Wed 9 December, cloud): MATCH PLAYED, Tier 2; lead is Liverpool 1-2 Porto at Anfield, Wirtz 60', Pepe 80', Sainz 89' (UEFA.com; Liverpool FC).
+  // A genuinely visual moment, but STEP 7.5 is not runnable in the cloud: plate carried, generatedAt re-stamped, no image queued.
   // Morning pass (Wed 9 December, cloud): matchday, NO MATCH since the evening edition, Tier 3; lead is Van Dijk sitting out Tuesday's final session for load management
   // (Anfield Index; Read Liverpool), with the pre-match Jota tribute second. Kick-off not yet played; plate carried, generatedAt re-stamped (STEP 7.5 not runnable in cloud).
   // Evening pass (Tue 8 December, cloud): NO MATCH since the morning edition, Tier 3; lead is Alisson confirming contract talks at the pre-Porto presser, 'my will is to stay'
@@ -455,7 +457,7 @@ export const COVER_IMAGE = {
   alt: "Editorial plate: an empty pitch under floodlights seen from the gantry, the white lines drawn in perspective through a low mist, the stand beyond in shadow.",
   focus: "Anfield, after dark",
   credit: "Editorial plate",
-  generatedAt: "2026-12-09T09:30:00Z",
+  generatedAt: "2026-12-09T23:30:00Z",
   // Evening pass (Sat 5 December, cloud): MATCH PLAYED, Chelsea 3-0 Liverpool (Sports Mole; Liverpool FC; beIN Sports), Tier 2; Barcola sent off on 60, Mac Allister and Barcola banned for Leeds.
   // A photographable moment, but STEP 7.5 cannot run in the cloud, so the evergreen plate is carried and only generatedAt is re-stamped.
   // Morning pass (Sat 5 December, cloud): matchday, NO MATCH since the evening edition, Tier 3; lead is the Saturday-morning team news, one Liverpool eleven
@@ -1074,17 +1076,18 @@ export const COVER_IMAGE = {
 
 // ─── Next Fixture ──────────────────────────────────────────────────────────
 export const NEXT_MATCH = {
-  opponent: "Porto",
-  shortName: "Porto",
+  opponent: "Leeds",
+  shortName: "Leeds",
   home: true,
-  date: "2026-12-09T20:00:00",
-  competition: "UCL",
+  date: "2026-12-12T15:00:00",
+  competition: "PL",
   venue: "Anfield, Liverpool",
-  broadcast: "Champions League league phase, matchday six, Wednesday 9 December, 8pm GMT (3pm ET), Anfield (Fipster; Portugoal); TNT Sports in the UK (The False 9; Evening Standard via Yahoo Sports); Paramount+ in the US per Dongqiudi's listing",
+  broadcast: "Premier League matchweek fifteen, Saturday 12 December, 3pm GMT (10am ET), Anfield (Forza Football; Yorkshire Evening Post); a Saturday 3pm kick-off, not shown live in the UK (Forza Football); no US broadcaster confirmed in the sources read",
 };
 // ─── Match Results (sourced from ESPN, BBC, PL) ────────────────────────────
 // result: "W" | "D" | "L"
 export const RESULTS = [
+  { date: "2026-12-09", opponent: "Porto",               home: true,  score: "1-2", competition: "UCL", result: "L", scorers: "Wirtz 60'" },
   { date: "2026-12-05", opponent: "Chelsea",             home: false, score: "0-3", competition: "PL",  result: "L", scorers: "" },
   { date: "2026-12-02", opponent: "Sunderland",          home: true,  score: "2-1", competition: "PL",  result: "W", scorers: "Wirtz 9', Barcola 90+5'" },
   { date: "2026-11-29", opponent: "Everton",             home: false, score: "1-1", competition: "PL",  result: "D", scorers: "Szoboszlai 5'" },
@@ -1301,6 +1304,7 @@ export const RESULTS = [
 // Refresh 2026-12-08 (Tuesday morning pass, cloud). Re-fetched from ESPN: byte-identical to Monday evening; no league game until Saturday. LIVERPOOL THIRD on twenty-five, Porto at Anfield on Wednesday.
 // Refresh 2026-12-08 (Tuesday evening pass, cloud). Re-fetched from ESPN: byte-identical to the morning; no league game until Saturday. LIVERPOOL THIRD on twenty-five, Porto at Anfield on Wednesday.
 // Refresh 2026-12-09 (Wednesday morning pass, cloud). Re-fetched from ESPN: byte-identical to Tuesday evening; no league game until Saturday. LIVERPOOL THIRD on twenty-five, Porto at Anfield tonight.
+// Refresh 2026-12-09 (Wednesday evening pass, cloud). Re-fetched from ESPN: byte-identical to the morning; Liverpool 1-2 Porto was Champions League only. LIVERPOOL THIRD on twenty-five, Leeds at Anfield on Saturday.
 export const STANDINGS = [
   { pos: 1, team: "Arsenal", p: 14, w: 9, d: 4, l: 1, gd: 10, pts: 31, qualification: "UCL" },
   { pos: 2, team: "Manchester City", p: 14, w: 8, d: 3, l: 3, gd: 10, pts: 27, qualification: "UCL" },
@@ -1333,14 +1337,14 @@ export const STANDINGS_COMMENTARY = {
   "source": "ESPN",
   "sourceUrl": "https://www.espn.com/soccer/table/_/league/eng.1",
   "matchweek": 14,
-  "generatedAt": "2026-12-09T09:30:00Z",
-  "overview": "Nothing moves on this table tonight; Porto is a Champions League night and the league resumes on Saturday (ESPN). Liverpool sit third on twenty-five from fourteen, six behind Arsenal and two behind Manchester City, with Brighton a point back in fourth, the last Champions League place. Leeds, fifth on twenty-three, are the visitors to Anfield on Saturday, when Mac Allister and Barcola are banned, so the next league result can move Liverpool up or down. Brentford, Chelsea and Bournemouth share twenty-two, and Crystal Palace are bottom on eight.",
+  "generatedAt": "2026-12-09T23:30:00Z",
+  "overview": "The table has not moved since Sunday, but the line beside Liverpool's row reads differently tonight. Wednesday's 2-1 home defeat to Porto was a Champions League result and costs no league points, yet it is a second loss in four days going into a league game against the side two places below. Liverpool are third on twenty-five, six behind Arsenal and two behind Manchester City (ESPN); Brighton, fourth, are a point back and Leeds, fifth, two. Saturday's 3pm meeting at Anfield can therefore push Liverpool out of the Champions League places. Brentford, Chelsea and Bournemouth share twenty-two, and Crystal Palace are bottom on eight.",
   "teams": {
     "Arsenal": "Top on thirty-one, unbeaten in all but one of fourteen (ESPN); Bradford away in the FA Cup third round (Sky Sports).",
     "Manchester City": "Second on twenty-seven, two above Liverpool (ESPN); drawn at Exeter in the FA Cup (Sky Sports).",
-    "Liverpool": "Third on twenty-five, a point above Brighton (ESPN); Porto at Anfield tonight in Europe, Leeds on Saturday without Mac Allister and Barcola.",
-    "Brighton": "Fourth on twenty-four, the last Champions League place, a point behind Liverpool (ESPN); Fulham away in the FA Cup (Premier League).",
-    "Leeds": "Fifth on twenty-three, two behind Liverpool (ESPN); at Anfield on Saturday, when Mac Allister and Barcola serve bans (Liverpool FC).",
+    "Liverpool": "Third on twenty-five, a point above Brighton (ESPN); beaten 2-1 by Porto in Europe on Wednesday, Leeds at Anfield on Saturday without Mac Allister and Barcola.",
+    "Brighton": "Fourth on twenty-four, the last Champions League place, a point behind Liverpool and a point ahead of Leeds (ESPN).",
+    "Leeds": "Fifth on twenty-three, two behind Liverpool (ESPN); beat Ipswich 2-1 on Saturday and come to Anfield at 3pm this Saturday (Forza Football).",
     "Brentford": "Sixth on twenty-two, with seven draws in fourteen (ESPN).",
     "Chelsea": "Seventh on twenty-two; host Manchester United in the FA Cup third round (Sky Sports).",
     "Bournemouth": "Eighth on twenty-two; Carabao Cup quarter-final visitors to Anfield on 16 December (dave.sport).",
@@ -1360,116 +1364,114 @@ export const STANDINGS_COMMENTARY = {
 export const DISPATCHES = [
   {
     "n": "01",
-    "headline": "Rested, Not Hurt.",
-    "byline": "Anfield Index / Read Liverpool",
-    "dateline": "Kirkby · 8 December",
-    "category": "Injuries",
-    "body": "The session that mattered most on Tuesday was the last one before Porto, and the captain was not in it. Virgil van Dijk, thirty-five, sat out the evening's work at Kirkby, and Andy Jones of The Athletic gave the reason in five words: load management, not injury (Anfield Index). Read Liverpool still expects him to start, with Araujo the man who would partner Jacquet if Iraola chose otherwise. The rest of the news ran the other way. Gakpo and Frimpong were back among a nineteen-man outfield group (DaveOCKOP), and Araujo, Jacquet and Gomez were all on the grass."
+    "headline": "Eighty Minutes, Then Nothing.",
+    "byline": "Liverpool FC / UEFA.com",
+    "dateline": "Anfield · 9 December",
+    "category": "Match Report",
+    "body": "For an hour it was Liverpool's night, and for eighty minutes it was their game. Wirtz curled in the opener on sixty after Barcola had gone past two men (UEFA.com; 101 Great Goals), and Koumas had already volleyed wide of an open goal before half-time. Then Pepe's shot took a deflection off Nyoni with ten minutes left, and in the eighty-ninth minute the substitute Borja Sainz scored at the second attempt after Alisson had parried his first (Liverpool FC). It was Porto's first win in eleven against Liverpool, and their first away victory in a UEFA fixture in England (UEFA.com)."
   },
   {
     "n": "02",
-    "headline": "Two Shirts For Rute.",
-    "byline": "dpa via Yahoo Sports / ITV News",
+    "headline": "The Manager Counts To Eighty.",
+    "byline": "Brit Brief / Maisfutebol",
     "dateline": "Anfield · 9 December",
-    "category": "Farewells",
-    "body": "Before the anthem tonight there will be a smaller ceremony. The two captains will present commemorative shirts bearing Diogo Jota's image, one signed by each squad, to his widow, Rute Cardoso, who attends with Porto's president, André Villas-Boas (dpa via Yahoo Sports). Jota and his brother André Silva both played for Porto, and both died in a car crash in Spain in July 2025; this is the first meeting of the two clubs since (ITV News). UEFA said it was pleased to support the tribute. Porto's squad had already stopped at the memorial outside Anfield before training."
+    "category": "Manager",
+    "body": "Iraola did not reach for the Chelsea language. After Stamford Bridge he had said his side deserved to lose; on Wednesday night he said they 'played really well for 80 minutes' and should have gone two up (Brit Brief). To Sport TV he was blunter: very disappointed, already unhappy at 1-1 because Liverpool had not deserved to be level, and leaving with nothing from a game they should have won (Maisfutebol, translated). Then he turned to the arithmetic, two league-phase games left and 'at least one win' needed for the top eight, and to Leeds on Saturday: 'We have to get the win.'"
   },
   {
     "n": "03",
-    "headline": "The Last Game Lies.",
-    "byline": "Portal dos Dragões / The Liverpool Offside via Yahoo Sports",
-    "dateline": "Anfield · 8 December",
-    "category": "Football News",
-    "body": "Farioli watched Chelsea beat Liverpool on the flight over and filed it under unreliable evidence: 'O último jogo é mais capaz de enganar do que de ajudar', the last game is more likely to mislead than to help (Portal dos Dragões). He called Liverpool a big team of talent, physicality, organisation and identity, and described his own as one that wants to press but also knows how to suffer. Porto lost their first three league-phase games, to PSV, Real Betis and Manchester City, and have not lost since (The Liverpool Offside via Yahoo Sports). They have lost twenty-two of their last twenty-five on English soil."
+    "headline": "The Captain's Night Off.",
+    "byline": "Athlon Sports / Liverpool FC",
+    "dateline": "Anfield · 9 December",
+    "category": "Injuries",
+    "body": "The team sheet confirmed what Tuesday's training had hinted. Van Dijk was not on it, out for workload rather than injury according to Athlon Sports, which expects him back for Leeds, and Joe Gomez wore the armband (Liverpool FC). Araujo played beside Jacquet. Gakpo, out since November with a muscle injury, came on for Barcola with seventeen minutes of normal time left, and Frimpong was an unused substitute after his illness (Liverpool FC). Resting the captain will be judged by the scoreline, but Saturday's injury list is shorter than it was a week ago. It is the suspensions that bite."
   },
   {
     "n": "04",
-    "headline": "The Option On Quansah.",
-    "byline": "Mirror via Sky Sports / Sports Mole via LiveScore",
-    "dateline": "Liverpool · 8 December",
-    "category": "Transfers",
-    "body": "The window is shut, but one door was built into a sale. When Jarell Quansah left for Bayer Leverkusen, Liverpool kept the right to buy him back, and the Mirror reported late on Tuesday that they are now 'increasingly likely' to use it, at £50m (Sky Sports Paper Talk). Sports Mole, via LiveScore's morning roundup, says the option runs until June 2027. It is a strange shape for a January story, a club pricing its own academy graduate, and it lands in the week the board calls centre-back the thinnest department in the squad. Nothing has been signed or triggered."
+    "headline": "Where The Points Went.",
+    "byline": "UEFA.com / Fanzword",
+    "dateline": "Anfield · 9 December",
+    "category": "Race for Europe",
+    "body": "Before kick-off Liverpool were inside the top eight with room to spare. By the end of the night they were seventh, a point behind Dortmund, with Real Madrid already through on eighteen (UEFA.com). Twelve points from six games is not a crisis in a format where the top eight skip the play-off round, but the cushion has gone, and the next fixture is Inter at San Siro in the week of 19 January, with the league phase closing on 27 January (Fanzword). Iraola's own sum was 'at least one win, maybe more' (Brit Brief). Porto, the night's winners, are the side with the momentum."
   },
   {
     "n": "05",
-    "headline": "The Afternoon Kick-Off.",
-    "byline": "Liverpool FC",
-    "dateline": "Kirkby · 9 December",
+    "headline": "Saturday Without Two.",
+    "byline": "Forza Football / MOT Leeds News via Yahoo Sports",
+    "dateline": "Liverpool · 9 December",
     "category": "Football News",
-    "body": "Five hours before the seniors, the other Liverpool-Porto game starts at the Academy. Rob Page's Under-19s play their final Youth League league-phase match at 3pm, one point above Manchester City in twenty-third and needing a result to reach the first knockout round; they have won two, drawn two and lost one, the last of those 4-3 at Club Brugge (Liverpool FC). Porto have already qualified, four wins from five. 'They will be a tough test for us,' Page said, 'but that's why we love this competition.' It is live on the club's own channel."
+    "body": "Leeds come to Anfield at three on Saturday fifth on twenty-three, two points behind Liverpool, with the third-best defensive record in the division, twelve conceded in fourteen (Forza Football). Calvert-Lewin has eight league goals, both of Saturday's against Ipswich among them, the second a header in stoppage time (ESPN). Liverpool will be without Mac Allister and Barcola, suspended, and Gravenberch and Ekitike remain out. Leeds have questions of their own: Okafor came off at half-time against City and Ipswich with a calf knock and is rated a fifty-fifty, and Dan James is out until January (MOT Leeds News via Yahoo Sports)."
   }
 ];
 export const NEWS_DIGEST = {
-  "generatedAt": "2026-12-09T09:30:00Z",
-  "summary": "Wednesday morning, matchday: Virgil van Dijk sat out Liverpool's final session before Porto on Tuesday evening, for load management rather than injury according to The Athletic's Andy Jones (Anfield Index), and Read Liverpool still expects him to start tonight, with Araujo the alternative beside Jacquet. Gakpo and Frimpong were back in a nineteen-man outfield group (DaveOCKOP), Gravenberch remains unavailable (Liverpool FC), and Iraola admitted the rest he cannot give Mac Allister and Barcola now 'will be at the weekend for them' (Liverpool FC). Before the 8pm kick-off the captains present shirts signed by both squads to Diogo Jota's widow, Rute Cardoso (dpa via Yahoo Sports; ITV News). Overnight the Mirror reported Liverpool 'increasingly likely' to trigger their £50m buy-back on Jarell Quansah (Sky Sports), while Farioli warned that the Chelsea result 'is more likely to mislead than help' (Portal dos Dragões). Liverpool go in fifth in the league phase on twelve points (KopTalk) and third in the Premier League on twenty-five (ESPN).",
+  "generatedAt": "2026-12-09T23:30:00Z",
+  "summary": "Wednesday night at Anfield: Liverpool lost 2-1 to Porto in the Champions League, Wirtz's curled opener on the hour (UEFA.com) undone by Pepe's shot off Nyoni on eighty and a Borja Sainz rebound in the eighty-ninth minute (Liverpool FC; 101 Great Goals). It was Porto's first win in eleven against Liverpool and their first away victory in a UEFA fixture in England (UEFA.com), and Liverpool's second straight defeat after Chelsea (The False 9). They drop to seventh in the league phase on twelve points, a point behind Dortmund (UEFA.com), with Inter away in January next (Fanzword). Iraola said they 'played really well for 80 minutes' and still need 'at least one win' for the top eight (Brit Brief). Van Dijk sat out for workload with Gomez captain (Athlon Sports; Liverpool FC), Gakpo returned off the bench, and Leeds, fifth on twenty-three (ESPN), come to Anfield at 3pm on Saturday with Mac Allister and Barcola suspended (Forza Football).",
   "keyTopics": [
     {
-      "title": "Van Dijk Rested From The Final Session (Anfield Index; Read Liverpool, this morning)",
-      "category": "injuries",
-      "detail": "Reported overnight from Tuesday evening's training: Andy Jones of The Athletic said the captain was absent 'due to load management'; Read Liverpool, published at 5.41am, still expects him to start, with Araujo the option beside Jacquet if he is rested."
+      "title": "Porto Turn It Late: Liverpool 1-2 Porto (Liverpool FC; UEFA.com, tonight)",
+      "category": "matches",
+      "detail": "Played on Wednesday night: Wirtz 60', Pepe 80' off Nyoni's deflection, Sainz 89' at the second attempt after Alisson's parry (UEFA.com; 101 Great Goals). Goalless at half-time; attendance 59,997 (Liverpool FC)."
     },
     {
-      "title": "Chevalier Watched For A January Loan (CaughtOffside via LiveScore, this morning)",
-      "category": "transfers",
-      "detail": "In Wednesday's LiveScore roundup: PSG's Lucas Chevalier is monitored as a possible loan, with Mamardashvili's future uncertain and Forest interested (AnfieldWatch). A link, not a bid."
+      "title": "Iraola: 'We Played Really Well For 80 Minutes' (Brit Brief; Maisfutebol, tonight)",
+      "category": "matches",
+      "detail": "Said after the game on Wednesday night: Liverpool should have gone two up, need 'at least one win, maybe more' for the top eight and must 'focus against Leeds' (Brit Brief); 'muito dececionado', very disappointed, he told Sport TV (Maisfutebol)."
     },
     {
-      "title": "The Liverpool Offside Picks Frimpong At Right-Back (Yahoo Sports, overnight)",
+      "title": "Seventh In The League Phase, A Point Behind Dortmund (UEFA.com; Fanzword, tonight)",
+      "category": "matches",
+      "detail": "Confirmed in UEFA's round-up on Wednesday night: twelve points from six. Inter away comes next, in the week of 19 January, and the league phase ends on 27 January (Fanzword)."
+    },
+    {
+      "title": "Koumas's Miss And A 2.22 xG Night (101 Great Goals; SI, tonight)",
       "category": "tactics",
-      "detail": "Published at 10.43pm on Tuesday: a 4-2-3-1 of Alisson; Frimpong, Araujo, Van Dijk, Tsimikas; Nyoni, Mac Allister, Szoboszlai; Ngumoha, Barcola; Isak, the first named XI to restore Frimpong. Referee: Serdar Gözübüyük."
+      "detail": "From Wednesday night's numbers: 21 shots to 14, 7 on target to 3, 59 per cent of the ball and 2.22 xG to 1.43 (101 Great Goals); FotMob via SI has 2.13 to 1.39, and puts Koumas's 37th-minute volley at 0.66."
     },
     {
-      "title": "Quansah Buy-Back 'Increasingly Likely' (Mirror via Sky Sports, overnight)",
-      "category": "transfers",
-      "detail": "Carried in Sky's Paper Talk at 10.35pm on Tuesday: Liverpool may activate their £50m option to re-sign the defender from Bayer Leverkusen; Sports Mole, via LiveScore, says the clause runs to June 2027. Nothing triggered."
-    },
-    {
-      "title": "Farioli: Chelsea 'More Likely To Mislead' (Portal dos Dragões, yesterday evening)",
-      "category": "matches",
-      "detail": "Published at 8.38pm on Tuesday: Porto want to 'jogar e pressionar' but 'também sabemos sofrer', he said, and the XI will come with 'os ajustes necessários'."
-    },
-    {
-      "title": "Porto: Three Defeats, Then Nine Unbeaten (The Liverpool Offside via Yahoo Sports, yesterday)",
-      "category": "matches",
-      "detail": "Reported on Tuesday night: Porto lost their first three league-phase games to PSV, Real Betis and Manchester City, are unbeaten in nine since, and have lost 22 of their last 25 games on English soil."
-    },
-    {
-      "title": "Gakpo In The Nineteen, Not Yet In The Plans (SportsJOE; DaveOCKOP, yesterday)",
+      "title": "Gomez Captains As Van Dijk Is Rested (Liverpool FC; Athlon Sports, tonight)",
       "category": "injuries",
-      "detail": "Reported on Tuesday evening: Gakpo trained with the nineteen-man outfield group after missing five matches, though SportsJOE notes that does not confirm a start or a place on the bench."
+      "detail": "Confirmed on the team sheet on Wednesday evening: five changes, Gomez with the armband (Liverpool FC); Athlon reported Van Dijk 'not injured but is out due to workload', likely back for Leeds."
     },
     {
-      "title": "Iraola: The Rest 'Will Be At The Weekend' (Liverpool FC, yesterday)",
+      "title": "Gakpo Back After A Month Out (Liverpool FC; The False 9, tonight)",
+      "category": "injuries",
+      "detail": "On for Barcola at 73 minutes on Wednesday night (Liverpool FC), his return from a muscle injury (The False 9); Frimpong was an unused substitute."
+    },
+    {
+      "title": "Kerkez And Tsimikas Take The Blame (Express via AOL; The False 9, tonight)",
+      "category": "tactics",
+      "detail": "In Wednesday night's ratings: the Express gives Kerkez 4 for the cross before Sainz's winner; The False 9 gives Tsimikas 4 for the one before Pepe's equaliser."
+    },
+    {
+      "title": "Wirtz The Best On A Losing Side (SI; The False 9, tonight)",
+      "category": "general",
+      "detail": "Rated on Wednesday night: 8.9 from FotMob via SI and 8 from The False 9, which wrote that he 'did everything a Liverpool player could do'."
+    },
+    {
+      "title": "Jota Shirts For Rute Cardoso, Applause On Twenty Minutes (Liverpool FC; 101 Great Goals, tonight)",
+      "category": "general",
+      "detail": "Before kick-off on Wednesday, Gomez and Diogo Costa presented commemorative shirts to Jota's widow (Liverpool FC); both sets of fans applauded in the 20th minute (101 Great Goals)."
+    },
+    {
+      "title": "Leeds Next, Okafor A Fifty-Fifty (MOT Leeds News via Yahoo Sports, today)",
       "category": "matches",
-      "detail": "From the club's Tuesday team news: 'There will be moments to rest and, even if we don't want it, that will be at the weekend for them', of the suspended pair, and 'we need to select the team to win the game'."
-    },
-    {
-      "title": "Captains To Present Jota Shirts To Rute Cardoso (dpa via Yahoo Sports; ITV News, yesterday)",
-      "category": "general",
-      "detail": "Announced on Tuesday afternoon: both captains present commemorative shirts signed by their squads before kick-off, with Porto president André Villas-Boas attending; the first meeting of the clubs since Jota and André Silva died in July 2025."
-    },
-    {
-      "title": "Under-19s Need A Result Against Porto At 3pm (Liverpool FC, yesterday)",
-      "category": "general",
-      "detail": "Previewed on Tuesday: Rob Page's side, twenty-third and a point above City, host already-qualified Porto at the Academy in the last Youth League league-phase game, chasing a knockout place."
+      "detail": "Reported on Wednesday morning: Okafor given a 50 per cent chance by Premier Injuries' Ben Dinnery, Dan James out until January; Forza Football expects Farke's 3-4-2-1 and confirms the 3pm Saturday kick-off."
     }
   ],
   "sources": [
-    "Anfield Index",
-    "Read Liverpool",
-    "DaveOCKOP",
     "Liverpool FC",
-    "dpa via Yahoo Sports",
-    "ITV News",
-    "Sky Sports",
-    "Portal dos Dragões",
-    "ESPN",
-    "LiveScore",
-    "The Liverpool Offside via Yahoo Sports",
-    "SportsJOE",
-    "KopTalk",
-    "CaughtOffside",
-    "AnfieldWatch"
+    "UEFA.com",
+    "101 Great Goals",
+    "The False 9",
+    "Fanzword",
+    "Brit Brief",
+    "Maisfutebol",
+    "Athlon Sports",
+    "SI",
+    "Express via AOL",
+    "MOT Leeds News via Yahoo Sports",
+    "Forza Football",
+    "ESPN"
   ]
 };
 // ─────────────────────────────────────────────────────────────────────────────
@@ -1490,165 +1492,118 @@ export const NEWS_DIGEST = {
 // next edition and then into the auditor's blind spot.
 
 export const OPPOSITION = {
-  "generatedAt": "2026-12-09T09:30:00Z",
-  "opponent": "Porto",
-  "shortName": "Porto",
+  "generatedAt": "2026-12-09T23:30:00Z",
+  "opponent": "Leeds",
+  "shortName": "Leeds",
   "fixture": {
-    "date": "2026-12-09T20:00:00",
+    "date": "2026-12-12T15:00:00",
     "venue": "Anfield, Liverpool",
     "home": true,
-    "competition": "UCL",
-    "broadcast": "Champions League league phase, matchday six, Wednesday 9 December, 8pm GMT (3pm ET), Anfield (Fipster; Portugoal); TNT Sports in the UK (The False 9; Evening Standard via Yahoo Sports); Paramount+ in the US per Dongqiudi's listing"
+    "competition": "PL",
+    "broadcast": "Premier League matchweek fifteen, Saturday 12 December, 3pm GMT (10am ET), Anfield (Forza Football; Yorkshire Evening Post); a Saturday 3pm kick-off, not shown live in the UK (Forza Football); no US broadcaster confirmed in the sources read"
   },
-  "manager": "Francesco Farioli (Portugoal; YSScores)",
-  "formation": "4-3-3 (YSScores; ESPN, the XI at Santa Clara)",
-  "leaguePosition": 1,
-  "summary": "Porto arrive on matchday with a manager who has decided Liverpool's 3-0 defeat at Chelsea tells him little: 'O último jogo é mais capaz de enganar do que de ajudar', Farioli said on Tuesday evening, the last game is more likely to mislead than help (Portal dos Dragões). They lost their first three league-phase games, to PSV, Real Betis and Manchester City, and are unbeaten in nine since, including a 4-1 home win over Napoli and 1-0 at Feyenoord (The Liverpool Offside via Yahoo Sports); they are still top in Portugal, though Santa Clara's late 2-2 ended twelve straight league wins (Dia de Jogo). The record in England is the other half of the picture, twenty-two defeats in their last twenty-five games there (The Liverpool Offside via Yahoo Sports) and none won against Liverpool in ten (Liverpool FC). Off the pitch, the club's president André Villas-Boas attends tonight with Diogo Jota's widow for the pre-match tribute (dpa via Yahoo Sports); no ruling, sanction or other off-field story surfaced in this run's searches.",
-  "shape": "Farioli's 4-3-3 at Santa Clara put a back four of Martim Fernandes, Bednarek, Kiwior and Zaidu in front of Diogo Costa, Rosario holding with Veiga and Froholdt beside him, and Pepe, Samu Aghehowa and William Gomes across the front, with Sainz on the bench (YSScores; ESPN). Portugoal's reading is a compact block that breaks quickly, which is the pattern that hurt Liverpool at Stamford Bridge, where Chelsea's third came from a turnover on halfway and a run down the right (beIN Sports).",
+  "manager": "Daniel Farke (Forza Football)",
+  "formation": "3-4-2-1 (Forza Football)",
+  "leaguePosition": 5,
+  "summary": "Leeds arrive fifth on twenty-three from fourteen, two points behind Liverpool (ESPN), with four wins from their last five (ESPN, from PA). The one defeat in that run was 2-0 at Manchester City on 2 December, Fernandez and Haaland scoring on Farke's hundredth Premier League game (VAVEL); either side of it came a 3-0 home win over Coventry and Saturday's 2-1 over Ipswich, settled by Calvert-Lewin's header in the first minute of stoppage time (ESPN). Their defence is the division's third-best, twelve conceded in fourteen (Forza Football). Farke's only public complaint after Ipswich was his own side's reaction when Ipswich 'tried to provoke a bit' (MOT Leeds News); no ruling, sanction or ownership story about Leeds surfaced in this run's off-field searches.",
+  "shape": "Farke has used a 3-4-2-1 in recent weeks, Bogle and Gudmundsson the wing-backs and Longstaff and Okafor behind Calvert-Lewin (Forza Football); both wing-backs returned against Ipswich after missing City (ESPN; Yorkshire Evening Post). Farke wants a side 'good in our DNA in pressing the opponent' that wins the ball back quickly (Leeds United), and Ampadu's long throw, flicked on by Elvedi, made their first goal on Saturday (ESPN). The threat to Liverpool is the wide one: wing-backs high and a striker who attacks crosses.",
   "keyPlayers": [
     {
-      "name": "Gabri Veiga",
-      "role": "Central midfielder (adductor problem, 'all sorted' by his own account on Tuesday)",
-      "threat": "Nine goals and five assists in twenty games in all competitions (Liverpool FC); Farioli says he can 'change the temperature' of a pitch (Dia de Jogo).",
-      "source": "Liverpool FC / Dia de Jogo"
-    },
-    {
-      "name": "Borja Sainz",
-      "role": "Winger (bench at Santa Clara)",
-      "threat": "Seven goals in all competitions (The Liverpool Offside via Yahoo Sports; Liverpool FC); came off the bench to score at Santa Clara (News Minimalist).",
-      "source": "The Liverpool Offside via Yahoo Sports / Liverpool FC / News Minimalist"
-    },
-    {
-      "name": "Samu Aghehowa",
+      "name": "Dominic Calvert-Lewin",
       "role": "Centre-forward",
-      "threat": "Three goals by 1 December (News Minimalist, from Record); scored in the 2-0 over Sporting on 29 November (Sports Mole).",
-      "source": "News Minimalist / Sports Mole"
+      "threat": "Eight league goals from 6.0 xG, more than anyone but Haaland (Forza Football); both goals against Ipswich on 5 December, the winner a stoppage-time header (ESPN).",
+      "source": "Forza Football / ESPN"
     },
     {
-      "name": "Diogo Costa",
-      "role": "Goalkeeper and captain",
-      "threat": "Four league clean sheets, the league lead, in Wikipedia's 1 November table; Porto had seven by 3 December (Sports Mole).",
-      "source": "Wikipedia / Sports Mole"
+      "name": "Noah Okafor",
+      "role": "Forward (calf knock)",
+      "threat": "Four league goals (Forza Football); replaced at half-time against City and Ipswich with a calf knock and given a 50 per cent chance of full fitness by Premier Injuries (MOT Leeds News via Yahoo Sports).",
+      "source": "Forza Football / MOT Leeds News via Yahoo Sports"
+    },
+    {
+      "name": "Ethan Ampadu",
+      "role": "Defensive midfielder",
+      "threat": "His long throw made Calvert-Lewin's fourth-minute opener against Ipswich (ESPN); four yellow cards, close to a one-match ban (MOT Leeds News).",
+      "source": "ESPN / MOT Leeds News"
     }
   ],
   "predictedXI": [
-    "Diogo Costa",
-    "Martim Fernandes",
-    "Bednarek",
-    "Kiwior",
-    "Zaidu",
-    "Rosario",
-    "Veiga",
-    "Froholdt",
-    "Pepe",
-    "Samu",
-    "William Gomes"
+    "Trafford",
+    "Justin",
+    "Elvedi",
+    "Muharemovic",
+    "Bogle",
+    "Ampadu",
+    "Tanaka",
+    "Gudmundsson",
+    "Longstaff",
+    "Okafor",
+    "Calvert-Lewin"
   ],
-  "predictedXISource": "The eleven that started at Santa Clara on 5 December (YSScores; ESPN; Liverpool FC), all in Tuesday's 24-man travelling squad (Record). Farioli gave no XI on Tuesday, 'Quando tivermos o onze vamos fazer os ajustes necessários' (Portal dos Dragões). The Stats Zone's updated preview, with Alberto Costa, Sanusi, Andre Silva and Sainz in for Martim Fernandes, Zaidu, Samu and William Gomes, is noted, not adopted. Gimenez did not travel.",
+  "predictedXISource": "Forza Football's 3-4-2-1 (published 7 December), which expects the side that beat Ipswich; Okafor is a fifty-fifty (MOT Leeds News via Yahoo Sports), so Aaronson or Nmecha, both used off the bench on Saturday (ESPN), are the likeliest changes.",
   "absentees": [
     {
-      "name": "Santiago Gimenez",
-      "issue": "Ankle contusion from Santa Clara; did not travel, treatment and gym work (Record; Sport TV)",
+      "name": "Dan James",
+      "issue": "Hamstring, picked up at Manchester City; Premier Injuries expects him back in January (MOT Leeds News via Yahoo Sports)",
       "status": "Out"
     },
     {
-      "name": "Chris Smalling",
-      "issue": "Not in the 24; Record says he trained fit on Tuesday morning but is not registered with UEFA, the Liverpool FC lowdown cites a recent knee injury",
+      "name": "Mateo Joseph",
+      "issue": "Cruciate ligament, out until February (Forza Football)",
       "status": "Out"
     },
     {
-      "name": "Vasco Sousa",
-      "issue": "Not in the 24; still in conditioned training and, per Record, not registered with UEFA (Record; Liverpool FC)",
-      "status": "Out"
+      "name": "Noah Okafor",
+      "issue": "Calf knock, off at half-time against City and Ipswich; 50 per cent per Premier Injuries (MOT Leeds News via Yahoo Sports)",
+      "status": "Doubt"
     }
   ],
   "recentForm": [
     {
       "date": "2026-12-05",
-      "opponent": "Santa Clara",
-      "home": false,
-      "score": "2-2",
-      "result": "D",
-      "note": "Led 2-0 through Veiga and Sainz; substitutes Leo Jaco (85') and Welinton Torrao (90+8') levelled it (Dia de Jogo), ending twelve straight league wins. Four Porto players came off with knocks (Record)."
-    },
-    {
-      "date": "2026-11-29",
-      "opponent": "Sporting CP",
+      "opponent": "Ipswich",
       "home": true,
-      "score": "2-0",
+      "score": "2-1",
       "result": "W",
-      "note": "Veiga and Samu scored (Sports Mole); a twelfth straight league win (ESPN)."
+      "note": "Calvert-Lewin 4' and 90+1', Florentino 68' for Ipswich; Leeds up to fifth with a fourth win in five (ESPN)."
     },
     {
-      "date": "2026-11-24",
-      "opponent": "Feyenoord",
+      "date": "2026-12-02",
+      "opponent": "Manchester City",
       "home": false,
-      "score": "1-0",
-      "result": "W",
-      "note": "Champions League; an own goal inside two minutes, and a Feyenoord equaliser ruled out by VAR (Portugoal)."
+      "score": "0-2",
+      "result": "L",
+      "note": "Fernandez and Haaland scored; it ended a three-match winning run, on Farke's hundredth Premier League game (VAVEL)."
     },
     {
-      "date": "2026-11-20",
-      "opponent": "Paredes",
+      "date": "2026-11-28",
+      "opponent": "Coventry",
       "home": true,
-      "score": "1-1",
+      "score": "3-0",
       "result": "W",
-      "note": "Taca de Portugal; through 3-1 on penalties (ESPN)."
+      "note": "Put Leeds on twenty with Brentford (ESPN); Farke had said 'everyone is available' beforehand (Leeds United)."
     }
   ],
-  "liverpoolAngle": "Farioli described his side on Tuesday as one that wants 'jogar e pressionar' and also knows how to suffer (Portal dos Dragões), and Iraola's warning was the same pressure seen from the other side, 'very aggressive without the ball' (Liverpool FC). It lands on the board's critical department on the day the captain's workload is being managed: Van Dijk sat out Tuesday evening's session for load management (Anfield Index), and if he is rested Read Liverpool has Araujo beside Jacquet, which pulls the senior right-back cover inside with Frimpong only just back from illness (DaveOCKOP). In midfield, Gravenberch is out (Liverpool FC) and most previews pair the nineteen-year-old Nyoni with Mac Allister. The Chelsea template, out-numbered centrally (Football365) and a third goal from a turnover on halfway (beIN Sports), is exactly the pattern a pressing side will look for. Endo and Chiesa are ineligible (Liverpool FC).",
-  "modelLine": {
-    "source": "Opta Analyst (Opta supercomputer, published 7 December)",
-    "liverpool": 61.0,
-    "draw": 19.9,
-    "opponent": 19.1,
-    "note": "Opta publishes the Liverpool (61.0) and Porto (19.1) win probabilities; the draw figure is the arithmetic remainder, not a published number. This replaces Dongqiudi's undated 39-27-34 statistical-model line used in earlier editions. Betting-preview percentages (The Football Faithful) are not used."
-  },
+  "liverpoolAngle": "Leeds scored from a long throw and from a cross against Ipswich, and Calvert-Lewin has eight league goals (ESPN). Liverpool conceded both of Porto's goals from the flanks: Pepe's after a cross Tsimikas did not deal with, Sainz's after one the Express says Kerkez should have stopped (The False 9; Express via AOL), and the two left-backs were the night's lowest-rated Liverpool players. In midfield, a department the board already calls high-risk loses Mac Allister to suspension and is still without Gravenberch, so Nyoni and Szoboszlai will meet Ampadu and Tanaka. Van Dijk, rested on Wednesday, is expected back (Athlon Sports), and against a striker of Calvert-Lewin's aerial threat the critical centre-back department needs him.",
+  "modelLine": null,
   "sources": [
-    "News Minimalist",
-    "Sports Mole",
-    "Portugoal",
-    "YSScores",
+    "Forza Football",
     "ESPN",
-    "The72",
-    "Wikipedia",
-    "Dongqiudi",
-    "Fipster",
-    "beIN Sports",
-    "Liverpool FC",
-    "SI",
-    "Record",
-    "Dia de Jogo",
-    "Observador",
-    "Football365",
+    "VAVEL",
+    "MOT Leeds News",
+    "MOT Leeds News via Yahoo Sports",
+    "Yorkshire Evening Post",
+    "Leeds United",
     "The False 9",
-    "Bola na Rede",
-    "Anfield Index via Yahoo Sports",
-    "A Bola",
-    "Notícias ao Minuto",
-    "Sport TV",
-    "Superportistas",
-    "Khel Now",
-    "Premier League News Now",
-    "Read Liverpool",
-    "Opta Analyst",
-    "The Stats Zone",
-    "World of Sports",
-    "Flashscore",
-    "Mirror via AOL",
-    "Evening Standard via Yahoo Sports",
-    "Portal dos Dragões",
-    "The Liverpool Offside via Yahoo Sports",
-    "dpa via Yahoo Sports",
-    "Anfield Index",
-    "DaveOCKOP"
+    "Express via AOL",
+    "Athlon Sports"
   ]
 };
 export const FORM_TRENDS = {
-  "generatedAt": "2026-12-09T09:30:00Z",
+  "generatedAt": "2026-12-09T23:30:00Z",
   "competition": "PL",
   "played": 14,
-  "headline": "Farioli's line on Tuesday, that Chelsea 'is more likely to mislead than help' (Portal dos Dragões), is one the season's numbers support. Over fourteen league games Liverpool have scored twenty-one from 23.92 expected and conceded fifteen from 17.61, a side finishing slightly below its chances and defending slightly above them, and the 0.65 to 2.73 at Stamford Bridge (beIN Sports) sits well outside that range. Tonight is a Champions League game and does not enter this table; Leeds on Saturday is the next league sample.",
+  "headline": "Porto does not enter this table, but it repeated its theme: Liverpool out-created a visitor at Anfield, 2.22 expected goals to 1.43 (101 Great Goals), and scored once. Across fourteen league games they have twenty-one goals from 23.92 expected, a shortfall of nearly three, and the Chelsea night (0.65 to 2.73, beIN Sports) remains the one game in which the chances themselves ran the wrong way. Leeds, who concede 1.10 expected goals a game and have let in twelve in fourteen (Forza Football), are the next league sample.",
   "diagnosis": [
     {
       "label": "Out-numbered in midfield",
@@ -1659,14 +1614,14 @@ export const FORM_TRENDS = {
     {
       "label": "Finishing behind the chances",
       "severity": "high",
-      "source": "Card totals / BBC Sport via dave.sport",
-      "detail": "Twenty-one league goals from 23.92 expected across fourteen cards; Isak, without a league goal in four, had fifteen touches before he came off at Chelsea (BBC Sport via dave.sport)."
+      "source": "Card totals / 101 Great Goals",
+      "detail": "Twenty-one league goals from 23.92 expected across fourteen cards, and the habit travelled into Europe on Wednesday: one goal from 2.22 xG against Porto, Koumas volleying wide of an open goal on 37 minutes (101 Great Goals)."
     },
     {
       "label": "Discipline costs Leeds",
       "severity": "high",
-      "source": "Goal / The False 9 / Sports Mole",
-      "detail": "Four Liverpool players booked at Chelsea, Araujo, Mac Allister, Barcola twice and Munoz (Sports Mole); Barcola's red and Mac Allister's fifth league yellow rule both out of Leeds (The False 9), and Van Dijk says the senior players will talk to Barcola (Futbol Chronicle via Yahoo Sports)."
+      "source": "The False 9 / SI / MOT Leeds News",
+      "detail": "Barcola's red and Mac Allister's fifth league yellow at Chelsea rule both out of Saturday (The False 9); Jacquet was booked on 16 minutes against Porto (SI), and Leeds have their own edge, Ampadu one booking from a ban (MOT Leeds News)."
     },
     {
       "label": "Right-back by default",
@@ -2014,10 +1969,10 @@ export const FORM_TRENDS = {
     "note": "Premier League only, fourteen games. xG for is 0.65 (Chelsea, beIN Sports) plus 2.79 (Sunderland, The False 9) plus 1.49 (Everton, ESPN) plus 4.38 (United, Opta Analyst) plus 2.73 (Newcastle) plus 1.61 (Forest) plus 0.53 (Ipswich) plus 1.13 (Fulham) plus 1.57 (Bournemouth) plus 0.86 (City) plus 1.51 (Brentford) plus 0.87 (Brighton) plus 1.15 (Arsenal) plus 2.65 (Palace); xG against is 2.73 plus 0.76 plus 0.71 plus 0.64 plus 1.43 plus 2.30 plus 0.72 plus 0.71 plus 0.76 plus 1.30 plus 0.85 plus 1.35 plus 0.96 plus 2.39. The Everton figures are ESPN's team-stats page, the Palace figures are The Transfer Hub's (2.39 being its 1.60 non-penalty figure plus its 0.79 for the penalty), the Brentford and Brighton figures are FotMob's, reported by SI, the City card's 1.30 is Sofascore's and the Arsenal card is LiveScore's; Opta's own figures replace them when published. Provenance caveat from 21 September stands: Opta's published season expected-goals-against figure through five games was 6.12 rather than the 5.92 those per-match cards summed to. Champions League and Carabao Cup cards are shown but not aggregated. First-half splits exist only for Forest and City among the league cards (and for the Tottenham Carabao Cup card) and are not aggregated."
   },
   "optaFacts": [
-    "Porto lost their first three league-phase games, to PSV, Real Betis and Manchester City, and are unbeaten in nine since (The Liverpool Offside via Yahoo Sports).",
-    "Porto have lost 22 of their last 25 games on English soil (The Liverpool Offside via Yahoo Sports).",
-    "Diogo Costa, Kiwior, Gabri Veiga, Pablo Rosario and Pepe have started every Porto league-phase match (Liverpool FC).",
-    "CIES ranks Jeremy Jacquet third among under-22 centre-backs (AnfieldWatch via LiveScore)."
+    "Porto's 2-1 was their first win in eleven matches against Liverpool and their first away victory in a UEFA fixture in England (UEFA.com).",
+    "SI calls Liverpool the first English side ever to lose to Porto on home soil (SI).",
+    "Calvert-Lewin has eight league goals from 6.0 xG, more than anyone but Haaland; Isak has seven from 8.0 (Forza Football).",
+    "Leeds have conceded 0.86 goals a game in the league, the division's third-best defensive record (Forza Football)."
   ],
   "sources": [
     "Mirror via AOL",
@@ -2159,149 +2114,144 @@ export const FORM_TRENDS = {
     "News Minimalist",
     "BBC Sport via dave.sport",
     "KopTalk",
-    "Portal dos Dragões"
+    "Portal dos Dragões",
+    "Forza Football",
+    "MOT Leeds News"
   ]
 };
 export const SQUAD_LOAD = {
-  "generatedAt": "2026-12-09T09:30:00Z",
-  "headline": "The closed squad is being managed, not just counted: Van Dijk missed Tuesday evening's session for load management (Anfield Index). Gakpo and Frimpong were back in a nineteen-man outfield group (DaveOCKOP), Gravenberch is not (Liverpool FC), and Iraola conceded that Mac Allister and Barcola will get their rest only because they are banned for Leeds (Liverpool FC). Nothing can be added until January.",
-  "minutesNote": "Premier League minutes are not published here yet. Fourteen league games, five Champions League games and two Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated; FPL percentages are quoted as the site publishes them, via The False 9.",
+  "generatedAt": "2026-12-09T23:30:00Z",
+  "headline": "Porto showed what the closed squad costs when the captain is rested: Van Dijk sat out for workload (Athlon Sports), Gomez captained, and Liverpool lost 2-1 (Liverpool FC). The better news is the returns, Gakpo on from the 73rd minute after a muscle injury and Frimpong back on the bench (Liverpool FC). The worse news is Saturday, when Mac Allister and Barcola are suspended and Gravenberch and Ekitike remain out (Forza Football). Nothing can be added until January.",
+  "minutesNote": "Premier League minutes are not published here yet. Fourteen league games, six Champions League games and two Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated; FPL percentages are quoted as the site publishes them, via The False 9.",
   "unavailable": [
     {
       "name": "Ryan Gravenberch",
       "issue": "Heel; more complex than first thought, rehabilitation altered and rest extended (Sports Mole); a heel fascia problem (RotoWire)",
       "expected": "Possible return Hull, 26 December (Sports Mole); 26 or 30 December (Evening Standard via AOL)",
-      "note": "Iraola on Tuesday: 'Ryan is not going to be able' to train; out of Porto (Liverpool FC). No club date.",
-      "source": "Liverpool FC / Sports Mole / Evening Standard via AOL / RotoWire"
+      "note": "Missed Porto (Liverpool FC) and is listed out for Leeds (Forza Football). No club date.",
+      "source": "Liverpool FC / Forza Football / Sports Mole / Evening Standard via AOL / RotoWire"
     },
     {
       "name": "Hugo Ekitike",
       "issue": "Achilles rupture (April, surgery)",
       "expected": "Possible return Crystal Palace, 16 January (Sports Mole); January (Brit Brief)",
-      "note": "The Evening Standard reported on 1 December that he has not healed properly and needs a further period of rest; his agent had said 'There have been no setbacks' (Sports Mole); the club says he is still in his own recovery process (Liverpool FC).",
-      "source": "Sports Mole / Brit Brief / Evening Standard via Yahoo Sports / Liverpool FC"
+      "note": "Listed out for Leeds by Forza Football and the Yorkshire Evening Post, the latter 'looking at a January return'; the Evening Standard reported on 1 December that he needs a further period of rest (Sports Mole).",
+      "source": "Forza Football / Yorkshire Evening Post / Sports Mole"
     },
     {
       "name": "Giovanni Leoni",
       "issue": "ACL (September 2025)",
       "expected": "Possible return Tottenham, 19 December (Sports Mole; Brit Brief)",
-      "note": "Played an hour for the Under-21s on Tuesday after 45 minutes against Paris FC (Liverpool FC; Brit Brief); the Evening Standard thinks he may make the Porto bench.",
-      "source": "Liverpool FC / Brit Brief / Sports Mole / Evening Standard via Yahoo Sports"
+      "note": "Not in the Porto squad (Liverpool FC); the Yorkshire Evening Post lists him out for Leeds after his Under-21 hours.",
+      "source": "Liverpool FC / Yorkshire Evening Post / Sports Mole / Brit Brief"
     },
     {
       "name": "Conor Bradley",
       "issue": "Knee (serious injury against Arsenal in January)",
       "expected": "Possible return Coventry, 2 January (Sports Mole); between Christmas and New Year (Brit Brief)",
-      "note": "Still in his own recovery process (Liverpool FC); preparing for Under-21 minutes (Sports Mole).",
-      "source": "Liverpool FC / Sports Mole / Brit Brief"
+      "note": "'In the last part of his rehab' (Yorkshire Evening Post); still in his own recovery process (Liverpool FC).",
+      "source": "Yorkshire Evening Post / Liverpool FC / Sports Mole / Brit Brief"
     }
   ],
   "returning": [
     {
       "name": "Virgil van Dijk",
-      "issue": "Load management; absent from Tuesday evening's session, not injured (Andy Jones of The Athletic, via Anfield Index)",
-      "status": "Expected to start against Porto (Read Liverpool)",
-      "note": "No club or Iraola comment on the absence in the sources read. If he is rested, Read Liverpool has Araujo partnering Jacquet.",
-      "source": "Anfield Index / Read Liverpool / DaveOCKOP"
+      "issue": "Workload; left out against Porto, 'not injured' (Athlon Sports)",
+      "status": "Expected back for Leeds (Athlon Sports)",
+      "note": "Gomez captained in his absence and Araujo partnered Jacquet (Liverpool FC). No Iraola comment on the decision in the post-match remarks read.",
+      "source": "Athlon Sports / Liverpool FC"
     },
     {
       "name": "Cody Gakpo",
-      "issue": "Muscle injury since the November international break (Liverpool FC); Sports Mole had called it a calf problem",
-      "status": "In the nineteen-man outfield group on Tuesday evening (DaveOCKOP); 'could be available' (Liverpool FC)",
-      "note": "SportsJOE notes that training does not confirm a start or a bench place; Iraola: 'It's still early but we're going to see where he is' (Liverpool FC).",
-      "source": "Liverpool FC / DaveOCKOP / SportsJOE / Sports Mole"
+      "issue": "Muscle injury since November (The False 9)",
+      "status": "Returned off the bench against Porto, on for Barcola at 73 minutes (Liverpool FC)",
+      "note": "Rated 6 by SI's FotMob data and The False 9; a right-sided option for Leeds with Barcola banned.",
+      "source": "Liverpool FC / The False 9 / SI"
     },
     {
       "name": "Jeremie Frimpong",
       "issue": "Illness; missed the Chelsea squad (Liverpool FC)",
-      "status": "Back in training on Tuesday evening (DaveOCKOP; Liverpool FC); 75 per cent in the FPL app (The False 9)",
-      "note": "Missed Chelsea through illness. The Liverpool Offside's XI starts him at right-back (Yahoo Sports); others prefer Araujo or Gomez. The only other senior right-back while Bradley rehabs.",
-      "source": "Liverpool FC / DaveOCKOP / The False 9 / The Liverpool Offside via Yahoo Sports"
+      "status": "An unused substitute against Porto (Liverpool FC)",
+      "note": "Back in the matchday squad; Gomez played in the back four against Porto and Araujo is Forza Football's right-back for Leeds.",
+      "source": "Liverpool FC / Forza Football"
     },
     {
       "name": "Alexis Mac Allister",
-      "issue": "Suspended for Leeds, fifth league booking (The False 9; BBC Sport via Yahoo Sports)",
-      "status": "Available for Porto; misses Leeds on 12 December",
-      "note": "Fifth league booking at Chelsea (dave.sport); Sports Mole lists no Liverpool suspensions for Porto.",
-      "source": "dave.sport / Sports Mole / The False 9"
+      "issue": "Suspended for Leeds, fifth league booking (The False 9)",
+      "status": "Played 84 minutes against Porto; misses Leeds on 12 December",
+      "note": "Started the counter-attack for Wirtz's goal (Liverpool FC).",
+      "source": "Liverpool FC / The False 9"
     },
     {
       "name": "Bradley Barcola",
-      "issue": "Suspended for Leeds after his 60th-minute red card (Goal; The False 9)",
-      "status": "Available for Porto; misses Leeds on 12 December",
-      "note": "Second yellow followed an earlier booking for kicking the ball away (dave.sport). A further FA case over the fan footage is possible but uncharged (Goal, citing talkSPORT).",
-      "source": "dave.sport / Goal / The False 9"
+      "issue": "Suspended for Leeds after his red card at Chelsea (The False 9)",
+      "status": "Played 73 minutes against Porto; misses Leeds on 12 December",
+      "note": "Made Wirtz's opener with a run past two defenders (101 Great Goals); 8.1 from FotMob via SI.",
+      "source": "101 Great Goals / SI / The False 9"
     },
     {
       "name": "Jeremy Jacquet",
-      "issue": "Needed treatment early at Stamford Bridge (Goal)",
-      "status": "Played the full ninety",
-      "note": "No injury reported after the game.",
-      "source": "Goal"
-    },
-    {
-      "name": "Milos Kerkez",
-      "issue": "Shoulder knock late v Sunderland (Liverpool FC)",
-      "status": "Played the full ninety at Chelsea",
-      "note": "Lost the ball before Chelsea's third (beIN Sports).",
-      "source": "Liverpool FC / beIN Sports"
+      "issue": "No injury",
+      "status": "Played the full ninety against Porto, booked on 16 minutes (SI)",
+      "note": "A second-half penalty appeal against him was rejected by the referee and VAR (Liverpool FC).",
+      "source": "Liverpool FC / SI"
     },
     {
       "name": "Trey Nyoni",
       "issue": "No injury",
-      "status": "On for Mac Allister just after the hour",
-      "note": "First midfield cover for Porto and the likely Leeds starter, with Gravenberch's possible return now Boxing Day (Sports Mole).",
-      "source": "Goal / Sports Mole"
+      "status": "Played the full ninety against Porto",
+      "note": "Rated 8 by the Express (via AOL); Pepe's equaliser deflected off him (UEFA.com). The likely Leeds starter beside Szoboszlai.",
+      "source": "Express via AOL / UEFA.com"
     }
   ],
   "startersLastMatch": {
-    "match": "Chelsea 3-0 Liverpool, 5 December (Premier League) · the confirmed XI, per Liverpool FC",
+    "match": "Liverpool 1-2 Porto, 9 December (Champions League) · the confirmed XI, per Liverpool FC",
     "xi": [
       "Alisson",
+      "Gomez",
       "Araujo",
-      "Van Dijk",
       "Jacquet",
-      "Kerkez",
-      "Szoboszlai",
+      "Tsimikas",
+      "Nyoni",
       "Mac Allister",
-      "Munoz",
+      "Ngumoha",
       "Wirtz",
       "Barcola",
-      "Isak"
+      "Koumas"
     ],
-    "changes": "Three changes from Sunderland: Kerkez, Mac Allister and Barcola in for Tsimikas, Nyoni and Ngumoha; Munoz started where every morning preview had Ngumoha. Subs: Koumas for Isak and Nyoni for Mac Allister 63' (Liverpool FC; 64' per Goal), Ngumoha for Wirtz and Gomez for Araujo 83', McConnell for Szoboszlai 90+1' (Liverpool FC). Barcola sent off 60' (Goal).",
-    "source": "Liverpool FC / Goal"
+    "changes": "Five changes from Chelsea (Liverpool FC): Gomez, Tsimikas, Nyoni, Ngumoha and Koumas in; Van Dijk rested for workload (Athlon Sports), Isak, Kerkez, Szoboszlai and Munoz to the bench. Subs: Isak for Koumas and Munoz for Ngumoha 65', Gakpo for Barcola 73', Szoboszlai for Mac Allister and Kerkez for Tsimikas 84'. Gomez captained.",
+    "source": "Liverpool FC / Athlon Sports"
   },
   "depthRisk": [
     {
       "position": "Right-back",
       "level": "high",
-      "detail": "High. Frimpong back in training after illness (DaveOCKOP), 75 per cent in FPL (The False 9); Bradley in recovery (Liverpool FC); Araujo and Gomez the cover, and Araujo is also the first centre-back reserve."
+      "detail": "High. Frimpong back on the bench against Porto (Liverpool FC), Gomez in the back four that night; Bradley in the last part of his rehab (Yorkshire Evening Post); Araujo, Forza Football's right-back for Leeds, is also the first centre-back reserve."
     },
     {
       "position": "Centre-back",
       "level": "critical",
-      "detail": "Critical. Van Dijk, thirty-five, sat out Tuesday's final session for load management (Anfield Index); Jacquet his partner, Araujo the cover if he is rested (Read Liverpool), which strips the right-back cover; Gomez the bench option, Leoni at Under-21 level. A £50m Quansah buy-back is reported 'increasingly likely' for later, not now (Mirror via Sky Sports)."
+      "detail": "Critical. Van Dijk, thirty-five, was rested for workload against Porto and is expected back for Leeds (Athlon Sports); Jacquet and Araujo started together on Wednesday, Gomez captained, Leoni is still out. Against Calvert-Lewin's eight league goals (ESPN), there is no fifth senior centre-back."
     },
     {
       "position": "Central midfield",
       "level": "high",
-      "detail": "High. Gravenberch unable to train on Tuesday (Liverpool FC), Mac Allister banned for Leeds, Endo ineligible in Europe; all three Tuesday XIs start the 19-year-old Nyoni (The False 9; Evening Standard via Yahoo Sports)."
+      "detail": "High. Mac Allister banned for Leeds, Gravenberch out (Forza Football); Nyoni played ninety against Porto and Szoboszlai twelve minutes, so they are the pairing; Endo the only senior cover."
     },
     {
       "position": "Wide forward",
       "level": "high",
-      "detail": "High, easing. Gakpo trained on Tuesday and could be available (Liverpool FC); Barcola and Ngumoha start wide in all three Tuesday XIs, but Barcola is banned for Leeds; Munoz the spare, Chiesa domestic-only."
+      "detail": "High. Barcola banned for Leeds; Gakpo back for seventeen minutes against Porto (Liverpool FC); Ngumoha and Munoz the starters in Forza Football's XI, Chiesa the spare."
     },
     {
       "position": "Centre-forward",
       "level": "high",
-      "detail": "High. Isak has started five games in fourteen days (Premier League News Now) and every named Porto XI but Anfield Index's keeps him; Aldridge says he needs no rest (Liverpool Echo via Yahoo Sports). Koumas is the only other senior nine with Ekitike out until January."
+      "detail": "High. Isak was rested to the bench against Porto and is fresher for Leeds; Koumas started and missed an open goal (101 Great Goals), the only other senior nine with Ekitike out until January."
     },
     {
       "position": "Left-back",
-      "level": "low",
-      "detail": "Low. Kerkez played ninety minutes after the shoulder knock; Tsimikas unused at Chelsea."
+      "level": "medium",
+      "detail": "Medium. No injury, but Tsimikas (4 from The False 9) and Kerkez (4 from the Express) were the night's lowest-rated Liverpool players, each tied to one of Porto's goals."
     }
   ],
   "sources": [
@@ -2459,17 +2409,20 @@ export const SQUAD_LOAD = {
     "Bola na Rede",
     "dave.sport",
     "SportsJOE",
-    "Mirror via Sky Sports"
+    "Mirror via Sky Sports",
+    "Athlon Sports",
+    "Forza Football",
+    "Yorkshire Evening Post"
   ]
 };
 export const SEASON_PROJECTION = {
-  "generatedAt": "2026-12-09T09:30:00Z",
+  "generatedAt": "2026-12-09T23:30:00Z",
   "played": 14,
   "points": 25,
   "pointsPerGame": 1.79,
   "projectedPoints": 68,
   "projectedFinish": "Exactly on Champions League par on current pace; third, two behind City, six behind Arsenal and a point above Brighton",
-  "headline": "Tonight is Europe, so the league pace stands where Chelsea left it: twenty-five from fourteen (ESPN), 1.79 a game, sixty-eight over thirty-eight. That is the historical Champions League par, a pace rather than a forecast on a fourteen-game sample, and it is Saturday's Leeds game, not Porto, that moves it next.",
+  "headline": "Wednesday's defeat was in Europe, so the league pace is untouched at twenty-five from fourteen (ESPN), 1.79 a game and sixty-eight over a season, exactly the historical Champions League par. That is a pace on a fourteen-game sample, not a forecast. What has changed is the weight of the next data point: Leeds, two points behind, at Anfield on Saturday, a fixture that can open a five-point gap or put Leeds above Liverpool.",
   "thresholds": [
     {
       "label": "Champions League (top 4)",
@@ -2547,7 +2500,7 @@ export const SEASON_PROJECTION = {
       "difficulty": "easy"
     }
   ],
-  "runInVerdict": "Leeds, Tottenham and Hull come before the year turns. A return of seven or more would push the pace past seventy and put daylight between Liverpool and Leeds; three or fewer, with Leeds winning at Anfield, would leave Liverpool below the Champions League par with Villa, Coventry and Sunderland still to come by 5 January.",
+  "runInVerdict": "Saturday is the hinge: beat Leeds and Liverpool are five clear of fifth before Tottenham and Hull; lose and Leeds go above them. Seven or more points from Leeds, Tottenham and Hull would lift the pace past seventy; three or fewer would leave it below the Champions League par with Villa, Coventry and Sunderland to come by 5 January.",
   "sources": [
     "ESPN",
     "SI",

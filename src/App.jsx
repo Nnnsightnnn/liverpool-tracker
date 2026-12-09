@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Wednesday, matchday, and the captain missed the last session: Van Dijk sat out on Tuesday evening for load management,
-          not injury, while Gakpo and Frimpong rejoined the group. Before eight tonight the captains hand Diogo Jota's widow
-          shirts signed by both squads. Then Porto, and the reply Chelsea demanded.
+          Wednesday night, and eighty good minutes came to nothing. Wirtz scored on the hour, then Pepe's deflected shot
+          and Sainz's rebound gave Porto their first away win in a European tie in England. Liverpool drop to seventh in the
+          league phase; Leeds, fifth, come to Anfield on Saturday, with Mac Allister and Barcola banned.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Wednesday</span>,{" "}
-              and the team sheet already has a question mark in the middle of the defence. Van Dijk, thirty-five, was not in
-              Tuesday evening's session, load management rather than injury according to The Athletic's Andy Jones (Anfield Index),
-              and Read Liverpool still expects him to start, Araujo the man beside Jacquet if he does not. Gakpo and Frimpong were back
-              in a nineteen-man group (DaveOCKOP). Before kick-off the captains present Rute Cardoso with shirts bearing her husband's
-              face, Porto's president beside her (dpa via Yahoo Sports). Farioli thinks Chelsea will mislead more than it helps.
-              Anfield remembers first, and then it has to forget, for ninety minutes, how Saturday felt.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
+              Anfield learned how quickly a good performance can be repossessed. For eighty minutes Liverpool were the better side,
+              by Iraola's account and by the numbers, twenty-one shots to fourteen (101 Great Goals), and Wirtz's curled finish on the
+              hour looked like enough. Then Pepe's shot struck Nyoni and beat Alisson, and in the eighty-ninth minute Sainz put in the
+              rebound Alisson could not hold (Liverpool FC). Van Dijk had been rested for workload and Gomez wore the armband; Gakpo, at
+              least, came back. Seventh in the league phase now, a point behind Dortmund (UEFA.com), and Leeds on Saturday.
+              The game was won for eighty minutes, which is another way of saying it was lost.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: rested, not hurt; two shirts for Rute; the last
-              game lies; the option on Quansah; and the afternoon kick-off. Porto at Anfield kicks off at
-              8pm tonight, Leeds at 3pm on Saturday.
+              five dispatches from the writers who never clock off: eighty minutes, then nothing; the manager
+              counts to eighty; the captain's night off; where the points went; and Saturday without two.
+              Leeds at Anfield kicks off at 3pm on Saturday.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3830,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Remember first. Then the ninety minutes.
+        Eighty minutes good. Ninety minutes lost.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
