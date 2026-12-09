@@ -82,6 +82,7 @@ export const FORMATIONS = {
     // Sat Dec 5 (morning, matchday): no personnel change; every Saturday-morning XI read (The Standard; Brit Brief; Anfield Index via Yahoo Sports) names these eleven.
     // Sat Dec 5 (evening): Chelsea played, Liverpool lost 3-0. Re-pointed at PORTO AT HOME (UCL, Wed 9 Dec, 8pm GMT) on the eleven that started at Stamford Bridge (Liverpool FC):
     //   ONE change from the morning sheet, Munoz for Ngumoha on the left. Mac Allister and Barcola are banned for Leeds, not for Europe. No Porto-week preview yet; confidence Low.
+    // Wed Dec 9 (morning, matchday): no personnel change; Van Dijk load-managed on Tuesday but expected to start (Read Liverpool).
     // Tue Dec 8 (evening): TWO personnel changes to match all three Tuesday XIs (The False 9; Evening Standard via Yahoo Sports; Brit Brief): Tsimikas for Kerkez, Nyoni for Szoboszlai.
     defaultXI: {
       GK: 1, // Alisson (seven saves at Chelsea, Goal)
@@ -289,35 +290,36 @@ export const FORMATIONS = {
 // Fri Dec 4 (morning): all 27 refreshed for RotoWire's and Khel Now's XIs, AS on Araujo's option (via AnfieldWatch), Foot Mercato on Leoni and Cisse on Barcola and Wirtz.
 // Sat Dec 5 (morning, matchday): all 27 refreshed for the Saturday-morning XIs (The Standard via KhanList; Brit Brief; Anfield Index via Yahoo Sports) and beIN Sports' Opta numbers.
 // Sun Dec 6 (evening): all 27 refreshed for Van Dijk's Barcola comments (Futbol Chronicle via Yahoo Sports), Iraola's post-match count (Goal via Yahoo Sports) and Porto's Sunday medical news (Dia de Jogo; Bola na Rede).
+// Wed Dec 9 (morning, matchday): all 27 refreshed for Van Dijk's load-managed absence (Anfield Index; Read Liverpool), the nineteen-man Tuesday session (DaveOCKOP) and The Liverpool Offside's XI (Yahoo Sports).
 export const PLAYER_EVIDENCE = {
-  1:  "Talks open · 'my will is to stay'",
-  2:  "Reserve · Forest link unconfirmed",
-  3:  "LCB in all three Tuesday XIs",
-  5:  "False 9's RB · senior CB cover",
-  7:  "Benched in Tuesday's XIs",
+  1:  "Starts · Jota tribute before KO",
+  2:  "Bench GK · Jan future unclear",
+  3:  "Load-managed Tue · still to start",
+  5:  "Trained Tue · CB/RB cover",
+  7:  "LB in Stats Zone XI only",
   8:  "Knee · still in recovery",
-  9:  "Back for MD-1 session · doubt",
-  10: "Knee · an hour for the U21s",
-  11: "Beside Van Dijk in every XI",
+  9:  "Back in group · Offside's RB",
+  10: "Knee · U21 minutes",
+  11: "Trained Tue · in four of five XIs",
   12: "On loan at Levante",
   13: "Plays Porto · banned for Leeds",
-  14: "Heel · not training (Iraola)",
-  15: "Out of all three Tuesday XIs",
+  14: "Heel · unavailable",
+  15: "In Liverpool Offside's XI",
   17: "Ineligible in Europe",
-  18: "The ten in every XI",
-  20: "In all three Tuesday pivots",
-  22: "Trained Tuesday · could feature",
-  23: "Leads the line in every XI",
-  24: "Achilles · setback reported",
-  25: "Wide in all three Tuesday XIs",
+  18: "The ten in four of five XIs",
+  20: "In the pivot in most XIs",
+  22: "In the 19 Tue · bench at best",
+  23: "Up front in every XI",
+  24: "Achilles · in recovery",
+  25: "Wide left in the XIs read",
   26: "Ineligible in Europe",
   27: "Third choice in goal",
-  28: "Off Tuesday's three XIs",
-  29: "RB in two of three XIs",
+  28: "Wide in Stats Zone XI only",
+  29: "RB, or CB if VVD rested",
   30: "Plays Porto · banned for Leeds",
   31: "Only other senior nine",
-  32: "LB in all three Tuesday XIs",
-};
+  32: "LB in four of five XIs",
+}
 // Default formation when entering the view: the 4-2-3-1 Iraola has used in every league game,
 // now pointed at Manchester City at home on Sunday 11 October, 4.30pm at Anfield. This is no
 // longer a predicted XI assembled from previews. It is the eleven that beat Bournemouth 1-0 on 20 September, confirmed by ESPN and the BBC: Alisson in goal, Van Dijk and Jacquet at centre-back,
@@ -583,10 +585,11 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 // Mon Dec 7 (evening): first named XIs (Khel Now; Premier League News Now): LDM High to Medium (split Szoboszlai/Nyoni), RDM Medium to High, LAM Low to Medium (Ngumoha in), RAM Medium to High.
 // Tue Dec 8 (evening): three Tuesday XIs agree everywhere but RB: LB Medium to High (Tsimikas), LDM Medium to High (Nyoni), RDM Medium to High, LAM, RAM Medium to High; RB stays Medium; ST Medium to High.
 // Tue Dec 8 (morning): two more named XIs (The Stats Zone; Flashscore): RDM High to Medium (Flashscore pairs Szoboszlai with Nyoni), RAM High to Medium (The Stats Zone omits Barcola). No personnel change.
+// Wed Dec 9 (morning): LCB High to Medium (Van Dijk load-managed on Tuesday, Anfield Index; Read Liverpool still expects him to start). No personnel change.
 export const SLOT_CONFIDENCE = {
   GK: "High",
   LB: "High",
-  LCB: "High",
+  LCB: "Medium",
   RCB: "High",
   RB: "Medium",
   LDM: "High",
@@ -603,17 +606,17 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, is the target.
 export const SLOT_RATIONALE = {
-  LB: "Tue Dec 8, evening - Tsimikas, the left-back in all three of Tuesday's XIs (The False 9; Evening Standard via Yahoo Sports; Brit Brief); Kerkez, who started at Chelsea, the alternative. High.",
-  LCB: "Tue Dec 8, evening - Van Dijk, unchanged in every Tuesday XI. High.",
-  RCB: "Tue Dec 8, evening - Jacquet, beside Van Dijk in all three Tuesday XIs; Gomez the senior cover. High.",
-  RB: "Tue Dec 8, evening - Araujo, as in the Evening Standard's and Brit Brief's XIs; The False 9 prefers Gomez, and Frimpong was back for the matchday-minus-one session (Liverpool FC). Medium.",
-  LDM: "Tue Dec 8, evening - Nyoni, in all three Tuesday pivots, and named by Iraola as a young option (Liverpool FC); Szoboszlai the alternative. High.",
-  RDM: "Tue Dec 8, evening - Mac Allister, free for Porto and banned for Leeds; Iraola would like him 'at the weekend but it is not going to be possible' (Liverpool FC). High.",
-  LAM: "Tue Dec 8, evening - Ngumoha, wide in all three Tuesday XIs; Gakpo trained on Tuesday and could be available (Liverpool FC). High.",
-  CAM: "Tue Dec 8, evening - Wirtz, the ten in every Tuesday XI. High.",
-  RAM: "Tue Dec 8, evening - Barcola, in all three Tuesday XIs; the Evening Standard says it 'makes sense to start the Frenchman' before his Leeds ban. High.",
-  ST: "Tue Dec 8, evening - Isak, leading the line in all three Tuesday XIs; Koumas the alternative. High.",
-};
+  LB: "Wed Dec 9, morning - Tsimikas, now in four of the five XIs read, The Liverpool Offside's included (Yahoo Sports); Kerkez in The Stats Zone's. High.",
+  LCB: "Wed Dec 9, morning - Van Dijk, though he sat out Tuesday evening's session for load management (Anfield Index); Read Liverpool expects him to start, Araujo beside Jacquet if not. Medium.",
+  RCB: "Wed Dec 9, morning - Jacquet, trained on Tuesday (DaveOCKOP) and in four of the five XIs read; Gomez the senior cover. High.",
+  RB: "Wed Dec 9, morning - Araujo, held, though The Liverpool Offside restores Frimpong (Yahoo Sports) and Araujo moves inside if Van Dijk is rested (Read Liverpool). Medium.",
+  LDM: "Wed Dec 9, morning - Nyoni, in the midfield of four of the five XIs read, The Liverpool Offside's included (Yahoo Sports); The Stats Zone pairs Szoboszlai with Mac Allister. High.",
+  RDM: "Wed Dec 9, morning - Mac Allister, whose rest 'will be at the weekend' because of the Leeds ban (Liverpool FC). High.",
+  LAM: "Wed Dec 9, morning - Ngumoha, named wide in The Liverpool Offside's and The Stats Zone's XIs; Gakpo back in the nineteen (DaveOCKOP). High.",
+  CAM: "Wed Dec 9, morning - Wirtz, the ten in four of the five XIs read, The Stats Zone's update included. High.",
+  RAM: "Wed Dec 9, morning - Barcola, in The Liverpool Offside's XI (Yahoo Sports) before his Leeds ban; The Stats Zone prefers Munoz. High.",
+  ST: "Wed Dec 9, morning - Isak, up front in every XI read; Koumas the alternative. High.",
+}
 
 // ─── Alternatives per slot ──────────────────────────────────────────────────
 // Top 1-2 alternatives for each slot. Populated by the predictor; hand-set
@@ -622,12 +625,12 @@ export const SLOT_RATIONALE = {
 export const ALTERNATIVES = {
   GK:  [{ playerId: 2, reason: "Mamardashvili · No. 2" }, { playerId: 27, reason: "Woodman · third-choice" }],
   LB:  [{ playerId: 7, reason: "Kerkez · started at Chelsea" }],
-  LCB: [{ playerId: 5, reason: "Gomez · senior cover" }],
+  LCB: [{ playerId: 29, reason: "Araujo · if Van Dijk rested" }, { playerId: 5, reason: "Gomez · senior cover" }],
   RCB: [{ playerId: 5, reason: "Gomez · senior cover" }],
-  RB:  [{ playerId: 5, reason: "Gomez · The False 9's pick" }, { playerId: 9, reason: "Frimpong · back for MD-1 session" }],
+  RB:  [{ playerId: 5, reason: "Gomez · The False 9's pick" }, { playerId: 9, reason: "Frimpong · Liverpool Offside RB" }],
   LDM: [{ playerId: 15, reason: "Szoboszlai · started at Chelsea" }],
   RDM: [{ playerId: 15, reason: "Szoboszlai · the Leeds starter" }],
-  LAM: [{ playerId: 22, reason: "Gakpo · trained Tuesday" }, { playerId: 28, reason: "Munoz · started at Chelsea" }],
+  LAM: [{ playerId: 22, reason: "Gakpo · in the Tuesday 19" }, { playerId: 28, reason: "Munoz · started at Chelsea" }],
   CAM: [{ playerId: 15, reason: "Szoboszlai · if Wirtz is rested" }],
   RAM: [{ playerId: 28, reason: "Munoz · either flank" }],
   ST:  [{ playerId: 31, reason: "Koumas · the only other nine" }],
@@ -637,7 +640,7 @@ export const ALTERNATIVES = {
 // Overall confidence chip shown above the pitch. Enriched with predictor
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
-  level: "High",
-  generated_at: "2026-12-08T21:20:00Z",
-  reason: "Tue Dec 8, evening. After Iraola's presser, three named XIs (The False 9; Evening Standard via Yahoo Sports; Brit Brief) agree on ten slots and split only at right-back (Araujo or Gomez); two changes from Chelsea, Tsimikas and Nyoni in for Kerkez and Szoboszlai. Gakpo trained on Tuesday and could be available, Frimpong was back for the final session, Gravenberch is out (Liverpool FC).",
+  level: "Medium",
+  generated_at: "2026-12-09T09:30:00Z",
+  reason: "Wed Dec 9, morning, matchday. No personnel change: Van Dijk sat out Tuesday evening's session for load management, not injury (Anfield Index), and Read Liverpool still expects him to start; The Liverpool Offside's overnight XI (Yahoo Sports) differs at right-back (Frimpong) and adds Szoboszlai, and The Stats Zone's update keeps Kerkez and Munoz. Gakpo and Frimpong were back in the nineteen (DaveOCKOP), Gravenberch is out (Liverpool FC).",
 };

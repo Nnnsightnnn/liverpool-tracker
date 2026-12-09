@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Tuesday evening, and the goalkeeper has spoken first: Alisson, out of contract in the summer, says his will is to
-          stay and that the talks are under way. Gakpo trained with the squad tonight, Frimpong was back for the last session,
-          and Porto have landed. Third on twenty-five, Liverpool need a response at eight tomorrow.
+          Wednesday, matchday, and the captain missed the last session: Van Dijk sat out on Tuesday evening for load management,
+          not injury, while Gakpo and Frimpong rejoined the group. Before eight tonight the captains hand Diogo Jota's widow a
+          shirt signed by each squad. Then Porto, and the reply Chelsea demanded.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
-              the talk is of the man who sat beside Iraola this afternoon, the one whose future is least settled. Alisson, thirty-four, his deal running out
-              at the end of the season, said 'my will is to stay' and that the club is showing it wants him to, though he does not
-              know how long the talks will take (Goal; Hayters). Iraola, for his part, brought back Gakpo, who trained with the squad
-              on Tuesday, and kept Gravenberch's heel on the list (Liverpool FC). Frimpong took part in the matchday-minus-one session.
-              Porto arrived with twenty-four players and a tribute to Diogo Jota, Smalling left behind. After Stamford Bridge Alisson
-              asked for 'a response, immediately'. A goalkeeper negotiating his future has chosen to talk about tomorrow.
+              <span style={{ fontStyle: "italic", color: T.red }}>Wednesday</span>,{" "}
+              and the team sheet already has a question mark in the middle of the defence. Van Dijk, thirty-five, was not in
+              Tuesday evening's session, load management rather than injury according to The Athletic's Andy Jones (Anfield Index),
+              and Read Liverpool still expects him to start, Araujo the man beside Jacquet if he does not. Gakpo and Frimpong were back
+              in a nineteen-man group (DaveOCKOP). Before kick-off the captains present Rute Cardoso with shirts bearing her husband's
+              face, Porto's president beside her (dpa via Yahoo Sports). Farioli thinks Chelsea will mislead more than it helps.
+              Anfield remembers first, and then it has to forget, for ninety minutes, how Saturday felt.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: the will to stay; Gakpo, back on the grass; no
-              shortcuts; twenty-four and a tribute; and three games left. Porto at Anfield kicks off at
-              8pm on Wednesday, Leeds at 3pm on Saturday.
+              five dispatches from the writers who never clock off: rested, not hurt; two shirts for Rute; the last
+              game lies; the option on Quansah; and the afternoon kick-off. Porto at Anfield kicks off at
+              8pm tonight, Leeds at 3pm on Saturday.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3830,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        His will is to stay. Tomorrow first.
+        Remember first. Then the ninety minutes.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
