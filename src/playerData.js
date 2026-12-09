@@ -1401,17 +1401,12 @@ export const DISPATCHES = [
 ];
 export const NEWS_DIGEST = {
   "generatedAt": "2026-12-09T09:30:00Z",
-  "summary": "Wednesday morning, matchday: Virgil van Dijk sat out Liverpool's final session before Porto on Tuesday evening, for load management rather than injury according to The Athletic's Andy Jones (Anfield Index), and Read Liverpool still expects him to start tonight, with Araujo the alternative beside Jacquet. Gakpo and Frimpong were back in a nineteen-man outfield group (DaveOCKOP), Gravenberch remains unavailable (Liverpool FC), and Iraola admitted the rest he cannot give Mac Allister and Barcola now 'will be at the weekend for them' (Liverpool FC). Before the 8pm kick-off the captains present shirts signed by both squads to Diogo Jota's widow, Rute Cardoso (dpa via Yahoo Sports; ITV News). Overnight the Mirror reported Liverpool 'increasingly likely' to trigger their £50m buy-back on Jarell Quansah (Sky Sports), while Farioli warned that the Chelsea result 'is more likely to mislead than help' (Portal dos Dragões). Liverpool go in fifth in the league phase and third in the Premier League on twenty-five (ESPN).",
+  "summary": "Wednesday morning, matchday: Virgil van Dijk sat out Liverpool's final session before Porto on Tuesday evening, for load management rather than injury according to The Athletic's Andy Jones (Anfield Index), and Read Liverpool still expects him to start tonight, with Araujo the alternative beside Jacquet. Gakpo and Frimpong were back in a nineteen-man outfield group (DaveOCKOP), Gravenberch remains unavailable (Liverpool FC), and Iraola admitted the rest he cannot give Mac Allister and Barcola now 'will be at the weekend for them' (Liverpool FC). Before the 8pm kick-off the captains present shirts signed by both squads to Diogo Jota's widow, Rute Cardoso (dpa via Yahoo Sports; ITV News). Overnight the Mirror reported Liverpool 'increasingly likely' to trigger their £50m buy-back on Jarell Quansah (Sky Sports), while Farioli warned that the Chelsea result 'is more likely to mislead than help' (Portal dos Dragões). Liverpool go in fifth in the league phase on twelve points (KopTalk) and third in the Premier League on twenty-five (ESPN).",
   "keyTopics": [
     {
       "title": "Van Dijk Rested From The Final Session (Anfield Index; Read Liverpool, this morning)",
       "category": "injuries",
       "detail": "Reported overnight from Tuesday evening's training: Andy Jones of The Athletic said the captain was absent 'due to load management'; Read Liverpool, published at 5.41am, still expects him to start, with Araujo the option beside Jacquet if he is rested."
-    },
-    {
-      "title": "Quansah Buy-Back 'Increasingly Likely' (Mirror via Sky Sports, overnight)",
-      "category": "transfers",
-      "detail": "Carried in Sky's Paper Talk at 10.35pm on Tuesday: Liverpool may activate their £50m option to re-sign the defender from Bayer Leverkusen; Sports Mole, via LiveScore, says the clause runs to June 2027. Nothing triggered."
     },
     {
       "title": "Chevalier Watched For A January Loan (CaughtOffside via LiveScore, this morning)",
@@ -1424,24 +1419,14 @@ export const NEWS_DIGEST = {
       "detail": "Published at 10.43pm on Tuesday: a 4-2-3-1 of Alisson; Frimpong, Araujo, Van Dijk, Tsimikas; Nyoni, Mac Allister, Szoboszlai; Ngumoha, Barcola; Isak, the first named XI to restore Frimpong. Referee: Serdar Gözübüyük."
     },
     {
-      "title": "Iraola: The Rest 'Will Be At The Weekend' (Liverpool FC, yesterday)",
-      "category": "matches",
-      "detail": "From the club's Tuesday team news: 'There will be moments to rest and, even if we don't want it, that will be at the weekend for them', of the suspended pair, and 'we need to select the team to win the game'."
+      "title": "Quansah Buy-Back 'Increasingly Likely' (Mirror via Sky Sports, overnight)",
+      "category": "transfers",
+      "detail": "Carried in Sky's Paper Talk at 10.35pm on Tuesday: Liverpool may activate their £50m option to re-sign the defender from Bayer Leverkusen; Sports Mole, via LiveScore, says the clause runs to June 2027. Nothing triggered."
     },
     {
       "title": "Farioli: Chelsea 'More Likely To Mislead' (Portal dos Dragões, yesterday evening)",
       "category": "matches",
       "detail": "Published at 8.38pm on Tuesday: Porto want to 'jogar e pressionar' but 'também sabemos sofrer', he said, and the XI will come with 'os ajustes necessários'."
-    },
-    {
-      "title": "Captains To Present Jota Shirts To Rute Cardoso (dpa via Yahoo Sports; ITV News, yesterday)",
-      "category": "general",
-      "detail": "Announced on Tuesday afternoon: both captains present commemorative shirts signed by their squads before kick-off, with Porto president André Villas-Boas attending; the first meeting of the clubs since Jota and André Silva died in July 2025."
-    },
-    {
-      "title": "Under-19s Need A Result Against Porto At 3pm (Liverpool FC, yesterday)",
-      "category": "general",
-      "detail": "Previewed on Tuesday: Rob Page's side, twenty-third and a point above City, host already-qualified Porto at the Academy in the last Youth League league-phase game, chasing a knockout place."
     },
     {
       "title": "Porto: Three Defeats, Then Nine Unbeaten (The Liverpool Offside via Yahoo Sports, yesterday)",
@@ -1452,6 +1437,21 @@ export const NEWS_DIGEST = {
       "title": "Gakpo In The Nineteen, Not Yet In The Plans (SportsJOE; DaveOCKOP, yesterday)",
       "category": "injuries",
       "detail": "Reported on Tuesday evening: Gakpo trained with the nineteen-man outfield group after missing five matches, though SportsJOE notes that does not confirm a start or a place on the bench."
+    },
+    {
+      "title": "Iraola: The Rest 'Will Be At The Weekend' (Liverpool FC, yesterday)",
+      "category": "matches",
+      "detail": "From the club's Tuesday team news: 'There will be moments to rest and, even if we don't want it, that will be at the weekend for them', of the suspended pair, and 'we need to select the team to win the game'."
+    },
+    {
+      "title": "Captains To Present Jota Shirts To Rute Cardoso (dpa via Yahoo Sports; ITV News, yesterday)",
+      "category": "general",
+      "detail": "Announced on Tuesday afternoon: both captains present commemorative shirts signed by their squads before kick-off, with Porto president André Villas-Boas attending; the first meeting of the clubs since Jota and André Silva died in July 2025."
+    },
+    {
+      "title": "Under-19s Need A Result Against Porto At 3pm (Liverpool FC, yesterday)",
+      "category": "general",
+      "detail": "Previewed on Tuesday: Rob Page's side, twenty-third and a point above City, host already-qualified Porto at the Academy in the last Youth League league-phase game, chasing a knockout place."
     }
   ],
   "sources": [
@@ -1466,7 +1466,10 @@ export const NEWS_DIGEST = {
     "ESPN",
     "LiveScore",
     "The Liverpool Offside via Yahoo Sports",
-    "SportsJOE"
+    "SportsJOE",
+    "KopTalk",
+    "CaughtOffside",
+    "AnfieldWatch"
   ]
 };
 // ─────────────────────────────────────────────────────────────────────────────
@@ -2161,7 +2164,7 @@ export const FORM_TRENDS = {
 };
 export const SQUAD_LOAD = {
   "generatedAt": "2026-12-09T09:30:00Z",
-  "headline": "The closed squad is being managed, not just counted: Van Dijk missed Tuesday evening's session for load management (Anfield Index), the first time this season the captain's workload has been named as the reason. Gakpo and Frimpong were back in a nineteen-man outfield group (DaveOCKOP), Gravenberch is not (Liverpool FC), and Iraola conceded that Mac Allister and Barcola will get their rest only because they are banned for Leeds (Liverpool FC). Nothing can be added until January.",
+  "headline": "The closed squad is being managed, not just counted: Van Dijk missed Tuesday evening's session for load management (Anfield Index). Gakpo and Frimpong were back in a nineteen-man outfield group (DaveOCKOP), Gravenberch is not (Liverpool FC), and Iraola conceded that Mac Allister and Barcola will get their rest only because they are banned for Leeds (Liverpool FC). Nothing can be added until January.",
   "minutesNote": "Premier League minutes are not published here yet. Fourteen league games, five Champions League games and two Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated; FPL percentages are quoted as the site publishes them, via The False 9.",
   "unavailable": [
     {

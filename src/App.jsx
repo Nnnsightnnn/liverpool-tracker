@@ -571,8 +571,8 @@ function CoverView({ onJump }) {
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
           Wednesday, matchday, and the captain missed the last session: Van Dijk sat out on Tuesday evening for load management,
-          not injury, while Gakpo and Frimpong rejoined the group. Before eight tonight the captains hand Diogo Jota's widow a
-          shirt signed by each squad. Then Porto, and the reply Chelsea demanded.
+          not injury, while Gakpo and Frimpong rejoined the group. Before eight tonight the captains hand Diogo Jota's widow
+          shirts signed by both squads. Then Porto, and the reply Chelsea demanded.
         </p>
 
         <StatStrip stats={stats} />

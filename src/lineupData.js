@@ -89,7 +89,7 @@ export const FORMATIONS = {
       LB: 32, // Tsimikas (left-back in all three Tuesday XIs)
       LCB: 3, // Van Dijk
       RCB: 11, // Jacquet
-      RB: 29, // Araujo (started at Chelsea; Frimpong a minor doubt, Sports Mole 7 Dec)
+      RB: 29, // Araujo (started at Chelsea; Frimpong back in training Tue, DaveOCKOP)
       LCM: 13, // Mac Allister (banned for Leeds only, The False 9)
       CM: 20, // Nyoni (beside Mac Allister in all three Tuesday XIs; Iraola named him as an option, Liverpool FC)
       RCM: 18, // Wirtz
