@@ -1,4 +1,4 @@
-// ─── Liverpool FC Player Data (2026-27 Season · Updated 7 December 2026 (morning)) ──────
+// ─── Liverpool FC Player Data (2026-27 Season · Updated 9 December 2026 (evening)) ──────
 // Extracted from App.jsx — single source of truth for player, news, and RSS data
 
 // Statuses: "fit" | "injured" | "doubtful" | "recovering"
@@ -1609,7 +1609,7 @@ export const FORM_TRENDS = {
       "label": "Out-numbered in midfield",
       "severity": "high",
       "source": "Football365 / Sports Mole / dave.sport",
-      "detail": "Caicedo fifteen defensive contributions to the Szoboszlai and Mac Allister pairing's combined fourteen at Chelsea (Football365), and the cover thins again: Gravenberch's possible return is now Hull on Boxing Day (Sports Mole), and Mac Allister misses Leeds (dave.sport)."
+      "detail": "Caicedo out-defended the Szoboszlai and Mac Allister pairing at Chelsea (Football365), and for Leeds the cover thins further: Mac Allister is suspended, Gravenberch out until Hull on Boxing Day at the earliest (Sports Mole), leaving Nyoni, who played ninety against Porto, and Szoboszlai."
     },
     {
       "label": "Finishing behind the chances",
@@ -1626,8 +1626,8 @@ export const FORM_TRENDS = {
     {
       "label": "Right-back by default",
       "severity": "high",
-      "source": "The False 9 / Liverpool FC",
-      "detail": "Araujo, a centre-back, played right-back again and was Liverpool's busiest defender, fifteen defensive contributions (The False 9, from FPL data); Frimpong missed the trip ill (Liverpool FC) and Bradley is still in rehab."
+      "source": "Liverpool FC / Forza Football / Yorkshire Evening Post",
+      "detail": "Against Porto Gomez played in the back four and captained while Araujo moved inside beside Jacquet (Liverpool FC), and Frimpong, back from illness, was an unused substitute; for Leeds, Forza Football puts Araujo back at right-back once Van Dijk returns. Bradley is in the last part of his rehab (Yorkshire Evening Post)."
     },
     {
       "label": "The away record dents",
@@ -1637,6 +1637,22 @@ export const FORM_TRENDS = {
     }
   ],
   "matches": [
+    {
+      "date": "2026-12-09",
+      "opponent": "Porto",
+      "home": true,
+      "score": "1-2",
+      "result": "L",
+      "competition": "UCL",
+      "xgFor": 2.22,
+      "xgAgainst": 1.43,
+      "xgFirstHalfFor": null,
+      "xgFirstHalfAgainst": null,
+      "shotsFor": 21,
+      "pending": false,
+      "verdict": "Champions League, not counted in the league totals. Wirtz curled in Barcola's pass on sixty; Pepe's shot deflected off Nyoni on eighty and the substitute Sainz scored at the second attempt on eighty-nine (UEFA.com; Liverpool FC). 101 Great Goals gives 2.22 expected goals to 1.43, twenty-one shots to fourteen, seven on target to three and 59 per cent of the ball; FotMob via SI has 2.13 to 1.39, so the card keeps 101 Great Goals' figures until Opta's are readable. Koumas's open-goal volley on thirty-seven was 0.66 by FotMob (SI). First-half splits are not published and stay null.",
+      "source": "101 Great Goals / SI (FotMob) / UEFA.com / Liverpool FC"
+    },
     {
       "date": "2026-12-05",
       "opponent": "Chelsea",
@@ -2165,7 +2181,7 @@ export const SQUAD_LOAD = {
       "name": "Cody Gakpo",
       "issue": "Muscle injury since November (The False 9)",
       "status": "Returned off the bench against Porto, on for Barcola at 73 minutes (Liverpool FC)",
-      "note": "Rated 6 by SI's FotMob data and The False 9; a right-sided option for Leeds with Barcola banned.",
+      "note": "Rated 6.2 by SI's FotMob data and 6 by The False 9; a wide option for Leeds with Barcola banned.",
       "source": "Liverpool FC / The False 9 / SI"
     },
     {
