@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Wednesday night, and eighty good minutes came to nothing. Wirtz scored on the hour, then Pepe's deflected shot
-          and Sainz's rebound gave Porto their first away win in a European tie in England. Liverpool drop to seventh in the
-          league phase; Leeds, fifth, come to Anfield on Saturday, with Mac Allister and Barcola banned.
+          Thursday morning, and the captain's night off has become a knee. Van Dijk missed Porto with swelling from Chelsea,
+          not for rest, and Iraola can only wait and see how it settles. Liverpool are third, two points above Leeds, who come
+          to Anfield on Saturday at three with Mac Allister and Barcola already banned.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
-              Anfield learned how quickly a good performance can be repossessed. For eighty minutes Liverpool were the better side,
-              by Iraola's account and by the numbers, twenty-one shots to fourteen (101 Great Goals), and Wirtz's curled finish on the
-              hour looked like enough. Then Pepe's shot struck Nyoni and beat Alisson, and in the eighty-ninth minute Sainz put in the
-              rebound Alisson could not hold (Liverpool FC). Van Dijk had been rested for workload and Gomez wore the armband; Gakpo, at
-              least, came back. Seventh in the league phase now, a point behind Dortmund (UEFA.com), and Leeds on Saturday.
-              The game was won for eighty minutes, which is another way of saying it was lost.
+              <span style={{ fontStyle: "italic", color: T.red }}>Thursday</span>,{" "}
+              and Wednesday's defeat has acquired a footnote. Van Dijk did not sit out Porto to save his legs, as Tuesday's training
+              reports had it; he finished at Stamford Bridge with pain and a slightly swollen knee, and Iraola chose not to risk him
+              (Sports Mole; Irish Examiner). Whether he faces Leeds is, in the manager's phrase, a matter of how he evolves. Barcola,
+              it emerged, had asked to come off himself (Anfield Index). Leeds arrive on Saturday fifth, two points behind, with one
+              of the meanest defences in the division, and Mac Allister and Barcola are banned. The critical department may now lose
+              its captain. A rest, it turns out, was the polite word for a risk.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: eighty minutes, then nothing; the manager
-              counts to eighty; the captain's night off; where the points went; and Saturday without two.
+              five dispatches from the writers who never clock off: the knee behind the rest; he asked to
+              come off; second time in three; the visitors who stop goals; and Inter, then Lens.
               Leeds at Anfield kicks off at 3pm on Saturday.
             </p>
           </div>
@@ -3830,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Eighty minutes good. Ninety minutes lost.
+        A rest was a knee all along.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",

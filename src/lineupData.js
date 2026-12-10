@@ -86,10 +86,12 @@ export const FORMATIONS = {
     // Tue Dec 8 (evening): TWO personnel changes to match all three Tuesday XIs (The False 9; Evening Standard via Yahoo Sports; Brit Brief): Tsimikas for Kerkez, Nyoni for Szoboszlai.
     // Wed Dec 9 (evening): Porto played, Liverpool lost 1-2. Re-pointed at LEEDS AT HOME (PL, Sat 12 Dec, 3pm GMT). Mac Allister and Barcola banned; Van Dijk back
     //   (Athlon Sports), Isak back up front, Kerkez and Munoz per Forza Football's XI, Szoboszlai into midfield.
+    // Thu Dec 10 (morning): no personnel change. Iraola says Van Dijk missed Porto with a swollen knee, not workload (Sports Mole); held at LCB as a minor doubt.
+    //   Statz's Thursday XI names these eleven exactly; Squawka's matches except the two suspended players.
     defaultXI: {
       GK: 1, // Alisson
-      LB: 7, // Kerkez (Forza Football's Leeds XI; Tsimikas started v Porto)
-      LCB: 3, // Van Dijk (rested v Porto for workload, expected back, Athlon Sports)
+      LB: 7, // Kerkez (Forza Football, Statz and Squawka)
+      LCB: 3, // Van Dijk (swollen knee from Chelsea, a minor doubt, Sports Mole)
       RCB: 11, // Jacquet
       RB: 29, // Araujo (Forza Football; Gomez captained v Porto)
       LCM: 15, // Szoboszlai (Mac Allister suspended)
@@ -163,10 +165,11 @@ export const FORMATIONS = {
     //   Tsimikas for Kerkez at LB, Nyoni for Szoboszlai at LDM. RB stays Araujo (two of three; The False 9 has Gomez). Gakpo trained Tuesday, not in any XI.
     // Wed Dec 9 (evening): Porto played, 1-2. Re-pointed at Leeds at home (PL, Sat 12 Dec, 3pm GMT) on Forza Football's 4-2-3-1 (7 Dec), with Szoboszlai and Nyoni
     //   in the pivot because Forza's sheet predates Mac Allister's ban being applied. Five of these eleven did not start against Porto. Overall Low.
+    // Thu Dec 10 (morning): no personnel change; Statz (7am) names this exact eleven. Van Dijk a minor doubt with a swollen knee (Sports Mole), Gomez the cover.
     defaultXI: {
       GK: 1, // Alisson
       LB: 7, // Kerkez (Forza Football)
-      LCB: 3, // Van Dijk (expected back, Athlon Sports)
+      LCB: 3, // Van Dijk (knee, minor doubt; Statz and Squawka start him)
       RCB: 11, // Jacquet
       RB: 29, // Araujo (Forza Football)
       LDM: 20, // Nyoni (ninety minutes v Porto)
@@ -217,6 +220,7 @@ export const FORMATIONS = {
     // Sat 5 Dec (evening): re-pointed at Porto at home (UCL); Munoz left for Ngumoha, as at Chelsea. Araujo to wing-back and Gomez inside, Frimpong doubtful after missing Chelsea ill (auditor fix).
     // Tue 8 Dec (evening): Tsimikas for Kerkez at LWB and Nyoni for Szoboszlai, matching the back-four shapes and Tuesday's three XIs.
     // Wed 9 Dec (evening): re-pointed at Leeds at home; Kerkez, Szoboszlai and Munoz in for Tsimikas, the banned Mac Allister and the banned Barcola.
+    // Thu 10 Dec (morning): unchanged; Van Dijk (knee) held at LCB, Gomez inside already.
     defaultXI: {
       GK: 1, // Alisson
       LCB: 3, // Van Dijk
@@ -296,34 +300,35 @@ export const FORMATIONS = {
 // Sat Dec 5 (morning, matchday): all 27 refreshed for the Saturday-morning XIs (The Standard via KhanList; Brit Brief; Anfield Index via Yahoo Sports) and beIN Sports' Opta numbers.
 // Sun Dec 6 (evening): all 27 refreshed for Van Dijk's Barcola comments (Futbol Chronicle via Yahoo Sports), Iraola's post-match count (Goal via Yahoo Sports) and Porto's Sunday medical news (Dia de Jogo; Bola na Rede).
 // Wed Dec 9 (morning, matchday): all 27 refreshed for Van Dijk's load-managed absence (Anfield Index; Read Liverpool), the nineteen-man Tuesday session (DaveOCKOP) and The Liverpool Offside's XI (Yahoo Sports).
+// Thu Dec 10 (morning): all 27 refreshed for Iraola's Van Dijk knee explanation (Sports Mole; Irish Examiner), Sports Mole's return dates, The Leeds Press's list and the Statz and Squawka XIs.
 export const PLAYER_EVIDENCE = {
-  1:  "Beaten at 2nd attempt by Sainz",
-  2:  "Unused v Porto · the No. 2",
-  3:  "Rested v Porto · back for Leeds",
-  5:  "Captained v Porto · CB/RB cover",
-  7:  "Sub v Porto · Forza's Leeds LB",
-  8:  "Knee · last part of rehab",
-  9:  "Unused sub v Porto · fit again",
-  10: "Knee · out for Leeds",
-  11: "Started v Porto · booked 16'",
+  1:  "Beaten late v Porto · starts Leeds",
+  2:  "The No. 2 · unused v Porto",
+  3:  "Swollen knee · minor doubt",
+  5:  "Captained v Porto · VVD cover",
+  7:  "Statz and Squawka LB for Leeds",
+  8:  "Knee · Coventry, 2 Jan",
+  9:  "Back in training · bench",
+  10: "Knee · early 2027 now",
+  11: "Booking 'very unfair' · Iraola",
   12: "On loan at Levante",
   13: "Suspended for Leeds",
-  14: "Heel · out for Leeds",
-  15: "Sub v Porto · starts Leeds",
-  17: "Midfield cover for Leeds",
-  18: "Scored v Porto · FotMob 8.9",
-  20: "Ninety v Porto · Express 8",
-  22: "Back v Porto · 73' sub",
-  23: "Benched v Porto · starts Leeds",
-  24: "Achilles · January target",
-  25: "Started v Porto · off 65'",
-  26: "Leeds option, Barcola banned",
+  14: "Heel · Hull, 26 Dec earliest",
+  15: "In every Leeds XI read",
+  17: "Senior midfield cover",
+  18: "42 chances created (Opta)",
+  20: "Best midfielder v Porto (AI)",
+  22: "Closer to a return · bench",
+  23: "7 league goals · starts Leeds",
+  24: "Achilles · Palace, 16 Jan",
+  25: "Praised by Iraola · Statz XI",
+  26: "League-eligible wide option",
   27: "Third choice in goal",
-  28: "Sub v Porto · Forza's RW",
-  29: "CB v Porto · RB for Leeds",
-  30: "Suspended for Leeds",
-  31: "Missed open goal v Porto",
-  32: "Started v Porto · F9 rated 4",
+  28: "Statz and Squawka RW",
+  29: "RB for Leeds · CB if VVD out",
+  30: "Banned · asked off v Porto",
+  31: "Praised by Iraola · bench",
+  32: "LB alternative for Leeds",
 }
 // Default formation when entering the view: the 4-2-3-1 Iraola has used in every league game,
 // now pointed at Manchester City at home on Sunday 11 October, 4.30pm at Anfield. This is no
@@ -592,17 +597,18 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 // Tue Dec 8 (morning): two more named XIs (The Stats Zone; Flashscore): RDM High to Medium (Flashscore pairs Szoboszlai with Nyoni), RAM High to Medium (The Stats Zone omits Barcola). No personnel change.
 // Wed Dec 9 (morning): LCB High to Medium (Van Dijk load-managed on Tuesday, Anfield Index; Read Liverpool still expects him to start). No personnel change.
 // Wed Dec 9 (evening): re-pointed at Leeds after Liverpool 1-2 Porto. LB, RAM Low; LCB, RB, LDM, RDM, LAM Medium; GK, RCB, CAM, ST High.
+// Thu Dec 10 (morning): LCB Medium to Low (Van Dijk's swollen knee, Sports Mole); LB and RAM Low to Medium (Kerkez and Munoz in Statz's and Squawka's XIs).
 export const SLOT_CONFIDENCE = {
   GK: "High",
-  LB: "Low",
-  LCB: "Medium",
+  LB: "Medium",
+  LCB: "Low",
   RCB: "High",
   RB: "Medium",
   LDM: "Medium",
   RDM: "Medium",
   LAM: "Medium",
   CAM: "High",
-  RAM: "Low",
+  RAM: "Medium",
   ST: "High",
 };
 
@@ -612,16 +618,16 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, is the target.
 export const SLOT_RATIONALE = {
-  LB: "Wed Dec 9, evening - Kerkez, Forza Football's left-back for Leeds; Tsimikas started against Porto and drew a 4 from The False 9, Kerkez a 4 from the Express for his late cameo. Low.",
-  LCB: "Wed Dec 9, evening - Van Dijk, rested against Porto for workload and expected back for Leeds (Athlon Sports); Gomez or Araujo if not. Medium.",
-  RCB: "Wed Dec 9, evening - Jacquet, who played ninety minutes against Porto and is in Forza Football's Leeds XI. High.",
-  RB: "Wed Dec 9, evening - Araujo, Forza Football's right-back once Van Dijk returns; Gomez captained against Porto and is the alternative. Medium.",
-  LDM: "Wed Dec 9, evening - Nyoni, rated 8 by the Express against Porto; with Mac Allister banned and Gravenberch out, one of only two senior options. Medium.",
-  RDM: "Wed Dec 9, evening - Szoboszlai, on at 84 minutes against Porto and the natural replacement for the suspended Mac Allister; Endo the alternative. Medium.",
-  LAM: "Wed Dec 9, evening - Ngumoha, in Forza Football's Leeds XI though withdrawn at 65 against Porto; Gakpo is back. Medium.",
-  CAM: "Wed Dec 9, evening - Wirtz, scorer and best player against Porto (SI; The False 9). High.",
-  RAM: "Wed Dec 9, evening - Munoz, Forza Football's pick with Barcola suspended; Gakpo and Chiesa the alternatives. Low.",
-  ST: "Wed Dec 9, evening - Isak, benched against Porto and Forza Football's nine for Leeds; Koumas the alternative. High.",
+  LB: "Thu Dec 10, morning - Kerkez, in Forza Football's, Statz's and Squawka's Leeds XIs; Tsimikas the alternative. Medium.",
+  LCB: "Thu Dec 10, morning - Van Dijk, if the knee allows: Iraola says he 'finished with some pain against Chelsea' and they must wait and see (theScore); Sports Mole calls him a minor doubt. Gomez if not. Low.",
+  RCB: "Thu Dec 10, morning - Jacquet, ninety minutes against Porto and in every Leeds XI read; Iraola called his booking 'very unfair' (Anfield Index). High.",
+  RB: "Thu Dec 10, morning - Araujo, at right-back for Statz and Squawka; if Van Dijk misses out he may move inside and Gomez take the flank. Medium.",
+  LDM: "Thu Dec 10, morning - Nyoni, 'arguably Liverpool's best midfielder' against Porto (Anfield Index) and in Statz's pivot. Medium.",
+  RDM: "Thu Dec 10, morning - Szoboszlai, named by Statz and Squawka with Mac Allister suspended; Endo the only other senior option. Medium.",
+  LAM: "Thu Dec 10, morning - Ngumoha, praised by Iraola after Porto (Anfield Index) and in Statz's XI; Gakpo 'closer to a return' (The Leeds Press). Medium.",
+  CAM: "Thu Dec 10, morning - Wirtz, the Porto scorer, with 42 league chances created (Squawka, Opta data). High.",
+  RAM: "Thu Dec 10, morning - Munoz, in Statz's and Squawka's XIs with Barcola suspended; Gakpo and Chiesa the alternatives. Medium.",
+  ST: "Thu Dec 10, morning - Isak, seven league goals in 1,079 minutes (Squawka, Opta data) and every outlet's nine for Leeds. High.",
 }
 
 // ─── Alternatives per slot ──────────────────────────────────────────────────
@@ -631,7 +637,7 @@ export const SLOT_RATIONALE = {
 export const ALTERNATIVES = {
   GK:  [{ playerId: 2, reason: "Mamardashvili · No. 2" }, { playerId: 27, reason: "Woodman · third-choice" }],
   LB:  [{ playerId: 32, reason: "Tsimikas · started v Porto" }],
-  LCB: [{ playerId: 5, reason: "Gomez · captained v Porto" }, { playerId: 29, reason: "Araujo · CB v Porto" }],
+  LCB: [{ playerId: 5, reason: "Gomez · if VVD's knee fails" }, { playerId: 29, reason: "Araujo · CB v Porto" }],
   RCB: [{ playerId: 5, reason: "Gomez · senior cover" }],
   RB:  [{ playerId: 5, reason: "Gomez · in the back four v Porto" }, { playerId: 9, reason: "Frimpong · fit again" }],
   LDM: [{ playerId: 17, reason: "Endo · league-eligible cover" }],
@@ -646,7 +652,7 @@ export const ALTERNATIVES = {
 // Overall confidence chip shown above the pitch. Enriched with predictor
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
-  level: "Low",
-  generated_at: "2026-12-09T23:30:00Z",
-  reason: "Wed Dec 9, evening. Porto played, Liverpool lost 1-2; re-pointed at Leeds at home (PL, Sat 12 Dec, 3pm GMT). Mac Allister and Barcola are suspended; Van Dijk, rested for workload, is expected back (Athlon Sports), and Isak returns up front. The only named XI is Forza Football's, published before Porto, with Szoboszlai here for the banned Mac Allister; five of these eleven did not start on Wednesday.",
+  level: "Medium",
+  generated_at: "2026-12-10T09:30:00Z",
+  reason: "Thu Dec 10, morning. Leeds at home (PL, Sat 12 Dec, 3pm GMT). Statz's Thursday XI names these exact eleven and Squawka's differs only by the two suspended players; the doubt is Van Dijk, who Iraola says missed Porto with a swollen knee from Chelsea (Sports Mole; theScore), with Gomez the cover.",
 };
