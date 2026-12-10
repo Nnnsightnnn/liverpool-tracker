@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Thursday morning, and the captain's night off has become a knee. Van Dijk missed Porto with swelling from Chelsea,
-          not for rest, and Iraola can only wait and see how it settles. Liverpool are third, two points above Leeds, who come
-          to Anfield on Saturday at three with Mac Allister and Barcola already banned.
+          Thursday evening, and two defeats have become a question about the manager. Sky Sports asks why Liverpool have not
+          kicked on since November; Sports Mole answers the sack talk by saying this is not a crisis. Iraola speaks at eleven
+          on Friday. Leeds, two points behind, come to Anfield on Saturday at three.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Thursday</span>,{" "}
-              and Wednesday's defeat has acquired a footnote. Van Dijk did not sit out Porto to save his legs, as Tuesday's training
-              reports had it; he finished at Stamford Bridge with pain and a slightly swollen knee, and Iraola chose not to risk him
-              (Sports Mole; Irish Examiner). Whether he faces Leeds is, in the manager's phrase, a matter of how he evolves. Barcola,
-              it emerged, had asked to come off himself (Anfield Index). Leeds arrive on Saturday fifth, two points behind, with one
-              of the meanest defences in the division, and Mac Allister and Barcola are banned. The critical department may now lose
-              its captain. A rest, it turns out, was the polite word for a risk.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
+              the conversation has moved from the knee to the man who sat the knee out. Sky Sports spent Thursday afternoon asking
+              why a side that beat Manchester United 4-0 in November has not kicked on; it has won one of four since Brugge (Sports Mole). Sports Mole, answering the sack
+              rumours that followed Porto, concluded that this is not a crisis and that Iraola should be given time. No credible
+              outlet reports the club wavering. Van Dijk, meanwhile, has played every league minute since the manager arrived, and
+              missing Leeds would end a run of 572 days (EPL Index). Friday's press conference will settle the knee. Saturday will
+              settle rather less than the noise suggests, and more than anyone would like.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: the knee behind the rest; he asked to
-              come off; second time in three; the visitors who stop goals; and Inter, then Lens.
+              five dispatches from the writers who never clock off: the question nobody at the club is asking;
+              572 days; two meetings about a goalkeeper; the supercomputer's lean; and three of seven at home.
               Leeds at Anfield kicks off at 3pm on Saturday.
             </p>
           </div>
@@ -3830,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        A rest was a knee all along.
+        Not a crisis, just a Saturday.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
