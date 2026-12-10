@@ -182,7 +182,7 @@ export const PLAYERS = [
 
   // ── Forwards ──────────────────────────────────────────────────────────────
   {
-    id: 22, name: "Cody Gakpo", number: 18, position: "FWD", nationality: "🇳🇱 Netherlands", age: 27, appearances: 42, goals: 10, assists: 9, cleanSheets: null, xG: 7.1, tacklesPer90: 0.8, passCompletion: 81, progressiveCarries: 2.5, form: 7.0, status: "fit", injuryNote: "Thu Dec 10, morning - Muscle injury behind him: trained on Tuesday and is 'closer to a return' (The Leeds Press) after seventeen minutes against Porto; a bench option for Leeds.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png",
+    id: 22, name: "Cody Gakpo", number: 18, position: "FWD", nationality: "🇳🇱 Netherlands", age: 27, appearances: 42, goals: 10, assists: 9, cleanSheets: null, xG: 7.1, tacklesPer90: 0.8, passCompletion: 81, progressiveCarries: 2.5, form: 7.0, status: "fit", injuryNote: "Thu Dec 10, morning - Muscle injury behind him: back for seventeen minutes against Porto (Liverpool FC) and a bench option for Leeds; The Leeds Press still lists him a doubt on fitness.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png",
     physical: { height: 189, weight: 82, pace: 80, acceleration: 82, sprintSpeed: 78 },
     career: [
       { years: "2007-2018", club: "PSV Academy", fee: null, type: "youth" },
@@ -1387,7 +1387,7 @@ export const DISPATCHES = [
     "byline": "Irish Examiner / Anfield Index",
     "dateline": "Liverpool · 10 December",
     "category": "Tactics",
-    "body": "The pattern has a precedent. In Istanbul a 2-1 lead at Fenerbahce became a 3-2 defeat; on Wednesday a 1-0 lead over Porto became 2-1 in the last ten minutes, the second late collapse in three European games (Irish Examiner). Anfield Index's numbers make it look worse rather than better: twenty-one shots to fourteen, 59 per cent of the ball, 2.13 expected goals to 1.44. Its match report calls it the manager's 'first real test'. The chances were made; the game was not closed."
+    "body": "The pattern has a precedent. In Istanbul a 2-1 lead at Fenerbahce became a 3-2 defeat; on Wednesday a 1-0 lead over Porto became 2-1 in the last ten minutes, the second late collapse in three European games (Irish Examiner). Anfield Index's numbers make it look worse rather than better: twenty-one shots to fourteen, 59 per cent of the ball, 2.13 expected goals to 1.44 (101 Great Goals has 2.22 to 1.43). Its match report calls it the manager's 'first real test'. The chances were made; the game was not closed."
   },
   {
     "n": "04",
@@ -1438,7 +1438,7 @@ export const NEWS_DIGEST = {
     {
       "title": "Leeds Press Counts Eight Out, Three Doubts (The Leeds Press, this morning)",
       "category": "injuries",
-      "detail": "Posted on Thursday morning: Gakpo 'closer to a return' and Gravenberch a doubt for Liverpool, Okafor 'expected to have a chance' for Leeds; Frimpong back in training (The Leeds Press)."
+      "detail": "Posted on Thursday morning: Gakpo and Gravenberch listed doubts for Liverpool (Sports Mole has Gravenberch out until Boxing Day), Okafor 'expected to have a chance' for Leeds; Frimpong back in training (The Leeds Press)."
     },
     {
       "title": "Second Late Collapse In Three European Games (Irish Examiner, last night)",
@@ -1631,7 +1631,7 @@ export const FORM_TRENDS = {
       "detail": "Twenty-one league goals from 23.92 expected across fourteen cards; against Porto, twenty-one shots and 2.13 expected goals (Anfield Index) produced one goal, Koumas volleying wide of an open goal on 37 minutes (101 Great Goals)."
     },
     {
-      "label": "Discipline costs Leeds",
+      "label": "Two banned for Leeds",
       "severity": "high",
       "source": "The False 9 / Statz",
       "detail": "Barcola's red and Mac Allister's fifth league yellow rule both out of Saturday (The False 9). Liverpool average 2.5 cards a game to Leeds' 1.79, and Stuart Attwell, who has shown 5.38 yellows a game in his eight matches, referees (Statz)."
@@ -2007,7 +2007,7 @@ export const FORM_TRENDS = {
     "Calvert-Lewin has eight league goals in 1,213 minutes; Isak has seven in 1,079 (Squawka, from Opta data).",
     "Wirtz has created 42 chances in the league, Szoboszlai 28 (Squawka, from Opta data).",
     "Liverpool average 6.43 corners a game, the second-most in the division (Statz).",
-    "Only Arsenal and Brighton have conceded fewer league goals than Leeds (Sporting Life)."
+    "Only Arsenal and Brighton have conceded fewer league goals than Leeds, twelve in fourteen (Sporting Life; Statz)."
   ],
   "sources": [
     "Mirror via AOL",
@@ -2157,7 +2157,7 @@ export const FORM_TRENDS = {
 };
 export const SQUAD_LOAD = {
   "generatedAt": "2026-12-10T09:30:00Z",
-  "headline": "The closed squad's thinnest line now has a doubt at the top of it: Van Dijk missed Porto with a swollen knee from Chelsea, not for workload, and will be assessed before Leeds (Sports Mole; Irish Examiner). Mac Allister and Barcola are suspended, Gravenberch and Ekitike out, and Sports Mole has pushed Leoni's matchday return into early 2027. Gakpo is closer (The Leeds Press). Nothing can be added until January.",
+  "headline": "The closed squad's thinnest line now has a doubt at the top of it: Van Dijk missed Porto with a swollen knee from Chelsea, not for workload, and will be assessed before Leeds (Sports Mole; Irish Examiner). Mac Allister and Barcola are suspended, Gravenberch and Ekitike out, and Sports Mole has pushed Leoni's matchday return into early 2027. Gakpo is back, off the bench against Porto (Liverpool FC). Nothing can be added until January.",
   "minutesNote": "Premier League minutes are not published here yet. Fourteen league games, six Champions League games and two Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated; FPL percentages are quoted as the site publishes them, via The False 9.",
   "unavailable": [
     {
@@ -2200,7 +2200,7 @@ export const SQUAD_LOAD = {
     {
       "name": "Cody Gakpo",
       "issue": "Muscle injury since November (The False 9)",
-      "status": "Returned off the bench against Porto (Liverpool FC); 'closer to a return' (The Leeds Press)",
+      "status": "Returned off the bench against Porto, seventeen minutes (Liverpool FC); a bench option for Leeds",
       "note": "Rated 6.2 by SI's FotMob data and 6 by The False 9; a wide option for Leeds with Barcola banned.",
       "source": "Liverpool FC / The Leeds Press / SI"
     },
