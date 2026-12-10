@@ -1374,7 +1374,7 @@ export const DISPATCHES = [
     "byline": "Sky Sports / Sports Mole",
     "dateline": "Liverpool · 10 December",
     "category": "Manager",
-    "body": "By Thursday afternoon the question had a headline. Sky Sports asked why Liverpool have not kicked on under Iraola since November's 4-0 against Manchester United, and part of its answer was a treatment room that has held Bradley, Leoni, Gravenberch, Gakpo and Ekitike. Sports Mole had already gone further, addressing the sack rumours that followed Porto head on: one win in four, it conceded, and a midfield never reinforced, but no crisis, and a manager who should be given time. Nothing in the reporting suggests the club disagrees. The noise is outside the building."
+    "body": "By Thursday afternoon the question had a headline. Sky Sports asked why Liverpool have not kicked on under Iraola since November's 4-0 against Manchester United, and part of its answer was a treatment room that has held Bradley, Leoni, Gravenberch, Ekitike and, until this week, Gakpo. Sports Mole had already gone further, addressing the sack rumours that followed Porto head on: one win in four, it conceded, and a midfield never reinforced, but no crisis, and a manager who should be given time. Nothing in the reporting suggests the club disagrees. The noise is outside the building."
   },
   {
     "n": "02",
@@ -1390,7 +1390,7 @@ export const DISPATCHES = [
     "byline": "Anfield Index via Yahoo Sports",
     "dateline": "Liverpool · 10 December",
     "category": "Transfers",
-    "body": "The window is shut, but a contract is a transfer story by other means. Fabrizio Romano reported on Thursday evening that Liverpool have held two meetings with Alisson about his future, the deal having already been stretched by a twelve-month option to June 2027 (Anfield Index via Yahoo Sports). From January he may talk terms with clubs abroad. Alisson said on Tuesday that his will is to stay (Goal). Mamardashvili, twenty-six, waits behind him, which is either a succession plan or a very expensive spare, depending on how the meetings go."
+    "body": "The window is shut, but a contract is a transfer story by other means. Fabrizio Romano's report that Liverpool have held two meetings with Alisson about his future, first carried by CaughtOffside on Wednesday and republished on Thursday evening, notes a deal already stretched by a twelve-month option to June 2027 (Anfield Index via Yahoo Sports). From January he may talk terms with clubs abroad. Alisson said on Tuesday that his will is to stay (Goal). Mamardashvili, twenty-six, waits behind him, which is either a succession plan or a very expensive spare, depending on how the meetings go."
   },
   {
     "n": "04",
@@ -1406,7 +1406,7 @@ export const DISPATCHES = [
     "byline": "Sports Mole / ESPN",
     "dateline": "Anfield · 10 December",
     "category": "Race for Europe",
-    "body": "The oddity of Liverpool's season is where the points have come from. They have won three of seven league games at Anfield (Sports Mole), eleven points there against fourteen on the road (ESPN results). Leeds, by the same preview's count, have won one of their last seven away from home and failed to score in three of the last four. Something has to give on Saturday afternoon. A home win would put five points between Liverpool and the side in fifth; anything less and the Champions League places start to feel crowded."
+    "body": "The oddity of Liverpool's season is where the points have come from. They have won three of seven league games at Anfield (Sports Mole), eleven points there against fourteen on the road (ESPN results). Leeds, by the same preview's count, have won one of their last seven away from home and failed to score in three of the last four. Something has to give on Saturday afternoon. A home win would put Liverpool five points above Leeds; anything less and the Champions League places start to feel crowded."
   }
 ];
 export const NEWS_DIGEST = {
@@ -1416,12 +1416,12 @@ export const NEWS_DIGEST = {
     {
       "title": "Why Have Liverpool Not Kicked On? (Sky Sports, this evening)",
       "category": "general",
-      "detail": "Published at 3.58pm on Thursday: Sky Sports' analysis of the drift since the 4-0 against Manchester United, with injuries to Bradley, Leoni, Gravenberch, Gakpo and Ekitike part of its answer (Sky Sports)."
+      "detail": "Published at 3.58pm on Thursday, after the morning edition: Sky Sports' analysis of the drift since the 4-0 against Manchester United, with injuries to Bradley, Leoni, Gravenberch, Gakpo (since returned) and Ekitike part of its answer (Sky Sports)."
     },
     {
       "title": "Romano: Two Meetings With Alisson (Anfield Index, this evening)",
       "category": "transfers",
-      "detail": "Reported on Thursday evening: Liverpool have held two meetings with Alisson over a deal that runs to June 2027, and from January he may pre-agree terms with clubs abroad (Anfield Index via Yahoo Sports)."
+      "detail": "Republished on Thursday evening, after CaughtOffside first carried it on Wednesday: Liverpool have held two meetings with Alisson over a deal that runs to June 2027, and from January he may pre-agree terms with clubs abroad (Anfield Index via Yahoo Sports)."
     },
     {
       "title": "572 Days At Stake For Van Dijk (EPL Index, this evening)",
@@ -1607,7 +1607,7 @@ export const FORM_TRENDS = {
   "generatedAt": "2026-12-10T23:00:00Z",
   "competition": "PL",
   "played": 14,
-  "headline": "The numbers say Liverpool's problem at Anfield is not the chances. They have won three of seven home league games (Sports Mole) despite twenty-one league goals from 23.92 expected across fourteen cards, and the same gap opened against Porto, one goal from 2.13 expected (Anfield Index). Leeds arrive with the opposite profile: a defence that has conceded fewer than all but Brighton and Arsenal (MOT Leeds News), and an away attack that has drawn a blank in three of its last four (Sports Mole). Saturday is a test of finishing more than of method.",
+  "headline": "The numbers say Liverpool's problem at Anfield is not the chances. They have won three of seven home league games (Sports Mole) despite twenty-one league goals from 23.92 expected across fourteen cards, and the same gap opened against Porto, one goal from 2.22 expected (101 Great Goals). Leeds arrive with the opposite profile: a defence that has conceded fewer than all but Brighton and Arsenal (MOT Leeds News), and an away attack that has drawn a blank in three of its last four (Sports Mole). Saturday is a test of finishing more than of method.",
   "diagnosis": [
     {
       "label": "Out-numbered in midfield",
@@ -1619,7 +1619,7 @@ export const FORM_TRENDS = {
       "label": "Finishing behind the chances",
       "severity": "high",
       "source": "Card totals / Anfield Index / 101 Great Goals",
-      "detail": "Twenty-one league goals from 23.92 expected across fourteen cards; against Porto, twenty-one shots and 2.13 expected goals (Anfield Index) produced one goal, Koumas volleying wide of an open goal on 37 minutes (101 Great Goals)."
+      "detail": "Twenty-one league goals from 23.92 expected across fourteen cards; against Porto, twenty-one shots and 2.22 expected goals (101 Great Goals) produced one goal, Koumas volleying wide of an open goal on 37 minutes (101 Great Goals)."
     },
     {
       "label": "Two banned for Leeds",
@@ -2148,7 +2148,7 @@ export const FORM_TRENDS = {
 };
 export const SQUAD_LOAD = {
   "generatedAt": "2026-12-10T23:00:00Z",
-  "headline": "A closed squad is now being read as a verdict on its manager: Sky Sports ties Liverpool's drift since November partly to injuries to Bradley, Leoni, Gravenberch, Gakpo and Ekitike. For Leeds, Brit Brief counts up to seven absentees, Van Dijk among the doubts with a knee that could end a run of 572 days without a league absence (EPL Index). Mac Allister and Barcola are suspended, Gravenberch unlikely. Nothing can be added until January.",
+  "headline": "A closed squad is now being read as a verdict on its manager: Sky Sports ties Liverpool's drift since November partly to injuries to Bradley, Leoni, Gravenberch, Ekitike and Gakpo, who has since returned. For Leeds, Brit Brief counts up to seven absentees, Van Dijk among the doubts with a knee that could end a run of 572 days without a league absence (EPL Index). Mac Allister and Barcola are suspended, Gravenberch unlikely. Nothing can be added until January.",
   "minutesNote": "Premier League minutes are not published here yet. Fourteen league games, six Champions League games and two Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated; FPL percentages are quoted as the site publishes them, via The False 9.",
   "unavailable": [
     {
