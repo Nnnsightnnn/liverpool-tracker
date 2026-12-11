@@ -103,7 +103,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 12, name: "Ifeanyi Ndukwe", number: 53, position: "DEF", nationality: "🇳🇬 Nigeria", age: 19, appearances: 2, goals: 0, assists: 0, cleanSheets: 1, xG: 0, tacklesPer90: 1.2, passCompletion: 82, progressiveCarries: 0.8, form: 6.3, status: "fit", injuryNote: "Fri Dec 11, evening - On loan at Levante; nothing new on Friday.", image: "https://r2.thesportsdb.com/images/media/player/cutout/iagott1769030864.png",
+    id: 12, name: "Ifeanyi Ndukwe", number: 53, position: "DEF", nationality: "🇳🇬 Nigeria", age: 19, appearances: 2, goals: 0, assists: 0, cleanSheets: 1, xG: 0, tacklesPer90: 1.2, passCompletion: 82, progressiveCarries: 0.8, form: 6.3, status: "fit", injuryNote: "Fri Dec 11, evening - No Liverpool role this weekend: he is with Levante on loan, unmentioned in Friday's reporting.", image: "https://r2.thesportsdb.com/images/media/player/cutout/iagott1769030864.png",
     physical: { height: 186, weight: 78, pace: 72, acceleration: 70, sprintSpeed: 73 },
     career: [
       { years: "2021-2025", club: "Liverpool Academy", fee: null, type: "youth" },
@@ -1374,7 +1374,7 @@ export const DISPATCHES = [
   {
     "n": "01",
     "headline": "Day To Day.",
-    "byline": "Liverpool FC / Hayters / Mirror",
+    "byline": "Liverpool FC",
     "dateline": "Kirkby · 11 December",
     "category": "Manager",
     "body": "The previews had printed Van Dijk's name for three days. On Friday, at the AXA Training Centre, Iraola explained why he could not: the captain did not train on Thursday, has 'some discomfort in the knee', and 'we are going day to day, honestly' (Liverpool FC). Gravenberch, asked about in the same breath, was simpler: 'Ryan is out, yes.' Gomez, who captained against Porto, is 'ready to go again', and Iraola said he would be comfortable with Gomez or Araujo at centre-back or right-back. It was not a ruling-out. It was the first time all week the manager declined to rule him in."
@@ -2211,7 +2211,7 @@ export const SQUAD_LOAD = {
     {
       "name": "Cody Gakpo",
       "issue": "Muscle injury since November (The False 9)",
-      "status": "Returned off the bench against Porto, seventeen minutes (Liverpool FC); Sports Mole's Thursday XI starts him, RotoWire, Goal and Khel Now do not",
+      "status": "Returned off the bench against Porto, seventeen minutes (Liverpool FC); SI's Friday XI starts him on the right, as Sports Mole's Thursday XI did; RotoWire, Goal and Khel Now did not",
       "note": "Rated 6.2 by SI's FotMob data and 6 by The False 9; a wide option for Leeds with Barcola banned.",
       "source": "Liverpool FC / The Leeds Press / SI"
     },
@@ -2288,7 +2288,7 @@ export const SQUAD_LOAD = {
     {
       "position": "Wide forward",
       "level": "high",
-      "detail": "High. Barcola banned for Leeds; Gakpo back for seventeen minutes against Porto (Liverpool FC); Ngumoha and Munoz the starters in Forza Football's XI, Chiesa the spare."
+      "detail": "High. Barcola banned for Leeds; Gakpo back for seventeen minutes against Porto (Liverpool FC) and starting on the right in SI's Friday XI in place of Munoz; Ngumoha the other wide starter, Chiesa the spare."
     },
     {
       "position": "Centre-forward",

@@ -89,10 +89,11 @@ export const FORMATIONS = {
     // Thu Dec 10 (morning): no personnel change. Iraola says Van Dijk missed Porto with a swollen knee, not workload (Sports Mole); held at LCB as a minor doubt.
     //   Statz's Thursday XI names these eleven exactly; Squawka's matches except the two suspended players.
     // Fri Dec 11 (morning): no personnel change; RotoWire, Goal and Khel Now all name this eleven, Van Dijk included, ahead of Iraola's 11am presser.
+    // Fri Dec 11 (evening): no personnel change; Van Dijk held though 'day to day' after missing Thursday's training (Iraola, Liverpool FC).
     defaultXI: {
       GK: 1, // Alisson
       LB: 7, // Kerkez (Forza Football, Statz and Squawka)
-      LCB: 3, // Van Dijk (swollen knee from Chelsea, a minor doubt, Sports Mole)
+      LCB: 3, // Van Dijk (did not train Thursday, 'day to day' per Iraola)
       RCB: 11, // Jacquet
       RB: 29, // Araujo (Forza Football; Gomez captained v Porto)
       LCM: 15, // Szoboszlai (Mac Allister suspended)
@@ -657,7 +658,7 @@ export const ALTERNATIVES = {
   RB:  [{ playerId: 5, reason: "Gomez · in the back four v Porto" }, { playerId: 9, reason: "Frimpong · fit again" }],
   LDM: [{ playerId: 17, reason: "Endo · league-eligible cover" }],
   RDM: [{ playerId: 17, reason: "Endo · domestic cover" }],
-  LAM: [{ playerId: 22, reason: "Gakpo · bench in latest XIs" }],
+  LAM: [{ playerId: 22, reason: "Gakpo · RAM in SI's Friday XI" }],
   CAM: [{ playerId: 15, reason: "Szoboszlai · if Wirtz rested" }],
   RAM: [{ playerId: 22, reason: "Gakpo · in SI's Friday XI" }, { playerId: 26, reason: "Chiesa · domestic option" }],
   ST:  [{ playerId: 31, reason: "Koumas · started v Porto" }],
