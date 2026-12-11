@@ -1,4 +1,4 @@
-// ─── Liverpool FC Player Data (2026-27 Season · Updated 10 December 2026 (morning)) ──────
+// ─── Liverpool FC Player Data (2026-27 Season · Updated 11 December 2026 (morning)) ──────
 // Extracted from App.jsx — single source of truth for player, news, and RSS data
 
 // Statuses: "fit" | "injured" | "doubtful" | "recovering"
@@ -14,7 +14,7 @@
 export const PLAYERS = [
   // ── Goalkeepers ───────────────────────────────────────────────────────────
   {
-    id: 1, name: "Alisson Becker", number: 1, position: "GK", nationality: "🇧🇷 Brazil", age: 34, appearances: 32, goals: 0, assists: 0, cleanSheets: 10, xG: 0, tacklesPer90: 0, passCompletion: 82, progressiveCarries: 0.2, form: 6.5, status: "fit", injuryNote: "Fri Dec 11, morning - Fit; in goal in every Friday-morning XI read (RotoWire; Goal; Khel Now), with talks over a contract that runs to June 2027 still going on (Anfield Index via Yahoo Sports).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8amq961757087569.png",
+    id: 1, name: "Alisson Becker", number: 1, position: "GK", nationality: "🇧🇷 Brazil", age: 34, appearances: 32, goals: 0, assists: 0, cleanSheets: 10, xG: 0, tacklesPer90: 0, passCompletion: 82, progressiveCarries: 0.2, form: 6.5, status: "fit", injuryNote: "Fri Dec 11, morning - Fit; in goal in every latest XI read (RotoWire; Goal; Khel Now), with talks over a contract that runs to June 2027 still going on (Anfield Index via Yahoo Sports).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8amq961757087569.png",
     physical: { height: 191, weight: 91, pace: 48, acceleration: 45, sprintSpeed: 50 },
     career: [
       { years: "2008-2013", club: "Internacional", fee: null, type: "youth" },
@@ -46,7 +46,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 5, name: "Joe Gomez", number: 2, position: "DEF", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 19, goals: 0, assists: 1, cleanSheets: 5, xG: 0.2, tacklesPer90: 1.3, passCompletion: 88, progressiveCarries: 1.5, form: 5.9, status: "fit", injuryNote: "Fri Dec 11, morning - Fit; RotoWire names him the alternative if Van Dijk's knee fails, and the Friday-morning XIs otherwise leave him on the bench.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p171287.png",
+    id: 5, name: "Joe Gomez", number: 2, position: "DEF", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 19, goals: 0, assists: 1, cleanSheets: 5, xG: 0.2, tacklesPer90: 1.3, passCompletion: 88, progressiveCarries: 1.5, form: 5.9, status: "fit", injuryNote: "Fri Dec 11, morning - Fit; RotoWire names him the alternative if Van Dijk's knee fails, and the latest XIs otherwise leave him on the bench.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p171287.png",
     physical: { height: 188, weight: 80, pace: 76, acceleration: 78, sprintSpeed: 74 },
     career: [
       { years: "2012-2015", club: "Charlton Athletic", fee: null, type: "youth" },
@@ -74,7 +74,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 9, name: "Jeremie Frimpong", number: 30, position: "DEF", nationality: "🇳🇱 Netherlands", age: 25, appearances: 35, goals: 2, assists: 6, cleanSheets: 7, xG: 0.9, tacklesPer90: 2.2, passCompletion: 83, progressiveCarries: 3.8, form: 6.4, status: "fit", injuryNote: "Fri Dec 11, morning - Fit; back in the squad (RotoWire), behind Araujo, the right-back in every Friday-morning XI read.", image: "https://r2.thesportsdb.com/images/media/player/cutout/ehf7fi1757088020.png",
+    id: 9, name: "Jeremie Frimpong", number: 30, position: "DEF", nationality: "🇳🇱 Netherlands", age: 25, appearances: 35, goals: 2, assists: 6, cleanSheets: 7, xG: 0.9, tacklesPer90: 2.2, passCompletion: 83, progressiveCarries: 3.8, form: 6.4, status: "fit", injuryNote: "Fri Dec 11, morning - Fit; back in the squad (RotoWire), behind Araujo, the right-back in every latest XI read.", image: "https://r2.thesportsdb.com/images/media/player/cutout/ehf7fi1757088020.png",
     physical: { height: 171, weight: 66, pace: 91, acceleration: 93, sprintSpeed: 89 },
     career: [
       { years: "2017-2019", club: "Manchester City Academy", fee: null, type: "youth" },
@@ -111,7 +111,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 32, name: "Kostas Tsimikas", number: 21, position: "DEF", nationality: "🇬🇷 Greece", age: 30, appearances: 6, goals: 0, assists: 3, cleanSheets: 1, xG: 0.2, tacklesPer90: 1.7, passCompletion: 79, progressiveCarries: 3.1, form: 5.8, status: "fit", injuryNote: "Fri Dec 11, morning - Fit; behind Kerkez, whom all three Friday-morning XIs start at left-back.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p214285.png",
+    id: 32, name: "Kostas Tsimikas", number: 21, position: "DEF", nationality: "🇬🇷 Greece", age: 30, appearances: 6, goals: 0, assists: 3, cleanSheets: 1, xG: 0.2, tacklesPer90: 1.7, passCompletion: 79, progressiveCarries: 3.1, form: 5.8, status: "fit", injuryNote: "Fri Dec 11, morning - Fit; behind Kerkez, whom all three latest XIs start at left-back.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p214285.png",
     physical: { height: 178, weight: 76, pace: 79, acceleration: 80, sprintSpeed: 78 },
     career: [
       { years: "2017-2020", club: "Olympiacos", fee: null, type: "senior" },
@@ -163,7 +163,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 18, name: "Florian Wirtz", number: 7, position: "MID", nationality: "🇩🇪 Germany", age: 23, appearances: 33, goals: 7, assists: 7, cleanSheets: null, xG: 4.9, tacklesPer90: 1.0, passCompletion: 87, progressiveCarries: 4.1, form: 7.1, status: "fit", injuryNote: "Fri Dec 11, morning - Fit; at the ten in every Friday-morning XI read, after five key passes against Porto (LiveScore's Friday round-up).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8t6bzo1757088899.png",
+    id: 18, name: "Florian Wirtz", number: 7, position: "MID", nationality: "🇩🇪 Germany", age: 23, appearances: 33, goals: 7, assists: 7, cleanSheets: null, xG: 4.9, tacklesPer90: 1.0, passCompletion: 87, progressiveCarries: 4.1, form: 7.1, status: "fit", injuryNote: "Fri Dec 11, morning - Fit; at the ten in every latest XI read, after five key passes against Porto (LiveScore's Friday round-up).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8t6bzo1757088899.png",
     physical: { height: 176, weight: 70, pace: 78, acceleration: 82, sprintSpeed: 75 },
     career: [
       { years: "2015-2020", club: "1. FC Köln Academy", fee: null, type: "youth" },
@@ -231,7 +231,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 26, name: "Federico Chiesa", number: 14, position: "FWD", nationality: "🇮🇹 Italy", age: 28, appearances: 12, goals: 1, assists: 1, cleanSheets: null, xG: 1.5, tacklesPer90: 0.6, passCompletion: 80, progressiveCarries: 2.2, form: 6.0, status: "fit", injuryNote: "Fri Dec 11, morning - Fit and league-eligible; absent from every Friday-morning XI read, a wide spare with Barcola banned.", image: "https://r2.thesportsdb.com/images/media/player/cutout/idecla1757087689.png",
+    id: 26, name: "Federico Chiesa", number: 14, position: "FWD", nationality: "🇮🇹 Italy", age: 28, appearances: 12, goals: 1, assists: 1, cleanSheets: null, xG: 1.5, tacklesPer90: 0.6, passCompletion: 80, progressiveCarries: 2.2, form: 6.0, status: "fit", injuryNote: "Fri Dec 11, morning - Fit and league-eligible; absent from every latest XI read, a wide spare with Barcola banned.", image: "https://r2.thesportsdb.com/images/media/player/cutout/idecla1757087689.png",
     physical: { height: 175, weight: 70, pace: 84, acceleration: 86, sprintSpeed: 82 },
     career: [
       { years: "2016-2020", club: "Fiorentina", fee: null, type: "senior" },
@@ -1347,7 +1347,7 @@ export const STANDINGS_COMMENTARY = {
   "sourceUrl": "https://www.espn.com/soccer/table/_/league/eng.1",
   "matchweek": 14,
   "generatedAt": "2026-12-11T09:30:00Z",
-  "overview": "Nothing has moved since Sunday, so the table reads as a set of possibilities rather than a verdict. Liverpool are third on twenty-five, two behind Manchester City and six behind Arsenal (ESPN); Saturday's visitors Leeds are fifth on twenty-three, with Brighton between them on twenty-four. The result the previews favour, a draw (RotoWire; Khel Now), would keep that order and leave third place open to Brighton. Brentford, Chelsea and Bournemouth wait on twenty-two; Crystal Palace are bottom on eight, three adrift.",
+  "overview": "Nothing has moved since Sunday, so the table reads as a set of possibilities rather than a verdict. Liverpool are third on twenty-five, two behind Manchester City and six behind Arsenal (ESPN); Saturday's visitors Leeds are fifth on twenty-three, with Brighton between them on twenty-four. The result the previews favour, a draw (RotoWire; Khel Now), would keep that order and leave third place open to Brighton. Brentford, Chelsea and Bournemouth wait on twenty-two; Crystal Palace are bottom on eight, four from safety.",
   "teams": {
     "Arsenal": "Top on thirty-one, unbeaten in all but one of fourteen (ESPN); Bradford away in the FA Cup third round (Sky Sports).",
     "Manchester City": "Second on twenty-seven, two above Liverpool (ESPN); drawn at Exeter in the FA Cup (Sky Sports).",
@@ -1385,7 +1385,7 @@ export const DISPATCHES = [
     "byline": "Goal / Football Insider via Yahoo Sports",
     "dateline": "Leeds · 10 December",
     "category": "Football News",
-    "body": "Dominic Calvert-Lewin comes to Anfield having scored in each of his last four league games (Goal), eight this season, against a defence whose captain may or may not be fit. Football Insider counts four goal contributions in sixteen games against Liverpool, a modest record the circumstances flatter, and Leeds have not beaten Liverpool in four meetings since 2022. Their away attack is mostly him: one win in seven on the road (Sports Mole). Stop the crosses and the visitors have little else. Miss one, and the afternoon changes shape."
+    "body": "Dominic Calvert-Lewin comes to Anfield having scored in each of his last four league games (Goal), eight this season, against a defence whose captain may or may not be fit. Football Insider counts four goal contributions in sixteen games against Liverpool, a modest record the circumstances flatter, and Leeds have not beaten Liverpool in four competitive meetings since 2022. Their away attack is mostly him: one win in seven on the road (Sports Mole). Stop the crosses and the visitors have little else. Miss one, and the afternoon changes shape."
   },
   {
     "n": "03",
@@ -1414,7 +1414,7 @@ export const DISPATCHES = [
 ];
 export const NEWS_DIGEST = {
   "generatedAt": "2026-12-11T09:30:00Z",
-  "summary": "Friday morning, a day before Leeds, the previews have made their call before the manager has: RotoWire, Goal and Khel Now all name the same Liverpool eleven with Van Dijk at centre-back beside Jacquet, though RotoWire still lists the captain as questionable, and Iraola's 11am press conference at the AXA Training Centre will be his first word on the knee since Wednesday (Liverpool FC). The same previews lean towards a point for Leeds, RotoWire tipping 1-1 and Khel Now 2-2, with Calvert-Lewin scoring in each of his last four league games (Goal). Off the pitch, Mac Allister's contract talks continue, Romano saying he could leave next summer without a deal, and the club will not entertain January offers for Mamardashvili (LiveScore). Liverpool are third on twenty-five, two above fifth-placed Leeds (ESPN), with Mac Allister and Barcola suspended.",
+  "summary": "Friday morning, two days after the 2-1 defeat to Porto and a day before Leeds, the previews have made their call before the manager has: RotoWire, Goal and Khel Now all name the same Liverpool eleven with Van Dijk at centre-back beside Jacquet, though RotoWire still lists the captain as questionable, and Iraola's 11am press conference at the AXA Training Centre will be his first word on the knee since Wednesday (Liverpool FC). The same previews lean towards a point for Leeds, RotoWire tipping 1-1 and Khel Now 2-2, with Calvert-Lewin scoring in each of his last four league games (Goal). Off the pitch, Mac Allister's contract talks continue, Romano saying he could leave next summer without a deal, and the club will not entertain January offers for Mamardashvili (LiveScore). Liverpool are third on twenty-five, two above fifth-placed Leeds (ESPN), with Mac Allister and Barcola suspended.",
   "keyTopics": [
     {
       "title": "Iraola At 11am, Van Dijk Already Pencilled In (Liverpool FC / RotoWire, today)",
@@ -1439,7 +1439,7 @@ export const NEWS_DIGEST = {
     {
       "title": "Calvert-Lewin, Four Games Running (Football Insider via Yahoo Sports, 1d ago)",
       "category": "matches",
-      "detail": "Published on Thursday lunchtime: Leeds are chasing a first win over Liverpool in four meetings, since 2022, and Calvert-Lewin has four goal contributions in sixteen games against them; Goal (Wednesday) and RotoWire count goals in each of his last four league appearances."
+      "detail": "Published on Thursday lunchtime: Leeds are chasing a first win over Liverpool in four competitive meetings, since 2022, and Calvert-Lewin has four goal contributions in sixteen games against them; Goal (Wednesday) and RotoWire count goals in each of his last four league appearances."
     },
     {
       "title": "On USA Network And Telemundo (RotoWire, 1d ago)",
@@ -1513,8 +1513,8 @@ export const OPPOSITION = {
   "manager": "Daniel Farke (Forza Football)",
   "formation": "3-4-2-1 (Forza Football)",
   "leaguePosition": 5,
-  "summary": "Leeds come to Anfield chasing a first win over Liverpool in four meetings, since 2022 (Football Insider via Yahoo Sports), with the most in-form centre-forward in the fixture: Calvert-Lewin has scored in each of his last four league games (Goal). They are fifth on twenty-three, two behind Liverpool (ESPN), with four wins in five, the exception a 2-0 defeat at Manchester City on 2 December (VAVEL), and a defence that has conceded twelve in fourteen (RotoWire). Away from home the attack thins: one win in seven on the road and no goal in three of the last four (Sports Mole). No ruling, sanction or ownership story about Leeds surfaced in this run's off-field search.",
-  "shape": "Farke has used a 3-4-2-1 in recent weeks, Bogle and Gudmundsson the wing-backs and Longstaff and Okafor behind Calvert-Lewin (Forza Football); both wing-backs returned against Ipswich after missing City (ESPN; Yorkshire Evening Post). Farke wants a side 'good in our DNA in pressing the opponent' that wins the ball back quickly (Leeds United), and Ampadu's long throw, flicked on by Elvedi, made their first goal on Saturday (ESPN). The threat to Liverpool is the wide one: wing-backs high and a striker who attacks crosses.",
+  "summary": "Leeds come to Anfield chasing a first win over Liverpool in four competitive meetings, since 2022 (Football Insider via Yahoo Sports), with the most in-form centre-forward in the fixture: Calvert-Lewin has scored in each of his last four league games (Goal). They are fifth on twenty-three, two behind Liverpool (ESPN), with four wins in five, the exception a 2-0 defeat at Manchester City on 2 December (VAVEL), and a defence that has conceded twelve in fourteen (RotoWire). Away from home the attack thins: one win in seven on the road and no goal in three of the last four (Sports Mole). No ruling, sanction or ownership story about Leeds surfaced in this run's off-field search.",
+  "shape": "Farke has used a 3-4-2-1 in recent weeks, Bogle and Gudmundsson the wing-backs and Longstaff and Okafor behind Calvert-Lewin (Forza Football); both wing-backs returned against Ipswich after missing City (ESPN; Yorkshire Evening Post). Farke wants a side 'good in our DNA in pressing the opponent' that wins the ball back quickly (Leeds United), and Ampadu's long throw, flicked on by Elvedi, made their first goal against Ipswich on 5 December (ESPN). The threat to Liverpool is the wide one: wing-backs high and a striker who attacks crosses.",
   "keyPlayers": [
     {
       "name": "Dominic Calvert-Lewin",

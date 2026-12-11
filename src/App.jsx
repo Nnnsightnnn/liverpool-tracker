@@ -570,7 +570,7 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Friday, and the previews have picked Liverpool's team before the manager has. RotoWire, Goal and Khel Now all start
+          Friday, two days after losing to Porto, and the previews have picked Liverpool's team before the manager has. RotoWire, Goal and Khel Now all start
           Van Dijk; Iraola speaks at eleven on whether the knee agrees. Leeds, fifth and two points behind, come to Anfield
           tomorrow at three, and the same previews expect a draw.
         </p>

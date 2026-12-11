@@ -52,7 +52,7 @@ export const FORMATIONS = {
     // Sun 1 Nov (evening): Arsenal played, Liverpool lost 0-1 (AP). Re-pointed at Fenerbahçe away, UCL, Wed 4 Nov, 5.45pm GMT. Baseline is the
     //   eleven that started at Anfield (Liverpool FC): Nyoni for Gravenberch. No preview for Istanbul yet; Endo and Chiesa not UEFA-registered.
     // Thu 5 Nov (evening): unchanged in all three shapes. The Evening Standard (via Yahoo, 3.56pm) and Brit Brief (3.08pm) both publish this eleven.
-    // Fri 6 Nov (morning): unchanged; the Liverpool Echo's Friday XI (via Yahoo) matches.
+    // Fri 6 Nov (morning): unchanged; the Liverpool Echo's latest XI (via Yahoo) matches.
     // Sun 8 Nov (evening): Palace played, Liverpool won 3-1 (ESPN) with exactly this eleven. Re-pointed at MANCHESTER UNITED AT HOME (PL, Sun 22 Nov,
     //   4.30pm GMT, Sky Sports). No personnel change; Szoboszlai (knee, 'not 100%', ESPN) held in with Nyoni the first alternative.
     // Sun 22 Nov (evening): United played, Liverpool won 4-0 (ESPN). Re-pointed at CLUB BRUGGE AWAY (UCL, Wed 25 Nov, 8pm GMT). Baseline is the eleven
@@ -173,7 +173,7 @@ export const FORMATIONS = {
     defaultXI: {
       GK: 1, // Alisson
       LB: 7, // Kerkez (Forza Football)
-      LCB: 3, // Van Dijk (knee, minor doubt; Statz and Squawka start him)
+      LCB: 3, // Van Dijk (knee, questionable per RotoWire; RotoWire, Goal and Khel Now start him)
       RCB: 11, // Jacquet
       RB: 29, // Araujo (Forza Football)
       LDM: 20, // Nyoni (ninety minutes v Porto)
@@ -310,30 +310,30 @@ export const FORMATIONS = {
 // Thu Dec 10 (morning): all 27 refreshed for Iraola's Van Dijk knee explanation (Sports Mole; Irish Examiner), Sports Mole's return dates, The Leeds Press's list and the Statz and Squawka XIs.
 // Thu Dec 10 (evening): all 27 refreshed for EPL Index's 572-day Van Dijk run, Brit Brief's seven absentees, Romano's Alisson talks and Sports Mole's Thursday-night XI.
 export const PLAYER_EVIDENCE = {
-  1:  "Every Friday XI · in goal",
+  1:  "Every latest XI · in goal",
   2:  "No. 2 · not for sale in Jan",
   3:  "Knee · 11am verdict",
   5:  "VVD cover (RotoWire)",
-  7:  "LB in all three Friday XIs",
+  7:  "LB in all three latest XIs",
   8:  "Knee · Coventry, 2 Jan",
   9:  "Back in squad · RB bench",
   10: "Knee · U21 fitness work",
-  11: "CB in every Friday XI",
+  11: "CB in every latest XI",
   12: "Loan at Levante",
   13: "Banned · contract talks on",
   14: "Heel · Boxing Day earliest",
   15: "Pivot beside Nyoni",
   17: "Cover · January exit talk",
   18: "No. 10 · 5 key passes v Porto",
-  20: "Pivot in every Friday XI",
+  20: "Pivot in every latest XI",
   22: "Back from injury · bench likely",
   23: "Expected to start (RotoWire)",
   24: "Achilles · late January",
-  25: "Back in Friday's XIs",
+  25: "Back in latest XIs",
   26: "Wide spare, not in XIs",
   27: "Third-choice goalkeeper",
   28: "Wide with Barcola banned",
-  29: "RB in all three Friday XIs",
+  29: "RB in all three latest XIs",
   30: "Red card · misses Leeds",
   31: "Isak's understudy · only 9",
   32: "LB cover for Kerkez",
@@ -586,7 +586,7 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 //   and the three rested starters (Kerkez, Mac Allister, Barcola) came on together at 63'. LB, RDM, LAM, RAM Low; GK High to Medium after Alisson's error; CAM High. All 27 evidence strings and ten rationales refreshed. Overall Low.
 // ─── Per-slot confidence levels ─────────────────────────────
 // Populated by the lineup predictor; hand-set initially. Keyed by the 4-2-3-1
-// slot keys. These read as confidence that the slot's occupant STARTS AGAINST CHELSEA AWAY (PL, Sat 5 Dec, 12.30pm GMT; re-pointed Wed Dec 2 evening after Liverpool 2-1 Sunderland. Previously Sunderland at home, PL, Wed 2 Dec; re-pointed Sun Nov 29 evening after Everton 1-1 Liverpool. Previously Everton away, PL, Sun 29 Nov; re-pointed Wed Nov 25 evening after Club Brugge 0-3 Liverpool. Previously Club Brugge away, UCL, Wed 25 Nov; re-pointed Sun Nov 22 evening after Liverpool 4-0 Manchester United. Previously Manchester United at home, PL, Sun 22 Nov; re-pointed Sun Nov 8 evening after Crystal Palace 1-3 Liverpool: RB High to Medium with Frimpong possibly back, CAM Medium to High, LDM stays Low on Szoboszlai's knee. Previously Crystal Palace away, PL, Sun 8 Nov; reviewed Sun Nov 8 morning, no level change, previews split two-two at LDM; reviewed Sat Nov 7 evening, LDM Medium to Low. Previously Fenerbahçe away, UCL, Wed 4 Nov; re-pointed Sun Nov 1 evening after Liverpool 0-1 Arsenal: baseline is the Anfield XI, rotation for Palace on Sunday expected, so GK, LB, RCB, RB, LAM Medium and LDM, RAM Low. Previously Arsenal at home, PL, Sun 1 Nov; re-pointed Wed Oct 28 evening after Liverpool 1-1 Chelsea, 6-5 pens: GK, LB, RCB, LDM, ST High, the rest Medium. Previously Chelsea at home, Carabao Cup, Wed 28 Oct; re-pointed Sun Oct 25 evening after Liverpool 2-0 Brighton: CAM and LAM Low, GK, LB, ST Medium for cup rotation. Previously Brighton at home, PL, Sun 25 Oct; reviewed Sun Oct 25 morning, no level change; reviewed Sat Oct 24 morning, no level change; reviewed Thu Oct 22 evening, no level change; reviewed Thu Oct 22 morning, no level change; reviewed Wed Oct 21 evening, no level change; reviewed Wed Oct 21 morning, no level change; re-pointed Tue Oct 20 evening after Liverpool 4-3 Villarreal. Previously Villarreal at home (UCL, Tue 20 Oct; re-pointed Sat Oct 17 evening after Brentford 1-2 Liverpool: LDM Gravenberch High, CAM Wirtz High, RCB High, ST Isak Medium, RAM Medium. Previously Brentford away; Sat Oct 17 morning: CAM High to Medium, three Echo writers pick Szoboszlai there; RAM Medium to Low, all four Echo writers pick Ngumoha; re-pointed Wed 14 Oct evening after LASK 3-6 Liverpool; previously LASK Linz, and before that Manchester City at
+// slot keys. These read as confidence that the slot's occupant STARTS AGAINST LEEDS AT HOME (PL, Sat 12 Dec, 3pm GMT; re-pointed Wed Dec 9 evening after Liverpool 1-2 Porto. Previously Chelsea away, PL, Sat 5 Dec; re-pointed Wed Dec 2 evening after Liverpool 2-1 Sunderland. Previously Sunderland at home, PL, Wed 2 Dec; re-pointed Sun Nov 29 evening after Everton 1-1 Liverpool. Previously Everton away, PL, Sun 29 Nov; re-pointed Wed Nov 25 evening after Club Brugge 0-3 Liverpool. Previously Club Brugge away, UCL, Wed 25 Nov; re-pointed Sun Nov 22 evening after Liverpool 4-0 Manchester United. Previously Manchester United at home, PL, Sun 22 Nov; re-pointed Sun Nov 8 evening after Crystal Palace 1-3 Liverpool: RB High to Medium with Frimpong possibly back, CAM Medium to High, LDM stays Low on Szoboszlai's knee. Previously Crystal Palace away, PL, Sun 8 Nov; reviewed Sun Nov 8 morning, no level change, previews split two-two at LDM; reviewed Sat Nov 7 evening, LDM Medium to Low. Previously Fenerbahçe away, UCL, Wed 4 Nov; re-pointed Sun Nov 1 evening after Liverpool 0-1 Arsenal: baseline is the Anfield XI, rotation for Palace on Sunday expected, so GK, LB, RCB, RB, LAM Medium and LDM, RAM Low. Previously Arsenal at home, PL, Sun 1 Nov; re-pointed Wed Oct 28 evening after Liverpool 1-1 Chelsea, 6-5 pens: GK, LB, RCB, LDM, ST High, the rest Medium. Previously Chelsea at home, Carabao Cup, Wed 28 Oct; re-pointed Sun Oct 25 evening after Liverpool 2-0 Brighton: CAM and LAM Low, GK, LB, ST Medium for cup rotation. Previously Brighton at home, PL, Sun 25 Oct; reviewed Sun Oct 25 morning, no level change; reviewed Sat Oct 24 morning, no level change; reviewed Thu Oct 22 evening, no level change; reviewed Thu Oct 22 morning, no level change; reviewed Wed Oct 21 evening, no level change; reviewed Wed Oct 21 morning, no level change; re-pointed Tue Oct 20 evening after Liverpool 4-3 Villarreal. Previously Villarreal at home (UCL, Tue 20 Oct; re-pointed Sat Oct 17 evening after Brentford 1-2 Liverpool: LDM Gravenberch High, CAM Wirtz High, RCB High, ST Isak Medium, RAM Medium. Previously Brentford away; Sat Oct 17 morning: CAM High to Medium, three Echo writers pick Szoboszlai there; RAM Medium to Low, all four Echo writers pick Ngumoha; re-pointed Wed 14 Oct evening after LASK 3-6 Liverpool; previously LASK Linz, and before that Manchester City at
 // Anfield on Sunday 11 October, RE-POINTED Sun Oct 11 (evening) at LASK Linz away on Wed 14 October: RB lowered to Low (Frimpong rotation), RCB to Medium (Gomez), LDM now Gravenberch at Medium, RDM Mac Allister High. (Reviewed Sun Oct 11, morning: no level change, matchday previews agree. Sat Oct 10, morning: no level change; ST now Barcola and LAM Ngumoha, both Medium. Fri Oct 9, evening: RCB raised Medium to High after Iraola declared Jacquet 'fit and ready to go'; ST raised Low to Medium after Iraola ruled Isak out and named Koumas the only natural nine. Fri Oct 9, morning: RCB lowered from High to Medium because RotoWire still lists Jacquet's hamstring tightness and picks Gomez, against Rousing The Kop's report that he took the full session; other levels unchanged. Thu Oct 8, evening: RCB raised to High after Jacquet trained; RAM raised to Medium with Gakpo absent from training; ST stays Low with Koumas in. Thu Oct 8, morning: levels unchanged, no new bulletin. Wed Oct 7, evening: levels unchanged after Iraola's update on Isak and Gakpo. Wed Oct 7, morning: levels unchanged, no club bulletin on Jacquet, Isak or Gakpo. Tue Oct 6, evening: RCB raised from Low to Medium on reports that Jacquet's strain is slight, unconfirmed by the club. Tue Oct 6, morning: levels unchanged. Mon Oct 5, evening: RCB cut from High to Low after Jacquet's left hamstring strain in the France camp; other levels unchanged since Sat Sep 26.) The basis has changed in kind: this
 // is no longer a preview consensus, it is the eleven that started and won at Bournemouth
 // last time out. That raises confidence in the spine and lowers it nowhere except the front three,
@@ -607,7 +607,7 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 // Wed Dec 9 (evening): re-pointed at Leeds after Liverpool 1-2 Porto. LB, RAM Low; LCB, RB, LDM, RDM, LAM Medium; GK, RCB, CAM, ST High.
 // Thu Dec 10 (morning): LCB Medium to Low (Van Dijk's swollen knee, Sports Mole); LB and RAM Low to Medium (Kerkez and Munoz in Statz's and Squawka's XIs).
 // Thu Dec 10 (evening): LAM Medium to Low (Sports Mole's Thursday-night XI starts Gakpo, Statz Ngumoha); other levels unchanged, LCB stays Low pending Friday's presser.
-// Fri Dec 11 (morning): LB Medium to High (Kerkez in all three Friday XIs read); LAM Low to Medium (RotoWire, Goal and Khel Now all play Ngumoha); LCB stays Low until the 11am presser.
+// Fri Dec 11 (morning): LB Medium to High (Kerkez in all three latest XIs read); LAM Low to Medium (RotoWire, Goal and Khel Now all play Ngumoha); LCB stays Low until the 11am presser.
 export const SLOT_CONFIDENCE = {
   GK: "High",
   LB: "High",
@@ -631,12 +631,12 @@ export const SLOT_RATIONALE = {
   LB: "Fri Dec 11, morning - Kerkez, expected to start by RotoWire and at left-back for Goal and Khel Now; Tsimikas the cover. High.",
   LCB: "Fri Dec 11, morning - Van Dijk, in RotoWire's, Goal's and Khel Now's XIs but 'questionable' on RotoWire's list; Iraola's 11am press conference decides. Araujo inside if not. Low.",
   RCB: "Fri Dec 11, morning - Jacquet, the centre-back every Leeds XI read agrees on. High.",
-  RB: "Fri Dec 11, morning - Araujo, at right-back in all three Friday XIs; he moves inside, with Gomez here, only if Van Dijk misses out. Medium.",
-  LDM: "Fri Dec 11, morning - Nyoni, expected beside Szoboszlai by LiveScore's round-up and every Friday XI. Medium.",
+  RB: "Fri Dec 11, morning - Araujo, at right-back in all three latest XIs; he moves inside, with Gomez here, only if Van Dijk misses out. Medium.",
+  LDM: "Fri Dec 11, morning - Nyoni, expected beside Szoboszlai by LiveScore's round-up and every latest XI. Medium.",
   RDM: "Fri Dec 11, morning - Szoboszlai, the senior half of the pivot with Mac Allister suspended and Gravenberch's heel unresolved. Medium.",
   LAM: "Fri Dec 11, morning - Ngumoha, back in the attacking three in RotoWire's, Goal's and Khel Now's XIs; Gakpo, benched by all three, the alternative. Medium.",
   CAM: "Fri Dec 11, morning - Wirtz, at the ten in every Leeds XI read. High.",
-  RAM: "Fri Dec 11, morning - Munoz, in the attacking three of all three Friday XIs with Barcola banned. Medium.",
+  RAM: "Fri Dec 11, morning - Munoz, in the attacking three of all three latest XIs with Barcola banned. Medium.",
   ST: "Fri Dec 11, morning - Isak, expected to start (RotoWire) after his rest against Porto; Koumas the cover. High.",
 }
 
@@ -652,7 +652,7 @@ export const ALTERNATIVES = {
   RB:  [{ playerId: 5, reason: "Gomez · in the back four v Porto" }, { playerId: 9, reason: "Frimpong · fit again" }],
   LDM: [{ playerId: 17, reason: "Endo · league-eligible cover" }],
   RDM: [{ playerId: 17, reason: "Endo · domestic cover" }],
-  LAM: [{ playerId: 22, reason: "Gakpo · bench in Friday XIs" }],
+  LAM: [{ playerId: 22, reason: "Gakpo · bench in latest XIs" }],
   CAM: [{ playerId: 15, reason: "Szoboszlai · if Wirtz rested" }],
   RAM: [{ playerId: 22, reason: "Gakpo · on v Porto" }, { playerId: 26, reason: "Chiesa · domestic option" }],
   ST:  [{ playerId: 31, reason: "Koumas · started v Porto" }],
