@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Friday, two days after losing to Porto, and the previews have picked Liverpool's team before the manager has. RotoWire, Goal and Khel Now all start
-          Van Dijk; Iraola speaks at eleven on whether the knee agrees. Leeds, fifth and two points behind, come to Anfield
-          tomorrow at three, and the same previews expect a draw.
+          Friday night, and the captain is day to day. Van Dijk missed Thursday's training, Iraola said this morning, and
+          Gravenberch is out. Leeds lost two of their own this afternoon, Okafor and Aaronson. Third meets fifth at Anfield
+          tomorrow at three, two points apart, and neither manager quite knows his eleven.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,20 +605,20 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Friday</span>,{" "}
-              and the day before Leeds belongs to a press conference. Andoni Iraola sits down at eleven, and he will be asked about
-              one knee more than anything else. The previews have already answered for him: three of them name the same eleven, Van
-              Dijk beside Jacquet, Araujo at right-back, Nyoni and Szoboszlai in the middle because Mac Allister cannot be. Across the
-              Pennines, Calvert-Lewin has scored in four league games running (Goal). The preview writers are cautious, RotoWire
-              settling on 1-1. A season can turn on a Saturday it was expected to draw.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
+              the eleven the previews printed all week has a hole in it. Andoni Iraola said on Friday that Van Dijk did not train on
+              Thursday, that the knee still troubles him, and that 'we are going day to day, honestly'. Gravenberch is out; Gomez is
+              ready. Across the Pennines, Daniel Farke lost Okafor for three weeks and Aaronson for three months, and said he felt for
+              his boys. Iraola's one warning about the visitors was their set-pieces, the part of the game a missing centre-back
+              matters most in. A fixture both sides expected to plan for will be settled by who is left.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: the eleven before the eleven; four in four;
-              what stays, what goes, what waits; eighteen in fifteen; and a point each, say the previews.
+              five dispatches from the writers who never clock off: day to day; two tens down;
+              the dead-ball warning; the captain's calendar; and no, he said.
               Leeds at Anfield kicks off at 3pm tomorrow, Saturday.
             </p>
           </div>
@@ -3829,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        The eleven before the eleven.
+        Day to day, the night before.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
