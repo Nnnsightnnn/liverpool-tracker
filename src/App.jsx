@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Saturday, matchday, and November's two prizewinners share a pitch. Wirtz, the league's Player of the Month, meets
-          Farke, its Manager of the Month, at Anfield at three. Third against fifth, two points apart, and the captain's knee
-          will be answered on the team sheet at a quarter to two.
+          Saturday evening, and Anfield has a nil-nil nobody believed in. Eighteen shots, 2.35 expected goals to Leeds' 1.1,
+          six saves from Trafford, and boos at the whistle. Liverpool stay third, two behind City, a point ahead of Brentford;
+          Bournemouth come on Wednesday night for a cup quarter-final, and the captain's knee is still undecided.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Saturday</span>,{" "}
-              and the prizes arrived a day early. On Friday the Premier League named Florian Wirtz its player of November, five goal
-              contributions in four league games, and Daniel Farke its manager, three wins from three for a Leeds side now fifth. This
-              afternoon they meet. Liverpool come to it off two defeats, Van Dijk unannounced after missing Thursday's training,
-              Gravenberch out, Mac Allister and Barcola banned. The same Friday the club confirmed that Pedro Marques is leaving for
-              Mallorca, the third of its football executives to go in a few months. Prizes are for what has already happened; the
-              table counts only what comes next.
+              <span style={{ fontStyle: "italic", color: T.red }}>Evening</span>,{" "}
+              and the numbers refuse to match the score. Liverpool drew 0-0 with Leeds at Anfield after seven shots on target and
+              2.35 expected goals, and only six goalless draws since Opta's model began in 2021 have carried more. Van Dijk did not
+              play, the first league game in fifty-four he has not started, and Araujo, inside in his place, was the best player on
+              most cards. Iraola insisted it had not been a nil-nil game; the crowd booed it anyway. It is three without a win, and
+              four home league games this season without a goal. On Wednesday Bournemouth, his old club, come for a cup
+              quarter-final. The chances keep arriving; the goals have stopped answering.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: the month's best player; the manager
-              of November; the third door; the duels table; and everyone says one-all.
-              Leeds at Anfield kicks off at 3pm today.
+              five dispatches from the writers who never clock off: two point three five, and nothing;
+              not a nil-nil game; fifty-three, then none; a point off the fourth place; and the old club comes calling.
+              Bournemouth at Anfield in the Carabao Cup kicks off at 8pm on Wednesday.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3830,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        A month's prize, an afternoon's question.
+        Seven on target, and nothing to show.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",

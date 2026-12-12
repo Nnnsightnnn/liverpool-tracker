@@ -3,7 +3,7 @@
   "generatedAt": "2026-10-01T12:00:00Z",
   "status": "OPEN",
   "tracker": "liverpool",
-  "leadStory": "Saturday 12 December, matchday morning: November's Player of the Month, Florian Wirtz (Liverpool FC), meets its Manager of the Month, Daniel Farke (MOT Leeds News), at Anfield at 3pm, with Van Dijk's knee unannounced until the team sheet.",
+  "leadStory": "Saturday 12 December, evening: Liverpool 0-0 Leeds at Anfield, eighteen shots and 2.35 expected goals to 1.1 without a goal, Trafford six saves, boos at the whistle (Opta Analyst; Sky Sports); Van Dijk missed out, ending 53 successive league starts.",
   "action": "generate",
   "note": "Kenny asked for a better cover than the hand-drawn SVG plates. Generate ONE image per the prompt, save it at `output`, then set COVER_IMAGE.src to it, credit 'Illustration · Antigravity', a fresh generatedAt, and set this file's status to CLOSED. Evergreen on purpose: it should still be right after the City result.",
   "currentPlate": "/assets/cover/2026-10-01-anfield-after-dark.svg",
