@@ -242,7 +242,7 @@ export const PLAYERS = [
 
   // ── Late additions ────────────────────────────────────────────────────────
   {
-    id: 27, name: "Freddie Woodman", number: 28, position: "GK", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 2, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 78, progressiveCarries: 0.1, form: 7.4, status: "fit", recentPlayedDates: ["2026-04-25", "2026-05-03"], injuryNote: "Sat Dec 12, morning - Third choice behind Alisson and Mamardashvili, as all season.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p155503.png",
+    id: 27, name: "Freddie Woodman", number: 28, position: "GK", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 2, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 78, progressiveCarries: 0.1, form: 7.4, status: "fit", recentPlayedDates: ["2026-04-25", "2026-05-03"], injuryNote: "Sat Dec 12, morning - A matchday-squad goalkeeper at most for Leeds, behind Alisson and Mamardashvili.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p155503.png",
     physical: { height: 188, weight: 82, pace: 47, acceleration: 45, sprintSpeed: 50 },
     career: [
       { years: "2009-2013", club: "Crystal Palace Academy", fee: null, type: "youth" },
@@ -1426,7 +1426,7 @@ export const NEWS_DIGEST = {
     {
       "title": "Van Dijk Still A Doubt On Matchday (Dave.sport, today)",
       "category": "injuries",
-      "detail": "No overnight word from the club: Saturday's talking points still have the captain assessed day by day after missing Thursday's session with a swollen knee, and the confirmed XI is due at 1.45pm (LFC Globe)."
+      "detail": "No update since Iraola's Friday press conference and no overnight word from the club: Dave.sport's Saturday talking points still have the captain assessed day by day after missing Thursday's session with a swollen knee, and the confirmed XI is due at 1.45pm (LFC Globe)."
     },
     {
       "title": "SI Predicts 1-1 (SI, today)",
@@ -1621,7 +1621,7 @@ export const OPPOSITION = {
       "note": "Put Leeds on twenty with Brentford (ESPN); Farke had said 'everyone is available' beforehand (Leeds United)."
     }
   ],
-  "liverpoolAngle": "The duel numbers are the mismatch to watch: Leeds first in the division for aerial duels, Liverpool thirteenth (Gradient Sports via Leeds United), and Liverpool's captain and senior centre-back, Van Dijk, is unannounced after missing Thursday's training. If both Friday-afternoon XIs are right, Araujo moves inside beside Jacquet, and Leeds' long throws and Calvert-Lewin, four goals in his last four games (BBC Sport via Yahoo Sports), meet a reshuffled centre. Liverpool's own route runs the other way: they lead the league for crossing (Gradient Sports via Leeds United) and Wirtz leads it for open-play chances created, 38 (BBC Sport via Yahoo Sports), against a defence that has conceded twelve in fourteen. In midfield Nyoni and Szoboszlai, the only senior pair left, face Ampadu and Tanaka.",
+  "liverpoolAngle": "The duel numbers are the mismatch to watch: Leeds first in the division for aerial duels, Liverpool thirteenth (Gradient Sports via Leeds United), and Liverpool's captain and senior centre-back, Van Dijk, is unannounced after missing Thursday's training. If both Friday-afternoon XIs are right, Araujo moves inside beside Jacquet, and Leeds' long throws and Calvert-Lewin, four goals in his last four games (BBC Sport via Yahoo Sports), meet a reshuffled centre. Liverpool's own route runs the other way: they lead the league for crossing (Gradient Sports via Leeds United) and Wirtz leads it for open-play chances created, 38 (BBC Sport via Yahoo Sports), against a defence that has conceded twelve in fourteen (BBC Sport via Yahoo Sports). In midfield Nyoni and Szoboszlai, the only senior pair left, face Ampadu and Tanaka.",
   "modelLine": {
     "source": "Opta supercomputer via SI (12 December)",
     "liverpool": 54.4,
