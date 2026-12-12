@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Friday night, and the captain is day to day. Van Dijk missed Thursday's training, Iraola said this morning, and
-          Gravenberch is out. Leeds lost two of their own this afternoon, Okafor and Aaronson. Third meets fifth at Anfield
-          tomorrow at three, two points apart, and neither manager quite knows his eleven.
+          Saturday, matchday, and November's two prizewinners share a pitch. Wirtz, the league's Player of the Month, meets
+          Farke, its Manager of the Month, at Anfield at three. Third against fifth, two points apart, and the captain's knee
+          will be answered on the team sheet at a quarter to two.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
-              the eleven the previews printed all week has a hole in it. Andoni Iraola said on Friday that Van Dijk did not train on
-              Thursday, that the knee still troubles him, and that 'we are going day to day, honestly'. Gravenberch is out; Gomez is
-              ready. Across the Pennines, Daniel Farke lost Okafor for three weeks and Aaronson for three months, and said he felt for
-              his boys. Iraola's one warning about the visitors was their set-pieces, the part of the game a missing centre-back
-              matters most in. A fixture both sides expected to plan for will be settled by who is left.
+              <span style={{ fontStyle: "italic", color: T.red }}>Saturday</span>,{" "}
+              and the prizes arrived a day early. On Friday the Premier League named Florian Wirtz its player of November, five goal
+              contributions in four league games, and Daniel Farke its manager, three wins from three for a Leeds side now fifth. This
+              afternoon they meet. Liverpool come to it off two defeats, Van Dijk unannounced after missing Thursday's training,
+              Gravenberch out, Mac Allister and Barcola banned. The same Friday the club confirmed that Pedro Marques is leaving for
+              Mallorca, the third of its football executives to go in a few months. Prizes are for what has already happened; the
+              table counts only what comes next.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: day to day; two tens down;
-              the dead-ball warning; the captain's calendar; and no, he said.
-              Leeds at Anfield kicks off at 3pm tomorrow, Saturday.
+              five dispatches from the writers who never clock off: the month's best player; the manager
+              of November; the third door; the duels table; and everyone says one-all.
+              Leeds at Anfield kicks off at 3pm today.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3829,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Day to day, the night before.
+        A month's prize, an afternoon's question.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
