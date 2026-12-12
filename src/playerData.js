@@ -1,4 +1,4 @@
-// ─── Liverpool FC Player Data (2026-27 Season · Updated 11 December 2026 (evening)) ──────
+// ─── Liverpool FC Player Data (2026-27 Season · Updated 12 December 2026 (evening)) ──────
 // Extracted from App.jsx — single source of truth for player, news, and RSS data
 
 // Statuses: "fit" | "injured" | "doubtful" | "recovering"
@@ -1361,7 +1361,7 @@ export const STANDINGS_COMMENTARY = {
     "Manchester City": "Second on twenty-eight after drawing with Chelsea; two points above Liverpool (ESPN).",
     "Liverpool": "Third on twenty-six after 0-0 with Leeds, three without a win in all competitions (Sky Sports); Bournemouth in the Carabao Cup on Wednesday.",
     "Brentford": "Fourth on twenty-five after winning at Fulham, a point behind Liverpool with the division's second-best goal difference (ESPN).",
-    "Brighton": "Fifth on twenty-four with a game in hand on Liverpool; the best goal difference outside Arsenal and City (ESPN).",
+    "Brighton": "Fifth on twenty-four with a game in hand on Liverpool, and the division's best goal difference, plus sixteen (ESPN).",
     "Leeds": "Sixth on twenty-four after a point at Anfield; unbeaten in three top-flight meetings with Liverpool for the first time since 2000-01 (Opta Analyst).",
     "Chelsea": "Seventh on twenty-three after drawing at City (ESPN).",
     "Bournemouth": "Eighth on twenty-two from fourteen; Liverpool's Carabao Cup quarter-final visitors on Wednesday at 8pm (Liverpool FC).",
@@ -1403,11 +1403,11 @@ export const DISPATCHES = [
   },
   {
     "n": "04",
-    "headline": "A Point Off The Fourth Place.",
+    "headline": "A Point Above Fourth.",
     "byline": "ESPN / AP via Medicine Hat News",
     "dateline": "Liverpool · 12 December",
     "category": "Race for Europe",
-    "body": "The rest of Saturday arranged itself around Liverpool's draw. City were held by Chelsea in the evening, so the gap to second stayed at two points (ESPN). Below, the cushion went. Brentford won at Fulham and are fourth on twenty-five, a point behind; Brighton, fifth on twenty-four, have a game in hand; Leeds, who would have been five points back with a defeat, are sixth on twenty-four. AP's wire summed up the day as Liverpool stumbling again while Newcastle and Brentford struck early. Arsenal, on thirty-one, also have a game to play. Third place is held on goal difference against nobody and by a point against Brentford."
+    "body": "The rest of Saturday arranged itself around Liverpool's draw. City were held by Chelsea in the evening, so the gap to second stayed at two points (ESPN). Below, the cushion went. Brentford won at Fulham and are fourth on twenty-five, a point behind; Brighton, fifth on twenty-four, have a game in hand; Leeds, who would have been five points back with a defeat, are sixth on twenty-four. AP's wire summed up the day as Liverpool stumbling again while Newcastle and Brentford struck early. Arsenal, on thirty-one, also have a game to play. Third place is now held by a single point."
   },
   {
     "n": "05",

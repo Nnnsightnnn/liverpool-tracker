@@ -619,7 +619,7 @@ function CoverView({ onJump }) {
             }}>
               Inside, the squad as a roster, the standings live again, and
               five dispatches from the writers who never clock off: two point three five, and nothing;
-              not a nil-nil game; fifty-three, then none; a point off the fourth place; and the old club comes calling.
+              not a nil-nil game; fifty-three, then none; a point above fourth; and the old club comes calling.
               Bournemouth at Anfield in the Carabao Cup kicks off at 8pm on Wednesday.
             </p>
           </div>
