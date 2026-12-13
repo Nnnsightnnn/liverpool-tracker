@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Sunday morning, and the inquest has settled on one man. Iraola has backed Isak, five league games without a goal and
-          nineteen touches against Leeds, as one of the players you trust to score; Van Dijk's knee is still read day to day.
-          Liverpool are third, two behind City and a point clear of Brentford, with Bournemouth at Anfield on Wednesday night.
+          Sunday evening, and Liverpool are fourth without having played. Brighton's win over Everton took third, Arsenal's 4-1
+          against Bournemouth took them eight clear, and Brentford wait a point behind. The beaten side from the Emirates comes to
+          Anfield on Wednesday night for a cup quarter-final, with Van Dijk still a fifty-fifty call.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Sunday</span>,{" "}
-              and the post-mortem has found its subject. Iraola spent Saturday evening defending Alexander Isak, who had given
-              everything, he said, and who has not scored in five league games; the Echo gave him four, and Sofascore counted
-              nineteen touches. Van Dijk's knee is still being read one morning at a time. Bournemouth play at the Emirates this
-              afternoon and come to Anfield for the cup on Wednesday, with a day less rest than their hosts. The models say Liverpool
-              create as much as anyone in the league, and the table says they have scored twenty-one. It is the oldest problem in
-              football, and the one no Sunday can coach away.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
+              the table has finished what Leeds started. Brighton beat Everton on the south coast and
+              stepped into third; Liverpool, idle, are fourth, with Brentford a point behind. In London, Bournemouth had eighteen shots
+              at the Emirates, gave away two penalties and lost 4-1, and on Wednesday they bring that mixture of nerve and carelessness
+              to Anfield. Milos Kerkez spent the afternoon asking supporters to keep believing; the team news spent the evening calling
+              the captain fifty-fifty. A cup quarter-final is not the league, but it is the next chance to score a goal. On a Sunday
+              without a match, the table still moved.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: given everything, given nothing;
-              day by day, into Wednesday; twelve from eight; the second half nobody took; and the cup visitors go to London first.
+              five dispatches from the writers who never clock off: fourth, without playing; two penalties, and a bruise for
+              Wednesday; the full-back speaks for the manager; fifty-fifty on the captain; and a contract with eighteen months left.
               Bournemouth at Anfield in the Carabao Cup kicks off at 8pm on Wednesday.
             </p>
           </div>
@@ -3830,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        The ones you trust to score.
+        Fourth, from the sofa.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
