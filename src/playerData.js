@@ -1390,10 +1390,10 @@ export const DISPATCHES = [
   {
     "n": "02",
     "headline": "Day By Day, Into Wednesday.",
-    "byline": "RotoWire / Anfield Index",
+    "byline": "Liverpool FC / RotoWire / Anfield Index",
     "dateline": "Liverpool · 13 December",
     "category": "Injuries",
-    "body": "There was no new word on Van Dijk's knee over the weekend, which is itself a kind of word. RotoWire's latest has the captain assessed day to day for Bournemouth, with Jacquet and Araujo likely to keep the places they held against Leeds. Anfield Index, early on Sunday, reported a first approach to AC Milan about Koni De Winter, a twenty-four-year-old centre-back Milan value at forty million euros or more, with Tottenham and Newcastle also interested; the talks are described as exploratory. Leoni is still unavailable. In a closed window, a thirty-five-year-old's knee sets the shape of the next month."
+    "body": "Iraola's only word on Van Dijk's knee, after Leeds, was that Liverpool are 'tracking him day to day' (Liverpool FC), and nothing has followed on Sunday, which is itself a kind of word. RotoWire's latest has the captain assessed day to day for Bournemouth, with Jacquet and Araujo likely to keep the places they held against Leeds. Anfield Index, early on Sunday, reported a first approach to AC Milan about Koni De Winter, a twenty-four-year-old centre-back Milan value at forty million euros or more, with Tottenham and Newcastle also interested; the talks are described as exploratory. Leoni is still unavailable. In a closed window, a thirty-five-year-old's knee sets the shape of the next month."
   },
   {
     "n": "03",
@@ -1417,7 +1417,7 @@ export const DISPATCHES = [
     "byline": "Opta Analyst / Sports Mole / Khel Now / ESPN",
     "dateline": "London · 13 December",
     "category": "Football News",
-    "body": "Bournemouth spend Sunday afternoon at the Emirates, three days before Anfield. Kick-off is 2pm (Sports Mole), and Opta's model gives Arsenal 58.5 per cent, the draw 21.6 and Bournemouth 19.9 (Opta Analyst). Arsenal are winless in six in all competitions; Bournemouth won on each of their last two league visits there. Rose is without Julian Araujo, Alex Toth and Juanlu Sanchez (Khel Now), and after Thursday's 3-2 defeat by Plzen he said 'We need to work hard. We will stick together' (ESPN). Whatever happens in London, Wednesday's visitors will reach Anfield with a day's less rest than Liverpool."
+    "body": "Bournemouth spend Sunday afternoon at the Emirates, three days before Anfield. Kick-off is 2pm (Sports Mole), and Opta's model gives Arsenal 58.5 per cent, the draw 21.6 and Bournemouth 19.9 (Opta Analyst). Arsenal are winless in six in all competitions; Bournemouth won on each of their last two league visits there. Rose is without Julian Araujo, Alex Toth and Juanlu Sanchez (Khel Now), and after Thursday's 3-2 defeat by Plzen he said 'We need to work hard. We will stick together' (ESPN). Whatever happens in London, Wednesday's visitors will reach Anfield with a day less rest than Liverpool."
   }
 ];
 export const NEWS_DIGEST = {
@@ -1437,7 +1437,7 @@ export const NEWS_DIGEST = {
     {
       "title": "Van Dijk Day To Day For The Cup (RotoWire, 1d ago)",
       "category": "injuries",
-      "detail": "Updated on Saturday: RotoWire lists the captain's knee as day to day for Wednesday's quarter-final with Bournemouth, with Jacquet and Araujo likely to stay in central defence. No club update has followed."
+      "detail": "Updated on Saturday: RotoWire lists the captain's knee as day to day for Wednesday's quarter-final with Bournemouth, with Jacquet and Araujo likely to stay in central defence. Iraola's post-match line was that the club is tracking him day to day (Liverpool FC); no update has followed."
     },
     {
       "title": "Gakpo's Afternoon In Numbers (Particle, 1d ago)",
@@ -2214,7 +2214,7 @@ export const SQUAD_LOAD = {
       "name": "Hugo Ekitike",
       "issue": "Achilles rupture (April, surgery)",
       "expected": "Around the end of January (Dave.sport); Crystal Palace, 16 January (Sports Mole)",
-      "note": "Not involved against Leeds; Isak, taken off on 80 minutes, remains the only senior nine fit to start (SI).",
+      "note": "Not involved against Leeds; Isak, taken off on 80 minutes, and Koumas are the only fit nines (SI).",
       "source": "Forza Football / Yorkshire Evening Post / Sports Mole"
     },
     {
