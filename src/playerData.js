@@ -1368,7 +1368,7 @@ export const STANDINGS_COMMENTARY = {
     "Brighton": "Third on twenty-seven after Sunday's 2-1 win over Everton, ending a winless and goalless run (Sky Sports).",
     "Liverpool": "Fourth on twenty-six from fifteen, a point behind Brighton and a point above Brentford; Bournemouth in the cup on Wednesday (ESPN).",
     "Brentford": "Fifth on twenty-five, one point from the top four (ESPN).",
-    "Leeds": "Sixth on twenty-four, a week after holding Liverpool at Anfield (ESPN).",
+    "Leeds": "Sixth on twenty-four, a day after holding Liverpool at Anfield (ESPN).",
     "Aston Villa": "Up to eighth on twenty-two from fifteen; Liverpool visit on 30 December (ESPN).",
     "Bournemouth": "Tenth on twenty-two after a 4-1 defeat at Arsenal, their third straight loss in all competitions (BBC via Yahoo Sports); at Anfield on Wednesday.",
     "Hull": "Eleventh on twenty-one with a game in hand; Liverpool go there on Boxing Day (ESPN).",
@@ -1378,7 +1378,7 @@ export const STANDINGS_COMMENTARY = {
     "Manchester United": "Nineteenth on eleven from fifteen (ESPN).",
     "Crystal Palace": "Twentieth on eleven, level on points with United; at Anfield on 16 January (ESPN)."
   }
-}
+};
 // ─── Dispatches (hand-curated long reads — separate from the wire feed) ────
 export const DISPATCHES = [
   {
@@ -1421,25 +1421,20 @@ export const DISPATCHES = [
     "category": "Transfers",
     "body": "There will be one more reason to watch Bournemouth's midfield on Wednesday. AnfieldWatch, citing Football Insider on Sunday evening, reports that Alex Scott, twenty-three, has no desire to extend a contract that runs out in a little over eighteen months, and that Liverpool are among the clubs watching, with Chelsea and others in Europe also interested. Nothing can happen before January, and AnfieldWatch itself says the move 'isn't guaranteed'. Scott started at the Emirates on Sunday (NBC Sports). It is the kind of story that a cup tie can turn, for a night, into an audition."
   }
-]
+];
 export const NEWS_DIGEST = {
   "generatedAt": "2026-12-13T23:30:00Z",
   "summary": "As of Sunday evening Liverpool are fourth without having played: Brighton beat Everton 2-1, Gross and Kostoulas scoring (Sky Sports), to go third on twenty-seven, a point above Liverpool and two above Brentford, while Arsenal's 4-1 win over Bournemouth puts them eight clear of Iraola's side (ESPN). That Arsenal game was also Wednesday's opposition: Bournemouth had eighteen shots to thirteen but lost the expected-goals count 3.95 to 1.70 (Sofascore), Tyler Adams conceded both penalties (Dave.sport), and it was their third straight defeat in all competitions (BBC via Yahoo Sports). At Liverpool, Milos Kerkez urged supporters to 'keep believing in the gaffer's philosophy' (Goal via Yahoo Sports), and the latest team news calls Van Dijk a '50/50 proposition' for the cup (The Sports Bank), with Iraola due to update on him and Gravenberch on Tuesday (Brit Brief). Late on Sunday, AnfieldWatch, citing Football Insider, linked Liverpool with Bournemouth's Alex Scott, who is reported to be refusing a new contract.",
   "keyTopics": [
     {
-      "title": "Van Dijk A '50/50 Proposition' (The Sports Bank, tonight)",
-      "category": "injuries",
-      "detail": "Published at 10.35pm on Sunday: The Sports Bank calls the captain's knee a '50/50 proposition' for Wednesday, with Mac Allister and Barcola eligible again and Gravenberch, Leoni, Bradley and Ekitike still out."
-    },
-    {
-      "title": "Liverpool Watch Scott's Contract (AnfieldWatch, tonight)",
-      "category": "transfers",
-      "detail": "Published at 9.30pm on Sunday, citing Football Insider: Bournemouth's Alex Scott, 23, is reported to have no desire to extend a deal that expires in just over eighteen months, with Liverpool and Chelsea interested; AnfieldWatch says a move 'isn't guaranteed'."
-    },
-    {
-      "title": "Adams Gives Away Two Penalties (Dave.sport, tonight)",
+      "title": "Brighton Climb Above Liverpool (Sky Sports, today)",
       "category": "matches",
-      "detail": "Reported on Sunday evening: Tyler Adams fouled Tzolis for the first penalty and Calafiori for the second; Rose said his side 'lacked in the first 25 minutes of the second half, just to win more duels'."
+      "detail": "Sunday afternoon: Brighton 2-1 Everton, Gross on 21 minutes and Kostoulas on 61, Dibling replying; Brighton go third on twenty-seven and Liverpool drop to fourth on twenty-six (ESPN)."
+    },
+    {
+      "title": "Arsenal Eight Clear Of Liverpool (ESPN, today)",
+      "category": "general",
+      "detail": "Sunday's table: Arsenal 34 from fifteen, City 28, Brighton 27, Liverpool 26, Brentford 25; Hull and Tottenham, Liverpool's next two league opponents, still have a game in hand on fourteen played."
     },
     {
       "title": "Bournemouth Beaten At The Emirates (Sky Sports, today)",
@@ -1447,14 +1442,24 @@ export const NEWS_DIGEST = {
       "detail": "Sunday afternoon: Arsenal 4-1 Bournemouth, Havertz (pen), Odegaard twice (one pen) and Guimaraes, with James Hill scoring for the visitors; Sofascore had Bournemouth on eighteen shots to thirteen but 1.70 expected goals to 3.95."
     },
     {
-      "title": "Brighton Climb Above Liverpool (Sky Sports, today)",
+      "title": "Adams Gives Away Two Penalties (Dave.sport, today)",
       "category": "matches",
-      "detail": "Sunday afternoon: Brighton 2-1 Everton, Gross on 21 minutes and Kostoulas on 61, Dibling replying; Brighton go third on twenty-seven and Liverpool drop to fourth on twenty-six (ESPN)."
+      "detail": "Reported on Sunday evening: Tyler Adams fouled Tzolis for the first penalty and Calafiori for the second; Rose said his side 'lacked in the first 25 minutes of the second half, just to win more duels'."
     },
     {
       "title": "Rose: 'Convinced This Team Can Handle It' (BBC via Yahoo Sports, today)",
       "category": "general",
       "detail": "Published on Sunday afternoon: Rose said it was 'a deserved win for Arsenal', judged the penalties 'okay', and pointed to a fixture list that runs through the cup and Europe; Kluivert's six first-half chances were a visiting record at the Emirates."
+    },
+    {
+      "title": "Van Dijk A '50/50 Proposition' (The Sports Bank, today)",
+      "category": "injuries",
+      "detail": "Published at 10.35pm on Sunday: The Sports Bank calls the captain's knee a '50/50 proposition' for Wednesday, with Mac Allister and Barcola eligible again and Gravenberch, Leoni, Bradley and Ekitike still out."
+    },
+    {
+      "title": "Liverpool Watch Scott's Contract (AnfieldWatch, today)",
+      "category": "transfers",
+      "detail": "Published at 9.30pm on Sunday, citing Football Insider: Bournemouth's Alex Scott, 23, is reported to have no desire to extend a deal that expires in just over eighteen months, with Liverpool and Chelsea interested; AnfieldWatch says a move 'isn't guaranteed'."
     },
     {
       "title": "Kerkez Backs The 'Gaffer's Philosophy' (Goal via Yahoo Sports, today)",
@@ -1465,11 +1470,6 @@ export const NEWS_DIGEST = {
       "title": "Leoni Plays An Hour (Brit Brief, today)",
       "category": "injuries",
       "detail": "Published at 1.18pm on Sunday: Leoni played an hour for the Under-21s, Bradley is in the last part of his knee rehabilitation, Gravenberch has missed nine matches, and Iraola will update on Van Dijk and Gravenberch at Tuesday's press conference."
-    },
-    {
-      "title": "Arsenal Eight Clear Of Liverpool (ESPN, today)",
-      "category": "general",
-      "detail": "Sunday's table: Arsenal 34 from fifteen, City 28, Brighton 27, Liverpool 26, Brentford 25; Hull and Tottenham, Liverpool's next two league opponents, still have a game in hand on fourteen played."
     },
     {
       "title": "Three Without A Win (Dave.sport, this morning)",
@@ -1489,7 +1489,7 @@ export const NEWS_DIGEST = {
     "Brit Brief",
     "ESPN"
   ]
-}
+};
 // ─────────────────────────────────────────────────────────────────────────────
 // IN-SEASON ANALYSIS
 // ─────────────────────────────────────────────────────────────────────────────
@@ -1634,7 +1634,7 @@ export const OPPOSITION = {
     "Paramount+",
     "Liverpool FC"
   ]
-}
+};
 export const FORM_TRENDS = {
   "generatedAt": "2026-12-13T23:30:00Z",
   "competition": "PL",
@@ -2192,7 +2192,7 @@ export const FORM_TRENDS = {
     "Hayters via LiveScore",
     "SportsJOE"
   ]
-}
+};
 export const SQUAD_LOAD = {
   "generatedAt": "2026-12-13T23:30:00Z",
   "headline": "Sunday's team news did not settle the centre of defence: The Sports Bank calls Van Dijk a '50/50 proposition' for Wednesday, and Iraola's next word is due at Tuesday's press conference (Brit Brief). Mac Allister and Barcola are back from bans, which gives Iraola room to rest Nyoni and Isak. The long-term list is unchanged, though Leoni played an hour for the Under-21s (Brit Brief).",
@@ -2498,7 +2498,7 @@ export const SQUAD_LOAD = {
     "The Leeds Press",
     "Hayters via LiveScore"
   ]
-}
+};
 export const SEASON_PROJECTION = {
   "generatedAt": "2026-12-13T23:30:00Z",
   "played": 15,
@@ -2634,4 +2634,4 @@ export const SEASON_PROJECTION = {
     "Football Web Pages",
     "OddAlerts"
   ]
-}
+};
