@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Sunday evening, and Liverpool are fourth without having played. Brighton's win over Everton took third, Arsenal's 4-1
-          against Bournemouth took them eight clear, and Brentford wait a point behind. The beaten side from the Emirates comes to
-          Anfield on Wednesday night for a cup quarter-final, with Van Dijk still a fifty-fifty call.
+          Monday morning, and the captain is a question again. Sports Mole calls Van Dijk a major doubt for Wednesday's cup
+          quarter-final with Bournemouth; the Standard looks to Tottenham on Saturday for his return. Liverpool are fourth, a point
+          off third, and tonight Hull and Spurs, their next two league opponents, meet at Hull.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
-              the table has finished what Leeds started. Brighton beat Everton on the south coast and
-              stepped into third; Liverpool, idle, are fourth, with Brentford a point behind. In London, Bournemouth had eighteen shots
-              at the Emirates, gave away two penalties and lost 4-1, and on Wednesday they bring that mixture of nerve and carelessness
-              to Anfield. Milos Kerkez spent the afternoon asking supporters to keep believing; the team news spent the evening calling
-              the captain fifty-fifty. A cup quarter-final is not the league, but it is the next chance to score a goal. On a Sunday
-              without a match, the table still moved.
+              <span style={{ fontStyle: "italic", color: T.red }}>Monday</span>,{" "}
+              and the most important knee at Anfield belongs to a man of thirty-five. Virgil van Dijk is a
+              major doubt for Wednesday's quarter-final with Bournemouth, by Sports Mole's reckoning, and the Standard thinks Saturday's
+              visit of Tottenham the likelier return. Behind him the reporting has turned to who comes next: Araujo's Barcelona option
+              need not be used in January, United's Lisandro Martinez is not wanted, and only Jacquet and Leoni are signed beyond the
+              summer. Cody Gakpo says the side is more direct now; the table says it is fourth. Tonight Hull and Tottenham, the next
+              two league opponents, play each other. A defence can be rebuilt in January; this week it has to be borrowed.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: fourth, without playing; two penalties, and a bruise for
-              Wednesday; the full-back speaks for the manager; fifty-fifty on the captain; and a contract with eighteen months left.
-              Bournemouth at Anfield in the Carabao Cup kicks off at 8pm on Wednesday.
+              five dispatches from the writers who never clock off: the captain, day by day; an option, not an obligation; more
+              direct, not yet consistent; two opponents, one Monday night; and the midfielder nobody picks. Bournemouth at Anfield
+              in the Carabao Cup kicks off at 8pm on Wednesday.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3830,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Fourth, from the sofa.
+        A defence, borrowed for the week.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",

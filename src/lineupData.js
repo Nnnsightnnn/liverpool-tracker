@@ -92,6 +92,7 @@ export const FORMATIONS = {
     // Fri Dec 11 (evening): no personnel change; Van Dijk held though 'day to day' after missing Thursday's training (Iraola, Liverpool FC).
     // Sat Dec 12 (morning, matchday): ONE personnel change, Gomez in at RB and Araujo inside for Van Dijk, as in both XIs published after Iraola's
     //   press conference (Last Word On Football; The Hard Tackle, which has Frimpong at RB). Van Dijk stays doubtful, not ruled out.
+    // Mon Dec 14 (morning): no personnel change; Van Dijk a major doubt (Sports Mole), Araujo held inside. No named cup preview yet.
     defaultXI: {
       GK: 1, // Alisson (clean sheet v Leeds)
       LB: 32, // Tsimikas (cup rotation; Kerkez played ninety v Leeds)
@@ -179,6 +180,7 @@ export const FORMATIONS = {
     //   Araujo to LCB, Gomez in at RB (The Hard Tackle has Frimpong there). Both also play Munoz right, so RAM rises Low to Medium. Gakpo a game-time call (LFC Globe).
     // Sun Dec 13 (morning): ONE personnel change in all three shapes, Koumas for Isak at ST; Empire of the Kop (Sat 18:34) expects Isak rested for the cup,
     //   and Iraola cited playing 'every three days' (Hayters via LiveScore). Van Dijk day to day (RotoWire), Araujo held at LCB. No named cup preview yet.
+    // Mon Dec 14 (morning): no personnel change. Sports Mole calls Van Dijk a major doubt; the Standard (via AOL) projects Tottenham for his return.
     defaultXI: {
       GK: 1, // Alisson (clean sheet v Leeds)
       LB: 32, // Tsimikas (cup rotation; Kerkez played ninety v Leeds)
@@ -238,6 +240,7 @@ export const FORMATIONS = {
     // Fri 11 Dec (morning): unchanged; the back-four previews keep Van Dijk, Gomez inside already.
     // Fri 11 Dec (evening): unchanged; Gomez 'ready to go again' after Porto (Liverpool FC), already inside.
     // Sat 12 Dec (morning, matchday): Van Dijk out, matching the back-four shapes: Araujo to LCB, Frimpong (The Hard Tackle's right-back) to RWB.
+    // Mon 14 Dec (morning): unchanged; Van Dijk a major doubt (Sports Mole), Gomez already inside.
     defaultXI: {
       GK: 1, // Alisson
       LCB: 29, // Araujo (inside for Van Dijk)
@@ -323,34 +326,35 @@ export const FORMATIONS = {
 // Fri Dec 11 (evening): all 27 refreshed for Iraola's pre-Leeds press conference (Liverpool FC; Hayters; Mirror), the club's team news and SI's Friday XI.
 // Sat Dec 12 (morning, matchday): all 27 refreshed for the two Friday-afternoon XIs (Last Word On Football; The Hard Tackle), Wirtz's award and LFC Globe's matchday table.
 // Sun Dec 13 (morning): all 27 refreshed for Iraola's Isak defence (Hayters via LiveScore), Empire of the Kop's rest call, RotoWire's Van Dijk update and SportsJOE's review.
+// Mon Dec 14 (morning): all 27 refreshed for Sports Mole's and the Evening Standard's Bournemouth lists, TEAMtalk on Araujo and Martinez, Gakpo and Kerkez (Anfield Index) and Endo (AnfieldWatch).
 export const PLAYER_EVIDENCE = {
-  1:  "League No. 1 · cup GK unnamed",
-  2:  "Bench v Leeds · cup GK option",
-  3:  "Knee · '50/50' for the cup",
-  5:  "RB or CB cover · no injury",
-  7:  "Backed Iraola on Sunday",
-  8:  "Knee · last stage of rehab",
-  9:  "Fresher RB option for cup",
-  10: "Knee · an hour for the U21s",
-  11: "Paired with Araujo again",
+  1:  "First choice · cup GK unconfirmed",
+  2:  "Cup keeper option",
+  3:  "Knee · major doubt for Wednesday",
+  5:  "Final 7 months · RB/CB cover",
+  7:  "'Credit to them for the fight'",
+  8:  "Knee · 2 or 9 January",
+  9:  "Fresher RB for the cup",
+  10: "Knee · U21 minutes, 2027 target",
+  11: "Signed beyond the summer",
   12: "On loan at Levante",
-  13: "Ban served · eligible Wed",
-  14: "Heel · update due Tuesday",
-  15: "Started and finished v Leeds",
-  17: "Out of Leeds squad · cup cover",
-  18: "Scored v Porto · creator",
-  20: "Two 90s in four days · rest due",
-  22: "First start since break v Leeds",
-  23: "Five league games, no goal",
-  24: "Achilles · January plan",
-  25: "On for Munoz 63' v Leeds",
+  13: "Eligible · no LFC suspensions",
+  14: "Heel · 'not improving'",
+  15: "Ninety v Leeds · no rest signal",
+  17: "Winter exit 'almost certain'",
+  18: "Only goal in the last three",
+  20: "Rest candidate after two 90s",
+  22: "'We are more direct'",
+  23: "Five without a league goal",
+  24: "Achilles · setback denied",
+  25: "Wide alternative · on 63' v Leeds",
   26: "Unused · cup-eligible",
   27: "Third-choice keeper",
-  28: "Off 63' v Leeds",
-  29: "Anchors the centre",
-  30: "Ban served · back for cup",
-  31: "Likely nine if Isak rested",
-  32: "Unused v Leeds · fresh for cup",
+  28: "Off 63' v Leeds · wide option",
+  29: "Option open · no January deadline",
+  30: "Back · Sunderland winner",
+  31: "Next nine if Isak rests",
+  32: "Fresh LB for the cup",
 }
 // Default formation when entering the view: the 4-2-3-1 Iraola has used in every league game,
 // now pointed at Manchester City at home on Sunday 11 October, 4.30pm at Anfield. This is no
@@ -628,6 +632,7 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 //   Mac Allister and Barcola for Kerkez, Gomez, Nyoni and Gakpo. GK, LCB, RDM, LAM, ST Medium; LB, RB, RAM Low; RCB, CAM High; LDM Medium. Overall Low.
 // Sun Dec 13 (morning): ST now Koumas, Medium to Low (Empire of the Kop expects Isak rested; no named preview). LCB stays Medium (Van Dijk day to day, RotoWire).
 // Sun Dec 13 (evening): no personnel change; still no named cup preview. LCB stays Medium (Van Dijk '50/50', The Sports Bank). Confidence levels unchanged.
+// Mon Dec 14 (morning): no personnel change; still no named cup preview. LCB stays Medium (Van Dijk a major doubt, Sports Mole). Confidence levels unchanged.
 export const SLOT_CONFIDENCE = {
   GK: "Medium",
   LB: "Low",
@@ -648,16 +653,16 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, is the target.
 export const SLOT_RATIONALE = {
-  LB: "Sun Dec 13, evening - Tsimikas, a guess for the cup with Kerkez, who played ninety on Saturday, as the alternative; no named preview yet. Low.",
-  LCB: "Sun Dec 13, evening - Araujo while Van Dijk is a '50/50 proposition' (The Sports Bank); Iraola updates on Tuesday (Brit Brief). Medium.",
-  RCB: "Sun Dec 13, evening - Jacquet, the other half of the only fit senior pair; no follow-up on his first-minute knock at Leeds. High.",
-  RB: "Sun Dec 13, evening - Frimpong, the fresher right-back; Bradley is in the last part of his rehab but not available (Brit Brief). Low.",
-  LDM: "Sun Dec 13, evening - Mac Allister, eligible again after his ban (The Sports Bank), so Nyoni can rest. Medium.",
-  RDM: "Sun Dec 13, evening - Szoboszlai, the one senior midfielder with no rest signal; Endo is domestic cover. Medium.",
-  LAM: "Sun Dec 13, evening - Barcola, suspension served (The Sports Bank). Medium.",
-  CAM: "Sun Dec 13, evening - Wirtz, scorer of Liverpool's last goal, against Porto (UEFA.com). High.",
-  RAM: "Sun Dec 13, evening - Munoz, withdrawn on 63 minutes against Leeds (SI), with Ngumoha the alternative. Low.",
-  ST: "Sun Dec 13, evening - Koumas, if Isak is rested as Empire of the Kop expects; Sunday's team news did not contradict it. Low.",
+  LB: "Mon Dec 14, morning - Tsimikas, still a guess; Kerkez played ninety on Saturday and no cup preview has named a left-back. Low.",
+  LCB: "Mon Dec 14, morning - Araujo, with Van Dijk a major doubt (Sports Mole) and Tottenham his projected return (Evening Standard via AOL). Medium.",
+  RCB: "Mon Dec 14, morning - Jacquet, one of two senior centre-backs signed beyond the summer (TEAMtalk via AnfieldWatch). High.",
+  RB: "Mon Dec 14, morning - Frimpong over Gomez for freshness; Bradley is still weeks away (Sports Mole). Low.",
+  LDM: "Mon Dec 14, morning - Mac Allister, eligible, with no Liverpool suspensions listed (Sports Mole). Medium.",
+  RDM: "Mon Dec 14, morning - Szoboszlai; Endo, the domestic cover, is reported close to a winter exit (AnfieldWatch). Medium.",
+  LAM: "Mon Dec 14, morning - Barcola, back from suspension and the scorer of the last league win (Anfield Index). Medium.",
+  CAM: "Mon Dec 14, morning - Wirtz, Liverpool's only scorer in the last three games (UEFA.com). High.",
+  RAM: "Mon Dec 14, morning - Munoz, with Ngumoha the alternative and Gakpo, 'more direct' by his own account (Anfield Index), on the other flank of the choice. Low.",
+  ST: "Mon Dec 14, morning - Koumas if Isak is rested; Monday's injury lists give no other reason to change. Low.",
 }
 
 // ─── Alternatives per slot ──────────────────────────────────────────────────
@@ -667,11 +672,11 @@ export const SLOT_RATIONALE = {
 export const ALTERNATIVES = {
   GK:   [{ playerId: 2, reason: "Mamardashvili · cup option" }, { playerId: 27, reason: "Woodman · third-choice" }],
   LB:   [{ playerId: 7, reason: "Kerkez · played 90 v Leeds" }],
-  LCB:  [{ playerId: 3, reason: "Van Dijk · if the knee settles" }],
+  LCB:  [{ playerId: 3, reason: "Van Dijk · major doubt" }],
   RCB:  [{ playerId: 5, reason: "Gomez · senior cover" }],
   RB:   [{ playerId: 5, reason: "Gomez · started v Leeds" }, { playerId: 29, reason: "Araujo · if Van Dijk returns" }],
   LDM:  [{ playerId: 20, reason: "Nyoni · two 90s in four days" }],
-  RDM:  [{ playerId: 17, reason: "Endo · domestic cover" }],
+  RDM:  [{ playerId: 17, reason: "Endo · exit reported" }],
   LAM:  [{ playerId: 22, reason: "Gakpo · started v Leeds" }],
   CAM:  [{ playerId: 15, reason: "Szoboszlai · if Wirtz rested" }],
   RAM:  [{ playerId: 25, reason: "Ngumoha · on 63' v Leeds" }, { playerId: 26, reason: "Chiesa · unused v Leeds" }],
@@ -683,6 +688,6 @@ export const ALTERNATIVES = {
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
   level: "Low",
-  generated_at: "2026-12-13T23:30:00Z",
-  reason: "Sun Dec 13, evening. Bournemouth at home (Carabao Cup quarter-final, Wed 16 Dec, 8pm GMT), three days after their 4-1 defeat at Arsenal. No named cup preview yet, so the same five guessed changes from the Leeds eleven: Koumas for Isak, Mac Allister and Barcola back from bans, Tsimikas and Frimpong for Kerkez and Gomez. Van Dijk a '50/50 proposition' (The Sports Bank); Iraola updates on Tuesday (Brit Brief).",
+  generated_at: "2026-12-14T09:45:00Z",
+  reason: "Mon Dec 14, morning. Bournemouth at home (Carabao Cup quarter-final, Wed 16 Dec, 8pm GMT). Still no named cup preview, so the five guessed changes from the Leeds eleven stand: Koumas for Isak, Mac Allister and Barcola back, Tsimikas and Frimpong for Kerkez and Gomez. Van Dijk a major doubt (Sports Mole); the Standard projects his return for Tottenham (via AOL).",
 };
