@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Monday morning, and the captain is a question again. Sports Mole calls Van Dijk a major doubt for Wednesday's cup
-          quarter-final with Bournemouth; the Standard looks to Tottenham on Saturday for his return. Liverpool are fourth, a point
-          off third, and tonight Hull and Spurs, their next two league opponents, meet at Hull.
+          Monday night, and the two sides Liverpool play next in the league have met each other. Hull beat Tottenham 2-0 and
+          rose to sixth, two points behind Liverpool in fourth. Spurs, beaten and twelfth, come to Anfield on Saturday. First,
+          on Wednesday, Bournemouth visit in the cup, and Liverpool will probably still be without their captain.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Monday</span>,{" "}
-              and the most important knee at Anfield belongs to a man of thirty-five. Virgil van Dijk is a
-              major doubt for Wednesday's quarter-final with Bournemouth, by Sports Mole's reckoning, and the Standard thinks Saturday's
-              visit of Tottenham the likelier return. Behind him the reporting has turned to who comes next: Araujo's Barcelona option
-              need not be used in January, United's Lisandro Martinez is not wanted, and only Jacquet and Leoni are signed beyond the
-              summer. Cody Gakpo says the side is more direct now; the table says it is fourth. Tonight Hull and Tottenham, the next
-              two league opponents, play each other. A defence can be rebuilt in January; this week it has to be borrowed.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
+              the two clubs Liverpool play next in the league met at Hull, and Hull won with a fifth of the ball. An own goal and a
+              penalty inside twenty-one minutes put them sixth, two points behind Liverpool, and sent Tottenham to Anfield on Saturday
+              with a defeat on their minds. Before that comes Wednesday and Bournemouth in the cup. SI has named the first eleven for
+              it: Mamardashvili in goal, Mac Allister and Barcola back from suspension, Koumas up front. Van Dijk is still being
+              watched day to day, and Iraola will speak at half past one on Tuesday. Four clubs are within two points of fourth.
+              Liverpool can no longer count on the teams below them to drop points.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: the captain, day by day; an option, not an obligation; more
-              direct, not yet consistent; two opponents, one Monday night; and the midfielder nobody picks. Bournemouth at Anfield
-              in the Carabao Cup kicks off at 8pm on Wednesday.
+              five dispatches from the writers who never clock off: sixth, two points behind; two gifts, then Anfield; a cup eleven,
+              finally named; the left-back question; and four nominations on a quiet night. Bournemouth at Anfield in the Carabao
+              Cup kicks off at 8pm on Wednesday.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3830,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        A defence, borrowed for the week.
+        Four clubs, two points, no margin.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
