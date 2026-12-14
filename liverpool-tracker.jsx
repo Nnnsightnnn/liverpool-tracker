@@ -135,7 +135,6 @@ const LATEST_NEWS = [
   { source: "CaughtOffside", title: "Latest: Liverpool ready to move early for defender as European rivals take notice", time: "today", category: "fan" },
   { source: "AnfieldWatch", title: "FSG update means big changes are coming at Anfield", time: "today", category: "fan" },
   { source: "AnfieldWatch", title: "The surest sign yet that midfielder is leaving Liverpool", time: "today", category: "fan" },
-  { source: "Anfield Index", title: "Milos Kerkez urges Liverpool to keep believing after Leeds stalemate", time: "today", category: "fan" },
   { source: "Wisevoter", title: "Liverpool Draw 0-0 With Leeds United as Van Dijk Faces Day-to-Day Knee Assessment", time: "1d ago", category: "fan" },
   { source: "Brit Brief", title: "Liverpool injury news: Van Dijk, Gravenberch, Ekitike, Leoni, Bradley return dates", time: "1d ago", category: "fan" },
   { source: "ESPN", title: "Mikel Arteta: Arsenal players 'took ownership' for bad run as Bournemouth win stops the rot", time: "1d ago", category: "major" },

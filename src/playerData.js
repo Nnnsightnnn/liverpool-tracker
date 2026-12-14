@@ -1405,7 +1405,7 @@ export const DISPATCHES = [
     "byline": "Anfield Index",
     "dateline": "Liverpool · 14 December",
     "category": "Tactics",
-    "body": "Cody Gakpo, back from a month out before he played ninety minutes against Leeds, gave the plainest account yet of what has changed under Andoni Iraola. 'We are more direct,' he said, and then, as if the boos were still in his ears: 'Now we have to be consistent and start winning games.' Anfield Index counts four home matches this season in which Liverpool have not scored, and one win in the last five, Barcola's goal in the ninety-fifth minute against Sunderland. Milos Kerkez, in the same morning's coverage, was kinder to Leeds than the crowd had been: 'Credit to them for the fight.'"
+    "body": "Cody Gakpo, back from a month out before he played ninety minutes against Leeds, gave the plainest account yet of what has changed under Andoni Iraola. 'We are more direct,' he said, and then, as if the boos were still in his ears: 'Now we have to be consistent and start winning games.' Anfield Index counts four home matches this season in which Liverpool have not scored, and one win in the last five, Barcola's goal in the ninety-fifth minute against Sunderland. Milos Kerkez, quoted by Anfield Index on Monday from his post-match remarks, was kinder to Leeds than the crowd had been: 'Credit to them for the fight.'"
   },
   {
     "n": "04",
@@ -1464,11 +1464,6 @@ export const NEWS_DIGEST = {
       "detail": "Published at 8am on Monday: Endo, 33, has not played under Iraola and was not on the bench for Leeds; AnfieldWatch reports interest from Saudi Arabia and Asia, Japan included."
     },
     {
-      "title": "Hull Host Tottenham Tonight (Squawka, today)",
-      "category": "matches",
-      "detail": "Kick-off at 8pm UK on Monday, previewed by Squawka on Saturday: Liverpool's next two league opponents meet, its model leaning 1-0 Hull, with McBurnie suspended and Xavi Simons among five Spurs absentees; Flashscore notes Spurs' last seven league games all stayed under 2.5 goals."
-    },
-    {
       "title": "Ekitike's Agent Denies A Setback (Evening Standard via AOL, today)",
       "category": "injuries",
       "detail": "Reported on Monday morning: agent Karl Mwalako denies a setback; Brit Brief said on Sunday 'The plan has always been January', with Inter on 19 January and Lens on 27 January the hoped-for targets."
@@ -1477,6 +1472,11 @@ export const NEWS_DIGEST = {
       "title": "Iraola: 'We Haven't Made It Count' (Wisevoter, 1d ago)",
       "category": "tactics",
       "detail": "Published on Sunday morning: Iraola's post-Leeds verdict, 'We haven't made it count, we haven't finished our chances', and his hope that the captain could help 'in the next matches, after a couple of days off'."
+    },
+    {
+      "title": "Hull v Tottenham Previewed (Squawka, 2d ago)",
+      "category": "matches",
+      "detail": "Previewed by Squawka on Saturday for tonight's 8pm kick-off: Liverpool's next two league opponents meet, its model leaning 1-0 Hull, with McBurnie suspended and Xavi Simons among five Spurs absentees; Flashscore notes Spurs' last seven league games all stayed under 2.5 goals."
     }
   ],
   "sources": [
