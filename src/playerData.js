@@ -172,7 +172,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 5, goals: 0, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Mon Dec 14, evening - Kept in midfield by SI despite two full games in four days; Wednesday would be his third start in five days.", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
+    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 5, goals: 0, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Mon Dec 14, evening - Kept in midfield by SI after two full games in four days; Wednesday would be his third start in eight days.", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
     physical: { height: 178, weight: 68, pace: 74, acceleration: 76, sprintSpeed: 72 },
     career: [
       { years: "2020-2023", club: "Leicester City Academy", fee: null, type: "youth" },
@@ -1375,7 +1375,7 @@ export const STANDINGS_COMMENTARY = {
     "Liverpool": "Fourth on twenty-six with four clubs within two points; Bournemouth in the cup on Wednesday, Tottenham at Anfield on Saturday (ESPN).",
     "Brentford": "Fifth on twenty-five, a point behind Liverpool (ESPN).",
     "Hull": "Sixth on twenty-four after beating Tottenham 2-0; thirteen points since the November break, the most in the league (FotMob). Liverpool visit on Boxing Day.",
-    "Leeds": "Seventh on twenty-four, level with Hull, three days after a goalless draw at Anfield (ESPN).",
+    "Leeds": "Seventh on twenty-four, level with Hull, two days after a goalless draw at Anfield (ESPN).",
     "Aston Villa": "Ninth on twenty-two; Liverpool go there on 30 December (ESPN).",
     "Bournemouth": "Eleventh on twenty-two, edged down by Hull's win; at Anfield in the Carabao Cup on Wednesday (ESPN).",
     "Tottenham": "Twelfth on twenty after a first defeat in five, 2-0 at Hull (AFP via Yahoo Sports); at Anfield on Saturday.",
@@ -1400,7 +1400,7 @@ export const DISPATCHES = [
     "byline": "AFP via Yahoo Sports / Sports Mole",
     "dateline": "Hull · 14 December",
     "category": "Football News",
-    "body": "Roberto De Zerbi did not blame the luck. 'The game could finish 0-0 if you don't make those two gifts,' he said after Tottenham's first defeat in five, and then, more bluntly, 'we can't cry as we made two mistakes' (AFP via Yahoo Sports). On the afternoon of the game, Sports Mole had made the case for a defensive revival: 14.9 expected goals conceded in fourteen matches, second only to Arsenal. It also picked out Saturday's game as the one that would 'test build-up play under intense pressure'. Spurs bring that build-up to Anfield on Saturday. They are twelfth, and Opta rates their next five fixtures the second-hardest run in the league."
+    "body": "Roberto De Zerbi did not blame the luck. 'The game could finish 0-0 if you don't make those two gifts,' he said after Tottenham's first defeat in five, and then, more bluntly, 'we can't cry as we made two mistakes' (AFP via Yahoo Sports). On the afternoon of the game, Sports Mole had made the case for a defensive revival: 14.9 expected goals conceded in fourteen matches, second only to Arsenal. It also picked out the Liverpool game as the one that would 'test build-up play under intense pressure'. Spurs bring that build-up to Anfield on Saturday. They are twelfth, and Opta, via Sports Mole, rates their next five fixtures the second-hardest run in the league."
   },
   {
     "n": "03",
@@ -1447,26 +1447,6 @@ export const NEWS_DIGEST = {
       "detail": "From the match stats published on Monday night: Hull had 20.4 per cent possession, made 170 passes to Tottenham's 683 and 42 clearances to 16, and still had five shots on target to Spurs' six; McBurnie went off on 56 minutes after a challenge from Senesi (FotMob)."
     },
     {
-      "title": "SI Names A Cup Eleven: Mamardashvili, Koumas (SI, this evening)",
-      "category": "injuries",
-      "detail": "Published at 7pm on Monday: Mamardashvili; Gomez, Jacquet, Araujo, Kerkez; Mac Allister, Nyoni; Barcola, Wirtz, Gakpo; Koumas, with Van Dijk the concern and Leoni possibly back in the senior setup over the festive period."
-    },
-    {
-      "title": "Market Makes Liverpool 54.6 Per Cent (The Football Faithful, this evening)",
-      "category": "matches",
-      "detail": "Published at 8pm on Monday: the betting market implies 54.6 per cent for a Liverpool win, 25.6 for the draw and 25.0 for Bournemouth, both teams to score at 60.6; a market price, not a forecast."
-    },
-    {
-      "title": "Iraola Faces The Press At 1.30pm Tuesday (Liverpool FC, this evening)",
-      "category": "general",
-      "detail": "Announced by the club on Monday afternoon: the manager's pre-Bournemouth press conference is live from the AXA Training Centre at 1.30pm GMT on Tuesday, the first word from him since Saturday on Van Dijk and Gravenberch."
-    },
-    {
-      "title": "Steele: Left-Back Must Be 'On Liverpool's List' (Anfield Index, tonight)",
-      "category": "transfers",
-      "detail": "Published late on Monday from the Media Matters podcast: Lewis Steele called one Kerkez cross against Leeds 'one of the worst crosses I've ever seen' and said a left-back should come 'whether it's a backup or a first choice'."
-    },
-    {
       "title": "Raum Floated As A Free-Transfer Target (AnfieldWatch, tonight)",
       "category": "transfers",
       "detail": "Published on Monday night: David Raum is in the final year of his Leipzig deal, with Ekrem Konur naming Milan, Manchester United, Barcelona and Juventus as interested; Tsimikas is into the last seven months of his contract."
@@ -1475,6 +1455,26 @@ export const NEWS_DIGEST = {
       "title": "Van Dijk's Knee Could Change January (AnfieldWatch, tonight)",
       "category": "injuries",
       "detail": "Published on Monday night: AnfieldWatch notes the severity of the captain's knee problem has not been shared and argues a centre-back may be needed in January if he is out long term; no club update yet."
+    },
+    {
+      "title": "Steele: Left-Back Must Be 'On Liverpool's List' (Anfield Index, tonight)",
+      "category": "transfers",
+      "detail": "Published late on Monday from the Media Matters podcast: Lewis Steele called one Kerkez cross against Leeds 'one of the worst crosses I've ever seen' and said a left-back should come 'whether it's a backup or a first choice'."
+    },
+    {
+      "title": "Market Makes Liverpool 54.6 Per Cent (The Football Faithful, this evening)",
+      "category": "matches",
+      "detail": "Published at 8pm on Monday: the betting market implies 54.6 per cent for a Liverpool win, 25.6 for the draw and 25.0 for Bournemouth, both teams to score at 60.6; a market price, not a forecast."
+    },
+    {
+      "title": "SI Names A Cup Eleven: Mamardashvili, Koumas (SI, this evening)",
+      "category": "injuries",
+      "detail": "Published at 7pm on Monday: Mamardashvili; Gomez, Jacquet, Araujo, Kerkez; Mac Allister, Nyoni; Barcola, Wirtz, Gakpo; Koumas, with Van Dijk the concern and Leoni possibly back in the senior setup over the festive period."
+    },
+    {
+      "title": "Iraola Faces The Press At 1.30pm Tuesday (Liverpool FC, today)",
+      "category": "general",
+      "detail": "Announced by the club on Monday afternoon: the manager's pre-Bournemouth press conference is live from the AXA Training Centre at 1.30pm GMT on Tuesday, the first word from him since Saturday on Van Dijk and Gravenberch."
     },
     {
       "title": "Four Reds Shortlisted For FC 27 Team Of The Year (The L Files, today)",
@@ -2292,7 +2292,7 @@ export const SQUAD_LOAD = {
       "name": "Trey Nyoni",
       "issue": "No injury",
       "status": "Two full games in four days, Porto and Leeds (SI)",
-      "note": "SI still starts him beside Mac Allister on Wednesday, which would be a third game in five days.",
+      "note": "SI still starts him beside Mac Allister on Wednesday, which would be a third game in eight days.",
       "source": "SI"
     },
     {

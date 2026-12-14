@@ -343,7 +343,7 @@ export const PLAYER_EVIDENCE = {
   15: "Rested in SI's eleven",
   17: "Not in SI's plans",
   18: "The ten behind Koumas",
-  20: "Third start in five days?",
+  20: "Third start in eight days?",
   22: "Right flank in SI's eleven",
   23: "Rested in SI's eleven",
   24: "Achilles · Palace, 16 Jan",
@@ -655,12 +655,13 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, is the target.
 export const SLOT_RATIONALE = {
+  GK: "Mon Dec 14, evening - Mamardashvili, SI's cup keeper, with Alisson rested; no club confirmation before Tuesday. Medium.",
   LB: "Mon Dec 14, evening - Kerkez, as SI predicts, rather than a rotation to Tsimikas. Medium.",
   LCB: "Mon Dec 14, evening - Araujo, because Van Dijk is still tracked 'day-to-day' (SI) and the club has given no detail on the knee (AnfieldWatch). Medium.",
   RCB: "Mon Dec 14, evening - Jacquet, partnering Araujo in all three shapes and in SI's eleven. High.",
   RB: "Mon Dec 14, evening - Gomez in SI's eleven, Frimpong on the bench; Bradley is due back in the new year. Medium.",
   LDM: "Mon Dec 14, evening - Mac Allister, back from his ban and 'should come straight back' (SI). High.",
-  RDM: "Mon Dec 14, evening - Nyoni beside him, per SI, although it would be his third start in five days. Medium.",
+  RDM: "Mon Dec 14, evening - Nyoni beside him, per SI, although it would be his third start in eight days. Medium.",
   LAM: "Mon Dec 14, evening - Barcola, his suspension served, on the left (SI). Medium.",
   CAM: "Mon Dec 14, evening - Wirtz at the ten, the one regular SI does not rest. High.",
   RAM: "Mon Dec 14, evening - Gakpo on the right in SI's eleven, with Munoz and Ngumoha as the alternatives. Medium.",
