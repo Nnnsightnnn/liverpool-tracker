@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Monday night, and the two sides Liverpool play next in the league have met each other. Hull beat Tottenham 2-0 and
-          rose to sixth, two points behind Liverpool in fourth. Spurs, beaten and twelfth, come to Anfield on Saturday. First,
-          on Wednesday, Bournemouth visit in the cup, and Liverpool will probably still be without their captain.
+          Play your best team, Steven Gerrard has told Andoni Iraola, and worry about resting it afterwards. Bournemouth are at
+          Anfield tomorrow for a place in the Carabao Cup semi-finals, and the previews expect six or seven changes. Liverpool are
+          fourth in the league, without a win in three, and Tottenham follow on Saturday. Something has to give way.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>,{" "}
-              the two clubs Liverpool play next in the league met at Hull, and Hull won with a fifth of the ball. An own goal and a
-              penalty inside twenty-one minutes put them sixth, two points behind Liverpool, and sent Tottenham to Anfield on Saturday
-              with a defeat on their minds. Before that comes Wednesday and Bournemouth in the cup. SI has named the first eleven for
-              it: Mamardashvili in goal, Mac Allister and Barcola back from suspension, Koumas up front. Van Dijk is still being
-              watched day to day, and Iraola will speak at half past one on Tuesday. Four clubs are within two points of fourth.
-              Liverpool can no longer count on the teams below them to drop points.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tuesday</span>,{" "}
+              and a former captain has some advice for the manager. Play the strongest side you have against Bournemouth, says Steven
+              Gerrard, and cancel training on Thursday and Friday instead. The writers who guess at team sheets think Iraola will do
+              the reverse: Isak and Szoboszlai rested, Tsimikas and Frimpong at full-back, Ngumoha on the wing. Van Dijk's knee
+              still has no date attached to it, and the man covering for him, Ronald Araujo, is reported to be unsure about staying.
+              Iraola speaks at half past one. Liverpool have not won since the second of December. A cup is a fine thing to save
+              your players for, or from.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: sixth, two points behind; two gifts, then Anfield; a cup eleven,
-              finally named; the left-back question; and four nominations on a quiet night. Bournemouth at Anfield in the Carabao
-              Cup kicks off at 8pm on Wednesday.
+              five dispatches from the writers who never clock off: play your best team; six changes, or seven; Araujo in no
+              hurry; sell first, then buy; and the day Milan rang. Bournemouth at Anfield in the Carabao Cup kicks off at 8pm on
+              Wednesday.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3830,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Four clubs, two points, no margin.
+        Rest them on Thursday. Win on Wednesday.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
