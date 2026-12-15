@@ -36,7 +36,7 @@ export const PLAYERS = [
 
   // ── Defenders ─────────────────────────────────────────────────────────────
   {
-    id: 3, name: "Virgil van Dijk", number: 4, position: "DEF", nationality: "🇳🇱 Netherlands", age: 35, appearances: 43, goals: 6, assists: 1, cleanSheets: 11, xG: 3.2, tacklesPer90: 1.2, passCompletion: 92, progressiveCarries: 0.8, form: 7.4, status: "doubtful", injuryNote: "Tue Dec 15, morning - Knee: The False 9 lists him as a doubt with no return date, while Empire of the Kop thinks he could start; Iraola speaks at 1.30pm today.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p97032.png",
+    id: 3, name: "Virgil van Dijk", number: 4, position: "DEF", nationality: "🇳🇱 Netherlands", age: 35, appearances: 43, goals: 6, assists: 1, cleanSheets: 11, xG: 3.2, tacklesPer90: 1.2, passCompletion: 92, progressiveCarries: 0.8, form: 7.4, status: "doubtful", injuryNote: "Tue Dec 15, morning - Knee: The False 9 lists him as a doubt with no return date, while Empire of the Kop thinks he could start if he has recovered; Iraola speaks at 1.30pm today.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p97032.png",
     physical: { height: 193, weight: 92, pace: 72, acceleration: 68, sprintSpeed: 75 },
     career: [
       { years: "2011-2013", club: "Groningen", fee: null, type: "youth" },
@@ -131,7 +131,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 14, name: "Ryan Gravenberch", number: 38, position: "MID", nationality: "🇳🇱 Netherlands", age: 24, appearances: 41, goals: 6, assists: 5, cleanSheets: null, xG: 3.1, tacklesPer90: 2.8, passCompletion: 91, progressiveCarries: 3.2, form: 7.2, status: "injured", outSince: "2026-11-03", injuryNote: "Tue Dec 15, morning - Heel: AnfieldWatch puts the absence at about six weeks and says the club will not sell him in January (Football Insider); no return date.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p441266.png",
+    id: 14, name: "Ryan Gravenberch", number: 38, position: "MID", nationality: "🇳🇱 Netherlands", age: 24, appearances: 41, goals: 6, assists: 5, cleanSheets: null, xG: 3.1, tacklesPer90: 2.8, passCompletion: 91, progressiveCarries: 3.2, form: 7.2, status: "injured", outSince: "2026-11-03", injuryNote: "Tue Dec 15, morning - Heel: AnfieldWatch puts the absence at about six weeks and says the club will not sell him in January (Football Insider); no club date, though Sports Mole suggests Hull on 26 December.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p441266.png",
     physical: { height: 190, weight: 80, pace: 74, acceleration: 76, sprintSpeed: 72 },
     career: [
       { years: "2010-2018", club: "Ajax Academy", fee: null, type: "youth" },
@@ -477,7 +477,7 @@ export const COVER_IMAGE = {
   alt: "Editorial plate: an empty pitch under floodlights seen from the gantry, the white lines drawn in perspective through a low mist, the stand beyond in shadow.",
   focus: "Anfield, after dark",
   credit: "Editorial plate",
-  generatedAt: "2026-12-15T09:30:00Z",
+  generatedAt: "2026-12-15T09:20:00Z",
   // Evening pass (Mon 14 December, cloud): NO LIVERPOOL MATCH, Tier 3; lead is Hull 2-0 Tottenham, Liverpool's next two league opponents, Hull up to sixth two points
   // behind (FotMob; bet365), with SI's first named cup eleven second. Not a Liverpool still; plate carried, generatedAt re-stamped (STEP 7.5 not runnable in cloud).
   // Evening pass (Sat 5 December, cloud): MATCH PLAYED, Chelsea 3-0 Liverpool (Sports Mole; Liverpool FC; beIN Sports), Tier 2; Barcola sent off on 60, Mac Allister and Barcola banned for Leeds.
@@ -1369,11 +1369,11 @@ export const STANDINGS_COMMENTARY = {
   "source": "ESPN",
   "sourceUrl": "https://www.espn.com/soccer/table/_/league/eng.1",
   "matchweek": 15,
-  "generatedAt": "2026-12-15T09:30:00Z",
+  "generatedAt": "2026-12-15T09:20:00Z",
   "overview": "The league pauses for the cup this week, with every side on fifteen games and Liverpool fourth on twenty-six (ESPN). The space above them is small and the space below is smaller: Brighton are a point ahead in third, Brentford a point behind in the Europa League place, and Hull and Leeds two behind. Arsenal are eight points clear of Liverpool, a gap Steven Gerrard says is possible to close, though not one he believes this group of players will (The Independent via Yahoo Sports). The next chance to move is Saturday, when twelfth-placed Tottenham come to Anfield at 5.30pm. At the other end, two points cover the bottom five: Fulham and Sunderland are just outside the relegation places on thirteen, Ipswich have twelve, and Manchester United and Palace have eleven each.",
   "teams": {
     "Arsenal": "Leaders on thirty-four, six ahead of City and eight ahead of Liverpool (ESPN).",
-    "Manchester City": "Second on twenty-eight; they meet Bradford City in the Carabao Cup quarter-finals this week (The Independent via Yahoo Sports).",
+    "Manchester City": "Second on twenty-eight; they meet Bradford City in the Carabao Cup quarter-finals this week (SI).",
     "Brighton": "Third on twenty-seven, a point above Liverpool and eleven goals better on goal difference (ESPN).",
     "Liverpool": "Fourth on twenty-six, the final Champions League place; three wins from eight home league games (Anfield Index). Tottenham visit on Saturday.",
     "Brentford": "Fifth on twenty-five with only two defeats, one point from Liverpool's place (ESPN).",
@@ -1384,7 +1384,7 @@ export const STANDINGS_COMMENTARY = {
     "Tottenham": "Twelfth on twenty; Van Hecke and Tonali should be back for Anfield on Saturday, but Tosin has a calf problem (The False 9).",
     "Ipswich": "Eighteenth on twelve, a point from safety (ESPN).",
     "Manchester United": "Nineteenth on eleven, two points from safety with two wins all season (ESPN).",
-    "Crystal Palace": "Bottom on eleven, with Sunderland to face in the cup quarter-finals this week (The Independent via Yahoo Sports)."
+    "Crystal Palace": "Bottom on eleven, with Sunderland to face in the cup quarter-finals this week (SI)."
   }
 };
 // ─── Dispatches (hand-curated long reads — separate from the wire feed) ────
@@ -1419,7 +1419,7 @@ export const DISPATCHES = [
     "byline": "DaveOCKOP / Empire of the Kop",
     "dateline": "Liverpool · 15 December",
     "category": "Injuries",
-    "body": "January is seventeen days away, and the outline of Liverpool's window is becoming clear. The BBC's Aadam Patel, as reported by DaveOCKOP, says financial sustainability comes first, so arrivals will depend on departures. Endo, who has not played a minute under Iraola, heads the list of players who might go. The exception would be up front. Senior figures are confident that Hugo Ekitike will be back in January, eight months after his Achilles went, but TEAMtalk's Graeme Bailey says a centre-forward would be sought if he suffers a setback (Empire of the Kop). So the plan for the attack depends on one tendon, and nobody at the club has put a date on it."
+    "body": "January is seventeen days away, and the outline of Liverpool's window is becoming clear. The BBC's Aadam Patel, as reported by DaveOCKOP, says financial sustainability comes first, so arrivals will depend on departures. Endo, who has not played a minute under Iraola, heads the list of players who might go. The exception would be up front. Senior figures are confident that Hugo Ekitike will be back in January after eight months out so far with a ruptured Achilles, but TEAMtalk's Graeme Bailey says a centre-forward would be sought if he suffers a setback (Empire of the Kop). So the plan for the attack depends on one tendon, and nobody at the club has put a date on it."
   },
   {
     "n": "05",
@@ -1431,7 +1431,7 @@ export const DISPATCHES = [
   }
 ];
 export const NEWS_DIGEST = {
-  "generatedAt": "2026-12-15T09:30:00Z",
+  "generatedAt": "2026-12-15T09:20:00Z",
   "summary": "Steven Gerrard has told Andoni Iraola to 'play your best team that is available' against Bournemouth in Wednesday's Carabao Cup quarter-final, in comments reported on Tuesday morning (Football Today via Yahoo Sports), while every fresh preview expects the opposite. Sports Mole and The False 9 both rest Isak, Szoboszlai, Kerkez and Gomez and make six or seven changes from the Leeds game; Iraola speaks at 1.30pm today, with Van Dijk's knee still the main question. Away from the cup, Spanish reports say Ronald Araujo 'has doubts' about a permanent move (Football365), and Liverpool would look for a striker in January if Ekitike's recovery stalls (Empire of the Kop). Liverpool are fourth on twenty-six, eight points behind Arsenal (ESPN), and have not won in three games.",
   "keyTopics": [
     {
@@ -1457,7 +1457,7 @@ export const NEWS_DIGEST = {
     {
       "title": "Striker Search Only If Ekitike Stalls (Empire of the Kop, today)",
       "category": "injuries",
-      "detail": "Reported on Tuesday morning from TEAMtalk's Graeme Bailey: senior figures are confident the forward returns in January, eight months after rupturing his Achilles, but a centre-forward would be sought if he has a setback."
+      "detail": "Reported on Tuesday morning from TEAMtalk's Graeme Bailey: the forward has been out for eight months with a ruptured Achilles and senior figures are confident he returns in January, but a centre-forward would be sought if he has a setback."
     },
     {
       "title": "Van Dijk Contract: Conflicting Signals (AnfieldWatch via LiveScore, today)",
@@ -1482,7 +1482,7 @@ export const NEWS_DIGEST = {
     {
       "title": "Iraola Given Six Points Over Unnamed Driver (Goal, 1d ago)",
       "category": "general",
-      "detail": "Reported late on Monday, citing The Sun: a speeding charge from 9 August was withdrawn at Liverpool Magistrates' Court, but failing to name the driver was proven in his absence, with six penalty points and a £660 fine plus costs. Neither he nor the club has commented."
+      "detail": "Reported late on Monday, citing The Sun: a speeding charge from 9 August was withdrawn at Liverpool Magistrates' Court, but failing to name the driver was proven in his absence, with six penalty points and a £660 fine plus costs. The Sun's report carried no comment from him or the club (Goal)."
     },
     {
       "title": "Ngumoha Nearer A Deal To 2031 Or 2032 (FootballTransfers, 1d ago)",
@@ -1528,7 +1528,7 @@ export const NEWS_DIGEST = {
 // next edition and then into the auditor's blind spot.
 
 export const OPPOSITION = {
-  "generatedAt": "2026-12-15T09:30:00Z",
+  "generatedAt": "2026-12-15T09:20:00Z",
   "opponent": "Bournemouth",
   "shortName": "Bournemouth",
   "fixture": {
@@ -1673,7 +1673,7 @@ export const OPPOSITION = {
   ]
 };
 export const FORM_TRENDS = {
-  "generatedAt": "2026-12-15T09:30:00Z",
+  "generatedAt": "2026-12-15T09:20:00Z",
   "competition": "PL",
   "played": 15,
   "headline": "OddAlerts' table makes an awkward point for anyone who thinks Liverpool have been robbed. It has them top of the league for expected goals at 29.54, 8.5 more than they have scored, but its expected points come to 25.24, and Liverpool actually have twenty-six (OddAlerts). So the missing goals have hurt less than they should, because several tight games still produced a point. This page's own fifteen cards add up to 26.27 expected goals and Squawka's count is 25.88, both well above the twenty-one scored. The place it has cost them is home: four blanks in eight league games at Anfield (The Athletic via Anfield Index).",
@@ -2236,8 +2236,8 @@ export const FORM_TRENDS = {
   ]
 };
 export const SQUAD_LOAD = {
-  "generatedAt": "2026-12-15T09:30:00Z",
-  "headline": "Whether to spend the squad on Wednesday or save it for Saturday is now an open argument. Gerrard wants the strongest side available and the rest taken on Thursday and Friday (Football Today via Yahoo Sports); Sports Mole expects seven changes from Leeds and The False 9 six. The numbers explain the caution: four long-term absentees, a captain with no return date, and one specialist centre-back pairing left. No new Liverpool injury turned up in Tuesday morning's searches, and Iraola takes questions at 1.30pm.",
+  "generatedAt": "2026-12-15T09:20:00Z",
+  "headline": "Whether to spend the squad on Wednesday or save it for Saturday is now an open argument. Gerrard wants the strongest side available and the rest taken on Thursday and Friday (Football Today via Yahoo Sports); Sports Mole's eleven would mean seven changes from Leeds and The False 9's six. The numbers explain the caution: four long-term absentees, a captain with no return date, and one specialist centre-back pairing left. No new Liverpool injury turned up in Tuesday morning's searches, and Iraola takes questions at 1.30pm.",
   "minutesNote": "Premier League minutes are not published here yet. Fifteen league games, six Champions League games and two Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated.",
   "unavailable": [
     {
@@ -2273,7 +2273,7 @@ export const SQUAD_LOAD = {
     {
       "name": "Virgil van Dijk",
       "issue": "Knee; swollen since the defeat at Chelsea (Evening Standard via AOL)",
-      "status": "A doubt for Bournemouth, assessed day to day (RotoWire), with no return date (The False 9); left out of both of Tuesday's previews, though Empire of the Kop thinks he could start",
+      "status": "A doubt for Bournemouth, assessed day to day (RotoWire), with no return date (The False 9); left out of both of Tuesday's previews, though Empire of the Kop thinks he could start if he has recovered",
       "note": "Sports Mole calls the knee problem minor. Iraola speaks at 1.30pm today (Liverpool FC).",
       "source": "RotoWire / The False 9 / Empire of the Kop / Sports Mole / Liverpool FC"
     },
@@ -2549,7 +2549,7 @@ export const SQUAD_LOAD = {
   ]
 };
 export const SEASON_PROJECTION = {
-  "generatedAt": "2026-12-15T09:30:00Z",
+  "generatedAt": "2026-12-15T09:20:00Z",
   "played": 15,
   "points": 26,
   "pointsPerGame": 1.73,
