@@ -361,7 +361,7 @@ export const PLAYER_EVIDENCE = {
   29: "Leads defence · booking risk",
   30: "Ban served · 4 goals, 5 assists",
   31: "Likely centre-forward",
-  32: "LB in every Wed preview",
+  32: "In every Wednesday preview",
 }
 // Default formation when entering the view: the 4-2-3-1 Iraola has used in every league game,
 // now pointed at Manchester City at home on Sunday 11 October, 4.30pm at Anfield. This is no
@@ -667,7 +667,7 @@ export const SLOT_CONFIDENCE = {
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, is the target.
 export const SLOT_RATIONALE = {
   GK: "Wed Dec 16, morning - Mamardashvili, confirmed as the starter by Iraola on Tuesday (Liverpool FC). High.",
-  LB: "Wed Dec 16, morning - Tsimikas, in every Wednesday preview read, with Kerkez expected to be kept for Tottenham. High.",
+  LB: "Wed Dec 16, morning - Tsimikas, in every Wednesday preview read and at left-back in most, with Kerkez expected to be kept for Tottenham. High.",
   LCB: "Wed Dec 16, morning - Araujo, with Van Dijk ruled out and no timescale given (BBC via Yahoo Sports). In every preview read. High.",
   RCB: "Wed Dec 16, morning - Gomez, so that Jacquet can rest for Saturday (Evening Standard; The Football Faithful; LFC Globe). The Hard Tackle and Roundtable keep Jacquet. Low.",
   RB: "Wed Dec 16, morning - Frimpong, at right-back for The Football Faithful, The Hard Tackle and Roundtable, with Gomez needed inside. High.",

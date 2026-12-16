@@ -111,7 +111,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 32, name: "Kostas Tsimikas", number: 21, position: "DEF", nationality: "🇬🇷 Greece", age: 30, appearances: 6, goals: 0, assists: 3, cleanSheets: 1, xG: 0.2, tacklesPer90: 1.7, passCompletion: 79, progressiveCarries: 3.1, form: 5.8, status: "fit", injuryNote: "Wed Dec 16, morning - Left-back in every Wednesday preview read (The Football Faithful; The Hard Tackle; Roundtable; LFC Globe).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p214285.png",
+    id: 32, name: "Kostas Tsimikas", number: 21, position: "DEF", nationality: "🇬🇷 Greece", age: 30, appearances: 6, goals: 0, assists: 3, cleanSheets: 1, xG: 0.2, tacklesPer90: 1.7, passCompletion: 79, progressiveCarries: 3.1, form: 5.8, status: "fit", injuryNote: "Wed Dec 16, morning - Starts in every Wednesday preview read, at left-back in most of them (The Football Faithful; The Hard Tackle; Roundtable).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p214285.png",
     physical: { height: 178, weight: 76, pace: 79, acceleration: 80, sprintSpeed: 78 },
     career: [
       { years: "2017-2020", club: "Olympiacos", fee: null, type: "senior" },
@@ -151,7 +151,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 17, name: "Wataru Endo", number: 3, position: "MID", nationality: "🇯🇵 Japan", age: 33, appearances: 14, goals: 0, assists: 1, cleanSheets: null, xG: 0.3, tacklesPer90: 3.1, passCompletion: 87, progressiveCarries: 1.2, form: 6.2, status: "injured", outSince: "2026-11-22", injuryNote: "Wed Dec 16, morning - Soleus: not training, with Iraola planning for early January and then about two more weeks (Empire of the Kop); no senior appearance this season (Sports Mole).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p158983.png",
+    id: 17, name: "Wataru Endo", number: 3, position: "MID", nationality: "🇯🇵 Japan", age: 33, appearances: 14, goals: 0, assists: 1, cleanSheets: null, xG: 0.3, tacklesPer90: 3.1, passCompletion: 87, progressiveCarries: 1.2, form: 6.2, status: "injured", outSince: "2026-11-22", injuryNote: "Wed Dec 16, morning - Soleus: not training, and about two weeks from returning, so early January (Iraola, Liverpool FC); no senior appearance this season (Sports Mole).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p158983.png",
     physical: { height: 178, weight: 76, pace: 60, acceleration: 58, sprintSpeed: 62 },
     career: [
       { years: "2010-2012", club: "Yokohama F. Marinos", fee: null, type: "youth" },
@@ -1406,7 +1406,7 @@ export const DISPATCHES = [
     "byline": "Liverpool FC",
     "dateline": "Anfield · 16 December",
     "category": "Manager",
-    "body": "Iraola managed Bournemouth before he managed Liverpool, so tonight was always going to be about him. His programme notes keep it short. Only one of the two teams can go through, he writes, 'and we want that to be us'. He calls Saturday's draw with Leeds a frustration and says he wants to put it right. On Tuesday he was livelier, describing the last eight as the point where 'you can smell a semi-final' (Liverpool FC). He admitted that some players need a rest and would not say which. Manchester City are already through. The draw is on Thursday night, after Fleetwood against Everton, and Liverpool would like to be in it."
+    "body": "Iraola managed Bournemouth before he managed Liverpool, so tonight was always going to be about him. His programme notes keep it short. Only one of the two teams can go through, he writes, 'and we want that to be us'. He calls Saturday's draw with Leeds a frustration, and says that result and the Porto defeat are something to put right. On Tuesday he was livelier, describing the last eight as the point where 'you can smell a semi-final' (Liverpool FC). He admitted that some players need a rest and would not say which. Manchester City are already through. The draw is on Thursday night, after Fleetwood against Everton, and Liverpool would like to be in it."
   },
   {
     "n": "03",
@@ -1443,9 +1443,9 @@ export const NEWS_DIGEST = {
       "detail": "Confirmed by Iraola on Tuesday afternoon and set out early on Wednesday: neither faces Bournemouth. Van Dijk's knee has no timescale, and he will be assessed after the match with Tottenham in mind. Mac Allister and Barcola return from suspension."
     },
     {
-      "title": "Iraola Wants To 'Put Right' The Leeds Draw (Liverpool FC, today)",
+      "title": "Iraola Wants To 'Put Right' The Anfield Results (Liverpool FC, today)",
       "category": "matches",
-      "detail": "From the programme notes published on Wednesday morning: the manager calls Saturday's goalless draw a frustration, says the chances were there to win it, and writes that only one side can go through tonight, 'and we want that to be us'."
+      "detail": "From the programme notes published on Wednesday morning: after a defeat by Porto and a goalless draw with Leeds, the manager says the home results need correcting, that the chances were there to beat Leeds, and that only one side can go through tonight, 'and we want that to be us'."
     },
     {
       "title": "McConnell At Ten, Gomez Inside, Isak Rested (The Football Faithful via Yahoo Sports, today)",
@@ -1465,7 +1465,7 @@ export const NEWS_DIGEST = {
     {
       "title": "Willock Offered For Next Summer (The Hard Tackle, today)",
       "category": "transfers",
-      "detail": "Reported on Wednesday from the Daily Mail: intermediaries have made Liverpool aware that Newcastle's Joe Willock, 27, could be free when his contract ends. The talks are described as exploratory, and Besiktas are also interested."
+      "detail": "Reported on Wednesday from the Daily Mail: intermediaries have made Liverpool aware that Newcastle's Joe Willock, 27, could be free when his contract ends. The talks are described as exploratory; Ben Jacobs says there are 'no plans' for a January move (Football365)."
     },
     {
       "title": "Bournemouth May Rethink Vitality Expansion (Football Ground Guide, today)",
@@ -1510,6 +1510,7 @@ export const NEWS_DIGEST = {
     "The L Files",
     "Sports Mole",
     "DaveOCKOP",
+    "Football365",
     "ESPN"
   ]
 };
@@ -1655,29 +1656,17 @@ export const OPPOSITION = {
     "ESPN",
     "Sofascore",
     "BBC via Yahoo Sports",
-    "Dave.sport",
-    "NBC Sports",
-    "AnfieldWatch",
-    "Football Insider",
     "Opta Analyst",
     "FotMob",
     "Flashscore",
     "beIN Sports",
-    "The Sports Bank",
     "Khel Now",
     "Paramount+",
     "Liverpool FC",
     "Sports Mole",
-    "Anfield Index",
-    "The42",
-    "SI",
     "The Football Faithful",
     "The False 9",
     "Raw Chili",
-    "OddAlerts",
-    "BBC Sport via DaveOCKOP",
-    "Football Whispers",
-    "Omnisport via Sporty",
     "Football Ground Guide",
     "The Hard Tackle",
     "RotoWire",
@@ -2273,9 +2262,9 @@ export const SQUAD_LOAD = {
     {
       "name": "Wataru Endo",
       "issue": "Soleus (calf); not training (Empire of the Kop)",
-      "expected": "Early January, then about two more weeks (Iraola, Empire of the Kop); 16 January (Premier Injuries)",
+      "expected": "About two weeks, so early January (Iraola, Liverpool FC); Premier Injuries lists 16 January",
       "note": "No senior appearance this season, and last on the bench at Crystal Palace on 8 November (Sports Mole).",
-      "source": "Empire of the Kop / Sports Mole / Premier Injuries"
+      "source": "Liverpool FC / Empire of the Kop / Sports Mole / Premier Injuries"
     },
     {
       "name": "Giovanni Leoni",
@@ -2397,7 +2386,7 @@ export const SQUAD_LOAD = {
     {
       "position": "Left-back",
       "level": "medium",
-      "detail": "Medium. Tsimikas starts in every Wednesday preview read and Kerkez is expected to be fresh for Tottenham. Neither is injured, but Kerkez is one booking from a ban in this competition (Liverpool FC)."
+      "detail": "Medium. Tsimikas starts in every Wednesday preview read, at left-back in most, and Kerkez is expected to be fresh for Tottenham. Neither is injured, but Kerkez is one booking from a ban in this competition (Liverpool FC)."
     }
   ],
   "sources": [
