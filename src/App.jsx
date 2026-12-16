@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Play your best team, Steven Gerrard has told Andoni Iraola, and worry about resting it afterwards. Bournemouth are at
-          Anfield tomorrow for a place in the Carabao Cup semi-finals, and the previews expect six or seven changes. Liverpool are
-          fourth in the league, without a win in three, and Tottenham follow on Saturday. Something has to give way.
+          No Van Dijk tonight, no Gravenberch, and no date for the captain's return. Bournemouth come to Anfield at eight
+          o'clock for a place in the Carabao Cup semi-finals, managed by Iraola until the summer and beaten in their last three
+          games. Liverpool, fourth in the league, have not won in three themselves. Somebody's bad run should end this evening.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tuesday</span>,{" "}
-              and a former captain has some advice for the manager. Play the strongest side you have against Bournemouth, says Steven
-              Gerrard, and cancel training on Thursday and Friday instead. The writers who guess at team sheets think Iraola will do
-              the reverse: Isak and Szoboszlai rested, Tsimikas and Frimpong at full-back, Ngumoha on the wing. Van Dijk's knee
-              still has no date attached to it, and the man covering for him, Ronald Araujo, is reported to be unsure about staying.
-              Iraola speaks at half past one. Liverpool have not won since the second of December. A cup is a fine thing to save
-              your players for, or from.
+              <span style={{ fontStyle: "italic", color: T.red }}>Wednesday</span>,{" "}
+              and the captain will be watching. Virgil van Dijk's knee has ruled him out of the quarter-final, and when Iraola was
+              asked how long it would take he said he would love to know. Gravenberch can train in shoes but not, without pain, in
+              boots. So Araujo leads the defence, Mac Allister and Barcola come back from suspension, and Mamardashvili, who has
+              never won a trophy, keeps goal against a club that has never reached a League Cup semi-final. Isak will probably
+              rest. The manager used to pick the other team. Tonight he needs to beat them, with Tottenham three days behind.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: play your best team; six changes, or seven; Araujo in no
-              hurry; sell first, then buy; and the day Milan rang. Bournemouth at Anfield in the Carabao Cup kicks off at 8pm on
-              Wednesday.
+              five dispatches from the writers who never clock off: he would love to know; you can smell it; no trophy yet; the
+              midfield nobody can agree on; and eighteen goals at eighteen. Liverpool v Bournemouth in the Carabao Cup kicks off
+              at 8pm tonight.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3830,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Rest them on Thursday. Win on Wednesday.
+        Only one of the two goes through.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
