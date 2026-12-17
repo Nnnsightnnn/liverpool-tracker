@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Liverpool 4, Bournemouth 2, and a place in the Carabao Cup semi-finals for a side with seven changes in it. Munoz
-          scored twice, McConnell and the nineteen-year-old Nyoni once each, and most of the usual forwards watched from the
-          bench. The draw is tonight. Tottenham, who have not won in three, are at Anfield on Saturday at half past five.
+          Crystal Palace, over two legs, for a place at Wembley. Liverpool learned tonight that they will be at home first, in the
+          week of 11 January, against the side at the bottom of the league. Saturday comes before all that, with Tottenham at
+          Anfield at half past five, Van Dijk probably still absent, and fourth place held by a single point.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Thursday</span>,{" "}
-              and Liverpool are in a semi-final. They beat Bournemouth 4-2 with a team chosen mainly to let other people rest,
-              and the best moment belonged to Trey Nyoni, who ran through the Bournemouth defence for the fourth. James
-              McConnell scored his first goal for the club and was booked, so he misses the first leg, as does Araujo. Victor
-              Munoz played in Isak's position and scored twice, which Isak has not done since Bruges. From four up they let in
-              two, and Iraola will have noticed. Robertson comes back with Tottenham on Saturday. Van Dijk may not be ready.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
+              Liverpool were drawn with Crystal Palace in the Carabao Cup semi-finals, and Everton with Manchester City, so there
+              may yet be a Merseyside final. Palace have eleven points in the league. They also won 3-0 in this competition at
+              Anfield last season, which should discourage anyone from looking up trains to London. Araujo and McConnell are
+              banned from the first leg. Before then Tottenham come on Saturday, and the question is in midfield, where Trey
+              Nyoni, nineteen, is being picked ahead of Mac Allister in most of today's previews. Iraola gives his answer, or
+              avoids giving it, at half past one on Friday.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: a pass to the net; McConnell never misses training; who is
-              left at centre-back; one out before one in; and Robertson needs one more. Liverpool v Tottenham in the Premier
-              League kicks off at 5.30pm on Saturday.
+              five dispatches from the writers who never clock off: Palace, at Anfield first; the teenager or the world
+              champion; thirty million, not fifty-five; Gio, then Conor, then Hugo; and two hundred and eleven goals.
+              Liverpool v Tottenham in the Premier League kicks off at 5.30pm on Saturday.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3829,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        He didn't even have to shoot.
+        Anfield first, then Selhurst Park.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",

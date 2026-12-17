@@ -95,6 +95,7 @@ export const FORMATIONS = {
     // Mon Dec 14 (morning): no personnel change; Van Dijk a major doubt (Sports Mole), Araujo held inside. No named cup preview yet.
     // Tue Dec 15 (morning): THREE personnel changes, Tsimikas, Frimpong and Ngumoha for Kerkez, Gomez and Gakpo, per Sports Mole and The False 9 (both overnight).
     // Thu 17 Dec (morning): Bournemouth played, Liverpool won 4-2 (ESPN). Re-pointed at TOTTENHAM AT HOME (PL, Sat 19 Dec, 5.30pm GMT) on WhoScored's and Statz's eleven.
+    // Thu 17 Dec (evening): ONE personnel change, Nyoni for Mac Allister, per Opta Analyst, Sports Mole and Brit Brief (all Thursday). This is now the eleven that started v Leeds.
     defaultXI: {
       GK: 1, // Alisson (every Saturday preview)
       LB: 7, // Kerkez (rested v Bournemouth)
@@ -102,7 +103,7 @@ export const FORMATIONS = {
       RCB: 11, // Jacquet (unused v Bournemouth)
       RB: 5, // Gomez (WhoScored; Statz; Squawka)
       LCM: 15, // Szoboszlai
-      CM: 13, // Mac Allister
+      CM: 20, // Nyoni (Opta Analyst; Sports Mole; Brit Brief)
       RCM: 18, // Wirtz
       LW: 22, // Gakpo
       ST: 23, // Isak (rested v Bournemouth)
@@ -189,6 +190,8 @@ export const FORMATIONS = {
     //   no PLAYERS id, so CAM stays with Wirtz (CBS Sports) at Low.
     // Thu 17 Dec (morning): Bournemouth played, Liverpool won 4-2 (ESPN). Re-pointed at TOTTENHAM AT HOME (PL, Sat 19 Dec, 5.30pm GMT)
     //   on the eleven WhoScored and Statz (17 Dec) both name; Squawka's differs only at RDM (Nyoni). RotoWire (15 Dec) has Araujo RB, Van Dijk inside and Barcola for Munoz.
+    // Thu 17 Dec (evening): ONE personnel change, Nyoni for Mac Allister at RDM, as in Opta Analyst's, Sports Mole's and Brit Brief's Thursday XIs; Khel Now keeps Mac Allister.
+    //   Opta Analyst plays Barcola for Munoz and Khel Now Barcola for Gakpo; both held. Van Dijk expected out (Opta Analyst).
     defaultXI: {
       GK: 1, // Alisson (every Saturday preview)
       LB: 7, // Kerkez (rested v Bournemouth)
@@ -196,7 +199,7 @@ export const FORMATIONS = {
       RCB: 11, // Jacquet (unused v Bournemouth)
       RB: 5, // Gomez (WhoScored; Statz; Squawka)
       LDM: 15, // Szoboszlai
-      RDM: 13, // Mac Allister (Nyoni for Squawka)
+      RDM: 20, // Nyoni (Opta Analyst; Sports Mole; Brit Brief; Mac Allister for Khel Now)
       LAM: 22, // Gakpo
       CAM: 18, // Wirtz
       RAM: 28, // Munoz (two goals v Bournemouth)
@@ -252,6 +255,7 @@ export const FORMATIONS = {
     // Tue 15 Dec (morning): Tsimikas and Ngumoha for Kerkez and Gakpo, matching the back-four shapes; Gomez stays inside as the third centre-back.
     // Wed 16 Dec (morning, matchday): unchanged; Araujo, Jacquet and Gomez are the three fit senior centre-backs.
     // Thu 17 Dec (morning): re-pointed at Tottenham at home; Gomez inside as the third centre-back, Frimpong at wing-back, Wirtz to the bench.
+    // Thu 17 Dec (evening): Nyoni for Mac Allister, matching the back-four shapes.
     defaultXI: {
       GK: 1, // Alisson (every Saturday preview)
       LCB: 29, // Araujo
@@ -259,7 +263,7 @@ export const FORMATIONS = {
       RCB: 5, // Gomez
       LWB: 7, // Kerkez
       LCM: 15, // Szoboszlai
-      RCM: 13, // Mac Allister
+      RCM: 20, // Nyoni
       RWB: 9, // Frimpong
       LW: 22, // Gakpo
       ST: 23, // Isak
@@ -339,33 +343,33 @@ export const FORMATIONS = {
 // Sun Dec 13 (morning): all 27 refreshed for Iraola's Isak defence (Hayters via LiveScore), Empire of the Kop's rest call, RotoWire's Van Dijk update and SportsJOE's review.
 // Mon Dec 14 (morning): all 27 refreshed for Sports Mole's and the Evening Standard's Bournemouth lists, TEAMtalk on Araujo and Martinez, Gakpo and Kerkez (Anfield Index) and Endo (AnfieldWatch).
 export const PLAYER_EVIDENCE = {
-  1:  "Back in goal for Saturday",
-  2:  "Cup keeper · 8.0 v Bournemouth",
-  3:  "Knee · major doubt for Spurs",
-  5:  "RB in most Saturday previews",
-  7:  "Rested Wednesday · set to start",
-  8:  "Knee · possible 2 January",
-  9:  "90 mins v Bournemouth · 7.2",
-  10: "Knee · possible 26 December",
-  11: "Rested Wednesday · set to start",
-  12: "Levante loan · unavailable",
-  13: "Assist v Bournemouth · 7.6",
-  14: "Heel · possible 26 December",
-  15: "24 mins Wednesday · set to start",
-  17: "Calf · possible 16 January",
-  18: "14 mins Wednesday · set to start",
-  20: "Scored v Bournemouth · 8.6",
-  22: "14 mins Wednesday · wide",
-  23: "Rested · no goal in five",
-  24: "Achilles · possible 16 January",
-  25: "76 mins v Bournemouth · 7.6",
-  26: "Unused v Bournemouth",
-  27: "Not in Wednesday's squad",
-  28: "Two v Bournemouth · 9.4",
-  29: "Banned for cup semi first leg",
-  30: "66 mins v Bournemouth · 6.9",
-  31: "Sub v Bournemouth · 6.3",
-  32: "90 mins v Bournemouth · 7.6",
+  1:  "In goal in every Spurs preview",
+  2:  "Cup keeper · Palace next",
+  3:  "Knee · expected to miss Spurs",
+  5:  "RB in all four evening XIs",
+  7:  "LB in all four evening XIs",
+  8:  "Knee · next back after Leoni",
+  9:  "Bench in today's previews",
+  10: "Knee · first in line to return",
+  11: "Beside Araujo in every XI",
+  12: "On loan at Levante",
+  13: "Fit · Nyoni preferred by three",
+  14: "Heel · training alone",
+  15: "Starts in all four evening XIs",
+  17: "Calf · training early January",
+  18: "At ten in all four evening XIs",
+  20: "Tipped to start · 4th in 11 days",
+  22: "5 goals, 3 assists v Spurs",
+  23: "Starts in every preview",
+  24: "Achilles · third in line",
+  25: "Not in today's previews",
+  26: "Behind Koumas, Iraola says",
+  27: "Third-choice keeper",
+  28: "RW in three of four XIs",
+  29: "In every XI · €30m plan reported",
+  30: "In two of four evening XIs",
+  31: "Ahead of Chiesa, Iraola says",
+  32: "Cover for Kerkez on Saturday",
 }
 // Default formation when entering the view: the 4-2-3-1 Iraola has used in every league game,
 // now pointed at Manchester City at home on Sunday 11 October, 4.30pm at Anfield. This is no
@@ -651,12 +655,13 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 // Wed Dec 16 (morning, matchday): LCB Medium to High (Van Dijk ruled out, Araujo in every XI); LB Medium to High (Tsimikas in every Wednesday XI); RB Medium to High; RCB High to Low (Gomez or Jacquet);
 //   CAM Medium to Low (McConnell tipped, not in PLAYERS); RDM High to Medium (Nyoni or McConnell); ST Low to Medium (Koumas in four of six). Overall stays Low.
 // Thu Dec 17 (morning): re-pointed at Tottenham. LCB, RB Medium (both depend on Van Dijk); RDM Medium (Mac Allister or Nyoni); LAM, RAM Medium (Barcola and Ngumoha also in contention). Overall Low to Medium.
+// Thu Dec 17 (evening): RB Medium to High (Gomez in all four evening XIs); LCB Medium to High (Araujo in all four, Van Dijk expected out). RDM now Nyoni, Medium. Overall stays Medium.
 export const SLOT_CONFIDENCE = {
   GK: "High",
   LB: "High",
-  LCB: "Medium",
+  LCB: "High",
   RCB: "High",
-  RB: "Medium",
+  RB: "High",
   LDM: "High",
   RDM: "Medium",
   LAM: "Medium",
@@ -671,17 +676,17 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, is the target.
 export const SLOT_RATIONALE = {
-  GK: "Thu Dec 17, morning - Alisson returns after Mamardashvili's cup night; nobody predicts otherwise. High.",
-  LB: "Thu Dec 17, morning - Kerkez was not used on Wednesday and is in every Saturday preview read. High.",
-  LCB: "Thu Dec 17, morning - Araujo stays inside unless Van Dijk recovers; RotoWire and Fantasy Football Pundit still name the captain. Medium.",
-  RCB: "Thu Dec 17, morning - Jacquet, the one senior centre-back rested against Bournemouth, is in all the previews read. High.",
-  RB: "Thu Dec 17, morning - Gomez for WhoScored, Statz and Squawka. If Van Dijk is fit, Araujo could move here, as RotoWire has it. Medium.",
-  LDM: "Thu Dec 17, morning - Szoboszlai played only twenty-four minutes on Wednesday and is in every eleven. High.",
-  RDM: "Thu Dec 17, morning - Mac Allister for WhoScored, Statz and RotoWire; Squawka prefers Nyoni, who played sixty-six minutes and scored. Medium.",
-  LAM: "Thu Dec 17, morning - Gakpo came on late on Wednesday. He is in most of the previews, though not always on this side. Medium.",
-  CAM: "Thu Dec 17, morning - Wirtz, rested until the seventy-sixth minute against Bournemouth and in every preview read, nearly always at ten. High.",
-  RAM: "Thu Dec 17, morning - Munoz has two goals in the bank and WhoScored, Statz and Squawka keep him in, on the wing. RotoWire would start Barcola. Medium.",
-  ST: "Thu Dec 17, morning - Isak did not play on Wednesday. Munoz's goals there make it more of a question than it was, but every preview still picks Isak. High.",
+  GK: "Thu Dec 17, evening - Alisson, in every Tottenham eleven published today. High.",
+  LB: "Thu Dec 17, evening - Kerkez in all four of the evening's previews, fresh from a night off. High.",
+  LCB: "Thu Dec 17, evening - Araujo in all four elevens, with Van Dijk now expected to miss out (Opta Analyst). High.",
+  RCB: "Thu Dec 17, evening - Jacquet beside Araujo, as against Leeds. No preview read suggests anyone else. High.",
+  RB: "Thu Dec 17, evening - Gomez for Opta Analyst, Sports Mole, Brit Brief and Khel Now. Only a surprise Van Dijk return would disturb it. High.",
+  LDM: "Thu Dec 17, evening - Szoboszlai starts for everyone, despite Football Insider's view that he is being edged out. High.",
+  RDM: "Thu Dec 17, evening - Nyoni in for Mac Allister, as Opta Analyst, Sports Mole and Brit Brief have it. Khel Now disagrees, and it would be his fourth start in eleven days. Medium.",
+  LAM: "Thu Dec 17, evening - Gakpo for Opta Analyst, Sports Mole and Brit Brief, with a fine record against Tottenham. Khel Now prefers Barcola. Medium.",
+  CAM: "Thu Dec 17, evening - Wirtz at ten in all four elevens. High.",
+  RAM: "Thu Dec 17, evening - Munoz for Sports Mole, Brit Brief and Khel Now; Opta Analyst picks Barcola. Medium.",
+  ST: "Thu Dec 17, evening - Isak in every preview, even if Opta Analyst thinks he has looked tired. High.",
 }
 
 
@@ -692,14 +697,14 @@ export const SLOT_RATIONALE = {
 export const ALTERNATIVES = {
   GK:  [{ playerId: 2, reason: "Mamardashvili · cup keeper" }, { playerId: 27, reason: "Woodman · third choice" }],
   LB:  [{ playerId: 32, reason: "Tsimikas · started v Bournemouth" }],
-  LCB: [{ playerId: 3, reason: "Van Dijk · if the knee allows" }],
+  LCB: [{ playerId: 3, reason: "Van Dijk · expected to be out" }],
   RCB: [{ playerId: 5, reason: "Gomez · inside on Wednesday" }],
   RB:  [{ playerId: 9, reason: "Frimpong · started v Bournemouth" }, { playerId: 29, reason: "Araujo · if Van Dijk is fit" }],
-  LDM: [{ playerId: 20, reason: "Nyoni · scored on Wednesday" }],
-  RDM: [{ playerId: 20, reason: "Nyoni · Squawka's pick" }],
-  LAM: [{ playerId: 25, reason: "Ngumoha · 76 mins on Wednesday" }, { playerId: 30, reason: "Barcola · RotoWire starts him" }],
+  LDM: [{ playerId: 13, reason: "Mac Allister · fit and available" }],
+  RDM: [{ playerId: 13, reason: "Mac Allister · Khel Now's pick" }],
+  LAM: [{ playerId: 30, reason: "Barcola · Khel Now's pick" }, { playerId: 25, reason: "Ngumoha · 76 mins on Wednesday" }],
   CAM: [{ playerId: 15, reason: "Szoboszlai · if Wirtz rests" }],
-  RAM: [{ playerId: 30, reason: "Barcola · back from his ban" }],
+  RAM: [{ playerId: 30, reason: "Barcola · Opta Analyst's pick" }],
   ST:  [{ playerId: 28, reason: "Munoz · two goals there Wednesday" }, { playerId: 31, reason: "Koumas · off the bench" }],
 };
 
@@ -708,6 +713,6 @@ export const ALTERNATIVES = {
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
   level: "Medium",
-  generated_at: "2026-12-17T09:40:00Z",
-  reason: "Thu Dec 17, morning. Tottenham at home on Saturday (Premier League, 5.30pm GMT). This is the eleven WhoScored and Statz both name, and only four of it started the 4-2 win over Bournemouth, when Iraola made seven changes; ten of it started against Leeds. Van Dijk is a major doubt (Sports Mole) and would move Araujo or Gomez if he recovers.",
+  generated_at: "2026-12-17T23:13:00Z",
+  reason: "Thu Dec 17, evening. Tottenham at home on Saturday (Premier League, 5.30pm GMT). One change from this morning, Nyoni for Mac Allister, as Sports Mole, Brit Brief and Opta Analyst all have it. That makes it the eleven that drew 0-0 with Leeds; four of them also started the 4-2 win over Bournemouth. Van Dijk is expected to be out (Opta Analyst). Iraola speaks at 1.30pm on Friday.",
 };
