@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          No Van Dijk tonight, no Gravenberch, and no date for the captain's return. Bournemouth come to Anfield at eight
-          o'clock for a place in the Carabao Cup semi-finals, managed by Iraola until the summer and beaten in their last three
-          games. Liverpool, fourth in the league, have not won in three themselves. Somebody's bad run should end this evening.
+          Liverpool 4, Bournemouth 2, and a place in the Carabao Cup semi-finals for a side with seven changes in it. Munoz
+          scored twice, McConnell and the nineteen-year-old Nyoni once each, and most of the usual forwards watched from the
+          bench. The draw is tonight. Tottenham, who have not won in three, are at Anfield on Saturday at half past five.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Wednesday</span>,{" "}
-              and the captain will be watching. Virgil van Dijk's knee has ruled him out of the quarter-final, and when Iraola was
-              asked how long it would take he said he would love to know. Gravenberch can train in shoes but not, without pain, in
-              boots. So Araujo leads the defence, Mac Allister and Barcola come back from suspension, and Mamardashvili, who has
-              never won a trophy, keeps goal against a club that has never reached a League Cup semi-final. Isak will probably
-              rest. The manager used to pick the other team. Tonight he needs to beat them, with Tottenham three days behind.
+              <span style={{ fontStyle: "italic", color: T.red }}>Thursday</span>,{" "}
+              and Liverpool are in a semi-final. They beat Bournemouth 4-2 with a team chosen mainly to let other people rest,
+              and the best moment belonged to Trey Nyoni, who ran through the Bournemouth defence for the fourth. James
+              McConnell scored his first goal for the club and was booked, so he misses the first leg, as does Araujo. Victor
+              Munoz played in Isak's position and scored twice, which Isak has not done since Bruges. From four up they let in
+              two, and Iraola will have noticed. Robertson comes back with Tottenham on Saturday. Van Dijk may not be ready.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: he would love to know; you can smell it; no trophy yet; the
-              midfield nobody can agree on; and eighteen goals at eighteen. Liverpool v Bournemouth in the Carabao Cup kicks off
-              at 8pm tonight.
+              five dispatches from the writers who never clock off: a pass to the net; McConnell never misses training; who is
+              left at centre-back; one out before one in; and Robertson needs one more. Liverpool v Tottenham in the Premier
+              League kicks off at 5.30pm on Saturday.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3829,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Only one of the two goes through.
+        He didn't even have to shoot.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",

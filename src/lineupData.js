@@ -94,18 +94,19 @@ export const FORMATIONS = {
     //   press conference (Last Word On Football; The Hard Tackle, which has Frimpong at RB). Van Dijk stays doubtful, not ruled out.
     // Mon Dec 14 (morning): no personnel change; Van Dijk a major doubt (Sports Mole), Araujo held inside. No named cup preview yet.
     // Tue Dec 15 (morning): THREE personnel changes, Tsimikas, Frimpong and Ngumoha for Kerkez, Gomez and Gakpo, per Sports Mole and The False 9 (both overnight).
+    // Thu 17 Dec (morning): Bournemouth played, Liverpool won 4-2 (ESPN). Re-pointed at TOTTENHAM AT HOME (PL, Sat 19 Dec, 5.30pm GMT) on WhoScored's and Statz's eleven.
     defaultXI: {
-      GK: 2, // Mamardashvili (every preview)
-      LB: 32, // Tsimikas (every Wednesday preview)
-      LCB: 29, // Araujo (inside for Van Dijk)
-      RCB: 5, // Gomez (Evening Standard; The Football Faithful; LFC Globe); Jacquet rested
-      RB: 9, // Frimpong (The Football Faithful; The Hard Tackle)
-      LCM: 20, // Nyoni
-      CM: 13, // Mac Allister (ban served)
+      GK: 1, // Alisson (every Saturday preview)
+      LB: 7, // Kerkez (rested v Bournemouth)
+      LCB: 29, // Araujo (inside for Van Dijk, a major doubt)
+      RCB: 11, // Jacquet (unused v Bournemouth)
+      RB: 5, // Gomez (WhoScored; Statz; Squawka)
+      LCM: 15, // Szoboszlai
+      CM: 13, // Mac Allister
       RCM: 18, // Wirtz
-      LW: 30, // Barcola (ban served)
-      ST: 31, // Koumas (The Football Faithful; The Hard Tackle); Gakpo for Roundtable
-      RW: 25, // Ngumoha (Sports Mole; The False 9)
+      LW: 22, // Gakpo
+      ST: 23, // Isak (rested v Bournemouth)
+      RW: 28, // Munoz (two goals v Bournemouth)
     },
 
   },
@@ -186,18 +187,20 @@ export const FORMATIONS = {
     // Wed Dec 16 (morning, matchday): ONE personnel change, Gomez for Jacquet at RCB, per the Evening Standard (via AOL), The Football Faithful (via Yahoo Sports) and LFC Globe;
     //   The Hard Tackle and Roundtable keep Jacquet. Van Dijk, Gravenberch and Endo ruled out by Iraola. McConnell is the ten in the first two and in The Hard Tackle's, but he has
     //   no PLAYERS id, so CAM stays with Wirtz (CBS Sports) at Low.
+    // Thu 17 Dec (morning): Bournemouth played, Liverpool won 4-2 (ESPN). Re-pointed at TOTTENHAM AT HOME (PL, Sat 19 Dec, 5.30pm GMT)
+    //   on the eleven WhoScored and Statz (17 Dec) both name; Squawka's differs only at RDM (Nyoni). RotoWire (15 Dec) has Araujo RB, Van Dijk inside and Barcola for Munoz.
     defaultXI: {
-      GK: 2, // Mamardashvili (confirmed by Iraola)
-      LB: 32, // Tsimikas (every Wednesday preview)
-      LCB: 29, // Araujo (inside for Van Dijk)
-      RCB: 5, // Gomez (Evening Standard; The Football Faithful; LFC Globe); Jacquet rested
-      RB: 9, // Frimpong (The Football Faithful; The Hard Tackle)
-      LDM: 13, // Mac Allister (ban served)
-      RDM: 20, // Nyoni (Sports Mole; The False 9)
-      LAM: 30, // Barcola (ban served)
-      CAM: 18, // Wirtz (CBS Sports); most previews name McConnell, not in PLAYERS
-      RAM: 25, // Ngumoha (The False 9's right; flank not agreed)
-      ST: 31, // Koumas (The Football Faithful; The Hard Tackle); Gakpo for Roundtable
+      GK: 1, // Alisson (every Saturday preview)
+      LB: 7, // Kerkez (rested v Bournemouth)
+      LCB: 29, // Araujo (inside for Van Dijk, a major doubt)
+      RCB: 11, // Jacquet (unused v Bournemouth)
+      RB: 5, // Gomez (WhoScored; Statz; Squawka)
+      LDM: 15, // Szoboszlai
+      RDM: 13, // Mac Allister (Nyoni for Squawka)
+      LAM: 22, // Gakpo
+      CAM: 18, // Wirtz
+      RAM: 28, // Munoz (two goals v Bournemouth)
+      ST: 23, // Isak (rested v Bournemouth)
     },
 
   },
@@ -248,18 +251,19 @@ export const FORMATIONS = {
     // Mon 14 Dec (morning): unchanged; Van Dijk a major doubt (Sports Mole), Gomez already inside.
     // Tue 15 Dec (morning): Tsimikas and Ngumoha for Kerkez and Gakpo, matching the back-four shapes; Gomez stays inside as the third centre-back.
     // Wed 16 Dec (morning, matchday): unchanged; Araujo, Jacquet and Gomez are the three fit senior centre-backs.
+    // Thu 17 Dec (morning): re-pointed at Tottenham at home; Gomez inside as the third centre-back, Frimpong at wing-back, Wirtz to the bench.
     defaultXI: {
-      GK: 2, // Mamardashvili (confirmed by Iraola)
-      LCB: 29, // Araujo (inside for Van Dijk)
+      GK: 1, // Alisson (every Saturday preview)
+      LCB: 29, // Araujo
       CCB: 11, // Jacquet
       RCB: 5, // Gomez
-      LWB: 32, // Tsimikas (every Wednesday preview)
-      LCM: 13, // Mac Allister (ban served)
-      RCM: 18, // Wirtz
+      LWB: 7, // Kerkez
+      LCM: 15, // Szoboszlai
+      RCM: 13, // Mac Allister
       RWB: 9, // Frimpong
-      LW: 30, // Barcola (ban served)
-      ST: 31, // Koumas (The Football Faithful; The Hard Tackle); Gakpo for Roundtable
-      RW: 25, // Ngumoha (Sports Mole; The False 9)
+      LW: 22, // Gakpo
+      ST: 23, // Isak
+      RW: 28, // Munoz
     },
 
   },
@@ -335,33 +339,33 @@ export const FORMATIONS = {
 // Sun Dec 13 (morning): all 27 refreshed for Iraola's Isak defence (Hayters via LiveScore), Empire of the Kop's rest call, RotoWire's Van Dijk update and SportsJOE's review.
 // Mon Dec 14 (morning): all 27 refreshed for Sports Mole's and the Evening Standard's Bournemouth lists, TEAMtalk on Araujo and Martinez, Gakpo and Kerkez (Anfield Index) and Endo (AnfieldWatch).
 export const PLAYER_EVIDENCE = {
-  1:  "Bench · cup keeper starts",
-  2:  "Confirmed starter tonight",
-  3:  "Knee · out tonight, no date",
-  5:  "Third start in a row likely",
-  7:  "Rest likely · Tsimikas in",
-  8:  "Knee · second in return queue",
-  9:  "RB in most previews",
-  10: "Knee · first in return queue",
-  11: "May rest for Tottenham",
-  12: "On loan at Levante",
-  13: "Ban served · set to start",
-  14: "Heel · still pain in boots",
-  15: "Bench, or ten for Roundtable",
-  17: "Soleus · out until January",
-  18: "May rest · McConnell tipped",
-  20: "Pivot in two of four previews",
-  22: "Roundtable's centre-forward",
-  23: "Rest likely · 6 of last 7",
-  24: "Achilles · last of three back",
-  25: "Set to start on the wing",
-  26: "Behind Koumas, says Iraola",
-  27: "Third choice · bench",
-  28: "Bench in most previews",
-  29: "Leads defence · booking risk",
-  30: "Ban served · 4 goals, 5 assists",
-  31: "Likely centre-forward",
-  32: "In every Wednesday preview",
+  1:  "Back in goal for Saturday",
+  2:  "Cup keeper · 8.0 v Bournemouth",
+  3:  "Knee · major doubt for Spurs",
+  5:  "RB in most Saturday previews",
+  7:  "Rested Wednesday · set to start",
+  8:  "Knee · possible 2 January",
+  9:  "90 mins v Bournemouth · 7.2",
+  10: "Knee · possible 26 December",
+  11: "Rested Wednesday · set to start",
+  12: "Levante loan · unavailable",
+  13: "Assist v Bournemouth · 7.6",
+  14: "Heel · possible 26 December",
+  15: "24 mins Wednesday · set to start",
+  17: "Calf · possible 16 January",
+  18: "14 mins Wednesday · set to start",
+  20: "Scored v Bournemouth · 8.6",
+  22: "14 mins Wednesday · wide",
+  23: "Rested · no goal in five",
+  24: "Achilles · possible 16 January",
+  25: "76 mins v Bournemouth · 7.6",
+  26: "Unused v Bournemouth",
+  27: "Not in Wednesday's squad",
+  28: "Two v Bournemouth · 9.4",
+  29: "Banned for cup semi first leg",
+  30: "66 mins v Bournemouth · 6.9",
+  31: "Sub v Bournemouth · 6.3",
+  32: "90 mins v Bournemouth · 7.6",
 }
 // Default formation when entering the view: the 4-2-3-1 Iraola has used in every league game,
 // now pointed at Manchester City at home on Sunday 11 October, 4.30pm at Anfield. This is no
@@ -611,7 +615,7 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 //   and the three rested starters (Kerkez, Mac Allister, Barcola) came on together at 63'. LB, RDM, LAM, RAM Low; GK High to Medium after Alisson's error; CAM High. All 27 evidence strings and ten rationales refreshed. Overall Low.
 // ─── Per-slot confidence levels ─────────────────────────────
 // Populated by the lineup predictor; hand-set initially. Keyed by the 4-2-3-1
-// slot keys. These read as confidence that the slot's occupant STARTS AGAINST BOURNEMOUTH AT HOME (Carabao Cup QF, Wed 16 Dec, 8pm GMT; re-pointed Sat Dec 12 evening after Liverpool 0-0 Leeds. Previously Leeds at home, PL, Sat 12 Dec, 3pm GMT; re-pointed Wed Dec 9 evening after Liverpool 1-2 Porto. Previously Chelsea away, PL, Sat 5 Dec; re-pointed Wed Dec 2 evening after Liverpool 2-1 Sunderland. Previously Sunderland at home, PL, Wed 2 Dec; re-pointed Sun Nov 29 evening after Everton 1-1 Liverpool. Previously Everton away, PL, Sun 29 Nov; re-pointed Wed Nov 25 evening after Club Brugge 0-3 Liverpool. Previously Club Brugge away, UCL, Wed 25 Nov; re-pointed Sun Nov 22 evening after Liverpool 4-0 Manchester United. Previously Manchester United at home, PL, Sun 22 Nov; re-pointed Sun Nov 8 evening after Crystal Palace 1-3 Liverpool: RB High to Medium with Frimpong possibly back, CAM Medium to High, LDM stays Low on Szoboszlai's knee. Previously Crystal Palace away, PL, Sun 8 Nov; reviewed Sun Nov 8 morning, no level change, previews split two-two at LDM; reviewed Sat Nov 7 evening, LDM Medium to Low. Previously Fenerbahçe away, UCL, Wed 4 Nov; re-pointed Sun Nov 1 evening after Liverpool 0-1 Arsenal: baseline is the Anfield XI, rotation for Palace on Sunday expected, so GK, LB, RCB, RB, LAM Medium and LDM, RAM Low. Previously Arsenal at home, PL, Sun 1 Nov; re-pointed Wed Oct 28 evening after Liverpool 1-1 Chelsea, 6-5 pens: GK, LB, RCB, LDM, ST High, the rest Medium. Previously Chelsea at home, Carabao Cup, Wed 28 Oct; re-pointed Sun Oct 25 evening after Liverpool 2-0 Brighton: CAM and LAM Low, GK, LB, ST Medium for cup rotation. Previously Brighton at home, PL, Sun 25 Oct; reviewed Sun Oct 25 morning, no level change; reviewed Sat Oct 24 morning, no level change; reviewed Thu Oct 22 evening, no level change; reviewed Thu Oct 22 morning, no level change; reviewed Wed Oct 21 evening, no level change; reviewed Wed Oct 21 morning, no level change; re-pointed Tue Oct 20 evening after Liverpool 4-3 Villarreal. Previously Villarreal at home (UCL, Tue 20 Oct; re-pointed Sat Oct 17 evening after Brentford 1-2 Liverpool: LDM Gravenberch High, CAM Wirtz High, RCB High, ST Isak Medium, RAM Medium. Previously Brentford away; Sat Oct 17 morning: CAM High to Medium, three Echo writers pick Szoboszlai there; RAM Medium to Low, all four Echo writers pick Ngumoha; re-pointed Wed 14 Oct evening after LASK 3-6 Liverpool; previously LASK Linz, and before that Manchester City at
+// slot keys. These read as confidence that the slot's occupant STARTS AGAINST TOTTENHAM AT HOME (PL, Sat 19 Dec, 5.30pm GMT; re-pointed Thu Dec 17 morning after Liverpool 4-2 Bournemouth. Previously Bournemouth at home, Carabao Cup QF, Wed 16 Dec; re-pointed Sat Dec 12 evening after Liverpool 0-0 Leeds. Previously Leeds at home, PL, Sat 12 Dec, 3pm GMT; re-pointed Wed Dec 9 evening after Liverpool 1-2 Porto. Previously Chelsea away, PL, Sat 5 Dec; re-pointed Wed Dec 2 evening after Liverpool 2-1 Sunderland. Previously Sunderland at home, PL, Wed 2 Dec; re-pointed Sun Nov 29 evening after Everton 1-1 Liverpool. Previously Everton away, PL, Sun 29 Nov; re-pointed Wed Nov 25 evening after Club Brugge 0-3 Liverpool. Previously Club Brugge away, UCL, Wed 25 Nov; re-pointed Sun Nov 22 evening after Liverpool 4-0 Manchester United. Previously Manchester United at home, PL, Sun 22 Nov; re-pointed Sun Nov 8 evening after Crystal Palace 1-3 Liverpool: RB High to Medium with Frimpong possibly back, CAM Medium to High, LDM stays Low on Szoboszlai's knee. Previously Crystal Palace away, PL, Sun 8 Nov; reviewed Sun Nov 8 morning, no level change, previews split two-two at LDM; reviewed Sat Nov 7 evening, LDM Medium to Low. Previously Fenerbahçe away, UCL, Wed 4 Nov; re-pointed Sun Nov 1 evening after Liverpool 0-1 Arsenal: baseline is the Anfield XI, rotation for Palace on Sunday expected, so GK, LB, RCB, RB, LAM Medium and LDM, RAM Low. Previously Arsenal at home, PL, Sun 1 Nov; re-pointed Wed Oct 28 evening after Liverpool 1-1 Chelsea, 6-5 pens: GK, LB, RCB, LDM, ST High, the rest Medium. Previously Chelsea at home, Carabao Cup, Wed 28 Oct; re-pointed Sun Oct 25 evening after Liverpool 2-0 Brighton: CAM and LAM Low, GK, LB, ST Medium for cup rotation. Previously Brighton at home, PL, Sun 25 Oct; reviewed Sun Oct 25 morning, no level change; reviewed Sat Oct 24 morning, no level change; reviewed Thu Oct 22 evening, no level change; reviewed Thu Oct 22 morning, no level change; reviewed Wed Oct 21 evening, no level change; reviewed Wed Oct 21 morning, no level change; re-pointed Tue Oct 20 evening after Liverpool 4-3 Villarreal. Previously Villarreal at home (UCL, Tue 20 Oct; re-pointed Sat Oct 17 evening after Brentford 1-2 Liverpool: LDM Gravenberch High, CAM Wirtz High, RCB High, ST Isak Medium, RAM Medium. Previously Brentford away; Sat Oct 17 morning: CAM High to Medium, three Echo writers pick Szoboszlai there; RAM Medium to Low, all four Echo writers pick Ngumoha; re-pointed Wed 14 Oct evening after LASK 3-6 Liverpool; previously LASK Linz, and before that Manchester City at
 // Anfield on Sunday 11 October, RE-POINTED Sun Oct 11 (evening) at LASK Linz away on Wed 14 October: RB lowered to Low (Frimpong rotation), RCB to Medium (Gomez), LDM now Gravenberch at Medium, RDM Mac Allister High. (Reviewed Sun Oct 11, morning: no level change, matchday previews agree. Sat Oct 10, morning: no level change; ST now Barcola and LAM Ngumoha, both Medium. Fri Oct 9, evening: RCB raised Medium to High after Iraola declared Jacquet 'fit and ready to go'; ST raised Low to Medium after Iraola ruled Isak out and named Koumas the only natural nine. Fri Oct 9, morning: RCB lowered from High to Medium because RotoWire still lists Jacquet's hamstring tightness and picks Gomez, against Rousing The Kop's report that he took the full session; other levels unchanged. Thu Oct 8, evening: RCB raised to High after Jacquet trained; RAM raised to Medium with Gakpo absent from training; ST stays Low with Koumas in. Thu Oct 8, morning: levels unchanged, no new bulletin. Wed Oct 7, evening: levels unchanged after Iraola's update on Isak and Gakpo. Wed Oct 7, morning: levels unchanged, no club bulletin on Jacquet, Isak or Gakpo. Tue Oct 6, evening: RCB raised from Low to Medium on reports that Jacquet's strain is slight, unconfirmed by the club. Tue Oct 6, morning: levels unchanged. Mon Oct 5, evening: RCB cut from High to Low after Jacquet's left hamstring strain in the France camp; other levels unchanged since Sat Sep 26.) The basis has changed in kind: this
 // is no longer a preview consensus, it is the eleven that started and won at Bournemouth
 // last time out. That raises confidence in the spine and lowers it nowhere except the front three,
@@ -646,18 +650,19 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 //   LB, RB, RAM stay Medium with new occupants (Tsimikas, Frimpong, Ngumoha); ST stays Low (Koumas or Gakpo). Overall Medium to Low: seven changes from Leeds.
 // Wed Dec 16 (morning, matchday): LCB Medium to High (Van Dijk ruled out, Araujo in every XI); LB Medium to High (Tsimikas in every Wednesday XI); RB Medium to High; RCB High to Low (Gomez or Jacquet);
 //   CAM Medium to Low (McConnell tipped, not in PLAYERS); RDM High to Medium (Nyoni or McConnell); ST Low to Medium (Koumas in four of six). Overall stays Low.
+// Thu Dec 17 (morning): re-pointed at Tottenham. LCB, RB Medium (both depend on Van Dijk); RDM Medium (Mac Allister or Nyoni); LAM, RAM Medium (Barcola and Ngumoha also in contention). Overall Low to Medium.
 export const SLOT_CONFIDENCE = {
   GK: "High",
   LB: "High",
-  LCB: "High",
-  RCB: "Low",
-  RB: "High",
+  LCB: "Medium",
+  RCB: "High",
+  RB: "Medium",
   LDM: "High",
   RDM: "Medium",
   LAM: "Medium",
-  CAM: "Low",
+  CAM: "High",
   RAM: "Medium",
-  ST: "Medium",
+  ST: "High",
 };
 
 
@@ -666,17 +671,17 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, is the target.
 export const SLOT_RATIONALE = {
-  GK: "Wed Dec 16, morning - Mamardashvili, confirmed as the starter by Iraola on Tuesday (Liverpool FC). High.",
-  LB: "Wed Dec 16, morning - Tsimikas, in every Wednesday preview read and at left-back in most, with Kerkez expected to be kept for Tottenham. High.",
-  LCB: "Wed Dec 16, morning - Araujo, with Van Dijk ruled out and no timescale given (BBC via Yahoo Sports). In every preview read. High.",
-  RCB: "Wed Dec 16, morning - Gomez, so that Jacquet can rest for Saturday (Evening Standard; The Football Faithful; LFC Globe). The Hard Tackle and Roundtable keep Jacquet. Low.",
-  RB: "Wed Dec 16, morning - Frimpong, at right-back for The Football Faithful, The Hard Tackle and Roundtable, with Gomez needed inside. High.",
-  LDM: "Wed Dec 16, morning - Mac Allister, back from his ban and in midfield in all of the Wednesday previews. High.",
-  RDM: "Wed Dec 16, morning - Nyoni, for The Football Faithful and The Hard Tackle; LFC Globe and Roundtable use McConnell. Medium.",
-  LAM: "Wed Dec 16, morning - Barcola, available again after suspension; LFC Globe is the one preview that leaves him on the bench. Medium.",
-  CAM: "Wed Dec 16, morning - Wirtz, as in CBS Sports' eleven. Several previews name James McConnell here, but he is not on this page's squad list, so treat the slot as open. Low.",
-  RAM: "Wed Dec 16, morning - Ngumoha, tipped by The Football Faithful and The Hard Tackle; Sporting Life also expects him to start. Medium.",
-  ST: "Wed Dec 16, morning - Koumas, in most Wednesday previews with Isak resting; Roundtable and CBS Sports would play Gakpo there. Medium.",
+  GK: "Thu Dec 17, morning - Alisson returns after Mamardashvili's cup night; nobody predicts otherwise. High.",
+  LB: "Thu Dec 17, morning - Kerkez was not used on Wednesday and is in every Saturday preview read. High.",
+  LCB: "Thu Dec 17, morning - Araujo stays inside unless Van Dijk recovers; RotoWire and Fantasy Football Pundit still name the captain. Medium.",
+  RCB: "Thu Dec 17, morning - Jacquet, the one senior centre-back rested against Bournemouth, is in all the previews read. High.",
+  RB: "Thu Dec 17, morning - Gomez for WhoScored, Statz and Squawka. If Van Dijk is fit, Araujo could move here, as RotoWire has it. Medium.",
+  LDM: "Thu Dec 17, morning - Szoboszlai played only twenty-four minutes on Wednesday and is in every eleven. High.",
+  RDM: "Thu Dec 17, morning - Mac Allister for WhoScored, Statz and RotoWire; Squawka prefers Nyoni, who played sixty-six minutes and scored. Medium.",
+  LAM: "Thu Dec 17, morning - Gakpo came on late on Wednesday. He is in most of the previews, though not always on this side. Medium.",
+  CAM: "Thu Dec 17, morning - Wirtz, rested until the seventy-sixth minute against Bournemouth and in every preview read, nearly always at ten. High.",
+  RAM: "Thu Dec 17, morning - Munoz has two goals in the bank and WhoScored, Statz and Squawka keep him in, on the wing. RotoWire would start Barcola. Medium.",
+  ST: "Thu Dec 17, morning - Isak did not play on Wednesday. Munoz's goals there make it more of a question than it was, but every preview still picks Isak. High.",
 }
 
 
@@ -685,24 +690,24 @@ export const SLOT_RATIONALE = {
 // initially. The UI shows these on hover as "Also considered". Keyed to
 // 4-2-3-1 (the season-closing baseline shape).
 export const ALTERNATIVES = {
-  GK:  [{ playerId: 1, reason: "Alisson · on the bench" }, { playerId: 27, reason: "Woodman · third-choice" }],
-  LB:  [{ playerId: 7, reason: "Kerkez · if not rested" }],
-  LCB: [{ playerId: 11, reason: "Jacquet · started v Leeds" }],
-  RCB: [{ playerId: 11, reason: "Jacquet · The Hard Tackle's pick" }],
-  RB:  [{ playerId: 5, reason: "Gomez · if Jacquet plays inside" }],
-  LDM: [{ playerId: 15, reason: "Szoboszlai · if Iraola goes strong" }],
-  RDM: [{ playerId: 15, reason: "Szoboszlai · CBS Sports' pick" }],
-  LAM: [{ playerId: 28, reason: "Munoz · started v Leeds" }],
-  CAM: [{ playerId: 15, reason: "Szoboszlai · Roundtable's pick" }],
-  RAM: [{ playerId: 26, reason: "Chiesa · LFC Globe's pick" }, { playerId: 28, reason: "Munoz · started v Leeds" }],
-  ST:  [{ playerId: 22, reason: "Gakpo · Roundtable's pick" }, { playerId: 23, reason: "Isak · if not rested" }],
+  GK:  [{ playerId: 2, reason: "Mamardashvili · cup keeper" }, { playerId: 27, reason: "Woodman · third choice" }],
+  LB:  [{ playerId: 32, reason: "Tsimikas · started v Bournemouth" }],
+  LCB: [{ playerId: 3, reason: "Van Dijk · if the knee allows" }],
+  RCB: [{ playerId: 5, reason: "Gomez · inside on Wednesday" }],
+  RB:  [{ playerId: 9, reason: "Frimpong · started v Bournemouth" }, { playerId: 29, reason: "Araujo · if Van Dijk is fit" }],
+  LDM: [{ playerId: 20, reason: "Nyoni · scored on Wednesday" }],
+  RDM: [{ playerId: 20, reason: "Nyoni · Squawka's pick" }],
+  LAM: [{ playerId: 25, reason: "Ngumoha · 76 mins on Wednesday" }, { playerId: 30, reason: "Barcola · RotoWire starts him" }],
+  CAM: [{ playerId: 15, reason: "Szoboszlai · if Wirtz rests" }],
+  RAM: [{ playerId: 30, reason: "Barcola · back from his ban" }],
+  ST:  [{ playerId: 28, reason: "Munoz · two goals there Wednesday" }, { playerId: 31, reason: "Koumas · off the bench" }],
 };
 
 // ─── Prediction confidence & metadata ───────────────────────────────────────
 // Overall confidence chip shown above the pitch. Enriched with predictor
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
-  level: "Low",
-  generated_at: "2026-12-16T13:46:00Z",
-  reason: "Wed Dec 16, morning. Bournemouth at home tonight (Carabao Cup quarter-final, 8pm GMT). Van Dijk, Gravenberch and Endo are ruled out and Mamardashvili is confirmed; the rest is guesswork. This eleven makes seven changes from Leeds. The Football Faithful and the Evening Standard would make eight, with James McConnell, who is not on this page's squad list, in Wirtz's place.",
+  level: "Medium",
+  generated_at: "2026-12-17T09:40:00Z",
+  reason: "Thu Dec 17, morning. Tottenham at home on Saturday (Premier League, 5.30pm GMT). This is the eleven WhoScored and Statz both name, and only four of it started the 4-2 win over Bournemouth, when Iraola made seven changes; ten of it started against Leeds. Van Dijk is a major doubt (Sports Mole) and would move Araujo or Gomez if he recovers.",
 };
