@@ -1382,7 +1382,7 @@ export const STANDINGS_COMMENTARY = {
   "generatedAt": "2026-12-17T23:13:00Z",
   "overview": "Crystal Palace are bottom of this table and two matches from Wembley, and Liverpool are the team in the way. Tonight's semi-final draw also put Everton, thirteenth, against Manchester City, second. No league game has been played since Monday, so Liverpool remain fourth on twenty-six, a point behind Brighton and a point above Brentford (ESPN). A win over Tottenham on Saturday would take them to twenty-nine and at least level with City until the others play. Tottenham are six points further down, in twelfth.",
   "teams": {
-    "Arsenal": "First on thirty-four and the only one of the top four with no semi-final to fit in except Brighton.",
+    "Arsenal": "First on thirty-four and, like Brighton, one of the top four with no League Cup semi-final to fit in.",
     "Manchester City": "Second on twenty-eight. They play Everton over two legs, and in the league on 29 December (Goal).",
     "Brighton": "Third on twenty-seven, with the best goal difference in the division at plus seventeen (ESPN).",
     "Liverpool": "Fourth on twenty-six. Their next league game with Palace, on 16 January, now falls in the same week as a cup semi-final.",
@@ -2394,12 +2394,12 @@ export const SQUAD_LOAD = {
     {
       "position": "Central midfield",
       "level": "high",
-      "detail": "High. Gravenberch and Endo are out and McConnell is banned for the first leg. Nyoni is on course for four starts in eleven days, and the alternative to him or Mac Allister is each other."
+      "detail": "High. Gravenberch and Endo are out and McConnell is banned for the first leg. Nyoni is on course for four starts in eleven days (Porto, Leeds, Bournemouth and Tottenham, per RESULTS), and the alternative to him or Mac Allister is each other."
     },
     {
       "position": "Right-back",
       "level": "high",
-      "detail": "High. Gomez is every preview's choice and would be playing for the fourth time in eleven days. Frimpong is the only specialist available until Bradley returns, possibly on 2 January (Sports Mole)."
+      "detail": "High. Gomez is every preview's choice and would be playing for the fourth time in eleven days (RESULTS). Frimpong is the only specialist available until Bradley returns, possibly on 2 January (Sports Mole)."
     },
     {
       "position": "Centre-forward",
@@ -2414,7 +2414,7 @@ export const SQUAD_LOAD = {
     {
       "position": "Left-back",
       "level": "low",
-      "detail": "Low. Kerkez and Tsimikas are both fit and both in reasonable form."
+      "detail": "Low. Kerkez and Tsimikas are both fit, and Tsimikas was rated 7.6 on Wednesday (FotMob via SI)."
     }
   ],
   "sources": [

@@ -99,7 +99,7 @@ export const FORMATIONS = {
     defaultXI: {
       GK: 1, // Alisson (every Saturday preview)
       LB: 7, // Kerkez (rested v Bournemouth)
-      LCB: 29, // Araujo (inside for Van Dijk, a major doubt)
+      LCB: 29, // Araujo (inside for Van Dijk, expected out per Opta Analyst)
       RCB: 11, // Jacquet (unused v Bournemouth)
       RB: 5, // Gomez (WhoScored; Statz; Squawka)
       LCM: 15, // Szoboszlai
@@ -195,7 +195,7 @@ export const FORMATIONS = {
     defaultXI: {
       GK: 1, // Alisson (every Saturday preview)
       LB: 7, // Kerkez (rested v Bournemouth)
-      LCB: 29, // Araujo (inside for Van Dijk, a major doubt)
+      LCB: 29, // Araujo (inside for Van Dijk, expected out per Opta Analyst)
       RCB: 11, // Jacquet (unused v Bournemouth)
       RB: 5, // Gomez (WhoScored; Statz; Squawka)
       LDM: 15, // Szoboszlai

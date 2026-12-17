@@ -720,9 +720,8 @@ function FormBlock({ results }) {
         color: T.ivoryDim, lineHeight: 1.6,
         borderTop: `1px solid ${T.rule}`, paddingTop: 14,
       }}>
-        Everton 1-1 on Sunday, Szoboszlai's fifth-minute goal cancelled by Frimpong's own goal,
-        after Club Brugge 3-0 in Bruges and Manchester United 4-0 at Anfield (ESPN; Opta Analyst).
-        Three wins, a draw and a defeat across the last five in all competitions.
+        Bournemouth 4-2 in the Carabao Cup on Wednesday, after Leeds 0-0, Porto 1-2, Chelsea 0-3
+        and Sunderland 2-1 (ESPN). Two wins, a draw and two defeats across the last five in all competitions.
       </p>
     </div>
   );
