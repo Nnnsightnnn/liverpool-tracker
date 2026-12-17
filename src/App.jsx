@@ -3995,7 +3995,7 @@ export default function LiverpoolTracker() {
           <section style={{ animation: `pageTurn .55s ${T.ease} both`, padding: "72px 0", borderBottom: `1px solid ${T.rule}` }}>
             <SectionHead
               title="Lineup"
-              meta={<>Predicted XI<br />Chelsea · 5 December</>}
+              meta={<>Predicted XI<br />{NEXT_MATCH.shortName} · {new Date(NEXT_MATCH.date).toLocaleDateString("en-GB", { day: "numeric", month: "long" })}</>}
             />
             <LineupView players={PLAYERS} nextMatch={NEXT_MATCH} />
           </section>

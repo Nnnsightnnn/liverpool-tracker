@@ -94,7 +94,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 11, name: "Jérémy Jacquet", number: 23, position: "DEF", nationality: "🇫🇷 France", age: 21, appearances: 7, goals: 1, assists: 0, cleanSheets: 3, xG: 0.2, tacklesPer90: 1.6, passCompletion: 86, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Thu Dec 17, morning - Kept on the bench against Bournemouth, so he should be fresh for Tottenham; every Saturday preview read starts him.", image: "https://r2.thesportsdb.com/images/media/player/cutout/d6qx171766136993.png",
+    id: 11, name: "Jérémy Jacquet", number: 5, position: "DEF", nationality: "🇫🇷 France", age: 21, appearances: 7, goals: 1, assists: 0, cleanSheets: 3, xG: 0.2, tacklesPer90: 1.6, passCompletion: 86, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Thu Dec 17, morning - Kept on the bench against Bournemouth, so he should be fresh for Tottenham; every Saturday preview read starts him.", image: "https://r2.thesportsdb.com/images/media/player/cutout/d6qx171766136993.png",
     physical: { height: 184, weight: 76, pace: 74, acceleration: 72, sprintSpeed: 75 },
     career: [
       { years: "2019-2024", club: "Rennes Academy", fee: null, type: "youth" },
@@ -151,7 +151,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 17, name: "Wataru Endo", number: 3, position: "MID", nationality: "🇯🇵 Japan", age: 33, appearances: 14, goals: 0, assists: 1, cleanSheets: null, xG: 0.3, tacklesPer90: 3.1, passCompletion: 87, progressiveCarries: 1.2, form: 6.2, status: "injured", outSince: "2026-11-22", injuryNote: "Thu Dec 17, morning - Calf: Sports Mole lists 16 January for his return. Liverpool could let him go to help fund a January signing, it adds.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p158983.png",
+    id: 17, name: "Wataru Endo", number: 3, position: "MID", nationality: "🇯🇵 Japan", age: 33, appearances: 14, goals: 0, assists: 1, cleanSheets: null, xG: 0.3, tacklesPer90: 3.1, passCompletion: 87, progressiveCarries: 1.2, form: 6.2, status: "injured", outSince: "2026-11-22", injuryNote: "Thu Dec 17, morning - Calf: due back in training in early January (Iraola), with 16 January listed for his return to action (Sports Mole). Liverpool could let him go to help fund a January signing, it adds.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p158983.png",
     physical: { height: 178, weight: 76, pace: 60, acceleration: 58, sprintSpeed: 62 },
     career: [
       { years: "2010-2012", club: "Yokohama F. Marinos", fee: null, type: "youth" },
@@ -172,7 +172,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 5, goals: 2, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Thu Dec 17, morning - Ran through the Bournemouth defence for the fourth goal, his first at Anfield (VAVEL), and rated 8.6 (FotMob via SI). Iraola sees him as a number six.", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
+    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 21, goals: 2, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Thu Dec 17, morning - Ran through the Bournemouth defence for the fourth goal, his first at Anfield (VAVEL), and rated 8.6 (FotMob via SI). Iraola sees him as a number six.", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
     physical: { height: 178, weight: 68, pace: 74, acceleration: 76, sprintSpeed: 72 },
     career: [
       { years: "2020-2023", club: "Leicester City Academy", fee: null, type: "youth" },
@@ -259,7 +259,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 28, name: "Victor Munoz", number: 21, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 3, goals: 5, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "fit", recentPlayedDates: ["2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29"], injuryNote: "Thu Dec 17, morning - Two goals in his first start for Liverpool as a centre-forward, and rated 9.4 (FotMob via SI). Iraola says he can be an option there again.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
+    id: 28, name: "Victor Munoz", number: 23, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 20, goals: 5, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "fit", recentPlayedDates: ["2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29"], injuryNote: "Thu Dec 17, morning - Two goals in his first start for Liverpool as a centre-forward, and rated 9.4 (FotMob via SI). Iraola says he can be an option there again.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
     physical: { height: 178, weight: 71, pace: 86, acceleration: 88, sprintSpeed: 84 },
     career: [
       { years: "2018-2023", club: "Osasuna Academy", fee: null, type: "youth" },
@@ -1460,7 +1460,7 @@ export const NEWS_DIGEST = {
     {
       "title": "Van Dijk A Major Doubt For Saturday (Sports Mole, today)",
       "category": "injuries",
-      "detail": "Updated on Thursday morning. Gravenberch is definitely out, with Hull on 26 December a possible return for him and for Leoni. Bradley could be back on 2 January, and Ekitike and Endo on 16 January."
+      "detail": "Updated on Thursday morning. Gravenberch is definitely out, with Hull on 26 December a possible return for him and for Leoni. Bradley could be back on 2 January, and Ekitike and Endo on 16 January, though Iraola expects Endo in training early that month."
     },
     {
       "title": "Camara Interest Depends On A Sale (Sports Mole, today)",
@@ -1470,7 +1470,7 @@ export const NEWS_DIGEST = {
     {
       "title": "Romano: No Winter Exit For Van Dijk (Barca Universal via Yahoo Sports, today)",
       "category": "transfers",
-      "detail": "Published on Thursday morning: the captain's first choice is to renew with Liverpool, and Barcelona have made no contact, says Fabrizio Romano. His contract ends next summer, when Barcelona could become an option."
+      "detail": "Published on Thursday morning: the captain's first choice is to renew with Liverpool, and Barcelona have made no contact, says Fabrizio Romano. His contract ends next summer, when Barcelona could become an option. Ben Jacobs reported on Monday that early talks have begun (DaveOCKOP)."
     },
     {
       "title": "Three Previews, One Back Four For Tottenham (Statz, today)",
@@ -1513,6 +1513,7 @@ export const NEWS_DIGEST = {
     "Dave.sport",
     "Sky Sports",
     "Barca Universal via Yahoo Sports",
+    "DaveOCKOP",
     "Statz",
     "WhoScored",
     "Squawka",
@@ -1603,6 +1604,11 @@ export const OPPOSITION = {
     {
       "name": "Jan Paul van Hecke",
       "issue": "Virus; a minor doubt who missed Hull (Sports Mole), and De Zerbi says he can play",
+      "status": "Doubt"
+    },
+    {
+      "name": "Mathys Tel",
+      "issue": "Listed as doubtful by Squawka; not on Sports Mole's injury list",
       "status": "Doubt"
     },
     {
