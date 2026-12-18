@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Friday, and the number that matters at Liverpool this morning is a percentage: Van Dijk's knee, rated an even
-          chance, will be settled or not at half past one. Tottenham come to Anfield tomorrow at half past five with their
-          midfield mended, and fourth place rests on a single point.
+          Friday evening, and the captain is neither in nor out: Iraola calls Van Dijk's knee difficult and will not say no.
+          Tottenham arrive at Anfield tomorrow at half past five with Tonali and Van Hecke restored, and Liverpool, fourth by
+          a single point, have not scored in the league for sixteen days.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Friday</span>{" "}
-              brings the press conference and, perhaps, the answer. Virgil van Dijk has missed three games with a swollen knee,
-              and the most anyone will say this morning is that it is not thought to be serious. Tottenham, by contrast, have
-              their men back, Tonali and Van Hecke among them. There is a quieter question in midfield. Alexis Mac Allister's
-              father, who is also his agent, said on Thursday that the contract talks will take time, and some of tomorrow's
-              previews have a nineteen-year-old in his place. A world champion can wait for a contract. It is harder to wait
-              for a shirt.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
+              the captain's knee is a matter of tone. Andoni Iraola said it would be difficult for Virgil van Dijk to face
+              Tottenham, then said he did not want to say no, then said the knee was improving, and a room full of reporters
+              heard three answers in one breath. Ryan Gravenberch's case is plainer: not training, not with the group, fine in
+              shoes and sore in boots. In London, Roberto De Zerbi had only good news, Tonali and Van Hecke both available.
+              Liverpool have not scored a league goal since the second of December. Tomorrow at half past five, the cure or the
+              confirmation.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: half past one, Friday; negotiations will take time;
-              Spurs, mended in midfield; two more games; and twenty-one in a row.
-              Liverpool v Tottenham in the Premier League kicks off at 5.30pm on Saturday.
+              five dispatches from the writers who never clock off: difficult, but not no; shoes, not boots;
+              two back, one rested; no big plans; and seventeen days.
+              Liverpool v Tottenham in the Premier League kicks off at 5.30pm tomorrow.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3829,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Not serious, they say. We will see.
+        Difficult. Improving. Not definitely no.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",

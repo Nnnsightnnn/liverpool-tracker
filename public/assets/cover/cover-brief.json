@@ -3,7 +3,7 @@
   "generatedAt": "2026-10-01T12:00:00Z",
   "status": "OPEN",
   "tracker": "liverpool",
-  "leadStory": "Friday 18 December, morning: Van Dijk rated 50 per cent for Tottenham on the FPL app (The False 9), his knee not thought to be serious (Brit Brief), before Iraola's 1.30pm press conference.",
+  "leadStory": "Friday 18 December, evening: Iraola calls Van Dijk 'difficult' for Tottenham but will not rule him out, and Gravenberch is not training with the group (Liverpool FC); De Zerbi has Tonali and Van Hecke available (Football Italia).",
   "action": "generate",
   "note": "Kenny asked for a better cover than the hand-drawn SVG plates. Generate ONE image per the prompt, save it at `output`, then set COVER_IMAGE.src to it, credit 'Illustration · Antigravity', a fresh generatedAt, and set this file's status to CLOSED. Evergreen on purpose: it should still be right after the City result.",
   "currentPlate": "/assets/cover/2026-10-01-anfield-after-dark.svg",
