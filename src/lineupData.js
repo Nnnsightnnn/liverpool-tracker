@@ -99,7 +99,7 @@ export const FORMATIONS = {
     defaultXI: {
       GK: 1, // Alisson (every Saturday preview)
       LB: 7, // Kerkez (rested v Bournemouth)
-      LCB: 29, // Araujo (inside for Van Dijk, expected out per Opta Analyst)
+      LCB: 29, // Araujo (inside for Van Dijk, 50 per cent on the FPL app per The False 9)
       RCB: 11, // Jacquet (unused v Bournemouth)
       RB: 5, // Gomez (WhoScored; Statz; Squawka)
       LCM: 15, // Szoboszlai
@@ -195,7 +195,7 @@ export const FORMATIONS = {
     defaultXI: {
       GK: 1, // Alisson (every Saturday preview)
       LB: 7, // Kerkez (rested v Bournemouth)
-      LCB: 29, // Araujo (inside for Van Dijk, expected out per Opta Analyst)
+      LCB: 29, // Araujo (inside for Van Dijk, 50 per cent on the FPL app per The False 9)
       RCB: 11, // Jacquet (unused v Bournemouth)
       RB: 5, // Gomez (WhoScored; Statz; Squawka)
       LDM: 15, // Szoboszlai
@@ -658,11 +658,11 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 //   CAM Medium to Low (McConnell tipped, not in PLAYERS); RDM High to Medium (Nyoni or McConnell); ST Low to Medium (Koumas in four of six). Overall stays Low.
 // Thu Dec 17 (morning): re-pointed at Tottenham. LCB, RB Medium (both depend on Van Dijk); RDM Medium (Mac Allister or Nyoni); LAM, RAM Medium (Barcola and Ngumoha also in contention). Overall Low to Medium.
 // Thu Dec 17 (evening): RB Medium to High (Gomez in all four evening XIs); LCB Medium to High (Araujo in all four, Van Dijk expected out). RDM now Nyoni, Medium. Overall stays Medium.
-// Fri Dec 18 (morning): RB High to Medium (Brit Brief's Friday piece benches Gomez). Other levels unchanged pending Iraola's 1.30pm presser.
+// Fri Dec 18 (morning): RB High to Medium (Brit Brief's Friday piece benches Gomez); auditor fix: LCB High to Medium (Van Dijk an even chance, The False 9). Other levels unchanged pending Iraola's 1.30pm presser.
 export const SLOT_CONFIDENCE = {
   GK: "High",
   LB: "High",
-  LCB: "High",
+  LCB: "Medium",
   RCB: "High",
   RB: "Medium",
   LDM: "High",
@@ -681,7 +681,7 @@ export const SLOT_CONFIDENCE = {
 export const SLOT_RATIONALE = {
   GK: "Fri Dec 18, morning - Alisson again in every eleven read, Brit Brief's Friday piece included. High.",
   LB: "Fri Dec 18, morning - Kerkez back after his rest, in every Saturday preview read. High.",
-  LCB: "Fri Dec 18, morning - Araujo in every eleven. Van Dijk is an even chance on the FPL app (The False 9), so this waits on the 1.30pm press conference. High.",
+  LCB: "Fri Dec 18, morning - Araujo in every eleven. Van Dijk is an even chance on the FPL app (The False 9), so this waits on the 1.30pm press conference. Medium.",
   RCB: "Fri Dec 18, morning - Jacquet, named by Brit Brief among the players coming back in. High.",
   RB: "Fri Dec 18, morning - Gomez in Thursday's elevens (Sports Mole; The Standard), but Brit Brief's Friday piece benches him without naming his replacement. Medium.",
   LDM: "Fri Dec 18, morning - Szoboszlai, back from his midweek rest in every preview read. High.",

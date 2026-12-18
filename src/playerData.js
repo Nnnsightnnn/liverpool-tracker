@@ -242,7 +242,7 @@ export const PLAYERS = [
 
   // ── Late additions ────────────────────────────────────────────────────────
   {
-    id: 27, name: "Freddie Woodman", number: 28, position: "GK", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 2, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 78, progressiveCarries: 0.1, form: 7.4, status: "fit", recentPlayedDates: ["2026-04-25", "2026-05-03"], injuryNote: "Fri Dec 18, morning - Third-choice goalkeeper again for Tottenham, behind Alisson and Mamardashvili.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p155503.png",
+    id: 27, name: "Freddie Woodman", number: 28, position: "GK", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 2, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 78, progressiveCarries: 0.1, form: 7.4, status: "fit", recentPlayedDates: ["2026-04-25", "2026-05-03"], injuryNote: "Fri Dec 18, morning - Third-choice goalkeeper again for the Tottenham game, behind Alisson and Mamardashvili.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p155503.png",
     physical: { height: 188, weight: 82, pace: 47, acceleration: 45, sprintSpeed: 50 },
     career: [
       { years: "2009-2013", club: "Crystal Palace Academy", fee: null, type: "youth" },
@@ -1383,7 +1383,7 @@ export const STANDINGS_COMMENTARY = {
   "sourceUrl": "https://www.espn.com/soccer/table/_/league/eng.1",
   "matchweek": 15,
   "generatedAt": "2026-12-18T09:45:00Z",
-  "overview": "The table has not moved since Monday night, and it will start to on Saturday: Liverpool are fourth on twenty-six, a point behind Brighton and a point above Brentford (ESPN). Tottenham, their visitors at 5.30pm, are twelfth on twenty, six points worse off with the same number of games played. A Liverpool win would take them to twenty-nine and level with Manchester City until City play. Arsenal remain six clear of City at the top, and Crystal Palace, Liverpool's semi-final opponents, are still bottom.",
+  "overview": "The table has not moved since Monday night, and it will start to on Saturday: Liverpool are fourth on twenty-six, a point behind Brighton and a point above Brentford (ESPN). Tottenham, their visitors at 5.30pm, are twelfth on twenty, six points worse off with the same number of games played. A Liverpool win would take them to twenty-nine, a point above Manchester City and second until City play. Arsenal remain six clear of City at the top, and Crystal Palace, Liverpool's semi-final opponents, are still bottom.",
   "teams": {
     "Arsenal": "First on thirty-four and, like Brighton, one of the top four with no League Cup semi-final to fit in.",
     "Manchester City": "Second on twenty-eight. They play Everton over two legs, and in the league on 29 December (Goal).",
@@ -1440,7 +1440,7 @@ export const DISPATCHES = [
     "byline": "Sports Mole / Dave.sport",
     "dateline": "Anfield · 17 December",
     "category": "Race for Europe",
-    "body": "Liverpool have scored in each of their last twenty-one league meetings with Tottenham and have not lost to them at Anfield since May 2011 (Sports Mole). That record now meets a team that has not scored a league goal since 2 December. Tottenham's own problem is different: sixteen league goals from 228 shots, and 1.34 expected goals a game against a league average of 1.51 (StatsHub via Dave.sport). The forecasters are confident all the same. Sports Mole says 3-1, RotoWire 2-0 and To The Lane And Back 3-2. A win would put Liverpool on twenty-nine, at least for a night, level with City."
+    "body": "Liverpool have scored in each of their last twenty-one league meetings with Tottenham and have not lost to them at Anfield since May 2011 (Sports Mole). That record now meets a Liverpool side that has not scored a league goal since 2 December (RESULTS). Tottenham's own problem is different: sixteen league goals from 228 shots, and 1.34 expected goals a game against a league average of 1.51 (StatsHub via Dave.sport). The forecasters are confident all the same. Sports Mole says 3-1, RotoWire 2-0 and To The Lane And Back 3-2. A win would put Liverpool on twenty-nine, a point above City and second, at least until City play."
   }
 ];
 export const NEWS_DIGEST = {
@@ -1453,11 +1453,6 @@ export const NEWS_DIGEST = {
       "detail": "Published before dawn on Friday, from the FPL app. Brit Brief's 6.31am piece says the knee is not thought to be serious. The press conference is at 1.30pm (Liverpool FC)."
     },
     {
-      "title": "Six Liverpool Absentees In The Echo's Count Of Eleven (Liverpool Echo via Yahoo Sports, today)",
-      "category": "injuries",
-      "detail": "Published at 7am on Friday: Bradley, Ekitike, Leoni, Endo and Gravenberch out and Van Dijk a major doubt. Adarabioyo, Mudryk, Savio, Odobert and Simons miss out for Tottenham."
-    },
-    {
       "title": "Frimpong: 'His Communication Is Amazing' (Anfield Index, today)",
       "category": "general",
       "detail": "Published on Friday morning, after his forty-ninth Liverpool appearance. On the cup: 'Two more games and then we can potentially win it.'"
@@ -1466,6 +1461,11 @@ export const NEWS_DIGEST = {
       "title": "Stuttgart Could Sell, And Leweling Is Mentioned Again (AnfieldWatch, today)",
       "category": "transfers",
       "detail": "Reported on Friday morning, citing Florian Plettenberg: Stuttgart are considering sales that could start in January. Leweling, linked last summer, can play right-back as well as on the wing. Neither club has commented."
+    },
+    {
+      "title": "Six Liverpool Absentees In The Echo's Count Of Eleven (Liverpool Echo via Yahoo Sports, today)",
+      "category": "injuries",
+      "detail": "Published at 7am on Friday: Bradley, Ekitike, Leoni, Endo and Gravenberch out and Van Dijk a major doubt. Adarabioyo, Mudryk, Savio, Odobert and Simons miss out for Tottenham."
     },
     {
       "title": "Brit Brief Pairs Mac Allister With Nyoni (Brit Brief, today)",
@@ -1478,19 +1478,19 @@ export const NEWS_DIGEST = {
       "detail": "Iraola's explanation, repeated in Friday's team news: 'when he wears the boots, he still feels some pain.' He is training alone, with Hull on 26 December the earliest return (Sports Mole)."
     },
     {
-      "title": "Two Men Charged Over Alleged Threat To Udogie (PA via ESPN, 1d ago)",
-      "category": "general",
-      "detail": "Confirmed by the Metropolitan Police on Thursday: two men are charged with blackmail over an alleged gun threat to the Tottenham defender in September 2025, and appear at Willesden Magistrates' Court on 12 January."
-    },
-    {
       "title": "Tonali And Van Hecke Back In Spurs Training (PA via ESPN, 1d ago)",
       "category": "injuries",
       "detail": "Reported on Thursday evening, as De Zerbi promised after Hull: 'Tonali and JP can play on Saturday in Anfield' (Sports Mole). Adarabioyo's calf still rules him out."
     },
     {
-      "title": "Mac Allister's Agent Says Talks 'Will Take Time' (Sports Mole, 1d ago)",
-      "category": "transfers",
-      "detail": "Carlos Mac Allister told Al Arabiya on Thursday that there are no new developments but both sides want an agreement. The contract runs to 2028 (DaveOCKOP)."
+      "title": "Two Men Charged Over Alleged Threat To Udogie (PA via ESPN, 1d ago)",
+      "category": "general",
+      "detail": "Confirmed by the Metropolitan Police on Thursday: two men are charged with blackmail over an alleged gun threat to the Tottenham defender in September 2025, and appear at Willesden Magistrates' Court on 12 January."
+    },
+    {
+      "title": "Predictions Run From 2-0 To 3-2 (RotoWire, 1d ago)",
+      "category": "matches",
+      "detail": "RotoWire, updated on Thursday afternoon, says 2-0; To The Lane And Back, on Thursday evening, says 3-2. Both start Tonali and Van Hecke for Spurs."
     },
     {
       "title": "Twenty-One League Meetings, Twenty-One Scored In (Sports Mole, 1d ago)",
@@ -1498,9 +1498,9 @@ export const NEWS_DIGEST = {
       "detail": "Noted in Thursday's preview: Liverpool have scored in each of their last twenty-one league games against Spurs and have not lost to them at Anfield since May 2011. Sports Mole predicts 3-1."
     },
     {
-      "title": "Predictions Run From 2-0 To 3-2 (RotoWire, 1d ago)",
-      "category": "matches",
-      "detail": "RotoWire, updated on Thursday afternoon, says 2-0; To The Lane And Back, on Thursday evening, says 3-2. Both start Tonali and Van Hecke for Spurs."
+      "title": "Mac Allister's Agent Says Talks 'Will Take Time' (Sports Mole, 1d ago)",
+      "category": "transfers",
+      "detail": "Carlos Mac Allister told Al Arabiya on Thursday that there are no new developments but both sides want an agreement. The contract runs to 2028 (DaveOCKOP)."
     }
   ],
   "sources": [
@@ -2279,7 +2279,7 @@ export const FORM_TRENDS = {
 };
 export const SQUAD_LOAD = {
   "generatedAt": "2026-12-18T09:45:00Z",
-  "headline": "The morning before Tottenham, the list is the same six names and the only one in real doubt is the captain: Van Dijk is rated at 50 per cent on the FPL app (The False 9) and his knee is not thought to be serious (Brit Brief). The Liverpool Echo's count of Saturday's absentees has Bradley, Ekitike, Leoni, Endo and Gravenberch out beside him (via Yahoo Sports). Beyond Saturday, January is the crowded month: a league game and two semi-final legs against Palace, with Araujo and McConnell banned for the first.",
+  "headline": "The morning before Tottenham, the list is the same six names and the only one in real doubt is the captain: Van Dijk is rated at 50 per cent on the FPL app (The False 9) and his knee is not thought to be serious (Brit Brief). The Liverpool Echo's count of Saturday's absentees has Bradley, Ekitike, Leoni, Endo and Gravenberch out beside him (via Yahoo Sports). Beyond Saturday, January and early February are the crowded weeks: a league game and two semi-final legs against Palace, with Araujo and McConnell banned for the first.",
   "minutesNote": "Premier League minutes are not published here yet. Fifteen league games, six Champions League games and three Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated.",
   "unavailable": [
     {
@@ -2600,7 +2600,7 @@ export const SEASON_PROJECTION = {
   "points": 26,
   "pointsPerGame": 1.73,
   "projectedPoints": 66,
-  "projectedFinish": "Sixty-six points at the current pace, two short of Champions League par; fourth tonight, between Brighton and Brentford",
+  "projectedFinish": "Sixty-six points at the current pace, two short of Champions League par; fourth this morning, between Brighton and Brentford",
   "headline": "Nothing has moved since Monday: twenty-six points from fifteen games, 1.73 a game and sixty-six over a season (ESPN). Tomorrow is the first chance to change that, and a win would lift the pace to 1.81, about sixty-nine. Fifteen games is still a small sample, so read this as a pace and not a forecast.",
   "thresholds": [
     {
@@ -2679,7 +2679,7 @@ export const SEASON_PROJECTION = {
       "difficulty": "easy"
     }
   ],
-  "runInVerdict": "The three league games before New Year are Tottenham at home and then Hull and Aston Villa away, so tomorrow is the one the calendar makes easiest. Seven points from the three would make thirty-three from eighteen, a pace of about seventy. Three would leave twenty-nine and a pace near sixty-one, and Brentford, a point behind, would only need to keep drawing to pass them.",
+  "runInVerdict": "The three league games before New Year are Tottenham at home and then Hull and Aston Villa away, so tomorrow is the one the calendar makes easiest. Seven points from the three would make thirty-three from eighteen, a pace of about seventy. Three would leave twenty-nine and a pace near sixty-one, and Brentford, a point behind, would need only two wins from their three to pass them.",
   "sources": [
     "ESPN",
     "SI",
