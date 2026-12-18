@@ -376,6 +376,7 @@ export const PLAYER_EVIDENCE = {
   31: "Sub option · ahead of Chiesa",
   32: "Bench behind Kerkez",
 }
+// Fri 18 Dec (evening): currently pointed at Tottenham at home, Saturday 19 December, 5.30pm; the historical notes below are kept for the record.
 // Default formation when entering the view: the 4-2-3-1 Iraola has used in every league game,
 // now pointed at Manchester City at home on Sunday 11 October, 4.30pm at Anfield. This is no
 // longer a predicted XI assembled from previews. It is the eleven that beat Bournemouth 1-0 on 20 September, confirmed by ESPN and the BBC: Alisson in goal, Van Dijk and Jacquet at centre-back,

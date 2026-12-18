@@ -1461,21 +1461,6 @@ export const NEWS_DIGEST = {
       "detail": "Confirmed by Iraola on Friday afternoon. He last played on 28 October (Sports Mole), and the club are giving him 'more time' so that he returns free of pain (Liverpool FC)."
     },
     {
-      "title": "Four Conceded In 270 Minutes Without Van Dijk (Sports Mole, today)",
-      "category": "matches",
-      "detail": "Noted in Sports Mole's 2pm write-up on Friday: Araujo and Jacquet partnered against Leeds and Porto, Araujo and Gomez against Bournemouth."
-    },
-    {
-      "title": "De Zerbi: Tonali And Van Hecke Available (Football Italia, today)",
-      "category": "injuries",
-      "detail": "Confirmed at his Friday press conference: 'Van Hecke and Tonali are available. Tosin not, he's out injured.' Tonali missed Hull after a knock against Arsenal (To The Lane And Back)."
-    },
-    {
-      "title": "Williams-Barnett Rested With Fatigue (BBC via Yahoo Sports, today)",
-      "category": "general",
-      "detail": "De Zerbi on Friday afternoon: 'No injury but fatigued and the medical staff said not to take risk after two games in a row.' He added: 'we forget he's 18.'"
-    },
-    {
       "title": "Iraola Will Not Name Nyoni, But Praises Him (Liverpool FC, today)",
       "category": "tactics",
       "detail": "'I will not give you the team!' he said on Friday, then: 'he is even finishing games, he is having more physicality.' Sports Mole's evening eleven starts Nyoni; Squawka's starts Mac Allister."
@@ -1491,19 +1476,34 @@ export const NEWS_DIGEST = {
       "detail": "Explained on Friday: he 'decided the other day to give him the night off. He was there on the bench with us.' Isak leads the line in every evening eleven read."
     },
     {
+      "title": "Iraola: January 'Always A Tricky Market' (Liverpool FC, today)",
+      "category": "transfers",
+      "detail": "His only words on the window at Friday's press conference, two weeks before it opens, a day after Mac Allister's agent said contract talks will take time (Sports Mole)."
+    },
+    {
+      "title": "Four Conceded In 270 Minutes Without Van Dijk (Sports Mole, today)",
+      "category": "matches",
+      "detail": "Noted in Sports Mole's 2pm write-up on Friday: Araujo and Jacquet partnered against Leeds and Porto, Araujo and Gomez against Bournemouth."
+    },
+    {
       "title": "Mac Allister And Barcola Available Again (DaveOCKOP, today)",
       "category": "injuries",
       "detail": "Reported after Friday's press conference: both have served their suspensions. Barcola is still a booking from a ban (Sports Mole)."
     },
     {
+      "title": "De Zerbi: Tonali And Van Hecke Available (Football Italia, today)",
+      "category": "injuries",
+      "detail": "Confirmed at his Friday press conference: 'Van Hecke and Tonali are available. Tosin not, he's out injured.' Tonali missed Hull after a knock against Arsenal (To The Lane And Back)."
+    },
+    {
+      "title": "Williams-Barnett Rested With Fatigue (BBC via Yahoo Sports, today)",
+      "category": "general",
+      "detail": "De Zerbi on Friday afternoon: 'No injury but fatigued and the medical staff said not to take risk after two games in a row.' He added: 'we forget he's 18.'"
+    },
+    {
       "title": "De Zerbi Will Not Talk About Gakpo (Goal via 7msport, today)",
       "category": "transfers",
       "detail": "Asked on Friday about Tottenham's summer interest: 'It's not correct if I speak about a player and especially if you play against them.' On Richarlison: 'ask the sporting director'."
-    },
-    {
-      "title": "Iraola: January 'Always A Tricky Market' (Liverpool FC, today)",
-      "category": "transfers",
-      "detail": "His only words on the window at Friday's press conference, two weeks before it opens, a day after Mac Allister's agent said contract talks will take time (Sports Mole)."
     }
   ],
   "sources": [
@@ -2284,7 +2284,7 @@ export const FORM_TRENDS = {
 };
 export const SQUAD_LOAD = {
   "generatedAt": "2026-12-18T23:20:00Z",
-  "headline": "The press conference changed the tone on one name and not the list: Iraola called Van Dijk's return for Tottenham 'difficult' but would not say no, and said the knee is improving (Liverpool FC). Gravenberch is not training with the group (Liverpool FC), and Bradley, Ekitike, Leoni and Endo remain out (Sports Mole; DaveOCKOP). Mac Allister and Barcola are available after their bans (DaveOCKOP). Beyond Saturday, January brings a league game and two semi-final legs against Palace, with Araujo and McConnell banned for the first.",
+  "headline": "The press conference changed the tone on one name and not the list: Iraola called Van Dijk's return for Tottenham 'difficult' but would not say no, and said the knee is improving (Liverpool FC). Gravenberch is not training with the group (Liverpool FC), and Bradley, Ekitike, Leoni and Endo remain out (Sports Mole; DaveOCKOP). Mac Allister and Barcola are available after their bans (DaveOCKOP). Beyond Saturday, January brings the first semi-final leg and a league game against Palace, with Araujo and McConnell banned for the leg; the second is in early February.",
   "minutesNote": "Premier League minutes are not published here yet. Fifteen league games, six Champions League games and three Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated.",
   "unavailable": [
     {
@@ -2319,8 +2319,8 @@ export const SQUAD_LOAD = {
       "name": "Conor Bradley",
       "issue": "Knee (Sports Mole)",
       "expected": "Possible return Coventry, 2 January (Sports Mole)",
-      "note": "Second in the order, after Leoni. Khel Now says he is back in training.",
-      "source": "Sports Mole / Anfield Index via Yahoo Sports / Khel Now"
+      "note": "Second in the order, after Leoni, and still working towards his return (DaveOCKOP).",
+      "source": "Sports Mole / Anfield Index via Yahoo Sports / DaveOCKOP"
     },
     {
       "name": "Hugo Ekitike",
@@ -2335,7 +2335,7 @@ export const SQUAD_LOAD = {
       "name": "Alexander Isak",
       "issue": "No injury; rested",
       "status": "Starts against Tottenham in every evening eleven read",
-      "note": "Iraola on Wednesday: he 'decided the other day to give him the night off. He was there on the bench with us' (Liverpool FC).",
+      "note": "Iraola on Friday, of Wednesday's cup tie: he 'decided the other day to give him the night off. He was there on the bench with us' (Liverpool FC).",
       "source": "Liverpool FC / Sports Mole / Squawka"
     },
     {
