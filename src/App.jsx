@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Crystal Palace, over two legs, for a place at Wembley. Liverpool learned tonight that they will be at home first, in the
-          week of 11 January, against the side at the bottom of the league. Saturday comes before all that, with Tottenham at
-          Anfield at half past five, Van Dijk probably still absent, and fourth place held by a single point.
+          Friday, and the number that matters at Liverpool this morning is a percentage: Van Dijk's knee, rated an even
+          chance, will be settled or not at half past one. Tottenham come to Anfield tomorrow at half past five with their
+          midfield mended, and fourth place rests on a single point.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
-              Liverpool were drawn with Crystal Palace in the Carabao Cup semi-finals, and Everton with Manchester City, so there
-              may yet be a Merseyside final. Palace have eleven points in the league. They also won 3-0 in this competition at
-              Anfield last season, which should discourage anyone from looking up trains to London. Araujo and McConnell are
-              banned from the first leg. Before then Tottenham come on Saturday, and the question is in midfield, where Trey
-              Nyoni, nineteen, is being picked ahead of Mac Allister in most of today's previews. Iraola gives his answer, or
-              avoids giving it, at half past one on Friday.
+              <span style={{ fontStyle: "italic", color: T.red }}>Friday</span>{" "}
+              brings the press conference and, perhaps, the answer. Virgil van Dijk has missed three games with a swollen knee,
+              and the most anyone will say this morning is that it is not thought to be serious. Tottenham, by contrast, have
+              their men back, Tonali and Van Hecke among them. There is a quieter question in midfield. Alexis Mac Allister's
+              father, who is also his agent, said on Thursday that the contract talks will take time, and some of tomorrow's
+              previews have a nineteen-year-old in his place. A world champion can wait for a contract. It is harder to wait
+              for a shirt.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: Palace, at Anfield first; the teenager or the world
-              champion; thirty million, not fifty-five; Gio, then Conor, then Hugo; and two hundred and eleven goals.
+              five dispatches from the writers who never clock off: half past one, Friday; negotiations will take time;
+              Spurs, mended in midfield; two more games; and twenty-one in a row.
               Liverpool v Tottenham in the Premier League kicks off at 5.30pm on Saturday.
             </p>
           </div>
@@ -3829,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Anfield first, then Selhurst Park.
+        Not serious, they say. We will see.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
