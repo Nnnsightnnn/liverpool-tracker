@@ -1441,10 +1441,10 @@ export const DISPATCHES = [
   {
     "n": "05",
     "headline": "Third, For Now.",
-    "byline": "ESPN / Opta Analyst",
+    "byline": "ESPN",
     "dateline": "Anfield · 19 December",
     "category": "Race for Europe",
-    "body": "The table rewards a win more generously than the week did. Liverpool began Saturday fourth on twenty-six and end it third on twenty-nine, two behind Manchester City, who won 2-1 at Hull, and five behind Arsenal, who have a game in hand (ESPN). Opta Analyst offers the longer view: since the first international break only Arsenal have taken more league points, twenty-two to Liverpool's twenty. Brighton, a game in hand on twenty-seven, can climb back over them before Boxing Day, when Liverpool go to Hull, eighth, who have just lost at the Etihad."
+    "body": "The table rewards a win more generously than the week did. Liverpool began Saturday fourth on twenty-six and end it third on twenty-nine, two behind Manchester City, who won 2-1 at Hull, and five behind Arsenal, who have a game in hand (ESPN). The longer view is kinder still: twenty points from ten league games since the October international break (RESULTS). Brighton, a game in hand on twenty-seven, can climb back over them before Boxing Day, when Liverpool go to Hull, eighth, who have just lost at the Etihad."
   }
 ];
 export const NEWS_DIGEST = {
@@ -1647,32 +1647,17 @@ export const OPPOSITION = {
   "modelLine": null,
   "sources": [
     "ESPN",
-    "Opta Analyst",
-    "Sports Mole",
-    "To The Lane And Back",
-    "Inside Futbol",
-    "Khel Now",
-    "3 Added Minutes",
-    "Opta via Sports Mole",
     "VAVEL",
-    "Dave.sport",
-    "101 Great Goals",
-    "WhoScored",
-    "Squawka",
-    "SI",
-    "RotoWire",
-    "PA via ESPN",
-    "Liverpool Echo via Yahoo Sports",
-    "Football Italia",
-    "BBC via Yahoo Sports",
-    "All Out Soccer via Yahoo Sports",
-    "The False 9",
-    "Goal via 7msport",
-    "FotMob",
     "NBC Sports",
+    "FotMob",
+    "Squawka",
+    "RotoWire",
+    "Sports Mole",
+    "Dave.sport",
     "Premier League News Now",
+    "Sky Sports",
     "Evening Standard via AOL",
-    "Sky Sports"
+    "Goal via 7msport"
   ]
 };
 export const FORM_TRENDS = {
@@ -2278,7 +2263,7 @@ export const FORM_TRENDS = {
 export const SQUAD_LOAD = {
   "generatedAt": "2026-12-19T23:45:00Z",
   "headline": "The win cost Liverpool a centre-back for Boxing Day: Araujo's booking against Tottenham means 'Ronald is suspended for the next one and that is Hull away' (Goal via 7msport). Van Dijk missed a fourth game, but Iraola said he is improving and 'we will try for the game against Hull' (Evening Standard via AOL). Szoboszlai played right-back with a stomach problem (Hayters), and Gravenberch, Endo, Bradley, Leoni and Ekitike remain out. No new injury was reported from the match.",
-  "minutesNote": "Premier League minutes are not published here yet. Fifteen league games, six Champions League games and three Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated.",
+  "minutesNote": "Premier League minutes are not published here yet. Sixteen league games, six Champions League games and three Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated.",
   "unavailable": [
     {
       "name": "Ronald Araujo",
