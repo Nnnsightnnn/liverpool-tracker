@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Friday evening, and the captain is neither in nor out: Iraola calls Van Dijk's knee difficult and will not say no.
-          Tottenham arrive at Anfield tomorrow at half past five with Tonali and Van Hecke restored, and Liverpool, fourth by
-          a single point, have not scored in the league for sixteen days.
+          Saturday night, and the drought ended twice: Cody Gakpo scored either side of Maddison's equaliser, the second a
+          header seven minutes from time, and Liverpool beat Tottenham 2-1 to go third. Next comes Hull away on Boxing Day,
+          without the suspended Araujo, and perhaps with the captain back.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
-              the captain's knee is a matter of tone. Andoni Iraola said it would be difficult for Virgil van Dijk to face
-              Tottenham, then said he did not want to say no, then said the knee was improving, and a room full of reporters
-              heard three answers in one breath. Ryan Gravenberch's case is plainer: not training, not with the group, fine in
-              shoes and sore in boots. In London, Roberto De Zerbi had only good news, Tonali and Van Hecke both available.
-              Liverpool have not scored a league goal since the second of December. Tomorrow at half past five, the cure or the
-              confirmation.
+              <span style={{ fontStyle: "italic", color: T.red }}>Saturday</span>{" "}
+              belonged to the man Tottenham wanted in the summer. Cody Gakpo pounced after Mac Allister stripped Fernandes on
+              thirty-seven minutes, watched James Maddison level it ten minutes after the break, and then rose to Bradley
+              Barcola's cross on eighty-three. It was Liverpool's first league goal in seventeen days and their first league
+              win since Sunderland. Dominik Szoboszlai played it at right-back with a stomach upset, which Iraola thanked him
+              for, and Ronald Araujo collected the booking that rules him out of Hull. Third place, five points off Arsenal.
+              The knee, the manager says, is not far away.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: difficult, but not no; shoes, not boots;
-              two back, one rested; no big plans; and seventeen days.
-              Liverpool v Tottenham in the Premier League kicks off at 5.30pm tomorrow.
+              five dispatches from the writers who never clock off: Gakpo's Spurs; the right-back who wasn't;
+              the night Maddison nearly spoiled; a captain not far away; and third place.
+              Hull City v Liverpool in the Premier League kicks off at 5.30pm on Saturday 26 December.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -720,8 +720,8 @@ function FormBlock({ results }) {
         color: T.ivoryDim, lineHeight: 1.6,
         borderTop: `1px solid ${T.rule}`, paddingTop: 14,
       }}>
-        Bournemouth 4-2 in the Carabao Cup on Wednesday, after Leeds 0-0, Porto 1-2, Chelsea 0-3
-        and Sunderland 2-1 (ESPN). Two wins, a draw and two defeats across the last five in all competitions.
+        Tottenham 2-1 at Anfield on Saturday, after Bournemouth 4-2 in the Carabao Cup, Leeds 0-0, Porto 1-2
+        and Chelsea 0-3 (ESPN). Two wins, a draw and two defeats across the last five in all competitions.
       </p>
     </div>
   );
@@ -3829,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Difficult. Improving. Not definitely no.
+        Spurs wanted him. Spurs got him.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
