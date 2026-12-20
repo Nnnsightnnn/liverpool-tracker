@@ -1487,7 +1487,7 @@ export const NEWS_DIGEST = {
     {
       "title": "Van Dijk Could Return At Hull, Sports Mole Says (LiveScore, today)",
       "category": "injuries",
-      "detail": "Sunday's digest relays Sports Mole: the captain 'could return against Hull', a timely boost with Araujo suspended. The False 9 frames Saturday as extra rest: 'he's improving which is the best news.'"
+      "detail": "In Sunday's digest (Sports Mole via LiveScore): the captain 'could return against Hull', a timely boost with Araujo suspended. The False 9 frames Saturday as extra rest: 'he's improving which is the best news.'"
     },
     {
       "title": "Redknapp: Barcola 'Needs To Learn' (CaughtOffside via LiveScore, today)",
@@ -1521,6 +1521,7 @@ export const NEWS_DIGEST = {
     "ESPN",
     "LiveScore",
     "CaughtOffside via LiveScore",
+    "Sports Mole via LiveScore",
     "TEAMtalk"
   ]
 };
@@ -1648,7 +1649,7 @@ export const OPPOSITION = {
       "note": "A home draw, the only points dropped in their five games before City (FotMob)."
     }
   ],
-  "liverpoolAngle": "The centre-back count is where this fixture is decided before it starts. Araujo is suspended (Goal via 7msport), Van Dijk is 'improving' but unnamed (The False 9), and Leoni has only just completed ninety minutes for the under-21s (Liverpool FC), so Jacquet and Gomez are the likely pair against a side that scored four shots on target from 20 per cent of the ball at City (VAVEL). Going forward the problem is different: Gakpo's goals came 'in the quick transition moments' (Evening Standard via AOL), and Hull defend in a five and concede little space. Liverpool have conceded five in the four games without their captain (RESULTS).",
+  "liverpoolAngle": "The centre-back count is where this fixture is decided before it starts. Araujo is suspended (Goal via 7msport), Van Dijk is 'improving' but unnamed (The False 9), and Leoni has only just completed ninety minutes for the under-21s (Liverpool FC), so Jacquet and Gomez are the likely pair against a side that scored four shots on target from 20 per cent of the ball at City (VAVEL). Going forward the problem is different: Gakpo's goals came 'in the quick transition moments' (Evening Standard via AOL), and Hull defend in a five and concede little space. Liverpool have conceded five in the four games without their captain, in all competitions (RESULTS).",
   "modelLine": null,
   "sources": [
     "ESPN",
@@ -1671,7 +1672,7 @@ export const FORM_TRENDS = {
   "generatedAt": "2026-12-20T09:45:00Z",
   "competition": "PL",
   "played": 16,
-  "headline": "Alexander Isak has now gone six matches without a goal (The False 9), and that is the finishing problem in a single name: twenty-three league goals from 27.94 expected on this page's cards, with Iraola counting three clear chances for Isak against Tottenham alone (Anfield Index). The Spurs card, 1.67 expected goals to 1.47 (SI, FotMob data), was a narrow edge rather than control, and Iraola called the game 'quite open, especially in the second half' (Anfield Index). Behind the ball the trend holds: five conceded in the four games Van Dijk has missed (RESULTS).",
+  "headline": "Alexander Isak has now gone six matches without a goal (The False 9), and that is the finishing problem in a single name: twenty-three league goals from 27.94 expected on this page's cards, with Iraola counting three clear chances for Isak against Tottenham alone (Anfield Index). The Spurs card, 1.67 expected goals to 1.47 (SI, FotMob data), was a narrow edge rather than control, and Iraola called the game 'quite open, especially in the second half' (Anfield Index). Behind the ball the trend holds: five conceded in the four games, across three competitions, that Van Dijk has missed (RESULTS).",
   "diagnosis": [
     {
       "label": "Transitions as the plan",
