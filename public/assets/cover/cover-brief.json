@@ -3,7 +3,7 @@
   "generatedAt": "2026-10-01T12:00:00Z",
   "status": "OPEN",
   "tracker": "liverpool",
-  "leadStory": "Saturday 19 December, evening: Liverpool 2-1 Tottenham at Anfield, Cody Gakpo scoring on 37 and 83 minutes either side of Maddison's equaliser, and Liverpool go third (Sky Sports; ESPN). Araujo is suspended for Hull on Boxing Day (Goal via 7msport).",
+  "leadStory": "Sunday 20 December, morning: Giovanni Leoni played ninety minutes for Liverpool's under-21s against Aston Villa on Saturday, his longest game since his ACL injury (Liverpool FC; RotoWire), with Araujo suspended for Hull on Boxing Day (Goal via 7msport).",
   "action": "generate",
   "note": "Kenny asked for a better cover than the hand-drawn SVG plates. Generate ONE image per the prompt, save it at `output`, then set COVER_IMAGE.src to it, credit 'Illustration · Antigravity', a fresh generatedAt, and set this file's status to CLOSED. Evergreen on purpose: it should still be right after the City result.",
   "currentPlate": "/assets/cover/2026-10-01-anfield-after-dark.svg",

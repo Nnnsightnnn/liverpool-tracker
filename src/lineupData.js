@@ -353,34 +353,35 @@ export const FORMATIONS = {
 // Fri Dec 18 (morning): all 27 refreshed for The False 9's and Brit Brief's Friday-morning pieces, the Liverpool Echo's absentee count and the Mac Allister contract update (Sports Mole).
 // Fri Dec 18 (evening): all 27 refreshed for Iraola's 1.30pm press conference (Liverpool FC; Sports Mole; DaveOCKOP), De Zerbi's team news and Sports Mole's evening XI.
 // Sat Dec 19 (evening): all 27 refreshed after Liverpool 2-1 Tottenham (Sky Sports; SI/FotMob ratings; VAVEL; Hayters; Evening Standard via AOL); re-pointed at Hull, PL, Sat 26 Dec.
+// Sun Dec 20 (morning): all 27 refreshed for Leoni's U21 ninety minutes (Liverpool FC; RotoWire), The False 9's Sunday round-up, Iraola via Anfield Index and the LiveScore digest.
 export const PLAYER_EVIDENCE = {
-  1:  "Started v Spurs · booked late",
-  2:  "Unused v Spurs · cup keeper",
-  3:  "Knee · to be 'tried' for Hull",
-  5:  "On late v Spurs · inside at Hull",
-  7:  "Started v Spurs · 7.4 FotMob",
+  1:  "Likely at the MKM · 7.0 v Spurs",
+  2:  "Palace semi first leg, 12 Jan",
+  3:  "Knee · 'improving', unnamed",
+  5:  "Jacquet's partner at Hull",
+  7:  "Norton-Cuffy his Hull duel",
   8:  "Knee · Coventry possible",
-  9:  "Off the bench · hit the bar",
-  10: "Knee · not yet near fitness",
-  11: "Started v Spurs · booked",
+  9:  "RB if Szoboszlai not well",
+  10: "90 mins for U21s · new year",
+  11: "Fit and unbanned · Hull CB",
   12: "Levante loan",
-  13: "Won ball for opener · 7.4",
-  14: "Heel · no return date",
-  15: "RB while unwell · 7.2 FotMob",
-  17: "Soleus · early January",
-  18: "Assist v Spurs · 8.3 FotMob",
-  20: "Started v Spurs · 7.3 FotMob",
-  22: "Two goals v Spurs · 9.2",
-  23: "Three chances, no goal · 6.8",
+  13: "Won the ball for the opener",
+  14: "Heel · no date given",
+  15: "Stomach bug · RB or midfield",
+  17: "Soleus · start of January",
+  18: "Six open-play assists",
+  20: "41.4 opp-half passes per 90",
+  22: "'Recovered that form again'",
+  23: "Six games without a goal",
   24: "Achilles · 16 Jan possible",
-  25: "On late v Spurs",
+  25: "Left-side rotation option",
   26: "Unused v Spurs",
   27: "Third in line",
-  28: "On for Isak v Spurs · 6.3",
-  29: "Suspended for Hull",
-  30: "Assist for winner · 7.7",
-  31: "Unused v Spurs",
-  32: "Unused · cover inside at Hull",
+  28: "Option if Isak rotated",
+  29: "Banned for Hull",
+  30: "The winner's cross · 7.7",
+  31: "Hull loanee last season",
+  32: "Emergency cover inside",
 }
 // Sat 19 Dec (evening): currently pointed at Hull away, Saturday 26 December (Boxing Day), 5.30pm; the historical notes below are kept for the record.
 // Default formation when entering the view: the 4-2-3-1 Iraola has used in every league game,
@@ -673,6 +674,7 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 // Fri Dec 18 (evening): RB Medium to High (Gomez in Sports Mole's evening, Squawka's and The False 9's elevens). LCB stays Medium (Van Dijk 'difficult' but not ruled out, Liverpool FC). RDM stays Medium (Squawka starts Mac Allister).
 // Sat Dec 19 (evening): re-pointed at Hull away after Liverpool 2-1 Tottenham; no preview yet. LCB Medium to Low (Gomez for the suspended Araujo, or Van Dijk if he passes the 'try'); RB High to Low (Szoboszlai or Frimpong);
 //   LDM High to Medium (Mac Allister); LAM Medium to High (Gakpo's two goals); RAM stays Medium (Barcola or Munoz).
+// Sun Dec 20 (morning): no level change; no Hull preview yet. Van Dijk 'improving' (The False 9), Leoni back to ninety minutes for the U21s (Liverpool FC).
 export const SLOT_CONFIDENCE = {
   GK: "High",
   LB: "High",
@@ -693,17 +695,17 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, was the target then; since Sat 19 Dec (evening) it is Hull away, Saturday 26 December, 5.30pm.
 export const SLOT_RATIONALE = {
-  GK: "Sat Dec 19, evening - Alisson started the 2-1 win over Tottenham and was rated 7.0 by FotMob. High.",
-  LB: "Sat Dec 19, evening - Kerkez kept Kudus quiet on Saturday, 7.4 (SI). High.",
-  LCB: "Sat Dec 19, evening - Gomez, because Araujo is suspended for Hull (Goal via 7msport); Van Dijk takes the place if he passes Iraola's 'try' (Evening Standard via AOL). Low.",
-  RCB: "Sat Dec 19, evening - Jacquet, the one senior centre-back certain to be available at Hull. High.",
-  RB: "Sat Dec 19, evening - Szoboszlai played there unwell against Tottenham (Hayters); Frimpong, who replaced him, is the natural alternative. Low.",
-  LDM: "Sat Dec 19, evening - Mac Allister, back in the league side on Saturday and involved in the first goal (SI). Medium.",
-  RDM: "Sat Dec 19, evening - Nyoni, 'cool and calm' against Tottenham (SI), though Szoboszlai could return here. Medium.",
-  LAM: "Sat Dec 19, evening - Gakpo, two goals and a 9.2 against Tottenham (SI). High.",
-  CAM: "Sat Dec 19, evening - Wirtz, who laid on the opener and was rated 8.3 (SI). High.",
-  RAM: "Sat Dec 19, evening - Barcola, who crossed for the winner (Sky Sports); Munoz the alternative. Medium.",
-  ST: "Sat Dec 19, evening - Isak, three chances without a goal on Saturday by Iraola's count (Goal via 7msport), and still the first choice. High.",
+  GK: "Sun Dec 20, morning - Alisson, with no rival for the shirt in the league; Hull had four shots on target from 20 per cent of the ball at City (VAVEL). High.",
+  LB: "Sun Dec 20, morning - Kerkez, likely up against Norton-Cuffy, Hull's right wing-back at the Etihad (VAVEL). High.",
+  LCB: "Sun Dec 20, morning - Gomez while Araujo serves his ban (Goal via 7msport); Van Dijk is 'improving' (The False 9) and would take the place if named. Leoni only back to U21 ninety minutes (Liverpool FC). Low.",
+  RCB: "Sun Dec 20, morning - Jacquet, fit, unbanned and rated 7.4 against Spurs (SI). High.",
+  RB: "Sun Dec 20, morning - Szoboszlai if the stomach problem has cleared (Anfield Index); Frimpong if not, or if Szoboszlai is needed in midfield. Low.",
+  LDM: "Sun Dec 20, morning - Mac Allister, whose tackle began the opener on Saturday (SI). Medium.",
+  RDM: "Sun Dec 20, morning - Nyoni, top of the league's midfielders for passes in the opposition half (BBC Sport via The False 9), though Iraola worries about overplaying him. Medium.",
+  LAM: "Sun Dec 20, morning - Gakpo, who has 'recovered that form again' in Iraola's words (Anfield Index). High.",
+  CAM: "Sun Dec 20, morning - Wirtz, the league's leader for open-play assists (Opta Analyst). High.",
+  RAM: "Sun Dec 20, morning - Barcola, who made the winner but drew Redknapp's 'needs to learn' (CaughtOffside via LiveScore); Munoz the alternative. Medium.",
+  ST: "Sun Dec 20, morning - Isak, six matches without a goal (The False 9) but three clear chances on Saturday by Iraola's count (Anfield Index). High.",
 }
 
 
@@ -730,6 +732,6 @@ export const ALTERNATIVES = {
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
   level: "Low",
-  generated_at: "2026-12-19T23:45:00Z",
-  reason: "Sat Dec 19, evening. Hull away on Boxing Day (Premier League, 5.30pm GMT), after Liverpool 2-1 Tottenham. No preview yet, so this is the eleven that started on Saturday with one forced change: Gomez inside for Araujo, who is suspended (Goal via 7msport). Van Dijk will be 'tried' for Hull (Evening Standard via AOL), and Szoboszlai played right-back while unwell (Hayters), so both the back line and the midfield could move.",
+  generated_at: "2026-12-20T09:45:00Z",
+  reason: "Sun Dec 20, morning. Hull away on Boxing Day (Premier League, 5.30pm GMT). Still no preview, so no personnel change from Saturday night: the eleven that beat Tottenham with Gomez inside for the suspended Araujo (Goal via 7msport). Van Dijk is 'improving' (The False 9) and Sports Mole thinks he could return; Leoni's ninety minutes for the U21s (Liverpool FC) come too early to matter for this one.",
 };

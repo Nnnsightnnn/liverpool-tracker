@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Saturday night, and the drought ended twice: Cody Gakpo scored either side of Maddison's equaliser, the second a
-          header seven minutes from time, and Liverpool beat Tottenham 2-1 to go third. Next comes Hull away on Boxing Day,
-          without the suspended Araujo, and perhaps with the captain back.
+          Sunday morning, six days before Hull, and the most useful news came from Kirkby: Giovanni Leoni played a full
+          ninety minutes for the under-21s, his longest game since the knee. Liverpool are third on twenty-nine after
+          beating Tottenham, Araujo is banned for Boxing Day, and the week will be spent counting centre-backs.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Saturday</span>{" "}
-              belonged to the man Tottenham wanted in the summer. Cody Gakpo pounced after Mac Allister stripped Fernandes on
-              thirty-seven minutes, watched James Maddison level it ten minutes after the break, and then rose to Bradley
-              Barcola's cross on eighty-three. It was Liverpool's first league goal in seventeen days and their first league
-              win since Sunderland. Dominik Szoboszlai played it at right-back with a stomach upset, which Iraola thanked him
-              for, and Ronald Araujo collected the booking that rules him out of Hull. Third place, five points off Arsenal.
-              The knee, the manager says, is not far away.
+              <span style={{ fontStyle: "italic", color: T.red }}>Sunday</span>{" "}
+              begins at the Academy rather than Anfield. On Saturday afternoon, a few hours before Gakpo beat Tottenham,
+              Giovanni Leoni played all ninety minutes at left centre-back for the under-21s against Aston Villa, fifteen
+              months after tearing his ACL; they lost to a penalty in stoppage time. He will not start at Hull, and the
+              reporting points to the new year, but the arithmetic has begun to shift: Araujo is suspended, Van Dijk is
+              improving, Jacquet and Gomez are the pair for now. Roberto De Zerbi spent the night insisting on a clear, very
+              clear penalty. Iraola spent it saying Liverpool had the clearest chances. Both can be true, and only one of them
+              is on the table.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: Gakpo's Spurs; the right-back who wasn't;
-              the night Maddison nearly spoiled; a captain not far away; and third place.
+              five dispatches from the writers who never clock off: Leoni's ninety minutes; Iraola's deserved win;
+              De Zerbi's penalty; the teenager who plays forward; and a Sunday spent watching the table.
               Hull City v Liverpool in the Premier League kicks off at 5.30pm on Saturday 26 December.
             </p>
           </div>
@@ -3829,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Spurs wanted him. Spurs got him.
+        Ninety minutes, then the new year.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",

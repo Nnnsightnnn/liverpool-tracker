@@ -1,4 +1,4 @@
-// ─── Liverpool FC Player Data (2026-27 Season · Updated 19 December 2026 (evening)) ──────
+// ─── Liverpool FC Player Data (2026-27 Season · Updated 20 December 2026 (morning)) ──────
 // Extracted from App.jsx — single source of truth for player, news, and RSS data
 
 // Statuses: "fit" | "injured" | "doubtful" | "recovering"
@@ -14,7 +14,7 @@
 export const PLAYERS = [
   // ── Goalkeepers ───────────────────────────────────────────────────────────
   {
-    id: 1, name: "Alisson Becker", number: 1, position: "GK", nationality: "🇧🇷 Brazil", age: 34, appearances: 33, goals: 0, assists: 0, cleanSheets: 10, xG: 0, tacklesPer90: 0, passCompletion: 82, progressiveCarries: 0.2, form: 6.5, status: "fit", injuryNote: "Sat Dec 19, evening - Booked late on and rated 7.0 by FotMob in the 2-1 win over Tottenham; could not stop Maddison's equaliser (SI). Expected in goal at Hull.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8amq961757087569.png",
+    id: 1, name: "Alisson Becker", number: 1, position: "GK", nationality: "🇧🇷 Brazil", age: 34, appearances: 33, goals: 0, assists: 0, cleanSheets: 10, xG: 0, tacklesPer90: 0, passCompletion: 82, progressiveCarries: 0.2, form: 6.5, status: "fit", injuryNote: "Sun Dec 20, morning - The likely Boxing Day starter at the MKM, where Hull turned 20 per cent of the ball into four shots on target at City (VAVEL). Rated 7.0 against Spurs (SI).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8amq961757087569.png",
     physical: { height: 191, weight: 91, pace: 48, acceleration: 45, sprintSpeed: 50 },
     career: [
       { years: "2008-2013", club: "Internacional", fee: null, type: "youth" },
@@ -24,7 +24,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 2, name: "Giorgi Mamardashvili", number: 25, position: "GK", nationality: "🇬🇪 Georgia", age: 26, appearances: 19, goals: 0, assists: 0, cleanSheets: 5, xG: 0, tacklesPer90: 0, passCompletion: 76, progressiveCarries: 0.1, form: 6.2, status: "fit", injuryNote: "Sat Dec 19, evening - An unused substitute against Tottenham (VAVEL). His next start is likely the Palace cup tie in January.", image: "https://r2.thesportsdb.com/images/media/player/cutout/3yoja81757088527.png",
+    id: 2, name: "Giorgi Mamardashvili", number: 25, position: "GK", nationality: "🇬🇪 Georgia", age: 26, appearances: 19, goals: 0, assists: 0, cleanSheets: 5, xG: 0, tacklesPer90: 0, passCompletion: 76, progressiveCarries: 0.1, form: 6.2, status: "fit", injuryNote: "Sun Dec 20, morning - The Palace semi-final first leg on Tuesday 12 January (The False 9) is his likeliest next start; unused against Tottenham (VAVEL).", image: "https://r2.thesportsdb.com/images/media/player/cutout/3yoja81757088527.png",
     physical: { height: 197, weight: 93, pace: 42, acceleration: 40, sprintSpeed: 44 },
     career: [
       { years: "2017-2021", club: "Dinamo Tbilisi", fee: null, type: "youth" },
@@ -36,7 +36,7 @@ export const PLAYERS = [
 
   // ── Defenders ─────────────────────────────────────────────────────────────
   {
-    id: 3, name: "Virgil van Dijk", number: 4, position: "DEF", nationality: "🇳🇱 Netherlands", age: 35, appearances: 43, goals: 6, assists: 1, cleanSheets: 11, xG: 3.2, tacklesPer90: 1.2, passCompletion: 92, progressiveCarries: 0.8, form: 7.4, status: "injured", outSince: "2026-12-09", injuryNote: "Sat Dec 19, evening - Knee: missed a fourth game, Tottenham. Iraola afterwards: 'I think he's not far away' and 'we will try for the game against Hull' (Evening Standard via AOL). Status stays injured until he is named.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p97032.png",
+    id: 3, name: "Virgil van Dijk", number: 4, position: "DEF", nationality: "🇳🇱 Netherlands", age: 35, appearances: 43, goals: 6, assists: 1, cleanSheets: 11, xG: 3.2, tacklesPer90: 1.2, passCompletion: 92, progressiveCarries: 0.8, form: 7.4, status: "injured", outSince: "2026-12-09", injuryNote: "Sun Dec 20, morning - Knee: The False 9 frames Saturday as extra rest, Iraola saying 'he's improving which is the best news'; Sports Mole's Sunday line is that he could return at Hull. Status stays injured until he is named.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p97032.png",
     physical: { height: 193, weight: 92, pace: 72, acceleration: 68, sprintSpeed: 75 },
     career: [
       { years: "2011-2013", club: "Groningen", fee: null, type: "youth" },
@@ -46,7 +46,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 5, name: "Joe Gomez", number: 2, position: "DEF", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 20, goals: 0, assists: 1, cleanSheets: 5, xG: 0.2, tacklesPer90: 1.3, passCompletion: 88, progressiveCarries: 1.5, form: 5.9, status: "fit", injuryNote: "Sat Dec 19, evening - On for Barcola late in the 2-1 win (VAVEL). With Araujo suspended for Hull (Evening Standard via AOL), he is the likeliest partner for Jacquet; Iraola credited him in the Van Dijk answer (Goal via 7msport).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p171287.png",
+    id: 5, name: "Joe Gomez", number: 2, position: "DEF", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 20, goals: 0, assists: 1, cleanSheets: 5, xG: 0.2, tacklesPer90: 1.3, passCompletion: 88, progressiveCarries: 1.5, form: 5.9, status: "fit", injuryNote: "Sun Dec 20, morning - The fit senior partner for Jacquet at Hull with Araujo banned (Goal via 7msport), unless Van Dijk passes his test; Leoni is only back to ninety minutes with the U21s (Liverpool FC).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p171287.png",
     physical: { height: 188, weight: 80, pace: 76, acceleration: 78, sprintSpeed: 74 },
     career: [
       { years: "2012-2015", club: "Charlton Athletic", fee: null, type: "youth" },
@@ -54,7 +54,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 7, name: "Milos Kerkez", number: 6, position: "DEF", nationality: "🇭🇺 Hungary", age: 22, appearances: 39, goals: 2, assists: 2, cleanSheets: 7, xG: 0.4, tacklesPer90: 2.0, passCompletion: 80, progressiveCarries: 4.8, form: 6.8, status: "fit", injuryNote: "Sat Dec 19, evening - Booked after 35 minutes against Tottenham but rated 7.4 by FotMob for handling Kudus (SI). Left-back again at Hull.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p544877.png",
+    id: 7, name: "Milos Kerkez", number: 6, position: "DEF", nationality: "🇭🇺 Hungary", age: 22, appearances: 39, goals: 2, assists: 2, cleanSheets: 7, xG: 0.4, tacklesPer90: 2.0, passCompletion: 80, progressiveCarries: 4.8, form: 6.8, status: "fit", injuryNote: "Sun Dec 20, morning - Hull's right wing-back at City was Norton-Cuffy (VAVEL), his likely direct opponent on Boxing Day. A 7.4 against Kudus on Saturday (SI).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p544877.png",
     physical: { height: 185, weight: 78, pace: 82, acceleration: 84, sprintSpeed: 80 },
     career: [
       { years: "2018-2021", club: "Györ", fee: null, type: "youth" },
@@ -65,7 +65,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 8, name: "Conor Bradley", number: 12, position: "DEF", nationality: "🇬🇧 N. Ireland", age: 23, appearances: 16, goals: 0, assists: 2, cleanSheets: 4, xG: 0.8, tacklesPer90: 2.6, passCompletion: 84, progressiveCarries: 5.1, form: 7.3, status: "injured", outSince: "2026-01-09", injuryNote: "Sat Dec 19, evening - Knee: no part of Saturday's squad. Sports Mole's possible return date remains Coventry, 2 January.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p492777.png",
+    id: 8, name: "Conor Bradley", number: 12, position: "DEF", nationality: "🇬🇧 N. Ireland", age: 23, appearances: 16, goals: 0, assists: 2, cleanSheets: 4, xG: 0.8, tacklesPer90: 2.6, passCompletion: 84, progressiveCarries: 5.1, form: 7.3, status: "injured", outSince: "2026-01-09", injuryNote: "Sun Dec 20, morning - Knee: no update over the weekend; Sports Mole's possible return remains Coventry, 2 January.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p492777.png",
     physical: { height: 180, weight: 72, pace: 83, acceleration: 85, sprintSpeed: 82 },
     career: [
       { years: "2019-2022", club: "Liverpool Academy", fee: null, type: "youth" },
@@ -74,7 +74,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 9, name: "Jeremie Frimpong", number: 30, position: "DEF", nationality: "🇳🇱 Netherlands", age: 25, appearances: 36, goals: 2, assists: 6, cleanSheets: 7, xG: 0.9, tacklesPer90: 2.2, passCompletion: 83, progressiveCarries: 3.8, form: 6.4, status: "fit", injuryNote: "Sat Dec 19, evening - Came on for Szoboszlai in the 2-1 win and hit the crossbar (SI). The fit specialist right-back for Hull if Szoboszlai returns to midfield.", image: "https://r2.thesportsdb.com/images/media/player/cutout/ehf7fi1757088020.png",
+    id: 9, name: "Jeremie Frimpong", number: 30, position: "DEF", nationality: "🇳🇱 Netherlands", age: 25, appearances: 36, goals: 2, assists: 6, cleanSheets: 7, xG: 0.9, tacklesPer90: 2.2, passCompletion: 83, progressiveCarries: 3.8, form: 6.4, status: "fit", injuryNote: "Sun Dec 20, morning - If Szoboszlai's stomach problem lingers, or he goes back to midfield, the right-back shirt at Hull is his; he hit the bar off the bench on Saturday (SI).", image: "https://r2.thesportsdb.com/images/media/player/cutout/ehf7fi1757088020.png",
     physical: { height: 171, weight: 66, pace: 91, acceleration: 93, sprintSpeed: 89 },
     career: [
       { years: "2017-2019", club: "Manchester City Academy", fee: null, type: "youth" },
@@ -84,7 +84,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 10, name: "Giovanni Leoni", number: 15, position: "DEF", nationality: "🇮🇹 Italy", age: 19, appearances: 1, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 0, status: "injured", outSince: "2025-09-23", injuryNote: "Sat Dec 19, evening - Knee: absent again on Saturday. Sports Mole had pencilled in Hull on 26 December as a possible return; no update since the match.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8aws9t1766829004.png",
+    id: 10, name: "Giovanni Leoni", number: 15, position: "DEF", nationality: "🇮🇹 Italy", age: 19, appearances: 1, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 0, status: "injured", outSince: "2025-09-23", injuryNote: "Sun Dec 20, morning - Knee (ACL): ninety minutes at left centre-back for the U21s in Saturday's 1-0 Premier League 2 defeat to Aston Villa, after 45 and 60 in recent weeks (Liverpool FC). RotoWire: he 'could be ready to join the first-team picture early in the new year.'", image: "https://r2.thesportsdb.com/images/media/player/cutout/8aws9t1766829004.png",
     physical: { height: 190, weight: 82, pace: 70, acceleration: 68, sprintSpeed: 72 },
     career: [
       { years: "2020-2023", club: "Padova", fee: null, type: "youth" },
@@ -94,7 +94,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 11, name: "Jérémy Jacquet", number: 5, position: "DEF", nationality: "🇫🇷 France", age: 21, appearances: 8, goals: 1, assists: 0, cleanSheets: 3, xG: 0.2, tacklesPer90: 1.6, passCompletion: 86, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Sat Dec 19, evening - Started beside Araujo, booked, and rated 7.4 by FotMob in the 2-1 win (SI). The one senior centre-back certain to start at Hull.", image: "https://r2.thesportsdb.com/images/media/player/cutout/d6qx171766136993.png",
+    id: 11, name: "Jérémy Jacquet", number: 5, position: "DEF", nationality: "🇫🇷 France", age: 21, appearances: 8, goals: 1, assists: 0, cleanSheets: 3, xG: 0.2, tacklesPer90: 1.6, passCompletion: 86, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Sun Dec 20, morning - The one senior centre-back both fit and unsuspended for Hull with no question attached; booked and rated 7.4 against Spurs (SI).", image: "https://r2.thesportsdb.com/images/media/player/cutout/d6qx171766136993.png",
     physical: { height: 184, weight: 76, pace: 74, acceleration: 72, sprintSpeed: 75 },
     career: [
       { years: "2019-2024", club: "Rennes Academy", fee: null, type: "youth" },
@@ -103,7 +103,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 12, name: "Ifeanyi Ndukwe", number: 53, position: "DEF", nationality: "🇳🇬 Nigeria", age: 19, appearances: 2, goals: 0, assists: 0, cleanSheets: 1, xG: 0, tacklesPer90: 1.2, passCompletion: 82, progressiveCarries: 0.8, form: 6.3, status: "fit", injuryNote: "Sat Dec 19, evening - On loan at Levante; no part of the Tottenham squad.", image: "https://r2.thesportsdb.com/images/media/player/cutout/iagott1769030864.png",
+    id: 12, name: "Ifeanyi Ndukwe", number: 53, position: "DEF", nationality: "🇳🇬 Nigeria", age: 19, appearances: 2, goals: 0, assists: 0, cleanSheets: 1, xG: 0, tacklesPer90: 1.2, passCompletion: 82, progressiveCarries: 0.8, form: 6.3, status: "fit", injuryNote: "Sun Dec 20, morning - Still on loan at Levante; not part of the Boxing Day picture.", image: "https://r2.thesportsdb.com/images/media/player/cutout/iagott1769030864.png",
     physical: { height: 186, weight: 78, pace: 72, acceleration: 70, sprintSpeed: 73 },
     career: [
       { years: "2021-2025", club: "Liverpool Academy", fee: null, type: "youth" },
@@ -111,7 +111,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 32, name: "Kostas Tsimikas", number: 21, position: "DEF", nationality: "🇬🇷 Greece", age: 30, appearances: 6, goals: 0, assists: 3, cleanSheets: 1, xG: 0.2, tacklesPer90: 1.7, passCompletion: 79, progressiveCarries: 3.1, form: 5.8, status: "fit", injuryNote: "Sat Dec 19, evening - An unused substitute against Tottenham (VAVEL). Kerkez kept the shirt.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p214285.png",
+    id: 32, name: "Kostas Tsimikas", number: 21, position: "DEF", nationality: "🇬🇷 Greece", age: 30, appearances: 6, goals: 0, assists: 3, cleanSheets: 1, xG: 0.2, tacklesPer90: 1.7, passCompletion: 79, progressiveCarries: 3.1, form: 5.8, status: "fit", injuryNote: "Sun Dec 20, morning - Cover at left-back and the emergency option inside if the centre-back count drops again; unused on Saturday (VAVEL).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p214285.png",
     physical: { height: 178, weight: 76, pace: 79, acceleration: 80, sprintSpeed: 78 },
     career: [
       { years: "2017-2020", club: "Olympiacos", fee: null, type: "senior" },
@@ -122,7 +122,7 @@ export const PLAYERS = [
 
   // ── Midfielders ───────────────────────────────────────────────────────────
   {
-    id: 13, name: "Alexis Mac Allister", number: 10, position: "MID", nationality: "🇦🇷 Argentina", age: 27, appearances: 42, goals: 2, assists: 4, cleanSheets: null, xG: 1.9, tacklesPer90: 1.9, passCompletion: 90, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Sat Dec 19, evening - Started beside Nyoni and dispossessed Fernandes in the move for Gakpo's opener; 7.4 from FotMob (SI). First league start since his ban.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243016.png",
+    id: 13, name: "Alexis Mac Allister", number: 10, position: "MID", nationality: "🇦🇷 Argentina", age: 27, appearances: 42, goals: 2, assists: 4, cleanSheets: null, xG: 1.9, tacklesPer90: 1.9, passCompletion: 90, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Sun Dec 20, morning - Back from his ban with the tackle on Fernandes that began the opener (SI); his contract runs to 2028 (Sports Mole).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243016.png",
     physical: { height: 174, weight: 72, pace: 68, acceleration: 70, sprintSpeed: 66 },
     career: [
       { years: "2013-2019", club: "Argentinos Juniors", fee: null, type: "youth" },
@@ -131,7 +131,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 14, name: "Ryan Gravenberch", number: 38, position: "MID", nationality: "🇳🇱 Netherlands", age: 24, appearances: 41, goals: 6, assists: 5, cleanSheets: null, xG: 3.1, tacklesPer90: 2.8, passCompletion: 91, progressiveCarries: 3.2, form: 7.2, status: "injured", outSince: "2026-11-03", injuryNote: "Sat Dec 19, evening - Heel: no part of Saturday's win and not mentioned in Iraola's post-match remarks. Friday's position stands: not training with the group, no date.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p441266.png",
+    id: 14, name: "Ryan Gravenberch", number: 38, position: "MID", nationality: "🇳🇱 Netherlands", age: 24, appearances: 41, goals: 6, assists: 5, cleanSheets: null, xG: 3.1, tacklesPer90: 2.8, passCompletion: 91, progressiveCarries: 3.2, form: 7.2, status: "injured", outSince: "2026-11-03", injuryNote: "Sun Dec 20, morning - Heel: The False 9's weekend injury table still gives no return date, resting on Iraola's Friday line that he is 'not training, is not with the group'.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p441266.png",
     physical: { height: 190, weight: 80, pace: 74, acceleration: 76, sprintSpeed: 72 },
     career: [
       { years: "2010-2018", club: "Ajax Academy", fee: null, type: "youth" },
@@ -141,7 +141,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 15, name: "Dominik Szoboszlai", number: 8, position: "MID", nationality: "🇭🇺 Hungary", age: 25, appearances: 50, goals: 13, assists: 9, cleanSheets: null, xG: 6.2, tacklesPer90: 2.1, passCompletion: 86, progressiveCarries: 2.8, form: 7.6, status: "fit", injuryNote: "Sat Dec 19, evening - Played at right-back against Tottenham while unwell; Iraola: 'he was feeling poorly today' with 'a stomach problem', and 'gave everything in a position that is not his position' (Hayters). Replaced by Frimpong late on.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p424876.png",
+    id: 15, name: "Dominik Szoboszlai", number: 8, position: "MID", nationality: "🇭🇺 Hungary", age: 25, appearances: 50, goals: 13, assists: 9, cleanSheets: null, xG: 6.2, tacklesPer90: 2.1, passCompletion: 86, progressiveCarries: 2.8, form: 7.6, status: "fit", injuryNote: "Sun Dec 20, morning - Whether the stomach bug has cleared is the first Hull question; Iraola thanked him for playing right-back while 'feeling poorly' (Anfield Index). Rated 7.2 (SI).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p424876.png",
     physical: { height: 186, weight: 79, pace: 76, acceleration: 78, sprintSpeed: 74 },
     career: [
       { years: "2015-2018", club: "Liefering", fee: null, type: "youth" },
@@ -151,7 +151,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 17, name: "Wataru Endo", number: 3, position: "MID", nationality: "🇯🇵 Japan", age: 33, appearances: 14, goals: 0, assists: 1, cleanSheets: null, xG: 0.3, tacklesPer90: 3.1, passCompletion: 87, progressiveCarries: 1.2, form: 6.2, status: "injured", outSince: "2026-11-22", injuryNote: "Sat Dec 19, evening - Calf (soleus): out of the Tottenham game; not expected back until the beginning of January (DaveOCKOP).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p158983.png",
+    id: 17, name: "Wataru Endo", number: 3, position: "MID", nationality: "🇯🇵 Japan", age: 33, appearances: 14, goals: 0, assists: 1, cleanSheets: null, xG: 0.3, tacklesPer90: 3.1, passCompletion: 87, progressiveCarries: 1.2, form: 6.2, status: "injured", outSince: "2026-11-22", injuryNote: "Sun Dec 20, morning - Calf (soleus): Iraola's plan is 'like the beginning of January' (Sports Mole), so Hull and Villa come too soon.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p158983.png",
     physical: { height: 178, weight: 76, pace: 60, acceleration: 58, sprintSpeed: 62 },
     career: [
       { years: "2010-2012", club: "Yokohama F. Marinos", fee: null, type: "youth" },
@@ -163,7 +163,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 18, name: "Florian Wirtz", number: 7, position: "MID", nationality: "🇩🇪 Germany", age: 23, appearances: 34, goals: 7, assists: 8, cleanSheets: null, xG: 4.9, tacklesPer90: 1.0, passCompletion: 87, progressiveCarries: 4.1, form: 7.1, status: "fit", injuryNote: "Sat Dec 19, evening - Laid on Gakpo's opener (VAVEL; NBC Sports) and was FotMob's second-best rated Liverpool player at 8.3 (SI). Nine Premier League goal involvements this season (Opta Analyst).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8t6bzo1757088899.png",
+    id: 18, name: "Florian Wirtz", number: 7, position: "MID", nationality: "🇩🇪 Germany", age: 23, appearances: 34, goals: 7, assists: 8, cleanSheets: null, xG: 4.9, tacklesPer90: 1.0, passCompletion: 87, progressiveCarries: 4.1, form: 7.1, status: "fit", injuryNote: "Sun Dec 20, morning - Six open-play assists, the league's most (Opta Analyst), and one of the 'two guarantees' in this midfield by Jamie Redknapp's reckoning (Sky Sports).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8t6bzo1757088899.png",
     physical: { height: 176, weight: 70, pace: 78, acceleration: 82, sprintSpeed: 75 },
     career: [
       { years: "2015-2020", club: "1. FC Köln Academy", fee: null, type: "youth" },
@@ -172,7 +172,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 22, goals: 2, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Sat Dec 19, evening - Started in the pivot again and rated 7.3, 'cool and calm' and dropping into the back line in build-up (SI). A fifth start in seventeen days (RESULTS).", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
+    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 22, goals: 2, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Sun Dec 20, morning - BBC Sport has him top among Premier League midfielders for successful passes in the opposition half, 41.4 per 90 (via The False 9). Iraola: 'You want to be careful not to overplay him.'", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
     physical: { height: 178, weight: 68, pace: 74, acceleration: 76, sprintSpeed: 72 },
     career: [
       { years: "2020-2023", club: "Leicester City Academy", fee: null, type: "youth" },
@@ -182,7 +182,7 @@ export const PLAYERS = [
 
   // ── Forwards ──────────────────────────────────────────────────────────────
   {
-    id: 22, name: "Cody Gakpo", number: 18, position: "FWD", nationality: "🇳🇱 Netherlands", age: 27, appearances: 43, goals: 12, assists: 9, cleanSheets: null, xG: 7.1, tacklesPer90: 0.8, passCompletion: 81, progressiveCarries: 2.5, form: 7.0, status: "fit", injuryNote: "Sat Dec 19, evening - Two goals against the club that wanted him, on 37 and 83 minutes, and a 9.2 from FotMob (SI). Ten goal involvements against Spurs for Liverpool, more than against anyone (Opta Analyst).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png",
+    id: 22, name: "Cody Gakpo", number: 18, position: "FWD", nationality: "🇳🇱 Netherlands", age: 27, appearances: 43, goals: 12, assists: 9, cleanSheets: null, xG: 7.1, tacklesPer90: 0.8, passCompletion: 81, progressiveCarries: 2.5, form: 7.0, status: "fit", injuryNote: "Sun Dec 20, morning - Iraola after the two-goal night: 'I think he has recovered that form again' (Anfield Index). FotMob's 9.2 against Spurs (SI).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png",
     physical: { height: 189, weight: 82, pace: 80, acceleration: 82, sprintSpeed: 78 },
     career: [
       { years: "2007-2018", club: "PSV Academy", fee: null, type: "youth" },
@@ -191,7 +191,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 23, name: "Alexander Isak", number: 9, position: "FWD", nationality: "🇸🇪 Sweden", age: 27, appearances: 21, goals: 12, assists: 2, cleanSheets: null, xG: 9.6, tacklesPer90: 0.4, passCompletion: 76, progressiveCarries: 3.2, form: 7.5, status: "fit", injuryNote: "Sat Dec 19, evening - Started and was replaced by Munoz in the second half; Iraola: 'Alex Isak today had three chances, doesn't score' (Goal via 7msport).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
+    id: 23, name: "Alexander Isak", number: 9, position: "FWD", nationality: "🇸🇪 Sweden", age: 27, appearances: 21, goals: 12, assists: 2, cleanSheets: null, xG: 9.6, tacklesPer90: 0.4, passCompletion: 76, progressiveCarries: 3.2, form: 7.5, status: "fit", injuryNote: "Sun Dec 20, morning - Six successive matches without a goal (The False 9); Iraola: 'I am happy he has had three clear chances to score' (Anfield Index).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
     physical: { height: 192, weight: 80, pace: 82, acceleration: 80, sprintSpeed: 84 },
     career: [
       { years: "2014-2017", club: "AIK", fee: null, type: "youth" },
@@ -202,7 +202,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 24, name: "Hugo Ekitike", number: 22, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 41, goals: 18, assists: 5, cleanSheets: null, xG: 14.2, tacklesPer90: 0.4, passCompletion: 78, progressiveCarries: 2.1, form: 7.3, status: "injured", outSince: "2026-04-15", injuryNote: "Sat Dec 19, evening - Achilles: no part of Saturday's squad; Sports Mole's possible date is still 16 January, Palace at home.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8za47v1757087851.png",
+    id: 24, name: "Hugo Ekitike", number: 22, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 41, goals: 18, assists: 5, cleanSheets: null, xG: 14.2, tacklesPer90: 0.4, passCompletion: 78, progressiveCarries: 2.1, form: 7.3, status: "injured", outSince: "2026-04-15", injuryNote: "Sun Dec 20, morning - Achilles: no new date over the weekend; Sports Mole's 16 January, Palace at home, still stands.", image: "https://r2.thesportsdb.com/images/media/player/cutout/8za47v1757087851.png",
     physical: { height: 190, weight: 78, pace: 83, acceleration: 85, sprintSpeed: 82 },
     career: [
       { years: "2016-2020", club: "Reims Academy", fee: null, type: "youth" },
@@ -213,7 +213,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 25, name: "Rio Ngumoha", number: 48, position: "FWD", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 18, appearances: 14, goals: 2, assists: 2, cleanSheets: null, xG: 1.4, tacklesPer90: 0.3, passCompletion: 78, progressiveCarries: 3.5, form: 7.3, status: "fit", recentPlayedDates: ["2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-22", "2026-04-25", "2026-05-03", "2026-05-09", "2026-05-15"], injuryNote: "Sat Dec 19, evening - Came on for Gakpo in the last minutes against Tottenham (VAVEL). No injury reported.", image: "https://r2.thesportsdb.com/images/media/player/cutout/ay5j761773955893.png",
+    id: 25, name: "Rio Ngumoha", number: 48, position: "FWD", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 18, appearances: 14, goals: 2, assists: 2, cleanSheets: null, xG: 1.4, tacklesPer90: 0.3, passCompletion: 78, progressiveCarries: 3.5, form: 7.3, status: "fit", recentPlayedDates: ["2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-22", "2026-04-25", "2026-05-03", "2026-05-09", "2026-05-15"], injuryNote: "Sun Dec 20, morning - A late cameo for Gakpo on Saturday (VAVEL); the left-sided alternative if Iraola rotates across the holiday run.", image: "https://r2.thesportsdb.com/images/media/player/cutout/ay5j761773955893.png",
     physical: { height: 175, weight: 68, pace: 85, acceleration: 88, sprintSpeed: 83 },
     career: [
       { years: "2019-2024", club: "Chelsea Academy", fee: null, type: "youth" },
@@ -221,7 +221,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 31, name: "Lewis Koumas", number: 67, position: "FWD", nationality: "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales", age: 21, appearances: 17, goals: 2, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.3, passCompletion: 77, progressiveCarries: 1.8, form: 6.3, status: "fit", injuryNote: "Sat Dec 19, evening - An unused substitute against Tottenham (VAVEL).", image: "",
+    id: 31, name: "Lewis Koumas", number: 67, position: "FWD", nationality: "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales", age: 21, appearances: 17, goals: 2, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.3, passCompletion: 77, progressiveCarries: 1.8, form: 6.3, status: "fit", injuryNote: "Sun Dec 20, morning - Unused on Saturday (VAVEL); spent last season on loan at Hull, Liverpool's Boxing Day hosts.", image: "",
     physical: { height: 180, weight: 73, pace: 80, acceleration: 81, sprintSpeed: 79 },
     career: [
       { years: "2013-", club: "Liverpool", fee: null, type: "youth" },
@@ -231,7 +231,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 26, name: "Federico Chiesa", number: 14, position: "FWD", nationality: "🇮🇹 Italy", age: 28, appearances: 12, goals: 1, assists: 1, cleanSheets: null, xG: 1.5, tacklesPer90: 0.6, passCompletion: 80, progressiveCarries: 2.2, form: 6.0, status: "fit", injuryNote: "Sat Dec 19, evening - An unused substitute against Tottenham (VAVEL); the January loan talk dates from November.", image: "https://r2.thesportsdb.com/images/media/player/cutout/idecla1757087689.png",
+    id: 26, name: "Federico Chiesa", number: 14, position: "FWD", nationality: "🇮🇹 Italy", age: 28, appearances: 12, goals: 1, assists: 1, cleanSheets: null, xG: 1.5, tacklesPer90: 0.6, passCompletion: 80, progressiveCarries: 2.2, form: 6.0, status: "fit", injuryNote: "Sun Dec 20, morning - Unused against Spurs (VAVEL); no new January development reported this weekend.", image: "https://r2.thesportsdb.com/images/media/player/cutout/idecla1757087689.png",
     physical: { height: 175, weight: 70, pace: 84, acceleration: 86, sprintSpeed: 82 },
     career: [
       { years: "2016-2020", club: "Fiorentina", fee: null, type: "senior" },
@@ -242,7 +242,7 @@ export const PLAYERS = [
 
   // ── Late additions ────────────────────────────────────────────────────────
   {
-    id: 27, name: "Freddie Woodman", number: 28, position: "GK", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 2, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 78, progressiveCarries: 0.1, form: 7.4, status: "fit", recentPlayedDates: ["2026-04-25", "2026-05-03"], injuryNote: "Sat Dec 19, evening - Third choice; not in the matchday squad for Tottenham.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p155503.png",
+    id: 27, name: "Freddie Woodman", number: 28, position: "GK", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 2, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 78, progressiveCarries: 0.1, form: 7.4, status: "fit", recentPlayedDates: ["2026-04-25", "2026-05-03"], injuryNote: "Sun Dec 20, morning - Third choice behind Alisson and Mamardashvili; outside Saturday's matchday squad.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p155503.png",
     physical: { height: 188, weight: 82, pace: 47, acceleration: 45, sprintSpeed: 50 },
     career: [
       { years: "2009-2013", club: "Crystal Palace Academy", fee: null, type: "youth" },
@@ -259,7 +259,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 28, name: "Victor Munoz", number: 23, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 21, goals: 5, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "fit", recentPlayedDates: ["2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29"], injuryNote: "Sat Dec 19, evening - On for Isak in the second half against Tottenham, rated 6.3 by FotMob (SI). The natural candidate if Iraola rotates the front line at Hull.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
+    id: 28, name: "Victor Munoz", number: 23, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 21, goals: 5, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "fit", recentPlayedDates: ["2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29"], injuryNote: "Sun Dec 20, morning - The striker alternative if Isak's run without a goal goes on (The False 9); 6.3 off the bench against Spurs (SI).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
     physical: { height: 178, weight: 71, pace: 86, acceleration: 88, sprintSpeed: 84 },
     career: [
       { years: "2018-2023", club: "Osasuna Academy", fee: null, type: "youth" },
@@ -269,7 +269,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 29, name: "Ronald Araujo", number: 33, position: "DEF", nationality: "🇺🇾 Uruguay", age: 27, appearances: 4, goals: 1, assists: 0, cleanSheets: 1, xG: 0.1, tacklesPer90: 1.8, passCompletion: 87, progressiveCarries: 1.1, form: 7.7, status: "fit", recentPlayedDates: ["2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Sat Dec 19, evening - Started and was booked against Tottenham, and 'I think Ronald is suspended for the next one and that is Hull away' (Iraola, via Goal via 7msport; Evening Standard via AOL). Also banned for the Palace first leg.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg/330px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg",
+    id: 29, name: "Ronald Araujo", number: 33, position: "DEF", nationality: "🇺🇾 Uruguay", age: 27, appearances: 4, goals: 1, assists: 0, cleanSheets: 1, xG: 0.1, tacklesPer90: 1.8, passCompletion: 87, progressiveCarries: 1.1, form: 7.7, status: "fit", recentPlayedDates: ["2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Sun Dec 20, morning - Serves his ban at Hull on Boxing Day (Goal via 7msport) and misses the Palace cup first leg on 12 January (The False 9). Booked against Spurs.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg/330px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg",
     physical: { height: 188, weight: 79, pace: 78, acceleration: 74, sprintSpeed: 80 },
     career: [
       { years: "2016-2018", club: "Rentistas", fee: null, type: "youth" },
@@ -279,7 +279,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 30, name: "Bradley Barcola", number: 29, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 8, goals: 4, assists: 2, cleanSheets: null, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 6.0, status: "fit", injuryNote: "Sat Dec 19, evening - Crossed for Gakpo's winner on 83 minutes and rated 7.7 by FotMob, strong defensively too (SI). His fifth Premier League assist in thirteen appearances (Opta Analyst).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/330px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg",
+    id: 30, name: "Bradley Barcola", number: 29, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 8, goals: 4, assists: 2, cleanSheets: null, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 6.0, status: "fit", injuryNote: "Sun Dec 20, morning - Jamie Redknapp said he 'needs to learn' after losing out to Tel before Spurs' goal (CaughtOffside via LiveScore), and De Zerbi wanted a penalty for his challenge on Udogie (BBC Sport via LiveScore). His cross won the game all the same.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/330px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg",
     physical: { height: 182, weight: 72, pace: 91, acceleration: 92, sprintSpeed: 90 },
     career: [
       { years: "2010-2020", club: "Lyon Academy", fee: null, type: "youth" },
@@ -395,6 +395,8 @@ export const TEAM_LOGOS = {
 //     and repoints `src` + `credit` + `generatedAt` at it.
 // `focus` is the one-line "most important focus of the latest edition."
 export const COVER_IMAGE = {
+  // Morning pass (Sun 20 December, cloud): NO MATCH since the last edition, Tier 3; lead is Giovanni Leoni's ninety minutes for the U21s against Aston Villa on Saturday
+  // (Liverpool FC; RotoWire). Not a photograph; plate carried, generatedAt re-stamped (STEP 7.5 not runnable in cloud).
   // Evening pass (Sat 19 December, cloud): MATCH PLAYED since the last edition (Fri 18 Dec evening; no Saturday morning edition was published), Tier 2; lead is Liverpool 2-1 Tottenham,
   // Gakpo 37' and 83', Maddison 55', Liverpool third (Sky Sports; ESPN). A photographable moment, but STEP 7.5 is not runnable in the cloud: plate carried, generatedAt re-stamped, no image queued.
   // Evening pass (Fri 18 December, cloud): NO MATCH since the morning edition, Tier 3; lead is Iraola's 1.30pm press conference, Van Dijk 'difficult' but not ruled out and Gravenberch
@@ -489,7 +491,7 @@ export const COVER_IMAGE = {
   alt: "Editorial plate: an empty pitch under floodlights seen from the gantry, the white lines drawn in perspective through a low mist, the stand beyond in shadow.",
   focus: "Anfield, after dark",
   credit: "Editorial plate",
-  generatedAt: "2026-12-19T23:45:00Z",
+  generatedAt: "2026-12-20T09:45:00Z",
   // Evening pass (Mon 14 December, cloud): NO LIVERPOOL MATCH, Tier 3; lead is Hull 2-0 Tottenham, Liverpool's next two league opponents, Hull up to sixth two points
   // behind (FotMob; bet365), with SI's first named cup eleven second. Not a Liverpool still; plate carried, generatedAt re-stamped (STEP 7.5 not runnable in cloud).
   // Evening pass (Sat 5 December, cloud): MATCH PLAYED, Chelsea 3-0 Liverpool (Sports Mole; Liverpool FC; beIN Sports), Tier 2; Barcola sent off on 60, Mac Allister and Barcola banned for Leeds.
@@ -1357,6 +1359,7 @@ export const RESULTS = [
 // Refresh 2026-12-18 (Friday morning pass, cloud). Re-fetched from ESPN: unchanged since Monday night, every side on fifteen played; matchweek sixteen starts on Saturday. LIVERPOOL FOURTH on twenty-six, Tottenham (twelfth) at Anfield on Saturday at 5.30pm.
 // Refresh 2026-12-18 (Friday evening pass, cloud). Re-fetched from ESPN: unchanged since Monday night, every side on fifteen played. LIVERPOOL FOURTH on twenty-six, Tottenham (twelfth) at Anfield tomorrow at 5.30pm.
 // Refresh 2026-12-19 (Saturday evening pass, cloud). Re-fetched from ESPN after matchweek sixteen's Saturday games: Liverpool 2-1 Tottenham, Man City 2-1 Hull. LIVERPOOL THIRD on twenty-nine, Hull away on Boxing Day.
+// Refresh 2026-12-20 (Sunday morning pass, cloud). Re-fetched from ESPN: unchanged since Saturday night; ten sides still to play the sixteenth round. LIVERPOOL THIRD on twenty-nine, Hull away on Boxing Day.
 export const STANDINGS = [
   { pos: 1, team: "Arsenal", p: 15, w: 10, d: 4, l: 1, gd: 13, pts: 34, qualification: "UCL" },
   { pos: 2, team: "Manchester City", p: 16, w: 9, d: 4, l: 3, gd: 11, pts: 31, qualification: "UCL" },
@@ -1389,134 +1392,136 @@ export const STANDINGS_COMMENTARY = {
   "source": "ESPN",
   "sourceUrl": "https://www.espn.com/soccer/table/_/league/eng.1",
   "matchweek": 15,
-  "generatedAt": "2026-12-19T23:45:00Z",
-  "overview": "Liverpool are third tonight, on twenty-nine from sixteen, after Cody Gakpo's two goals beat Tottenham 2-1 at Anfield (Sky Sports; ESPN). Manchester City's 2-1 win at Hull keeps them two points ahead in second, and Arsenal, on thirty-four with a game in hand, lead Liverpool by five. Below them it is crowded: Brighton and Leeds on twenty-seven, Brentford and Newcastle on twenty-five, Hull on twenty-four (ESPN). Ten sides, Arsenal and Brighton among them, have still to play this round, so the Champions League line at fourth may move before Liverpool travel to Hull on Boxing Day.",
+  "generatedAt": "2026-12-20T09:45:00Z",
+  "overview": "Ten sides have still to finish the sixteenth round, and that is the shape of Sunday's table: Arsenal, Brighton, Chelsea and Aston Villa are among those a game short, so the order beneath Arsenal is provisional (ESPN). Liverpool sit third on twenty-nine after Saturday's 2-1 win over Tottenham, two points behind Manchester City and five behind Arsenal. Brighton, fourth on twenty-seven with the league's best goal difference, would go above Liverpool with a win. Hull, Liverpool's Boxing Day hosts, are eighth on twenty-four after losing 2-1 at the Etihad (ESPN).",
   "teams": {
-    "Arsenal": "First on thirty-four from fifteen, five clear of Liverpool with a game in hand (ESPN).",
-    "Manchester City": "Second on thirty-one after Haaland's 42nd- and 76th-minute goals beat Hull 2-1 at the Etihad (ESPN).",
-    "Liverpool": "Third on twenty-nine after beating Tottenham 2-1, their first league win since 2 December; Hull and Villa away next (ESPN; RESULTS).",
-    "Brighton": "Fourth on twenty-seven with a game in hand, and still the best goal difference in the league at plus seventeen (ESPN).",
-    "Leeds": "Fifth on twenty-seven from sixteen, level on points with Brighton and two behind Liverpool (ESPN).",
-    "Hull": "Eighth on twenty-four after losing 2-1 at City; Liverpool visit on Boxing Day at 5.30pm (ESPN; Premier League News Now).",
-    "Aston Villa": "Eleventh on twenty-two with a game in hand; Liverpool's opponents at Villa Park on 30 December (Premier League News Now).",
-    "Tottenham": "Twelfth on twenty after the defeat at Anfield; Opta Analyst counts nine league away defeats in 2026, a number only Palace (eleven) exceed.",
-    "Coventry": "Fourteenth on sixteen and at Anfield on 2 January (Premier League News Now).",
-    "Crystal Palace": "Twentieth on eleven, with three meetings with Liverpool between the league game on 16 January and the cup semi-final."
+    "Arsenal": "Top on thirty-four from fifteen, and the side with most to gain from the round's outstanding games (ESPN).",
+    "Manchester City": "Second on thirty-one, Haaland's double at home to Hull the reason (ESPN).",
+    "Liverpool": "Third on twenty-nine from sixteen, and liable to slip to fourth if Brighton win their game in hand; Hull away on Boxing Day (ESPN).",
+    "Brighton": "Fourth on twenty-seven with a game in hand; a win takes them past Liverpool (ESPN).",
+    "Leeds": "Fifth on twenty-seven from sixteen, two behind Liverpool, whom they held 0-0 at Anfield on 12 December (RESULTS).",
+    "Hull": "Eighth on twenty-four, the best of the promoted sides, and Liverpool's hosts at 5.30pm on 26 December (ESPN; Premier League News Now).",
+    "Aston Villa": "Eleventh on twenty-two with a game to play this round; Liverpool go to Villa Park on 30 December (Premier League News Now).",
+    "Tottenham": "Twelfth on twenty after Saturday's defeat at Anfield, De Zerbi still insisting on 'a clear, very clear penalty' (The False 9).",
+    "Coventry": "Fourteenth on sixteen; at Anfield on 2 January.",
+    "Crystal Palace": "Bottom on eleven, and Liverpool's opponents in the Carabao Cup semi-final first leg on 12 January (The False 9)."
   }
 };
 // ─── Dispatches (hand-curated long reads — separate from the wire feed) ────
 export const DISPATCHES = [
   {
     "n": "01",
-    "headline": "Twice Against His Suitors.",
-    "byline": "Sky Sports / VAVEL",
-    "dateline": "Anfield · 19 December",
-    "category": "Match Report",
-    "body": "Tottenham wanted Cody Gakpo in the summer and spent Saturday evening finding out why. On thirty-seven minutes Mac Allister took the ball off Mateus Fernandes, Wirtz moved it on, and Gakpo scored. James Maddison equalised ten minutes after the break, a striker's goal from a midfielder, and for a while Anfield remembered the last seventeen days. Then, seven minutes from time, Bradley Barcola crossed and Gakpo headed in (Sky Sports; VAVEL). 'Anfield is absolutely erupting,' VAVEL's live writer typed. Dominic Solanke had wasted two golden chances at the other end (TNT Sports), and Liverpool were third."
+    "headline": "Ninety Minutes At Kirkby.",
+    "byline": "Liverpool FC / RotoWire",
+    "dateline": "Kirkby · 19 December",
+    "category": "Injuries",
+    "body": "A few hours before Gakpo's evening at Anfield, the most useful minutes of Liverpool's weekend were played at the Academy. Giovanni Leoni started at left centre-back for the under-21s against Aston Villa and stayed on for all ninety, after outings of forty-five and sixty in recent weeks (Liverpool FC). It is the longest game he has played since tearing his ACL in September 2025, and RotoWire thinks he could join the first-team picture early in the new year. The under-21s lost 1-0 to a penalty in stoppage time. The senior side, a centre-back short for Hull, will take the ninety minutes."
   },
   {
     "n": "02",
-    "headline": "Poorly, And At Right-Back.",
-    "byline": "Hayters",
+    "headline": "The Clearest Chances, Honestly.",
+    "byline": "Anfield Index",
     "dateline": "Anfield · 19 December",
     "category": "Manager",
-    "body": "The story Andoni Iraola most wanted to tell afterwards was not about the goals. 'I have to thank Dom a lot because he was feeling poorly today,' he said of Dominik Szoboszlai, who had a stomach problem, 'couldn't eat properly', and played the match at right-back anyway. 'Today he gave everything in a position that is not his position' (Hayters). FotMob rated him 7.2 before Frimpong replaced him late on (SI). Iraola was briefer on Tottenham's late penalty appeal, when Udogie went down under Barcola's challenge: 'I'm not sure if there is any contact in that play.'"
+    "body": "Andoni Iraola did not pretend Saturday had been comfortable. 'I think, overall, the game has been quite open, especially in the second half,' he said, and then, of the result: 'I think we've had the clearest chances, honestly, and we deserved the win' (Anfield Index). The man he most wanted to talk about was Cody Gakpo, whose form had wobbled: 'I think he has recovered that form again.' On Alexander Isak, scoreless again, he chose to count the opportunities rather than the misses: 'I am happy he has had three clear chances to score.'"
   },
   {
     "n": "03",
-    "headline": "Space, Then More Space.",
-    "byline": "Evening Standard via AOL / Goal via 7msport",
+    "headline": "A Clear, Very Clear Penalty.",
+    "byline": "The False 9 / BBC Sport via LiveScore",
     "dateline": "Anfield · 19 December",
-    "category": "Tactics",
-    "body": "Gakpo explained the evening as a matter of room. 'Spurs are a very good team who also want to play, maybe that suits me as well,' he told Sky Sports. 'There is more space for us in the quick transition moments we have' (Evening Standard via AOL). Iraola, it turns out, does not mind that kind of game. 'I don't care that the game is open a little bit,' he said. 'If the game opens we trust our players that we will be the winners one v one' (Goal via 7msport). Twenty-one Liverpool shots to eighteen, and 47 per cent of the ball (SI), suggest both men meant it."
+    "category": "Football News",
+    "body": "Ten minutes from time, with the score at 1-1, Destiny Udogie went down in the Liverpool area as Bradley Barcola tried to pull out of the challenge, and nothing was given (The False 9). Roberto De Zerbi has not let it go. 'It was a clear penalty on Udogie. A clear, very clear penalty,' he said, and BBC Sport carried the complaint into Sunday (via LiveScore). Iraola had watched the same replay and seen something else: 'I am not sure if there is any contact in that play' (Anfield Index). Three minutes later Barcola crossed for the winner."
   },
   {
     "n": "04",
-    "headline": "Not Far Away.",
-    "byline": "Evening Standard via AOL / Goal via 7msport",
+    "headline": "The Teenager Who Plays Forward.",
+    "byline": "The False 9 / Empire of the Kop via LiveScore",
     "dateline": "Anfield · 19 December",
-    "category": "Injuries",
-    "body": "Virgil van Dijk has now missed four matches with a knee problem first thought to be minor, and Iraola's account of it changed on Saturday night. 'Lately with Virgil, we've been playing one game, resting the next, but he wasn't recovering properly,' he said. 'The good thing is he's improving and I think we will try for the game against Hull' (Evening Standard via AOL). The timing matters, because Ronald Araujo's booking means 'Ronald is suspended for the next one and that is Hull away' (Goal via 7msport). Jacquet and Gomez are the senior centre-backs left standing."
+    "category": "Tactics",
+    "body": "Trey Nyoni is nominally the deepest midfielder in Liverpool's side and statistically one of the most adventurous. BBC Sport's numbers put him top among Premier League midfielders with at least 450 minutes for successful passes in the opposition half, 41.4 per 90 (via The False 9). Against Tottenham Jamie Redknapp counted sixty-seven completed passes and nine possession wins (Empire of the Kop via LiveScore). Iraola's worry is the obvious one for a nineteen-year-old on his fifth start in seventeen days: 'You want to be careful not to overplay him, but also he is playing so well that it is difficult' (The False 9)."
   },
   {
     "n": "05",
-    "headline": "Third, For Now.",
+    "headline": "A Sunday For Watching.",
     "byline": "ESPN",
-    "dateline": "Anfield · 19 December",
+    "dateline": "Liverpool · 20 December",
     "category": "Race for Europe",
-    "body": "The table rewards a win more generously than the week did. Liverpool began Saturday fourth on twenty-six and end it third on twenty-nine, two behind Manchester City, who won 2-1 at Hull, and five behind Arsenal, who have a game in hand (ESPN). The longer view is kinder still: twenty points from ten league games since the October international break (RESULTS). Brighton, a game in hand on twenty-seven, can climb back over them before Boxing Day, when Liverpool go to Hull, eighth, who have just lost at the Etihad."
+    "body": "Liverpool wake on Sunday third, and spend it waiting. Ten sides still have a game to play in the sixteenth round, among them Arsenal, five points clear with a game in hand, and Brighton, two behind on twenty-seven, who would go above Liverpool with a win (ESPN). Nothing that happens can change what comes next: Hull away on Boxing Day, Aston Villa four days later, Coventry at Anfield on 2 January. The table on 3 January will say more about this season than the table on any Sunday morning in December."
   }
 ];
 export const NEWS_DIGEST = {
-  "generatedAt": "2026-12-19T23:45:00Z",
-  "summary": "Liverpool beat Tottenham 2-1 at Anfield on Saturday evening, Cody Gakpo scoring on 37 and 83 minutes either side of James Maddison's equaliser, and climbed to third, two points behind Manchester City and five behind Arsenal (Sky Sports; ESPN). It was their first league goal in seventeen days, the winner a header from Bradley Barcola's cross, and Gakpo now has ten goal involvements against Spurs for the club, more than against any other side (Opta Analyst). Iraola thanked Dominik Szoboszlai for playing right-back while 'feeling poorly' with a stomach problem (Hayters), said Virgil van Dijk is 'not far away' and will be tried for Hull, and confirmed Ronald Araujo is suspended for that Boxing Day trip (Evening Standard via AOL; Goal via 7msport). Hull, who lost 2-1 at Manchester City this afternoon, are eighth on twenty-four, with Oli McBurnie out for three to four weeks (ESPN; RotoWire).",
+  "generatedAt": "2026-12-20T09:45:00Z",
+  "summary": "Giovanni Leoni played ninety minutes at left centre-back for Liverpool's under-21s on Saturday afternoon, his longest game since tearing his ACL in September 2025, and on Sunday morning he is the newest name in a centre-back department one short for Boxing Day (Liverpool FC; RotoWire). He will not be rushed into Hull, RotoWire pointing to the new year, but with Ronald Araujo suspended (Goal via 7msport) and Virgil van Dijk 'improving' (The False 9) the count is moving the right way. Overnight Roberto De Zerbi kept insisting Tottenham were denied 'a clear, very clear penalty' for Barcola's challenge on Udogie (The False 9; BBC Sport via LiveScore), while Iraola said Liverpool 'had the clearest chances, honestly, and we deserved the win' (Anfield Index). Liverpool are third on twenty-nine after Saturday's 2-1 win, with ten sides still to play this round (ESPN), and go to Hull, eighth, on Saturday 26 December at 5.30pm.",
   "keyTopics": [
     {
-      "title": "Gakpo Double Beats Spurs, Liverpool Go Third (Sky Sports, tonight)",
-      "category": "matches",
-      "detail": "Reported at full time on Saturday: 2-1 at Anfield, Gakpo on 37 and 83 minutes, Maddison on 55. Liverpool are third on twenty-nine (ESPN)."
+      "title": "Leoni Back To Ninety Minutes, Hull Six Days Away (AnfieldWatch, today)",
+      "category": "injuries",
+      "detail": "Written up on Sunday morning: Leoni played the full game at left centre-back in the U21s' 1-0 defeat to Aston Villa on Saturday, after 45 and 60 minutes in recent weeks (Liverpool FC). RotoWire says he could join the first-team picture early in the new year."
     },
     {
-      "title": "Szoboszlai Played Right-Back With A Stomach Problem (Hayters, tonight)",
+      "title": "De Zerbi: 'A Clear, Very Clear Penalty' (The False 9, today)",
       "category": "general",
-      "detail": "Iraola after the game on Saturday: 'I have to thank Dom a lot because he was feeling poorly today.' FotMob rated him 7.2 there (SI)."
+      "detail": "Published at 1.27am on Sunday: Udogie went down on 80 minutes as Barcola tried to avoid contact, and the Tottenham head coach called it 'a clear penalty on Udogie'. BBC Sport carried the complaint (via LiveScore)."
     },
     {
-      "title": "Iraola On Van Dijk: Not Far Away (Evening Standard via AOL, tonight)",
-      "category": "injuries",
-      "detail": "Said after Saturday's win: the knee 'wasn't recovering properly' between games, 'he's improving and I think we will try for the game against Hull'."
+      "title": "Iraola: 'We Deserved The Win' (Anfield Index, today)",
+      "category": "matches",
+      "detail": "Published on Sunday morning: 'I think we've had the clearest chances, honestly, and we deserved the win,' and the game was 'quite open, especially in the second half'."
     },
     {
-      "title": "Araujo Suspended For Hull Away (Goal via 7msport, tonight)",
-      "category": "injuries",
-      "detail": "Confirmed by Iraola on Saturday night after Araujo's booking against Spurs: 'Ronald is suspended for the next one and that is Hull away.'"
+      "title": "Gakpo Has 'Recovered That Form Again' (Anfield Index, today)",
+      "category": "general",
+      "detail": "Iraola's verdict on the two-goal match-winner, reported on Sunday: 'I think Cody has been very good for us this season,' after a spell when chances he 'normally doesn't miss' went begging."
     },
     {
-      "title": "Gakpo: 'Maybe That Suits Me As Well' (Evening Standard via AOL, tonight)",
+      "title": "Nyoni Top For Passes In The Opposition Half (The False 9, today)",
       "category": "tactics",
-      "detail": "Told Sky Sports on Saturday that Spurs' wish to play left 'more space for us in the quick transition moments we have'."
+      "detail": "Reported overnight from BBC Sport's figures: 41.4 successful passes per 90 in the opposition half, the most of any Premier League midfielder with 450 minutes. Iraola: 'You want to be careful not to overplay him.'"
     },
     {
-      "title": "Ten Involvements Against Spurs (Opta Analyst, tonight)",
+      "title": "Isak: Six Matches Without A Goal (The False 9, today)",
       "category": "matches",
-      "detail": "Published after Saturday's game: Gakpo's seven goals and three assists against Tottenham are his most against any side, and this was his third Premier League brace, all at Anfield."
+      "detail": "Counted in Sunday's early round-up. Iraola chose the other number on Saturday night: 'I am happy he has had three clear chances to score' (Anfield Index)."
     },
     {
-      "title": "Wirtz And Barcola Add Assists (Opta Analyst, tonight)",
-      "category": "matches",
-      "detail": "Noted on Saturday night: Wirtz has six open-play assists, the most in the league, and Barcola has five league assists in thirteen games."
-    },
-    {
-      "title": "Iraola Unmoved By Spurs' Penalty Claim (Hayters, tonight)",
-      "category": "general",
-      "detail": "Asked on Saturday about Udogie going down under Barcola's challenge late on: 'I'm not sure if there is any contact in that play.'"
-    },
-    {
-      "title": "Isak Had Three Chances, Iraola Counts (Goal via 7msport, tonight)",
-      "category": "general",
-      "detail": "Saturday night: 'Alex Isak today had three chances, doesn't score but if we put him there again he will score the goals.' FotMob rated him 6.8 (SI)."
-    },
-    {
-      "title": "Haaland Double Beats Hull, Liverpool's Next Hosts (ESPN, today)",
-      "category": "matches",
-      "detail": "Played on Saturday afternoon at the Etihad: Haaland on 42 and 76, Ansah on 86. Hull are eighth; Liverpool visit on Boxing Day at 5.30pm (Premier League News Now)."
-    },
-    {
-      "title": "McBurnie Out Three To Four Weeks (RotoWire, 2d ago)",
+      "title": "Van Dijk Could Return At Hull, Sports Mole Says (LiveScore, today)",
       "category": "injuries",
-      "detail": "Reported on Thursday: Hull's striker has a quadriceps injury, 'at least it's three to four weeks', said Sergej Jakirovic. He misses Liverpool's visit."
+      "detail": "Sunday's digest relays Sports Mole: the captain 'could return against Hull', a timely boost with Araujo suspended. The False 9 frames Saturday as extra rest: 'he's improving which is the best news.'"
+    },
+    {
+      "title": "Redknapp: Barcola 'Needs To Learn' (CaughtOffside via LiveScore, today)",
+      "category": "general",
+      "detail": "In Sunday's round-up: Jamie Redknapp's verdict after Barcola lost out to Mathys Tel in the build-up to Tottenham's equaliser, on the night his cross won the game."
+    },
+    {
+      "title": "Palace Semi-Final First Leg Set For 12 January (The False 9, today)",
+      "category": "matches",
+      "detail": "Restated on Sunday: the Carabao Cup semi-final first leg with Crystal Palace is on Tuesday 12 January, kick-off to be confirmed, with Araujo and McConnell suspended."
+    },
+    {
+      "title": "Danns Penalty Saved As U21s Lose Late (Liverpool FC, 1d ago)",
+      "category": "general",
+      "detail": "Saturday afternoon at Kirkby: Owen Asemota saved Jayden Danns's penalty, and substitute Jack McGrath scored Villa's in stoppage time for a 1-0 win. The U21s next play on 11 January."
+    },
+    {
+      "title": "Camara 'Still On Liverpool's List' (TEAMtalk, 1w ago)",
+      "category": "transfers",
+      "detail": "Reported on 11 December: Fabrizio Romano told DAZN the Monaco midfielder is 'still a player on Liverpool's list'; TEAMtalk put Monaco's price at £47m or more, and The Athletic's David Ornstein expects any move in the summer rather than January."
     }
   ],
   "sources": [
-    "Sky Sports",
-    "ESPN",
-    "Opta Analyst",
-    "Hayters",
-    "Evening Standard via AOL",
-    "Goal via 7msport",
-    "SI",
+    "Liverpool FC",
     "RotoWire",
-    "Premier League News Now"
+    "AnfieldWatch",
+    "Goal via 7msport",
+    "The False 9",
+    "BBC Sport via LiveScore",
+    "Anfield Index",
+    "ESPN",
+    "LiveScore",
+    "CaughtOffside via LiveScore",
+    "TEAMtalk"
   ]
 };
 // ─────────────────────────────────────────────────────────────────────────────
@@ -1537,7 +1542,7 @@ export const NEWS_DIGEST = {
 // next edition and then into the auditor's blind spot.
 
 export const OPPOSITION = {
-  "generatedAt": "2026-12-19T23:45:00Z",
+  "generatedAt": "2026-12-20T09:45:00Z",
   "opponent": "Hull",
   "shortName": "Hull",
   "fixture": {
@@ -1550,7 +1555,7 @@ export const OPPOSITION = {
   "manager": "Sergej Jakirovic (Squawka; FotMob; RotoWire)",
   "formation": "5-3-2 at Manchester City (VAVEL); 5-4-1 in their most-used eleven (Squawka)",
   "leaguePosition": 8,
-  "summary": "Hull are one of the three promoted sides and the most awkward of them: eighth on twenty-four from sixteen after losing 2-1 at Manchester City this afternoon, when Erling Haaland scored on 42 and 76 minutes and Ilyas Ansah replied on 86 (ESPN). Before the Etihad they had taken thirteen points from five games, beating Brighton, Bournemouth away and Tottenham 2-0, scoring ten and conceding three (FotMob). At City they had 20 per cent of the ball and five shots, four of them on target (VAVEL). Their leading scorer Oli McBurnie, seven league goals (FotMob), is out for 'at least three to four weeks' with a quadriceps injury, said Sergej Jakirovic (RotoWire).",
+  "summary": "No Boxing Day preview has been published yet, so the Hull file still rests on Saturday at the Etihad, where they lost 2-1 to two Erling Haaland goals and Ilyas Ansah's late reply (ESPN). They remain eighth on twenty-four from sixteen, the best of the three promoted sides (ESPN). Before City they had taken thirteen points from five games, beating Brighton, Bournemouth away and Tottenham 2-0, ten scored and three conceded (FotMob). They will be without their leading scorer Oli McBurnie, seven league goals (FotMob), for 'at least three to four weeks' (Jakirovic via RotoWire). A name-agnostic sweep of Hull news found no off-field development this weekend.",
   "shape": "At the Etihad they set out in a 5-3-2 (VAVEL): Tzolakis behind a back five of Norton-Cuffy, Ajayi, Egan, Mendy and Coyle, Crooks, Gourna-Douath and Slater in midfield, Belloumi and Sorba Thomas up front. Their usual shape is a 5-4-1 around McBurnie (Squawka). They do not want the ball: Tottenham had 80 per cent of it at the MKM on 14 December and lost 2-0 (Sports Mole), and they made 171 passes to City's 737 today (VAVEL).",
   "keyPlayers": [
     {
@@ -1643,7 +1648,7 @@ export const OPPOSITION = {
       "note": "A home draw, the only points dropped in their five games before City (FotMob)."
     }
   ],
-  "liverpoolAngle": "Hull will give Liverpool the ball, which is not the game Liverpool enjoyed on Saturday: Gakpo's goals came from space in transition, 'more space for us in the quick transition moments' (Evening Standard via AOL), and Hull defend in a five and leave none. The more pressing problem is behind the ball. Centre-back is the department this page rates critical, and with Araujo suspended (Goal via 7msport) and Van Dijk only to be 'tried' (Evening Standard via AOL), Jacquet and Gomez may be the pair, with Szoboszlai or Frimpong at right-back. Liverpool have conceded five in four games without the captain (RESULTS), and Hull turned 20 per cent of the ball into four shots on target at City (VAVEL).",
+  "liverpoolAngle": "The centre-back count is where this fixture is decided before it starts. Araujo is suspended (Goal via 7msport), Van Dijk is 'improving' but unnamed (The False 9), and Leoni has only just completed ninety minutes for the under-21s (Liverpool FC), so Jacquet and Gomez are the likely pair against a side that scored four shots on target from 20 per cent of the ball at City (VAVEL). Going forward the problem is different: Gakpo's goals came 'in the quick transition moments' (Evening Standard via AOL), and Hull defend in a five and concede little space. Liverpool have conceded five in the four games without their captain (RESULTS).",
   "modelLine": null,
   "sources": [
     "ESPN",
@@ -1657,14 +1662,16 @@ export const OPPOSITION = {
     "Premier League News Now",
     "Sky Sports",
     "Evening Standard via AOL",
-    "Goal via 7msport"
+    "Goal via 7msport",
+    "Liverpool FC",
+    "The False 9"
   ]
 };
 export const FORM_TRENDS = {
-  "generatedAt": "2026-12-19T23:45:00Z",
+  "generatedAt": "2026-12-20T09:45:00Z",
   "competition": "PL",
   "played": 16,
-  "headline": "The drought ended at seventeen days and two goals: Gakpo on 37 and 83 minutes beat Tottenham 2-1, Liverpool's first league goals since 2 December (RESULTS). The underlying numbers were closer than the long gap suggested, 1.67 expected goals to 1.47 and twenty-one shots to eighteen (SI, FotMob data), a win taken rather than dominated. Across sixteen league games this page's cards now come to 27.94 expected goals for and 20.18 against, for twenty-three scored and sixteen conceded, so the finishing gap narrows only slightly. The defensive caveat grows: five conceded in the four games Van Dijk has missed (RESULTS).",
+  "headline": "Alexander Isak has now gone six matches without a goal (The False 9), and that is the finishing problem in a single name: twenty-three league goals from 27.94 expected on this page's cards, with Iraola counting three clear chances for Isak against Tottenham alone (Anfield Index). The Spurs card, 1.67 expected goals to 1.47 (SI, FotMob data), was a narrow edge rather than control, and Iraola called the game 'quite open, especially in the second half' (Anfield Index). Behind the ball the trend holds: five conceded in the four games Van Dijk has missed (RESULTS).",
   "diagnosis": [
     {
       "label": "Transitions as the plan",
@@ -2092,10 +2099,10 @@ export const FORM_TRENDS = {
     "note": "Premier League only, sixteen games. xG for is 1.67 (Tottenham, SI's FotMob figures) plus 2.35 (Leeds, Opta Analyst) plus 0.65 (Chelsea, beIN Sports) plus 2.79 (Sunderland, The False 9) plus 1.49 (Everton, ESPN) plus 4.38 (United, Opta Analyst) plus 2.73 (Newcastle) plus 1.61 (Forest) plus 0.53 (Ipswich) plus 1.13 (Fulham) plus 1.57 (Bournemouth) plus 0.86 (City) plus 1.51 (Brentford) plus 0.87 (Brighton) plus 1.15 (Arsenal) plus 2.65 (Palace); xG against is 1.47 plus 1.10 plus 2.73 plus 0.76 plus 0.71 plus 0.64 plus 1.43 plus 2.30 plus 0.72 plus 0.71 plus 0.76 plus 1.30 plus 0.85 plus 1.35 plus 0.96 plus 2.39. The Everton figures are ESPN's team-stats page, the Palace figures are The Transfer Hub's (2.39 being its 1.60 non-penalty figure plus its 0.79 for the penalty), the Brentford and Brighton figures are FotMob's, reported by SI, the City card's 1.30 is Sofascore's and the Arsenal card is LiveScore's; Opta's own figures replace them when published. Provenance caveat from 21 September stands: Opta's published season expected-goals-against figure through five games was 6.12 rather than the 5.92 those per-match cards summed to. Champions League and Carabao Cup cards are shown but not aggregated. First-half splits exist only for Forest, City and Tottenham (NBC Sports, half-time) among the league cards (and for the Tottenham Carabao Cup card) and are not aggregated."
   },
   "optaFacts": [
-    "Gakpo has ten goal involvements against Tottenham for Liverpool in all competitions (seven goals, three assists), his most against any side (Opta Analyst).",
-    "Saturday was Gakpo's third Premier League brace, and all three have come at Anfield (Opta Analyst).",
-    "Wirtz's six open-play assists are the most of any player in the Premier League this season (Opta Analyst).",
-    "Barcola reached five Premier League assists in thirteen appearances; only Philippe Coutinho (twelve) got there faster for Liverpool (Opta Analyst)."
+    "Nyoni ranks first among Premier League midfielders with at least 450 minutes for successful passes in the opposition half, 41.4 per 90 (BBC Sport via The False 9).",
+    "Against Tottenham Nyoni completed sixty-seven passes and won possession nine times, by Jamie Redknapp's count (Empire of the Kop via LiveScore).",
+    "Isak's run without a goal reached six matches on Saturday (The False 9).",
+    "Barcola's fifth Premier League assist came in his thirteenth game, faster than Mohamed Salah and one game slower than Philippe Coutinho (CaughtOffside via LiveScore)."
   ],
   "sources": [
     "Mirror via AOL",
@@ -2257,12 +2264,17 @@ export const FORM_TRENDS = {
     "StatsHub via Dave.sport",
     "To The Lane And Back",
     "Hayters",
-    "Goal via 7msport"
+    "Goal via 7msport",
+    "The False 9",
+    "Anfield Index",
+    "BBC Sport via The False 9",
+    "Empire of the Kop via LiveScore",
+    "CaughtOffside via LiveScore"
   ]
 };
 export const SQUAD_LOAD = {
-  "generatedAt": "2026-12-19T23:45:00Z",
-  "headline": "The win cost Liverpool a centre-back for Boxing Day: Araujo's booking against Tottenham means 'Ronald is suspended for the next one and that is Hull away' (Goal via 7msport). Van Dijk missed a fourth game, but Iraola said he is improving and 'we will try for the game against Hull' (Evening Standard via AOL). Szoboszlai played right-back with a stomach problem (Hayters), and Gravenberch, Endo, Bradley, Leoni and Ekitike remain out. No new injury was reported from the match.",
+  "generatedAt": "2026-12-20T09:45:00Z",
+  "headline": "The squad's best news of the weekend came from the Academy: Giovanni Leoni played ninety minutes for the under-21s on Saturday, his longest game since the ACL (Liverpool FC), though RotoWire sees the new year, not Hull, as his first-team window. For Boxing Day the picture is unchanged from Saturday night: Araujo suspended (Goal via 7msport), Van Dijk 'improving' and possibly back (The False 9; Sports Mole via LiveScore), and Szoboszlai's stomach problem to clear (Hayters). Gravenberch, Endo, Bradley and Ekitike remain out.",
   "minutesNote": "Premier League minutes are not published here yet. Sixteen league games, six Champions League games and three Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated.",
   "unavailable": [
     {
@@ -2296,9 +2308,9 @@ export const SQUAD_LOAD = {
     {
       "name": "Giovanni Leoni",
       "issue": "Knee, ACL recovery (Sports Mole)",
-      "expected": "Possible return Hull, 26 December (Sports Mole); not yet near full fitness (Liverpool Echo via Yahoo Sports)",
-      "note": "First in Iraola's order of return (Anfield Index via Yahoo Sports). Not in Saturday's squad (VAVEL).",
-      "source": "Sports Mole / Anfield Index via Yahoo Sports / Liverpool Echo via Yahoo Sports / VAVEL"
+      "expected": "First team early in the new year (RotoWire); Sports Mole had listed Hull, 26 December, as possible",
+      "note": "Played the full ninety minutes at left centre-back for the U21s against Aston Villa on 19 December, after 45 and 60 in recent weeks (Liverpool FC).",
+      "source": "Liverpool FC / RotoWire / Sports Mole"
     },
     {
       "name": "Conor Bradley",
@@ -2367,7 +2379,7 @@ export const SQUAD_LOAD = {
     {
       "position": "Centre-back",
       "level": "critical",
-      "detail": "Critical. Araujo is suspended for Hull (Goal via 7msport), Van Dijk is only to be 'tried' (Evening Standard via AOL) and Leoni is not yet near full fitness (Liverpool Echo via Yahoo Sports), leaving Jacquet and Gomez as the fit senior pair."
+      "detail": "Critical. Araujo is suspended for Hull (Goal via 7msport) and Van Dijk is 'improving' but not yet named (The False 9). Leoni's ninety minutes for the U21s (Liverpool FC) add a body for January, not for Boxing Day (RotoWire), so Jacquet and Gomez remain the fit senior pair."
     },
     {
       "position": "Right-back",
@@ -2569,17 +2581,18 @@ export const SQUAD_LOAD = {
     "Football Insider via The Hard Tackle",
     "Transfermarkt via The Hard Tackle",
     "Hayters",
-    "Goal via 7msport"
+    "Goal via 7msport",
+    "Sports Mole via LiveScore"
   ]
 };
 export const SEASON_PROJECTION = {
-  "generatedAt": "2026-12-19T23:45:00Z",
+  "generatedAt": "2026-12-20T09:45:00Z",
   "played": 16,
   "points": 29,
   "pointsPerGame": 1.81,
   "projectedPoints": 69,
-  "projectedFinish": "Sixty-nine points at the current pace, a point above Champions League par; third tonight, behind City and Arsenal",
-  "headline": "Twenty-nine points from sixteen games is 1.81 a game, a pace worth about sixty-nine over thirty-eight (ESPN). Saturday's win lifted it from 1.73, and for the first time in weeks the pace clears the historical Champions League par. With sixteen games played it is still a pace, not a forecast, and ten sides have a game to play this round.",
+  "projectedFinish": "Sixty-nine points at the current pace, a point above Champions League par; third on Sunday morning with ten sides still to play this round",
+  "headline": "The pace is 1.81 points a game, twenty-nine from sixteen, which is worth about sixty-nine over a season (ESPN). That sits a point above the historical Champions League par, a margin one Brighton win in their game in hand would test in the table if not in the arithmetic. Sixteen games is still a sample, and the four fixtures in eleven days from Boxing Day will move it more than any Sunday in December.",
   "thresholds": [
     {
       "label": "Champions League (top 4)",
