@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Sunday morning, six days before Hull, and the most useful news came from Kirkby: Giovanni Leoni played a full
-          ninety minutes for the under-21s, his longest game since the knee. Liverpool are third on twenty-nine after
-          beating Tottenham, Araujo is banned for Boxing Day, and the week will be spent counting centre-backs.
+          Sunday evening, and Liverpool are fourth without having kicked a ball: Brighton beat Ipswich 4-0 to go third
+          on thirty, and Arsenal beat Manchester United to sit six clear. Six days to Hull, Araujo banned, Iraola hoping aloud
+          that Van Dijk is very close. Boxing Day decides whether fourth is a dip or a direction.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Sunday</span>{" "}
-              begins at the Academy rather than Anfield. On Saturday afternoon, a few hours before Gakpo beat Tottenham,
-              Giovanni Leoni played all ninety minutes at left centre-back for the under-21s against Aston Villa, fifteen
-              months after tearing his ACL; they lost to a penalty in stoppage time. He will not start at Hull, and the
-              reporting points to the new year, but the arithmetic has begun to shift: Araujo is suspended, Van Dijk is
-              improving, Jacquet and Gomez are the pair for now. Roberto De Zerbi spent the night insisting on a clear, very
-              clear penalty. Iraola spent it saying Liverpool had the clearest chances. Both can be true, and only one of them
-              is on the table.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
+              the table has done what the fixture list would not, and moved Liverpool without them. Brighton put four past
+              Ipswich at the Amex, Diego Gomez twice, and climbed to third on thirty, a point ahead; Arsenal beat Manchester
+              United 3-2 and are six clear of everyone. Fourth is still a Champions League place, just not the one Liverpool
+              woke up in. The week's real business is a defence: Araujo serves his ban at Hull, and Iraola's hope for Van Dijk,
+              very close, he says, and to be used from now on, is the line Boxing Day will test. Late on Sunday came a reminder
+              that a closed squad is closed in one direction only, a report of Real Madrid and Bayern watching Szoboszlai. Six
+              days, one captain, one point to make up.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: Leoni's ninety minutes; Iraola's deserved win;
-              De Zerbi's penalty; the teenager who plays forward; and a Sunday spent watching the table.
+              five dispatches from the writers who never clock off: Brighton's afternoon at the Amex; Arsenal six clear;
+              Iraola on his captain; the Real Madrid question; and a proposal after the whistle.
               Hull City v Liverpool in the Premier League kicks off at 5.30pm on Saturday 26 December.
             </p>
           </div>
@@ -3830,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Ninety minutes, then the new year.
+        Fourth, and nobody kicked a ball.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
