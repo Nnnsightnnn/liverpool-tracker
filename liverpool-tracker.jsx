@@ -140,7 +140,6 @@ const LATEST_NEWS = [
   { source: "The False 9", title: "Liverpool News Today: Gakpo Double, Udogie Penalty Row and Nyoni Deal (20 December)", time: "today", category: "fan" },
   { source: "Liverpool.com", title: "Jan Paul van Hecke makes feelings clear on controversial Liverpool penalty decision", time: "1d ago", category: "fan" },
   { source: "Liverpool.com", title: "Liverpool fan proposes in special Anfield moment after crucial Tottenham victory", time: "1d ago", category: "fan" },
-  { source: "Sky Sports", title: "Liverpool 2-1 Tottenham: Cody Gakpo scores twice to haunt Spurs as Reds go third in Premier League", time: "1d ago", category: "major" },
   { source: "Sports Mole", title: "Liverpool veteran ruled out for rest of year as Van Dijk, Gravenberch injury updates given", time: "5d ago", category: "major" },
 ];
 

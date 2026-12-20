@@ -1459,14 +1459,9 @@ export const NEWS_DIGEST = {
   "summary": "Brighton beat Ipswich 4-0 on Sunday afternoon, Diego Gomez scoring twice, and moved to thirty points and third, so Liverpool go into Christmas week fourth on twenty-nine without having played (ESPN; Dave.sport). Later on Sunday Arsenal beat Manchester United 3-2 to go six clear at the top and send United to the bottom (Al Jazeera). The Liverpool news of the evening points at Boxing Day: Iraola said of Van Dijk, rested again against Tottenham, 'He was very close, so I hope we can use him from now on' (Liverpool.com via NewsBreak), and with Araujo suspended (RotoWire via theScore) that hope carries the defence. On Sunday night TEAMtalk reported Real Madrid and Bayern Munich monitoring Dominik Szoboszlai (via AnfieldWatch), though any move looks a summer one. Liverpool go to Hull, eighth, on Saturday 26 December at 5.30pm.",
   "keyTopics": [
     {
-      "title": "Brighton Win 4-0, Liverpool Slip To Fourth (ESPN, this evening)",
+      "title": "Liverpool Fourth After Brighton's 4-0 (ESPN, this evening)",
       "category": "matches",
-      "detail": "Confirmed on Sunday afternoon: Diego Gomez scored on 36 and 59 minutes, Pascal Gross and Yankuba Minteh added the others, and Brighton reclaimed third on thirty points (ESPN). Liverpool, on twenty-nine, are a point behind them and two clear of Leeds."
-    },
-    {
-      "title": "Arsenal Beat United 3-2, Go Six Clear (Al Jazeera, this evening)",
-      "category": "general",
-      "detail": "Reported on Sunday evening: Tzolis, Hincapie and Havertz scored for Arsenal, Bruno Fernandes twice for United, who drop to the bottom on eleven. Liverpool play United at Old Trafford on 24 January."
+      "detail": "Sunday evening's table: Liverpool are fourth on twenty-nine, a point behind Brighton, who beat Ipswich in the afternoon with Diego Gomez scoring on 36 and 59 minutes and Pascal Gross and Yankuba Minteh adding the others (ESPN). Leeds are two points further back in fifth."
     },
     {
       "title": "Szoboszlai Watched By Real Madrid And Bayern (AnfieldWatch, tonight)",
@@ -1474,14 +1469,19 @@ export const NEWS_DIGEST = {
       "detail": "Published at 10pm on Sunday, relaying TEAMtalk: both clubs are monitoring the midfielder, described as 'unsettled', with any move more likely in the summer than in January. No fee or contract figure is reported."
     },
     {
-      "title": "Iraola On Van Dijk: 'I Hope We Can Use Him From Now On' (Liverpool.com via NewsBreak, today)",
-      "category": "injuries",
-      "detail": "Published at 7.54am on Sunday from Iraola's post-match remarks: the captain was rested because he had been playing one game and resting the next, and 'He was very close'. RotoWire (via theScore) adds 'Virgil is our captain, we miss him.'"
+      "title": "Arsenal Beat United 3-2, Go Six Clear (Al Jazeera, this evening)",
+      "category": "general",
+      "detail": "Reported on Sunday evening: Tzolis, Hincapie and Havertz scored for Arsenal, Bruno Fernandes twice for United, who drop to the bottom on eleven. Liverpool play United at Old Trafford on 24 January."
     },
     {
       "title": "Iraola's Two Targets: Anfield Form And A Trophy (AnfieldWatch, today)",
       "category": "general",
       "detail": "An analysis piece published at 8pm on Sunday, drawing on an earlier Football Insider report: improve home form and win silverware, the Carabao Cup the nearest chance. AnfieldWatch itself says there is 'no real risk of him being replaced any time soon'."
+    },
+    {
+      "title": "Iraola On Van Dijk: 'I Hope We Can Use Him From Now On' (Liverpool.com via NewsBreak, today)",
+      "category": "injuries",
+      "detail": "Published at 7.54am on Sunday from Iraola's post-match remarks: the captain was rested because he had been playing one game and resting the next, and 'He was very close'. RotoWire (via theScore) adds 'Virgil is our captain, we miss him.'"
     },
     {
       "title": "Read Made Feyenoord's Youngest Captain (AnfieldWatch via LiveScore, today)",
