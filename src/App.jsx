@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Sunday evening, and Liverpool are fourth without having kicked a ball: Brighton beat Ipswich 4-0 to go third
-          on thirty, and Arsenal beat Manchester United to sit six clear. Six days to Hull, Araujo banned, Iraola hoping aloud
-          that Van Dijk is very close. Boxing Day decides whether fourth is a dip or a direction.
+          Monday, five days from Hull, and the captain finally has a date: Iraola is targeting Boxing Day for Van Dijk's
+          return, though nothing is confirmed until the team sheet. Liverpool stay fourth on twenty-nine; Villa, their next
+          hosts but one, won at Chelsea to go seventh. At the MKM, with Araujo banned, the defence is the whole question.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
-              the table has done what the fixture list would not, and moved Liverpool without them. Brighton put four past
-              Ipswich at the Amex, Diego Gomez twice, and climbed to third on thirty, a point ahead; Arsenal beat Manchester
-              United 3-2 and are six clear of everyone. Fourth is still a Champions League place, just not the one Liverpool
-              woke up in. The week's real business is a defence: Araujo serves his ban at Hull, and Iraola's hope for Van Dijk,
-              very close, he says, and to be used from now on, is the line Boxing Day will test. Late on Sunday came a reminder
-              that a closed squad is closed in one direction only, a report of Real Madrid and Bayern watching Szoboszlai. Six
-              days, one captain, one point to make up.
+              <span style={{ fontStyle: "italic", color: T.red }}>Monday</span>{" "}
+              turned a hope into a target. For a fortnight Iraola has talked about Van Dijk in the conditional; now the reports
+              say he is aiming the captain at Boxing Day and the MKM, and the only voice still counselling caution is the knee
+              itself. It matters because the alternative is so thin: Araujo is suspended, Leoni is still finding his legs with
+              the under-21s, and Gomez beside Jacquet is the pair a closed squad leaves. On Monday night Aston Villa won at
+              Chelsea and climbed to seventh, which makes Liverpool's next two away days a ninth-placed side and a seventh. Hull's
+              manager has given his players Christmas Day off. Liverpool will spend it waiting on a team sheet.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: Brighton's afternoon at the Amex; Arsenal six clear;
-              Iraola on his captain; the Real Madrid question; and a proposal after the whistle.
+              five dispatches from the writers who never clock off: a date for the captain; Villa's night at Stamford Bridge;
+              Hull's Christmas Day off; the window ten days away; and the substitution Szoboszlai asked for.
               Hull City v Liverpool in the Premier League kicks off at 5.30pm on Saturday 26 December.
             </p>
           </div>
@@ -3830,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Fourth, and nobody kicked a ball.
+        A captain, pencilled in for Boxing Day.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",

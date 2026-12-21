@@ -3,7 +3,7 @@
   "generatedAt": "2026-10-01T12:00:00Z",
   "status": "OPEN",
   "tracker": "liverpool",
-  "leadStory": "Sunday 20 December, evening: Brighton beat Ipswich 4-0 to go third and push Liverpool to fourth on twenty-nine (ESPN; Dave.sport), with Arsenal six clear after a 3-2 win over Manchester United (Al Jazeera).",
+  "leadStory": "Monday 21 December: Iraola is targeting Boxing Day at Hull for Virgil van Dijk's return from his knee injury (Particle; News Minimalist), unconfirmed until the team is named; Chelsea 0-2 Aston Villa moves Villa to seventh and Hull to ninth (Sky Sports; ESPN).",
   "action": "generate",
   "note": "Kenny asked for a better cover than the hand-drawn SVG plates. Generate ONE image per the prompt, save it at `output`, then set COVER_IMAGE.src to it, credit 'Illustration · Antigravity', a fresh generatedAt, and set this file's status to CLOSED. Evergreen on purpose: it should still be right after the City result.",
   "currentPlate": "/assets/cover/2026-10-01-anfield-after-dark.svg",
