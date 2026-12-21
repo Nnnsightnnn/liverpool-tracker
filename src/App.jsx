@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Monday, five days from Hull, and Iraola has a target date for the captain: reports say he wants Van Dijk back on
-          Boxing Day, though nothing is confirmed until the team sheet. Liverpool stay fourth on twenty-nine; Villa, their next
-          hosts but one, won at Chelsea to go seventh. At the MKM, with Araujo banned, the defence is the whole question.
+          Monday evening, and the news is a departure in waiting: Federico Chiesa, Romano reports, has decided to explore a
+          January exit, with Serie A his priority. Nothing is agreed, and the window is shut until the first. Liverpool are
+          fourth on twenty-nine, five days from Hull, still waiting to learn whether the captain plays.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Monday</span>{" "}
-              turned a hope into a target. For a fortnight Iraola has talked about Van Dijk in the conditional; now the reports
-              say he is aiming the captain at Boxing Day and the MKM, though nothing is confirmed until
-              he is named. It matters because the alternative is so thin: Araujo is suspended, Leoni is still finding his legs with
-              the under-21s, and Gomez beside Jacquet is the pair a closed squad leaves. On Monday night Aston Villa won at
-              Chelsea and climbed to seventh, which makes Liverpool's next two away days a ninth-placed side and a seventh. Hull's
-              manager has given his players Christmas Day off. Liverpool will spend it waiting on a team sheet.
+              <span style={{ fontStyle: "italic", color: T.red }}>Evening</span>{" "}
+              brought a different kind of team news. Federico Chiesa, a title winner in 2025 and an unused substitute on Saturday,
+              has decided to explore a move away in January, according to Fabrizio Romano, and Serie A is where he would like to go.
+              It changes nothing about Hull: he was not going to start at the MKM, and the window does not open until the first.
+              It does say something about how few of this squad's spare parts Iraola trusts. The first previews of Boxing Day are
+              out, the right-back argument has found an advocate for Frimpong, and the captain's target date stands, unconfirmed.
+              Five days, one team sheet, and a forward already looking past both.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: a date for the captain; Villa's night at Stamford Bridge;
-              Hull's Christmas Day off; the window eleven days away; and the substitution Szoboszlai asked for.
+              five dispatches from the writers who never clock off: the Italian who wants out; the first Boxing Day previews;
+              the case for Frimpong; the captain's date, unmoved; and the January ledger the reporting is already drafting.
               Hull City v Liverpool in the Premier League kicks off at 5.30pm on Saturday 26 December.
             </p>
           </div>
@@ -3829,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        A captain, pencilled in for Boxing Day.
+        One forward already looking past Christmas.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
