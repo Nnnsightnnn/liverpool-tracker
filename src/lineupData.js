@@ -721,7 +721,7 @@ export const SLOT_RATIONALE = {
 export const ALTERNATIVES = {
   GK:  [{ playerId: 2, reason: "Mamardashvili · cup keeper" }, { playerId: 27, reason: "Woodman · third choice" }],
   LB:  [{ playerId: 32, reason: "Tsimikas · unused v Spurs" }],
-  LCB: [{ playerId: 3, reason: "Van Dijk · 'very close'" }],
+  LCB: [{ playerId: 3, reason: "Van Dijk · Boxing Day target" }],
   RCB: [{ playerId: 5, reason: "Gomez · either side" }],
   RB:  [{ playerId: 9, reason: "Frimpong · replaced Szoboszlai" }],
   LDM: [{ playerId: 15, reason: "Szoboszlai · if Frimpong is RB" }],

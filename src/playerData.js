@@ -36,7 +36,7 @@ export const PLAYERS = [
 
   // ── Defenders ─────────────────────────────────────────────────────────────
   {
-    id: 3, name: "Virgil van Dijk", number: 4, position: "DEF", nationality: "🇳🇱 Netherlands", age: 35, appearances: 43, goals: 6, assists: 1, cleanSheets: 11, xG: 3.2, tacklesPer90: 1.2, passCompletion: 92, progressiveCarries: 0.8, form: 7.4, status: "injured", outSince: "2026-12-09", injuryNote: "Mon Dec 21 - Knee: Monday's reports have Iraola targeting the MKM on Boxing Day for his return (Particle; News Minimalist), but Brit Brief still has him sweating on it. Stays injured here until he is named.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p97032.png",
+    id: 3, name: "Virgil van Dijk", number: 4, position: "DEF", nationality: "🇳🇱 Netherlands", age: 35, appearances: 43, goals: 6, assists: 1, cleanSheets: 11, xG: 3.2, tacklesPer90: 1.2, passCompletion: 92, progressiveCarries: 0.8, form: 7.4, status: "injured", outSince: "2026-12-09", injuryNote: "Mon Dec 21 - Knee: Monday's reports have Iraola targeting the MKM on Boxing Day for his return (Particle; News Minimalist), after an earlier Brit Brief report had him sweating on it. Stays injured here until he is named.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p97032.png",
     physical: { height: 193, weight: 92, pace: 72, acceleration: 68, sprintSpeed: 75 },
     career: [
       { years: "2011-2013", club: "Groningen", fee: null, type: "youth" },
@@ -172,7 +172,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 22, goals: 2, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Mon Dec 21 - Has started five times since 2 December and leads league midfielders for opposition-half passes (BBC Sport via The False 9); a Christmas rest looks unlikely.", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
+    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 22, goals: 2, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Mon Dec 21 - Five appearances since 2 December and leads league midfielders for opposition-half passes (BBC Sport via The False 9); a Christmas rest looks unlikely.", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
     physical: { height: 178, weight: 68, pace: 74, acceleration: 76, sprintSpeed: 72 },
     career: [
       { years: "2020-2023", club: "Leicester City Academy", fee: null, type: "youth" },
@@ -1399,14 +1399,14 @@ export const STANDINGS_COMMENTARY = {
   "sourceUrl": "https://www.espn.com/soccer/table/_/league/eng.1",
   "matchweek": 16,
   "generatedAt": "2026-12-21T23:30:00Z",
-  "overview": "Monday night completed the sixteenth round: Aston Villa won 2-0 at Stamford Bridge, Alysson scoring twice despite Joao Gomes being sent off for the visitors (Sky Sports; ESPN), and every side has now played sixteen. Villa climb to seventh on twenty-five and Hull, Liverpool's Boxing Day hosts, slip to ninth on twenty-four, so Liverpool's next two opponents sit two places and one point apart (ESPN). Liverpool themselves are unmoved in fourth, a point behind Brighton and two clear of Leeds, with Arsenal six clear of Manchester City at the top. Chelsea's defeat leaves them tenth on twenty-three, six points off the Champions League places.",
+  "overview": "Monday night completed the sixteenth round: Aston Villa won 2-0 at Stamford Bridge, Alysson scoring twice (Sky Sports; NBC Sports; ESPN), and every side has now played sixteen. Villa climb to seventh on twenty-five and Hull, Liverpool's Boxing Day hosts, slip to ninth on twenty-four, so Liverpool's next two opponents sit two places and one point apart (ESPN). Liverpool themselves are unmoved in fourth, a point behind Brighton and two clear of Leeds, with Arsenal six clear of Manchester City at the top. Chelsea's defeat leaves them tenth on twenty-three, six points off the Champions League places.",
   "teams": {
     "Arsenal": "Top on thirty-seven, six clear of Manchester City with every side on sixteen games (ESPN).",
     "Manchester City": "Second on thirty-one; the only side within a week's results of Arsenal (ESPN).",
     "Brighton": "Third on thirty with the league's best goal difference, plus twenty-one (ESPN).",
     "Liverpool": "Fourth on twenty-nine, a point behind Brighton and two clear of Leeds going into Boxing Day at Hull (ESPN).",
     "Leeds": "Fifth on twenty-seven, the first side outside the Champions League places (ESPN).",
-    "Aston Villa": "Seventh on twenty-five after Monday's 2-0 at Chelsea, Alysson twice (Sky Sports); Liverpool go to Villa Park on 30 December.",
+    "Aston Villa": "Seventh on twenty-five after Monday's 2-0 at Chelsea, Alysson twice (Sky Sports; NBC Sports); Liverpool go to Villa Park on 30 December.",
     "Hull": "Ninth on twenty-four after Villa's win moved them down a place (ESPN); Liverpool's hosts at 5.30pm on Boxing Day.",
     "Chelsea": "Tenth on twenty-three after losing 2-0 at home to Villa on Monday night (ESPN).",
     "Coventry": "Fifteenth on sixteen; at Anfield on 2 January.",
@@ -1422,7 +1422,7 @@ export const DISPATCHES = [
     "byline": "Particle / News Minimalist",
     "dateline": "Liverpool · 21 December",
     "category": "Injuries",
-    "body": "For a fortnight the question about Virgil van Dijk has been when, asked without an answer. On Monday the reporting found one. Iraola is targeting Boxing Day at the MKM for the captain's return from his knee injury, Particle reported, and News Minimalist described a Liverpool defence preparing to reshuffle around him at Hull. It is not yet a team sheet: Brit Brief still has the manager sweating on the knee. But with Araujo suspended, a target is the most the defence has had to hold since Porto."
+    "body": "For a fortnight the question about Virgil van Dijk has been when, asked without an answer. On Monday the reporting found one. Iraola is targeting Boxing Day at the MKM for the captain's return from his knee injury, Particle reported, and News Minimalist described a Liverpool defence preparing to reshuffle around him at Hull. It is not yet a team sheet: an earlier Brit Brief report had the manager sweating on the knee. But with Araujo suspended, a target is the most the defence has had to hold since Porto."
   },
   {
     "n": "02",
@@ -1430,7 +1430,7 @@ export const DISPATCHES = [
     "byline": "Sky Sports / ESPN",
     "dateline": "London · 21 December",
     "category": "Football News",
-    "body": "The last game of the sixteenth round was played on Monday night and it rearranged Liverpool's Christmas. Aston Villa won 2-0 at Chelsea, Alysson scoring both, and Sky Sports noted that he escaped a red card on a night when Joao Gomes was sent off for Villa. The win lifted Villa to seventh on twenty-five (ESPN) and pushed Hull down to ninth. Liverpool play both inside four days, at the MKM on Boxing Day and at Villa Park on 30 December."
+    "body": "The last game of the sixteenth round was played on Monday night and it rearranged Liverpool's Christmas. Aston Villa won 2-0 at Chelsea, Alysson scoring both (Sky Sports; NBC Sports). The win lifted Villa to seventh on twenty-five (ESPN) and pushed Hull down to ninth. Liverpool play both inside four days, at the MKM on Boxing Day and at Villa Park on 30 December."
   },
   {
     "n": "03",
@@ -1442,7 +1442,7 @@ export const DISPATCHES = [
   },
   {
     "n": "04",
-    "headline": "Ten Days Until The Window.",
+    "headline": "Eleven Days Until The Window.",
     "byline": "Anfield Index / KopTalk",
     "dateline": "Liverpool · 21 December",
     "category": "Transfers",
@@ -1459,17 +1459,17 @@ export const DISPATCHES = [
 ];
 export const NEWS_DIGEST = {
   "generatedAt": "2026-12-21T23:30:00Z",
-  "summary": "Monday's reporting put a date on Virgil van Dijk's comeback: Iraola is targeting the Boxing Day trip to Hull for the captain's return from his knee injury (Particle; News Minimalist), though Brit Brief still has the manager sweating on it and nothing is settled until the team is named. On Monday night Aston Villa won 2-0 at Chelsea, Alysson scoring twice and Joao Gomes sent off for Villa (Sky Sports; ESPN), which lifts Liverpool's 30 December hosts to seventh and drops Hull to ninth. At the MKM, Sergej Jakirovic has given his squad Christmas Day off, 'You cannot train on Christmas Day' (Goal). Liverpool stay fourth on twenty-nine (ESPN) and kick off at Hull at 5.30pm on Saturday 26 December, with Lamine Camara the first January name of the week (Anfield Index).",
+  "summary": "Monday's reporting put a date on Virgil van Dijk's comeback: Iraola is targeting the Boxing Day trip to Hull for the captain's return from his knee injury (Particle; News Minimalist), though an earlier Brit Brief report had the manager sweating on it and nothing is settled until the team is named. On Monday night Aston Villa won 2-0 at Chelsea, Alysson scoring twice (Sky Sports; ESPN), which lifts Liverpool's 30 December hosts to seventh and drops Hull to ninth. At the MKM, Sergej Jakirovic has given his squad Christmas Day off, 'You cannot train on Christmas Day' (Goal). Liverpool stay fourth on twenty-nine (ESPN) and kick off at Hull at 5.30pm on Saturday 26 December, with Lamine Camara the first January name of the week (Anfield Index).",
   "keyTopics": [
     {
       "title": "Iraola Targets Boxing Day For Van Dijk (Particle / News Minimalist, today)",
       "category": "injuries",
-      "detail": "Reported on Monday: Iraola is aiming for the captain to return from his knee injury at Hull, and News Minimalist describes a defensive reshuffle around him. Premier League News Now set out the same return date; Brit Brief still has Iraola sweating on it."
+      "detail": "Reported on Monday: Iraola is aiming for the captain to return from his knee injury at Hull, and News Minimalist describes a defensive reshuffle around him. Premier League News Now set out the same return date; an earlier Brit Brief report had Iraola sweating on it."
     },
     {
       "title": "Villa Win 2-0 At Chelsea, Climb To Seventh (Sky Sports, today)",
       "category": "matches",
-      "detail": "Played on Monday night: Alysson scored twice and escaped a red card, Sky Sports reported, while Joao Gomes was sent off for Villa. ESPN's table has Villa seventh on twenty-five and Hull down to ninth; Liverpool visit Villa Park on 30 December."
+      "detail": "Played on Monday night: Alysson scored both goals (Sky Sports; NBC Sports). ESPN's table has Villa seventh on twenty-five and Hull down to ninth; Liverpool visit Villa Park on 30 December."
     },
     {
       "title": "Jakirovic Gives Hull Christmas Day Off (Goal, today)",
@@ -1492,11 +1492,6 @@ export const NEWS_DIGEST = {
       "detail": "Reported over the weekend: Liverpool.com's transfer round-up describes a meeting involving Rio Ngumoha, with Real Madrid and Bayern Munich 'alerted'."
     },
     {
-      "title": "Endo Out Until The New Year (Sports Mole, 6d ago)",
-      "category": "injuries",
-      "detail": "Reported on 15 December: Iraola said Wataru Endo's soleus injury needed 'something like this, two weeks more', ruling him out of the Christmas fixtures."
-    },
-    {
       "title": "Ngumoha Pay Rise As Extension Nears (Empire of the Kop, 1w ago)",
       "category": "transfers",
       "detail": "Reported on 14 December: the winger is set for a significant salary increase as a new Liverpool contract nears."
@@ -1515,8 +1510,8 @@ export const NEWS_DIGEST = {
     "KopTalk",
     "This Is Anfield",
     "Hayters",
-    "Sports Mole",
-    "Empire of the Kop"
+    "Empire of the Kop",
+    "NBC Sports"
   ]
 };
 // ─────────────────────────────────────────────────────────────────────────────
@@ -2275,7 +2270,7 @@ export const FORM_TRENDS = {
 };
 export const SQUAD_LOAD = {
   "generatedAt": "2026-12-21T23:30:00Z",
-  "headline": "Monday's reporting moved the one availability question that matters for Hull: Iraola is targeting Boxing Day for Van Dijk's return (Particle; News Minimalist), with Brit Brief still cautious. No new injury was reported. Araujo serves his ban at the MKM (RotoWire via theScore), and Gravenberch, Endo, Bradley, Ekitike and Leoni remain out, so the closed squad's thinnest lines are still centre-back and central midfield.",
+  "headline": "Monday's reporting moved the one availability question that matters for Hull: Iraola is targeting Boxing Day for Van Dijk's return (Particle; News Minimalist), after an earlier, more cautious Brit Brief report. No new injury was reported. Araujo serves his ban at the MKM (RotoWire via theScore), and Gravenberch, Endo, Bradley, Ekitike and Leoni remain out, so the closed squad's thinnest lines are still centre-back and central midfield.",
   "minutesNote": "Premier League minutes are not published here yet. Sixteen league games, six Champions League games and three Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. Nothing in this object is estimated.",
   "unavailable": [
     {

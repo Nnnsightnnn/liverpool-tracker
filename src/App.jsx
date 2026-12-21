@@ -570,8 +570,8 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Monday, five days from Hull, and the captain finally has a date: Iraola is targeting Boxing Day for Van Dijk's
-          return, though nothing is confirmed until the team sheet. Liverpool stay fourth on twenty-nine; Villa, their next
+          Monday, five days from Hull, and Iraola has a target date for the captain: reports say he wants Van Dijk back on
+          Boxing Day, though nothing is confirmed until the team sheet. Liverpool stay fourth on twenty-nine; Villa, their next
           hosts but one, won at Chelsea to go seventh. At the MKM, with Araujo banned, the defence is the whole question.
         </p>
 
@@ -607,8 +607,8 @@ function CoverView({ onJump }) {
             }}>
               <span style={{ fontStyle: "italic", color: T.red }}>Monday</span>{" "}
               turned a hope into a target. For a fortnight Iraola has talked about Van Dijk in the conditional; now the reports
-              say he is aiming the captain at Boxing Day and the MKM, and the only voice still counselling caution is the knee
-              itself. It matters because the alternative is so thin: Araujo is suspended, Leoni is still finding his legs with
+              say he is aiming the captain at Boxing Day and the MKM, though nothing is confirmed until
+              he is named. It matters because the alternative is so thin: Araujo is suspended, Leoni is still finding his legs with
               the under-21s, and Gomez beside Jacquet is the pair a closed squad leaves. On Monday night Aston Villa won at
               Chelsea and climbed to seventh, which makes Liverpool's next two away days a ninth-placed side and a seventh. Hull's
               manager has given his players Christmas Day off. Liverpool will spend it waiting on a team sheet.
@@ -619,7 +619,7 @@ function CoverView({ onJump }) {
             }}>
               Inside, the squad as a roster, the standings live again, and
               five dispatches from the writers who never clock off: a date for the captain; Villa's night at Stamford Bridge;
-              Hull's Christmas Day off; the window ten days away; and the substitution Szoboszlai asked for.
+              Hull's Christmas Day off; the window eleven days away; and the substitution Szoboszlai asked for.
               Hull City v Liverpool in the Premier League kicks off at 5.30pm on Saturday 26 December.
             </p>
           </div>
