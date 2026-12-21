@@ -111,7 +111,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 32, name: "Kostas Tsimikas", number: 21, position: "DEF", nationality: "🇬🇷 Greece", age: 30, appearances: 6, goals: 0, assists: 3, cleanSheets: 1, xG: 0.2, tacklesPer90: 1.7, passCompletion: 79, progressiveCarries: 3.1, form: 5.8, status: "fit", injuryNote: "Mon Dec 21 - A left-back first and an emergency centre-back second, behind Gomez, while Araujo serves his ban.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p214285.png",
+    id: 32, name: "Kostas Tsimikas", number: 21, position: "DEF", nationality: "🇬🇷 Greece", age: 30, appearances: 6, goals: 0, assists: 3, cleanSheets: 1, xG: 0.2, tacklesPer90: 1.7, passCompletion: 79, progressiveCarries: 3.1, form: 5.8, status: "fit", injuryNote: "Mon Dec 21, evening - Kerkez's understudy at left-back and, with Araujo banned, the emergency fourth centre-back behind Gomez.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p214285.png",
     physical: { height: 178, weight: 76, pace: 79, acceleration: 80, sprintSpeed: 78 },
     career: [
       { years: "2017-2020", club: "Olympiacos", fee: null, type: "senior" },
@@ -151,7 +151,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 17, name: "Wataru Endo", number: 3, position: "MID", nationality: "🇯🇵 Japan", age: 33, appearances: 14, goals: 0, assists: 1, cleanSheets: null, xG: 0.3, tacklesPer90: 3.1, passCompletion: 87, progressiveCarries: 1.2, form: 6.2, status: "injured", outSince: "2026-11-22", injuryNote: "Mon Dec 21, evening - Calf: early January remains the target (Sports Mole), so he is not an option for Hull.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p158983.png",
+    id: 17, name: "Wataru Endo", number: 3, position: "MID", nationality: "🇯🇵 Japan", age: 33, appearances: 14, goals: 0, assists: 1, cleanSheets: null, xG: 0.3, tacklesPer90: 3.1, passCompletion: 87, progressiveCarries: 1.2, form: 6.2, status: "injured", outSince: "2026-11-22", injuryNote: "Mon Dec 21, evening - Calf: back in training in early January, with Crystal Palace on 16 January his possible return (Sports Mole); not an option for Hull.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p158983.png",
     physical: { height: 178, weight: 76, pace: 60, acceleration: 58, sprintSpeed: 62 },
     career: [
       { years: "2010-2012", club: "Yokohama F. Marinos", fee: null, type: "youth" },
@@ -1557,7 +1557,7 @@ export const OPPOSITION = {
   "formation": "5-3-2 at Manchester City (VAVEL); 5-4-1 in their most-used eleven (Squawka)",
   "leaguePosition": 9,
   "summary": "Hull's Boxing Day file gained its first named previews on Monday evening, Squawka's and The Stats Zone's, though their elevens were not read for this edition (VAVEL's Etihad eleven stands below). They are ninth on twenty-four from sixteen, still the best of the promoted sides (ESPN), and Sergej Jakirovic's Christmas Day off for his players was confirmed again by DaveOCKOP. Their last game was the 2-1 defeat at the Etihad, two Haaland goals and Ilyas Ansah's late reply (ESPN), after thirteen points from five games that included a 2-0 win over Tottenham (FotMob). They are without their leading scorer Oli McBurnie, seven league goals (FotMob), for 'at least three to four weeks' (Jakirovic via RotoWire).",
-  "shape": "At the Etihad they set out in a 5-3-2 (VAVEL): Tzolakis behind a back five of Norton-Cuffy, Ajayi, Egan, Mendy and Coyle, Crooks, Gourna-Douath and Slater in midfield, Belloumi and Sorba Thomas up front. Their usual shape is a 5-4-1 around McBurnie (Squawka). They do not want the ball: Tottenham had 80 per cent of it at the MKM on 14 December and lost 2-0 (Sports Mole), and they made 171 passes to City's 737 today (VAVEL).",
+  "shape": "At the Etihad they set out in a 5-3-2 (VAVEL): Tzolakis behind a back five of Norton-Cuffy, Ajayi, Egan, Mendy and Coyle, Crooks, Gourna-Douath and Slater in midfield, Belloumi and Sorba Thomas up front. Their usual shape is a 5-4-1 around McBurnie (Squawka). They do not want the ball: Tottenham had 80 per cent of it at the MKM on 14 December and lost 2-0 (Sports Mole), and they made 171 passes to City's 737 on Saturday (VAVEL).",
   "keyPlayers": [
     {
       "name": "Mohamed Belloumi",

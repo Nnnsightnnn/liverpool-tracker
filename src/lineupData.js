@@ -372,7 +372,7 @@ export const PLAYER_EVIDENCE = {
   13: "Senior pivot · no rest likely",
   14: "Heel · no return date",
   15: "RB or midfield · Hull call open",
-  17: "Calf · early January",
+  17: "Calf · Palace, 16 Jan possible",
   18: "Six open-play assists",
   20: "Pivot · five apps since 2 Dec",
   22: "Brace v Spurs · left side",
