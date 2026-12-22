@@ -279,7 +279,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 30, name: "Bradley Barcola", number: 29, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 8, goals: 4, assists: 2, cleanSheets: null, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 6.0, status: "fit", injuryNote: "Tue Dec 22, evening - Seen doing individual work on Tuesday (Sky Sports via DaveOCKOP); no reason given and no fitness concern reported.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/330px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg",
+    id: 30, name: "Bradley Barcola", number: 29, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 8, goals: 4, assists: 2, cleanSheets: null, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 6.0, status: "fit", injuryNote: "Tue Dec 22, evening - DaveOCKOP's headline has him missing training; its report, citing Sky Sports, says he did individual work, with no reason given and no injury reported.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/330px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg",
     physical: { height: 182, weight: 72, pace: 91, acceleration: 92, sprintSpeed: 90 },
     career: [
       { years: "2010-2020", club: "Lyon Academy", fee: null, type: "youth" },
@@ -395,6 +395,8 @@ export const TEAM_LOGOS = {
 //     and repoints `src` + `credit` + `generatedAt` at it.
 // `focus` is the one-line "most important focus of the latest edition."
 export const COVER_IMAGE = {
+  // Tuesday evening pass (Tue 22 December, cloud): NO LIVERPOOL MATCH, Tier 3; lead is Van Dijk missing training again and working in the gym (Sky Sports via PA).
+  // Not a photograph; plate carried, generatedAt re-stamped (STEP 7.5 not runnable in cloud).
   // Tuesday morning pass (Tue 22 December, cloud): NO LIVERPOOL MATCH since the last edition, Tier 3; lead is Hull's unbeaten home record, W3 D5, and three straight
   // home league wins over Liverpool (Opta via Betfair). Not a photograph; plate carried, generatedAt re-stamped (STEP 7.5 not runnable in cloud).
   // Monday evening pass (Mon 21 December, cloud): NO LIVERPOOL MATCH since the last edition, Tier 3; lead is Federico Chiesa deciding to explore a January exit
@@ -499,7 +501,7 @@ export const COVER_IMAGE = {
   alt: "Editorial plate: an empty pitch under floodlights seen from the gantry, the white lines drawn in perspective through a low mist, the stand beyond in shadow.",
   focus: "Anfield, after dark",
   credit: "Editorial plate",
-  generatedAt: "2026-12-22T09:40:00Z",
+  generatedAt: "2026-12-22T23:30:00Z",
   // Evening pass (Mon 14 December, cloud): NO LIVERPOOL MATCH, Tier 3; lead is Hull 2-0 Tottenham, Liverpool's next two league opponents, Hull up to sixth two points
   // behind (FotMob; bet365), with SI's first named cup eleven second. Not a Liverpool still; plate carried, generatedAt re-stamped (STEP 7.5 not runnable in cloud).
   // Evening pass (Sat 5 December, cloud): MATCH PLAYED, Chelsea 3-0 Liverpool (Sports Mole; Liverpool FC; beIN Sports), Tier 2; Barcola sent off on 60, Mac Allister and Barcola banned for Leeds.
@@ -2387,27 +2389,6 @@ export const SQUAD_LOAD = {
       "status": "Missed Tuesday's session; expected to be fit for Boxing Day (Sky Sports via DaveOCKOP)",
       "note": "Gakpo and Barcola were seen doing individual work the same day, with no reason given and no injury reported (Sky Sports via DaveOCKOP).",
       "source": "Sky Sports via DaveOCKOP"
-    },
-    {
-      "name": "Alexis Mac Allister",
-      "issue": "Suspension served",
-      "status": "Started against Tottenham and rated 7.4 (SI)",
-      "note": "Won the ball from Fernandes in the move for the first goal (SI).",
-      "source": "SI / VAVEL"
-    },
-    {
-      "name": "Bradley Barcola",
-      "issue": "Suspension served",
-      "status": "Started on the right against Tottenham and crossed for the winner (Sky Sports; SI)",
-      "note": "Not booked on Saturday (VAVEL).",
-      "source": "Sky Sports / SI / VAVEL"
-    },
-    {
-      "name": "Jeremie Frimpong",
-      "issue": "No injury",
-      "status": "On for Szoboszlai late against Tottenham, hit the crossbar (SI)",
-      "note": "The fit right-back specialist for Hull if Szoboszlai moves back into midfield.",
-      "source": "SI / VAVEL"
     }
   ],
   "startersLastMatch": {

@@ -102,7 +102,7 @@ export const FORMATIONS = {
     defaultXI: {
       GK: 1, // Alisson (started v Tottenham)
       LB: 7, // Kerkez (started v Tottenham, 7.4 FotMob via SI)
-      LCB: 5, // Gomez (Araujo suspended for Hull, Goal via 7msport; Van Dijk to be 'tried', Evening Standard via AOL)
+      LCB: 5, // Gomez (Araujo suspended for Hull, Goal via 7msport; Van Dijk missed training again on 22 Dec and worked in the gym, Sky Sports via PA)
       RCB: 11, // Jacquet (started v Tottenham)
       RB: 15, // Szoboszlai (right-back v Tottenham while unwell, Hayters; Frimpong the alternative)
       LCM: 13, // Mac Allister (started v Tottenham)
@@ -203,7 +203,7 @@ export const FORMATIONS = {
     defaultXI: {
       GK: 1, // Alisson (started v Tottenham)
       LB: 7, // Kerkez (started v Tottenham)
-      LCB: 5, // Gomez (Araujo suspended for Hull, Goal via 7msport; Van Dijk to be 'tried')
+      LCB: 5, // Gomez (Araujo suspended for Hull; Van Dijk in the gym on 22 Dec, not ruled out, Sky Sports via PA)
       RCB: 11, // Jacquet (started v Tottenham)
       RB: 15, // Szoboszlai (right-back v Tottenham, Hayters; Frimpong the alternative)
       LDM: 13, // Mac Allister (started v Tottenham)
@@ -375,7 +375,7 @@ export const PLAYER_EVIDENCE = {
   14:  "Heel · nine games missed",
   15:  "Trained Tuesday · RB",
   17:  "Calf · early January",
-  18:  "The ten · 11 away goals",
+  18:  "The ten · team 11 away goals",
   20:  "Pivot · beside Mac Allister",
   22:  "Individual work Tuesday",
   23:  "7 from 42 shots (Squawka)",
