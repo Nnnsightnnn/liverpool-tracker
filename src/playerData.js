@@ -1666,6 +1666,14 @@ export const OPPOSITION = {
       "score": "1-1",
       "result": "D",
       "note": "A home draw, the only points dropped in their five games before City (FotMob)."
+    },
+    {
+      "date": "2026-11-29",
+      "opponent": "Crystal Palace",
+      "home": false,
+      "score": "3-2",
+      "result": "W",
+      "note": "An away win at Selhurst Park, the first of the five unbeaten games before City (Squawka)."
     }
   ],
   "liverpoolAngle": "Hull's home record turns Boxing Day into the problem this page has described all month: a side that concedes the ball and the territory (20 per cent of it at the Etihad, VAVEL) against a Liverpool attack that has failed to score in two of its last five league games (Squawka) and sits nearly five goals below its expected total on this page's cards. Isak, the man most likely to decide it, has seven league goals from forty-two shots (Squawka). At the back the question is still personnel: Araujo is suspended (RotoWire via theScore), and whether Van Dijk returns decides whether Jacquet's partner is the captain or Gomez. Liverpool have conceded five in four games without him in all competitions (RESULTS).",

@@ -572,7 +572,7 @@ function CoverView({ onJump }) {
         }}>
           Tuesday morning, and the story is the ground. Hull have played eight league games at the MKM this season and lost
           none of them, and Opta has them winning their last three at home against Liverpool. Liverpool are fourth on
-          twenty-nine, four days from Boxing Day, still waiting to learn whether the captain plays.
+          twenty-nine, four days from Boxing Day, with Araujo suspended and the club hopeful Van Dijk's knee will let him start.
         </p>
 
         <StatStrip stats={stats} />
