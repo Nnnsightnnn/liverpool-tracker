@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Monday evening, and the news is a departure in waiting: Federico Chiesa, Romano reports, has decided to explore a
-          January exit, with Serie A his priority. Nothing is agreed, and the window is shut until the first. Liverpool are
-          fourth on twenty-nine, five days from Hull, still waiting to learn whether the captain plays.
+          Tuesday morning, and the story is the ground. Hull have played eight league games at the MKM this season and lost
+          none of them, and Opta has them winning their last three at home against Liverpool. Liverpool are fourth on
+          twenty-nine, four days from Boxing Day, still waiting to learn whether the captain plays.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Evening</span>{" "}
-              brought a different kind of team news. Federico Chiesa, a title winner in 2025 and an unused substitute on Saturday,
-              has decided to explore a move away in January, according to Fabrizio Romano, and Serie A is where he would like to go.
-              It changes nothing about Hull: he was not going to start at the MKM, and the window does not open until the first.
-              It does say something about how few of this squad's spare parts Iraola trusts. The first previews of Boxing Day are
-              out, the right-back argument has found an advocate for Frimpong, and the captain's target date stands, unconfirmed.
-              Five days, one team sheet, and a forward already looking past both.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tuesday</span>{" "}
+              is for reading the fixture rather than the squad. Hull are unbeaten at home, three wins and five draws, and only
+              Arsenal and Leeds share the distinction; Squawka, whose preview names the same eleven that started at the Etihad,
+              tips them to win 1-0. They will give Liverpool the ball and wait, which is exactly the game Isak has been losing:
+              three clear chances against Spurs, by Iraola's own count, and no goal. Off the pitch Hull have a regulator's notice
+              to answer, though none of it will be on the pitch on Saturday. Four days, a back line still waiting on its captain, and a ground
+              that has not been beaten.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: the Italian who wants out; the first Boxing Day previews;
-              the case for Frimpong; the captain's date, unmoved; and the January ledger the reporting is already drafting.
+              five dispatches from the writers who never clock off: the ground nobody has won at; the regulator's notice;
+              three clear chances; a teenager from Envigado; and the captain's two clocks.
               Hull City v Liverpool in the Premier League kicks off at 5.30pm on Saturday 26 December.
             </p>
           </div>
@@ -3829,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        One forward already looking past Christmas.
+        Eight home games. Nobody has won there.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",

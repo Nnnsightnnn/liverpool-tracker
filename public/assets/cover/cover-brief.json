@@ -3,7 +3,7 @@
   "generatedAt": "2026-10-01T12:00:00Z",
   "status": "OPEN",
   "tracker": "liverpool",
-  "leadStory": "Monday evening 21 December: Federico Chiesa has decided to explore a January exit from Liverpool, a Serie A return his priority (Fabrizio Romano via CaughtOffside; Tribuna); Van Dijk still targeted for Boxing Day at Hull (Premier League News Now).",
+  "leadStory": "Tuesday morning 22 December: Liverpool's Boxing Day hosts Hull are unbeaten at home in the Premier League this season, W3 D5, and have won their last three home league games against Liverpool (Opta via Betfair).",
   "action": "generate",
   "note": "Kenny asked for a better cover than the hand-drawn SVG plates. Generate ONE image per the prompt, save it at `output`, then set COVER_IMAGE.src to it, credit 'Illustration · Antigravity', a fresh generatedAt, and set this file's status to CLOSED. Evergreen on purpose: it should still be right after the City result.",
   "currentPlate": "/assets/cover/2026-10-01-anfield-after-dark.svg",

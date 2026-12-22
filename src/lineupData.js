@@ -199,6 +199,7 @@ export const FORMATIONS = {
     // Sat 19 Dec (evening): Tottenham played, Liverpool won 2-1 (Sky Sports; ESPN). Re-pointed at HULL AWAY (PL, Sat 26 Dec, 5.30pm GMT). No preview yet. This is the eleven that
     //   started v Spurs (FotMob; SI) with ONE forced change, Gomez inside for Araujo, suspended (Goal via 7msport). Van Dijk to be 'tried' for Hull (Evening Standard via AOL), not named.
     // Mon Dec 21: no personnel change. Van Dijk reportedly targeted for Boxing Day (Particle; News Minimalist), held as the LCB alternative until named.
+    // Tue Dec 22 (morning): no personnel change. Squawka's eleven (read this run) matches ten of these; it names the suspended Araujo, so Gomez stays.
     defaultXI: {
       GK: 1, // Alisson (started v Tottenham)
       LB: 7, // Kerkez (started v Tottenham)
@@ -358,32 +359,33 @@ export const FORMATIONS = {
 // Sun Dec 20 (evening): all 27 refreshed after Brighton 4-0 Ipswich moved Liverpool to fourth (ESPN); Iraola on Van Dijk (Liverpool.com via NewsBreak); Szoboszlai linked with Real Madrid and Bayern (TEAMtalk via AnfieldWatch).
 // Mon Dec 21: all 27 refreshed for reports that Iraola is targeting Boxing Day for Van Dijk (Particle; News Minimalist) and Chelsea 0-2 Aston Villa (Sky Sports).
 // Mon Dec 21 (evening): all 27 refreshed for Chiesa's decision to explore a January exit (Fabrizio Romano via CaughtOffside; Tribuna) and the first Hull previews (Squawka; The Stats Zone).
+// Tue Dec 22 (morning): all 27 refreshed for Hull's unbeaten home record (Opta via Betfair), Squawka's elevens (read this run) and Iraola's count of Isak's chances (The False 9).
 export const PLAYER_EVIDENCE = {
-  1:  "No. 1 at the MKM",
-  2:  "Cup keeper · Palace semi next",
-  3:  "Knee · Hull still the target",
-  5:  "Partners Jacquet if VVD is out",
-  7:  "LB · v Norton-Cuffy at Hull",
-  8:  "Knee · eyes Coventry, 2 Jan",
-  9:  "Pushing to start at RB",
-  10: "ACL · U21 ninety, Jan target",
-  11: "Nailed on at RCB",
+  1:  "No. 1 · Hull unbeaten at home",
+  2:  "Cup keeper · not for Boxing Day",
+  3:  "Knee · 'increasingly hopeful'",
+  5:  "LCB unless VVD is passed fit",
+  7:  "In Squawka's XI · LB",
+  8:  "Knee · Coventry, 2 Jan aim",
+  9:  "Bench in Squawka's XI",
+  10: "ACL · doubt, U21 minutes",
+  11: "The fixed point at RCB",
   12: "Levante loan",
-  13: "Senior pivot · no rest likely",
-  14: "Heel · no return date",
-  15: "RB or midfield · Hull call open",
-  17: "Calf · Palace, 16 Jan possible",
-  18: "Six open-play assists",
-  20: "Pivot · five apps since 2 Dec",
-  22: "Brace v Spurs · left side",
-  23: "Starter · six without a goal",
+  13: "Pivot · Squawka's XI",
+  14: "Heel · club injury list",
+  15: "RB in Squawka's XI",
+  17: "Calf · early January return",
+  18: "52 chances created (Squawka)",
+  20: "Pivot · Squawka's XI",
+  22: "'Very good for us' · left",
+  23: "7 from 42 shots (Squawka)",
   24: "Achilles · Palace, 16 Jan?",
-  25: "Late sub v Spurs · deal near",
-  26: "Wants a January exit · Serie A",
+  25: "Bench · Iraola wants to keep",
+  26: "Exploring a January exit",
   27: "Third keeper",
-  28: "Alternative at nine",
+  28: "First change at nine",
   29: "Suspended for Hull",
-  30: "Winner's cross v Spurs · RAM",
+  30: "Right side · Udogie row",
   31: "Former Hull loanee · bench",
   32: "Back-up LB · CB in a pinch",
 }
@@ -682,12 +684,13 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 // Sun Dec 20 (evening): no level change; still no Hull preview. Van Dijk 'very close' (Liverpool.com via NewsBreak); Liverpool fourth after Brighton's win (ESPN).
 // Mon Dec 21: no level change; still no named Hull preview. Van Dijk targeted for Boxing Day (Particle; News Minimalist), unconfirmed (Brit Brief).
 // Mon Dec 21 (evening): no level change; Squawka and The Stats Zone previews published but their elevens not read this run. Van Dijk still the Boxing Day target (Premier League News Now).
+// Tue Dec 22 (morning): RB Low to Medium (Squawka's eleven, read this run, keeps Szoboszlai there); LCB stays Low (Van Dijk a doubt, Squawka; 'increasingly hopeful', Anfield Index).
 export const SLOT_CONFIDENCE = {
   GK: "High",
   LB: "High",
   LCB: "Low",
   RCB: "High",
-  RB: "Low",
+  RB: "Medium",
   LDM: "Medium",
   RDM: "Medium",
   LAM: "High",
@@ -702,17 +705,17 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, was the target then; since Sat 19 Dec (evening) it is Hull away, Saturday 26 December, 5.30pm.
 export const SLOT_RATIONALE = {
-  GK: "Mon Dec 21, evening - Alisson; Hull managed four shots on target from a fifth of the ball at the Etihad (VAVEL). High.",
-  LB: "Mon Dec 21, evening - Kerkez, with Norton-Cuffy the likely wing-back against him (VAVEL). High.",
-  LCB: "Mon Dec 21, evening - Gomez stays on the sheet until Van Dijk is named; Premier League News Now still has Hull as the captain's target date. Low.",
-  RCB: "Mon Dec 21, evening - Jacquet, the only senior centre-back certain to start while Araujo serves his ban (RotoWire via theScore). High.",
-  RB: "Mon Dec 21, evening - Szoboszlai or Frimpong; Rousing The Kop made Frimpong's case on Monday, and Szoboszlai asked to come off v Spurs (This Is Anfield). Low.",
-  LDM: "Mon Dec 21, evening - Mac Allister, half of the only fit senior pivot until Endo returns in January (Sports Mole). Medium.",
-  RDM: "Mon Dec 21, evening - Nyoni, five appearances since 2 December and first for opposition-half passes among league midfielders (BBC Sport via The False 9). Medium.",
-  LAM: "Mon Dec 21, evening - Gakpo, both goals against Tottenham (Sky Sports). High.",
-  CAM: "Mon Dec 21, evening - Wirtz, six open-play assists, the league's most (Opta Analyst). High.",
-  RAM: "Mon Dec 21, evening - Barcola, whose delivery won Saturday's game (Sky Sports), against a deep back five; Munoz if Iraola wants pace. Medium.",
-  ST: "Mon Dec 21, evening - Isak, first choice despite six games without a goal (The False 9). High.",
+  GK: "Tue Dec 22, morning - Alisson, against a Hull side unbeaten at home that took four shots on target at the Etihad (Opta via Betfair; VAVEL). High.",
+  LB: "Tue Dec 22, morning - Kerkez, in Squawka's eleven, with Norton-Cuffy the wing-back on his side. High.",
+  LCB: "Tue Dec 22, morning - Gomez until Van Dijk is named; Liverpool 'increasingly hopeful' of the captain (Anfield Index), Squawka lists him a doubt. Low.",
+  RCB: "Tue Dec 22, morning - Jacquet, the one senior centre-back sure to start with Araujo suspended (RotoWire via theScore). High.",
+  RB: "Tue Dec 22, morning - Szoboszlai, kept at right-back in Squawka's eleven; Frimpong the alternative. Medium.",
+  LDM: "Tue Dec 22, morning - Mac Allister, in Squawka's pivot and half of the only fit senior pair until Endo returns (Sports Mole). Medium.",
+  RDM: "Tue Dec 22, morning - Nyoni, in Squawka's pivot beside Mac Allister. Medium.",
+  LAM: "Tue Dec 22, morning - Gakpo, 'very good for us this season' (Iraola via The False 9). High.",
+  CAM: "Tue Dec 22, morning - Wirtz, fifty-two chances created this season (Squawka). High.",
+  RAM: "Tue Dec 22, morning - Barcola, on the right in Squawka's eleven; Munoz if Iraola wants pace. Medium.",
+  ST: "Tue Dec 22, morning - Isak, seven league goals from forty-two shots (Squawka), three clear chances v Spurs (The False 9). High.",
 }
 
 
@@ -725,7 +728,7 @@ export const ALTERNATIVES = {
   LB:  [{ playerId: 32, reason: "Tsimikas · unused v Spurs" }],
   LCB: [{ playerId: 3, reason: "Van Dijk · Boxing Day target" }],
   RCB: [{ playerId: 5, reason: "Gomez · either side" }],
-  RB:  [{ playerId: 9, reason: "Frimpong · replaced Szoboszlai" }],
+  RB:  [{ playerId: 9, reason: "Frimpong · benched by Squawka" }],
   LDM: [{ playerId: 15, reason: "Szoboszlai · if Frimpong is RB" }],
   RDM: [{ playerId: 15, reason: "Szoboszlai · his usual role" }],
   LAM: [{ playerId: 25, reason: "Ngumoha · on late v Spurs" }],
@@ -738,7 +741,7 @@ export const ALTERNATIVES = {
 // Overall confidence chip shown above the pitch. Enriched with predictor
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
-  level: "Low",
-  generated_at: "2026-12-21T23:40:00Z",
-  reason: "Mon Dec 21, evening. Hull away on Boxing Day (Premier League, 5.30pm GMT). Squawka and The Stats Zone have published the first previews, but their elevens were not read this run, so no personnel change: the eleven that beat Tottenham with Gomez inside for the suspended Araujo. Van Dijk remains the Boxing Day target (Premier League News Now); until he is named the sheet holds.",
+  level: "Medium",
+  generated_at: "2026-12-22T09:40:00Z",
+  reason: "Tue Dec 22, morning. Hull away on Boxing Day (Premier League, 5.30pm GMT). Squawka's preview, read this run, names ten of these eleven, the side that beat Tottenham; its eleventh is Araujo, who is suspended, so Gomez stays inside. Van Dijk is the one open question: Liverpool 'increasingly hopeful' (Anfield Index), Squawka a doubt. No personnel change; overall Low to Medium.",
 };
