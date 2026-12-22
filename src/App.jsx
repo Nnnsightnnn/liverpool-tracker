@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Tuesday morning, and the story is the ground. Hull have played eight league games at the MKM this season and lost
-          none of them, and Opta has them winning their last three at home against Liverpool. Liverpool are fourth on
-          twenty-nine, four days from Boxing Day, with Araujo suspended and the club hopeful Van Dijk's knee will let him start.
+          Tuesday evening, and the captain was in the gym rather than on the grass. Van Dijk missed training again, Sky Sports
+          reported, though he has not been ruled out of Hull. Liverpool are fourth on twenty-nine, four days from the MKM,
+          with Araujo suspended, Munoz ill but expected fit, and Iraola due to speak on Wednesday.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tuesday</span>{" "}
-              is for reading the fixture rather than the squad. Hull are unbeaten at home, three wins and five draws, and only
-              Arsenal and Leeds share the distinction; Squawka, whose preview names the same eleven that started at the Etihad,
-              tips them to win 1-0. They will give Liverpool the ball and wait, which is exactly the game Isak has been losing:
-              three clear chances against Spurs, by Iraola's own count, and no goal. Off the pitch Hull have a regulator's notice
-              to answer, though none of it will be on the pitch on Saturday. Four days, a back line still waiting on its captain, and a ground
-              that has not been beaten.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
+              the question that has hung over Boxing Day for a week has a smaller answer: not yet. Van Dijk sat out Tuesday's
+              session and worked in the gym, the Press Association reported, four games into a knee problem that was not
+              recovering properly while he played one game and rested the next. If he does not travel, Gomez comes in beside
+              Jacquet and Szoboszlai stays at right-back, a back four assembled from cover. Munoz was ill, Gakpo and Barcola
+              worked alone, and Squawka, which tipped Hull on Monday, now tips Liverpool. Iraola speaks on Wednesday. Until
+              then the captain is a question asked in a gymnasium.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: the ground nobody has won at; the regulator's notice;
-              three clear chances; a teenager from Envigado; and the captain's two clocks.
+              five dispatches from the writers who never clock off: the captain in the gym; a tip reversed; the first
+              league game without Araujo; four dates in February; and Wednesday's microphone.
               Hull City v Liverpool in the Premier League kicks off at 5.30pm on Saturday 26 December.
             </p>
           </div>
@@ -3829,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Eight home games. Nobody has won there.
+        In the gym, not on the grass.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
