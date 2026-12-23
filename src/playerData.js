@@ -1199,7 +1199,7 @@ export const RESULTS = [
 // `qualification` is derived from ESPN's note.description field:
 //   "UCL" = Champions League, "UEL" = Europa League, "UECL" = Conference League,
 //   "REL" = Relegation. Liverpool's row is flagged with `highlight: true`.
-// Last refresh: 2026-12-02 (Wednesday evening pass, cloud); the dated log below is authoritative. Earlier: 2026-11-06 (Friday evening, ~6pm ET): Everton 3-1 Coventry, Everton fifth, Liverpool sixth; see the dated log below. Earlier: 2026-11-02 (Monday evening, ~6pm ET): Everton won at Newcastle on Monday night, Everton 14th to 7th, Newcastle 12th to 13th; see the dated log below. Earlier: 2026-10-28 (Wednesday morning, ~4am ET). Re-fetched from ESPN, byte-identical to Tuesday evening; no league game until Sunday.
+// Last refresh: 2026-12-23 (Wednesday morning pass, cloud); the dated log below is authoritative. Earlier: 2026-11-06 (Friday evening, ~6pm ET): Everton 3-1 Coventry, Everton fifth, Liverpool sixth; see the dated log below. Earlier: 2026-11-02 (Monday evening, ~6pm ET): Everton won at Newcastle on Monday night, Everton 14th to 7th, Newcastle 12th to 13th; see the dated log below. Earlier: 2026-10-28 (Wednesday morning, ~4am ET). Re-fetched from ESPN, byte-identical to Tuesday evening; no league game until Sunday.
 // Prior refresh: 2026-10-27 (Tuesday morning, ~4am ET). Re-fetched from ESPN, byte-identical to Monday evening; no league game until Sunday.
 // Prior refresh: 2026-10-26 (Monday evening, ~6pm ET). Re-fetched from ESPN, byte-identical to Sunday evening; no league game on Monday.
 // Prior refresh: 2026-10-25 (Sunday evening, ~6pm ET). Re-fetched from ESPN after Sunday's five games: LIVERPOOL 2-0 Brighton, Man Utd 0-3
@@ -1442,7 +1442,7 @@ export const DISPATCHES = [
     "byline": "Sky Sports / The False 9",
     "dateline": "Kirkby · 22 December",
     "category": "Transfers",
-    "body": "Rio Ngumoha is eighteen, has a contract to 2028 and, according to Sky, a club that will not welcome a call from Bayern Munich in January. Christian Falk says Bayern's people met his on 10 December; TEAMtalk says a new deal to 2031 is close (both via The False 9). Iraola, on Monday, was plainer: 'there is no doubt that we want to keep him.' Four league starts from twenty-two appearances is a modest record for a player two clubs are pulling at. It is the promise, not the minutes, that both are paying for."
+    "body": "Rio Ngumoha is eighteen, has a contract to 2028 and, according to Sky, a club that will not welcome a call from Bayern Munich in January. Christian Falk says Bayern's people met his on 10 December; TEAMtalk says a new deal to 2031 is close (both via The False 9). Iraola, last week, was plainer: 'there is no doubt that we want to keep him.' Four league starts from twenty-two appearances is a modest record for a player two clubs are pulling at. It is the promise, not the minutes, that both are paying for."
   },
   {
     "n": "03",
@@ -1471,7 +1471,7 @@ export const DISPATCHES = [
 ];
 export const NEWS_DIGEST = {
   "generatedAt": "2026-12-23T09:30:00Z",
-  "summary": "Wednesday morning's news is a plan rather than a result: Sky Sports reported on Tuesday evening that Liverpool want a new defensive midfielder in January, with Monaco's Lamine Camara a long-term target they may move for early if they sell a player first, and that they will not welcome any approach from Bayern Munich for Rio Ngumoha, whose contract runs to 2028 (Sky Sports' Vinny O'Connor via DaveOCKOP). Iraola, who said on Monday there is 'no doubt that we want to keep him' (The False 9), holds his pre-Hull press conference this afternoon, the first word on Van Dijk since he worked in the gym on Tuesday (Empire of the Kop). Hull, meanwhile, have held initial talks with Brentford about re-signing Fabio Carvalho (Sky Sports via The False 9). Liverpool are fourth on twenty-nine with every side on sixteen games, three days from the MKM (ESPN).",
+  "summary": "Wednesday morning's news is a plan rather than a result: Sky Sports reported on Tuesday evening that Liverpool want a new defensive midfielder in January, with Monaco's Lamine Camara a long-term target they may move for early if they sell a player first, and that they will not welcome any approach from Bayern Munich for Rio Ngumoha, whose contract runs to 2028 (Sky Sports' Vinny O'Connor via DaveOCKOP). Iraola, who said last week there is 'no doubt that we want to keep him' (The False 9), holds his pre-Hull press conference this afternoon, the first word on Van Dijk since he worked in the gym on Tuesday (Empire of the Kop). Hull, meanwhile, have held initial talks with Brentford about re-signing Fabio Carvalho (Sky Sports via The False 9). Liverpool are fourth on twenty-nine with every side on sixteen games, three days from the MKM (ESPN).",
   "keyTopics": [
     {
       "title": "Sky: Liverpool Want A Defensive Midfielder In January (Sky Sports via DaveOCKOP, today)",
