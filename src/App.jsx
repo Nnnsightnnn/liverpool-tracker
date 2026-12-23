@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Tuesday evening, and the captain was in the gym rather than on the grass. Van Dijk missed training again, Sky Sports
-          reported, though he has not been ruled out of Hull. Liverpool are fourth on twenty-nine, four days from the MKM,
-          with Araujo suspended, Munoz ill but expected fit, and Iraola due to speak on Wednesday.
+          Wednesday morning, and the news is about January rather than Saturday. Sky Sports reports that Liverpool want a
+          defensive midfielder and will not take Bayern's calls about Ngumoha. Fourth on twenty-nine, three days from Hull,
+          they still do not know whether the captain travels; Iraola answers that this afternoon.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
-              the question that has hung over Boxing Day for a week has a smaller answer: not yet. Van Dijk sat out Tuesday's
-              session and worked in the gym, the Press Association reported, four games into a knee problem that was not
-              recovering properly while he played one game and rested the next. If he does not travel, Gomez comes in beside
-              Jacquet and Szoboszlai stays at right-back, a back four assembled from cover. Munoz was ill, Gakpo and Barcola
-              worked alone, and Squawka, which tipped Hull on Monday, now tips Liverpool. Iraola speaks on Wednesday. Until
-              then the captain is a question asked in a gymnasium.
+              <span style={{ fontStyle: "italic", color: T.red }}>Wednesday</span>{" "}
+              brings a shopping list before it brings a team sheet. Sky Sports reported on Tuesday evening that Liverpool want a
+              defensive midfielder in January, Lamine Camara among the long-term names, though a sale would probably have to come
+              first; that goalkeeper, centre-back and full-back can mostly wait for summer; and that Bayern will get no welcome if
+              they ring about Rio Ngumoha. With Gravenberch on a watching brief and Endo out until January, the midfield request is
+              the injury list written as a plan. Iraola speaks this afternoon, and Van Dijk, in the gym on Tuesday, is the first
+              question. The window is nine days away. Hull is three.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: the captain in the gym; a tip reversed; the first
-              league game without Araujo; four dates in February; and Wednesday's microphone.
+              five dispatches from the writers who never clock off: a midfielder, once someone leaves; the telephone Bayern
+              will not get answered; Wednesday afternoon's press conference; Hull's list of absentees; and Carvalho, again.
               Hull City v Liverpool in the Premier League kicks off at 5.30pm on Saturday 26 December.
             </p>
           </div>
@@ -3829,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        In the gym, not on the grass.
+        Nobody is selling. Everybody is listening.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
