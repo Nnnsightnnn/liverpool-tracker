@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Wednesday morning, and the news is about January rather than Saturday. Sky Sports reports that Liverpool want a
-          defensive midfielder and will not take Bayern's calls about Ngumoha. Fourth on twenty-nine, three days from Hull,
-          they still do not know whether the captain travels; Iraola answers that this afternoon.
+          Wednesday evening, and the press conference answered nothing it could not postpone. Van Dijk has not trained this
+          week, Araujo is banned, and a bug has gone through Jacquet, Szoboszlai and Munoz. Fourth on twenty-nine, Liverpool
+          go to Hull on Saturday not yet knowing who stands in the middle of their defence.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Wednesday</span>{" "}
-              brings a shopping list before it brings a team sheet. Sky Sports reported on Tuesday evening that Liverpool want a
-              defensive midfielder in January, Lamine Camara among the long-term names, though a sale would probably have to come
-              first; that goalkeeper, centre-back and full-back can mostly wait for summer; and that Bayern will get no welcome if
-              they ring about Rio Ngumoha. With Gravenberch on a watching brief and Endo out until January, the midfield request is
-              the injury list written as a plan. Iraola speaks this afternoon, and Van Dijk, in the gym on Tuesday, is the first
-              question. The window is nine days away. Hull is three.
+              <span style={{ fontStyle: "italic", color: T.red }}>Evening</span>{" "}
+              falls on a manager who chose his words like a man holding a door half open. Van Dijk "hasn't trained also today,"
+              Iraola said, "but still we have three days," and that was as far as he would go. The rest of the afternoon was a
+              ward round: Jacquet, Szoboszlai and Munoz ill, Gravenberch back in boots but not ready, Leoni through every process
+              and waiting only for the right moment, Ekitike slower than anyone hoped. Opta still makes Liverpool favourites at the
+              MKM, at forty-three per cent, against a Hull side who have beaten them there three times running and who have now
+              lost a full-back to concussion protocol. Both benches will be read on Thursday. Only one of them has a captain to wait for.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: a midfielder, once someone leaves; the telephone Bayern
-              will not get answered; Wednesday afternoon's press conference; Hull's list of absentees; and Carvalho, again.
+              five dispatches from the writers who never clock off: the waiting game over the captain; a bug in the building;
+              Leoni, nearly; Hull's missing full-backs; and what forty-three per cent means at the MKM.
               Hull City v Liverpool in the Premier League kicks off at 5.30pm on Saturday 26 December.
             </p>
           </div>
@@ -3829,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        The phone rings. Nobody picks up.
+        Three days, and we have to wait.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
