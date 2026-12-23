@@ -1511,7 +1511,7 @@ export const NEWS_DIGEST = {
       "detail": "Said by Hull's manager on Wednesday morning: Coyle is out after the City game and may also miss Leeds, Giles is reassessed on Thursday with 'still some symptoms on his calf', and Norton-Cuffy is the one fit full-back. 'We have to prepare for plan B' (Liverpool Echo via Yahoo Sports). The Premier League suggests Mendy may move left, perhaps into a back four."
     },
     {
-      "title": "Squawka's Model Leans Hull, The Market Does Not (Squawka, 1d ago)",
+      "title": "Squawka's Model Leans Hull, The Market Does Not (Squawka, today)",
       "category": "matches",
       "detail": "Updated on Wednesday morning: Squawka's Signal puts Hull at 41 per cent against a market 16, and Liverpool at 31 against a market 64, with a 1-0 Hull its most likely score. Its Liverpool eleven still lists the suspended Araujo (Squawka), so it is not used for selection here."
     }

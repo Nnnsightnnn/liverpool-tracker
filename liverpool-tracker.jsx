@@ -139,7 +139,7 @@ const LATEST_NEWS = [
   { source: "RotoWire", title: "Jeremy Jacquet Injury: Illness clouds availability", time: "today", category: "major" },
   { source: "Brit Brief", title: "Van Dijk in contention for Boxing Day clash with Hull, says Iraola", time: "today", category: "fan" },
   { source: "Liverpool Echo via Yahoo Sports", title: "Hull City boss admits he needs 'Plan B' against Liverpool as full-backs and Oli McBurnie out", time: "today", category: "major" },
-  { source: "Squawka", title: "Hull City vs Liverpool Prediction: Stats & Lineups", time: "1d ago", category: "major" },
+  { source: "Squawka", title: "Hull City vs Liverpool Prediction: Stats & Lineups", time: "today", category: "major" },
   { source: "DaveOCKOP", title: "Sky Sports reveal Liverpool's 2027 January transfer plans", time: "1d ago", category: "fan" },
 ];
 

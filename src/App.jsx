@@ -611,7 +611,7 @@ function CoverView({ onJump }) {
               ward round: Jacquet, Szoboszlai and Munoz ill, Gravenberch back in boots but not ready, Leoni through every process
               and waiting only for the right moment, Ekitike slower than anyone hoped. Opta still makes Liverpool favourites at the
               MKM, at forty-three per cent, against a Hull side who have beaten them there three times running and who have now
-              lost a full-back to concussion protocol. Both benches will be read on Thursday. Only one of them has a captain to wait for.
+              lost a full-back to concussion protocol. Hull, too, are counting bodies. Only one of the two sides has a captain to wait for.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
