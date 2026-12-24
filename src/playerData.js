@@ -141,7 +141,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 15, name: "Dominik Szoboszlai", number: 8, position: "MID", nationality: "🇭🇺 Hungary", age: 25, appearances: 50, goals: 13, assists: 9, cleanSheets: null, xG: 6.2, tacklesPer90: 2.1, passCompletion: 86, progressiveCarries: 2.8, form: 7.6, status: "fit", injuryNote: "Thu Dec 24, evening - Over Wednesday's illness and not ruled out; at right-back in ESPN's eleven after playing 78 minutes there, unwell, against Spurs (ESPN; RotoWire).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p424876.png",
+    id: 15, name: "Dominik Szoboszlai", number: 8, position: "MID", nationality: "🇭🇺 Hungary", age: 25, appearances: 50, goals: 13, assists: 9, cleanSheets: null, xG: 6.2, tacklesPer90: 2.1, passCompletion: 86, progressiveCarries: 2.8, form: 7.6, status: "fit", injuryNote: "Thu Dec 24, evening - Not ruled out after this week's illness; at right-back in ESPN's eleven after playing 78 minutes there, unwell, against Spurs (ESPN; RotoWire).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p424876.png",
     physical: { height: 186, weight: 79, pace: 76, acceleration: 78, sprintSpeed: 74 },
     career: [
       { years: "2015-2018", club: "Liefering", fee: null, type: "youth" },
@@ -1466,7 +1466,7 @@ export const DISPATCHES = [
     "byline": "Goal",
     "dateline": "Hull · 21 December",
     "category": "Football News",
-    "body": "Sergej Jakirovic does not believe in Christmas Day training, and says so without apology. 'You cannot train on Christmas Day,' he told Hull Live, quoted by Goal, because his players 'have to be with their families'. Hull did their tactical work on Christmas Eve and reconvene before the game; the families arrived on the 18th and 19th for a fortnight. It is the same recipe as last year, he said, when Hull drew at Sheffield Wednesday and beat Middlesbrough over the holiday. The difference this time is who is waiting on Boxing Day evening."
+    "body": "Sergej Jakirovic does not believe in Christmas Day training, and says so without apology. 'You cannot train on Christmas Day,' he told Hull Live, quoted by Goal, because his players 'have to be with their families'. Hull were to do their tactical work on Christmas Eve and reconvene before the game; the families arrived on the 18th and 19th for a fortnight. It is the same recipe as last year, he said, when Hull drew at Sheffield Wednesday and beat Middlesbrough over the holiday. The difference this time is who is waiting on Boxing Day evening."
   },
   {
     "n": "05",
@@ -1487,6 +1487,11 @@ export const NEWS_DIGEST = {
       "detail": "Published on Thursday afternoon UK time: ESPN's team news says the captain has not yet been in training and is once again a big doubt, though Iraola thinks he could still make the squad depending on the remaining sessions; if not, Gomez will likely partner Jacquet. ESPN's predicted eleven matches this page's player for player: Alisson; Kerkez, Gomez, Jacquet, Szoboszlai; Mac Allister, Nyoni; Gakpo, Wirtz, Barcola; Isak. Darren England referees (ESPN)."
     },
     {
+      "title": "Giles Still A Doubt As Hull Break For Christmas (ESPN, today)",
+      "category": "matches",
+      "detail": "As of Thursday afternoon ESPN still listed Hull's left-sided full-back as a doubt with his calf, and no outcome of the Christmas Eve assessment had been reported (ESPN; Premier League News Now). Jakirovic, quoted by Goal from Hull Live earlier in the week, gives his squad Christmas Day off, 'you cannot train on Christmas Day', with tactical work on Christmas Eve. ESPN's Hull eleven drops the concussed Coyle and starts Herrington in a back five with Norton-Cuffy and Mendy."
+    },
+    {
       "title": "Eight Straight Boxing Day Wins, None At Hull Since 2009 (Liverpool FC, today)",
       "category": "matches",
       "detail": "From the club's stats preview, published on Thursday morning with Opta and Ged Rea: Saturday is Liverpool's 94th Boxing Day fixture and the first against Hull; they have won 46 of the previous 93, including each of the last eight, with 23 goals in those eight. The last win at Hull was 3-1 in April 2009, Alonso scoring and Kuyt twice (Liverpool FC)."
@@ -1505,11 +1510,6 @@ export const NEWS_DIGEST = {
       "title": "Koumas Returns To The Club He Scored Three For (Liverpool FC, today)",
       "category": "general",
       "detail": "A footnote in Thursday's club preview: Lewis Koumas made 19 appearances on loan at Hull last season and scored three times (Liverpool FC). He was unused against Tottenham and is a fringe striking option, with Ekitike listed out (ESPN)."
-    },
-    {
-      "title": "Giles Still A Doubt As Hull Break For Christmas (ESPN; Goal, today)",
-      "category": "matches",
-      "detail": "As of Thursday afternoon ESPN still listed Hull's left-sided full-back as a doubt with his calf, and no outcome of the Christmas Eve assessment had been reported (ESPN; Premier League News Now). Jakirovic, quoted by Goal from Hull Live earlier in the week, gives his squad Christmas Day off, 'you cannot train on Christmas Day', with tactical work on Christmas Eve. ESPN's Hull eleven drops the concussed Coyle and starts Herrington in a back five with Norton-Cuffy and Mendy."
     },
     {
       "title": "Endrick's Milan Preference Cools The January Loan Link (CaughtOffside, today)",
@@ -1694,7 +1694,7 @@ export const OPPOSITION = {
       "note": "An away win at Selhurst Park, the first of the five unbeaten games before City (Squawka)."
     }
   ],
-  "liverpoolAngle": "Two patched defences meet, and Liverpool's is patched in the middle. Araujo is suspended and Van Dijk is once again a big doubt, so ESPN expects Gomez beside Jacquet, the centre-back who has started all sixteen league games (ESPN; Liverpool FC). Hull's patch is wide: Coyle is out, Giles is a doubt and Norton-Cuffy is the only recognised fit full-back (ESPN), which is the flank Barcola attacks from the right, with five league assists in thirteen (Opta Analyst). Both sides are unbeaten in the league when scoring first, Liverpool seven wins and a draw and Hull six and two (Liverpool FC), and Liverpool have not kept a clean sheet in four away league games (ESPN), so the first goal is likely to weigh more than usual against a goalkeeper saving 81 per cent.",
+  "liverpoolAngle": "Two patched defences meet, and Liverpool's is patched in the middle. Araujo is suspended and Van Dijk is once again a big doubt, so ESPN expects Gomez beside Jacquet, the centre-back who has started all sixteen league games (ESPN; Liverpool FC). Hull's patch is wide: Coyle is out and Giles a doubt, leaving Norton-Cuffy the only recognised fit full-back (ESPN), and Giles's left side, where ESPN has Mendy at wing-back, is the flank Barcola attacks from Liverpool's right, with five league assists in thirteen (Opta Analyst). Both sides are unbeaten in the league when scoring first, Liverpool seven wins and a draw and Hull six and two (Liverpool FC), and Liverpool have not kept a clean sheet in four away league games (ESPN), so the first goal is likely to weigh more than usual against a goalkeeper saving 81 per cent.",
   "modelLine": {
     "source": "Opta supercomputer",
     "liverpool": 43,

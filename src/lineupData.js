@@ -102,7 +102,7 @@ export const FORMATIONS = {
     defaultXI: {
       GK: 1, // Alisson (started v Tottenham)
       LB: 7, // Kerkez (started v Tottenham, 7.4 FotMob via SI)
-      LCB: 5, // Gomez (Araujo suspended for Hull, Goal via 7msport; Van Dijk missed training again on 22 Dec and worked in the gym, Sky Sports via PA)
+      LCB: 5, // Gomez (Araujo suspended for Hull; Van Dijk 'once again a big doubt', still not in training on 24 Dec, ESPN)
       RCB: 11, // Jacquet (started v Tottenham)
       RB: 15, // Szoboszlai (right-back v Tottenham while unwell, Hayters; Frimpong the alternative)
       LCM: 13, // Mac Allister (started v Tottenham)
@@ -203,7 +203,7 @@ export const FORMATIONS = {
     defaultXI: {
       GK: 1, // Alisson (started v Tottenham)
       LB: 7, // Kerkez (started v Tottenham)
-      LCB: 5, // Gomez (Araujo suspended for Hull; Van Dijk in the gym on 22 Dec, not ruled out, Sky Sports via PA)
+      LCB: 5, // Gomez (in ESPN's 24 Dec XI beside Jacquet; Araujo suspended, Van Dijk a big doubt)
       RCB: 11, // Jacquet (started v Tottenham)
       RB: 15, // Szoboszlai (right-back v Tottenham, Hayters; Frimpong the alternative)
       LDM: 13, // Mac Allister (started v Tottenham)
@@ -373,7 +373,7 @@ export const PLAYER_EVIDENCE = {
   12:  "On loan at Levante",
   13:  "Pivot · won ball for opener",
   14:  "Heel · Villa the next target",
-  15:  "RB · over illness, in ESPN's XI",
+  15:  "RB · ill this week, in ESPN's XI",
   17:  "Soleus · early January",
   18:  "Ten · 50th league game due",
   20:  "Pivot · 7 of last 8 fixtures",
@@ -720,7 +720,7 @@ export const SLOT_RATIONALE = {
   LAM: "Thu Dec 24, evening - Gakpo, on the left of ESPN's attacking three after his two goals against Spurs (ESPN). Medium.",
   CAM: "Thu Dec 24, evening - Wirtz, due his fiftieth league game for Liverpool and the league's leader for five-chance games, with five (Liverpool FC). High.",
   RAM: "Thu Dec 24, evening - Barcola, on the right of ESPN's three, facing Hull's thinned left flank (ESPN). Medium.",
-  ST: "Thu Dec 24, evening - Isak, ESPN's centre-forward, with Ekitike out and Munoz back from illness (ESPN). High.",
+  ST: "Thu Dec 24, evening - Isak, ESPN's centre-forward, with Ekitike out and Munoz, ill this week, the cover if fit (ESPN). High.",
 }
 
 // ─── Alternatives per slot ──────────────────────────────────────────────────
@@ -747,5 +747,5 @@ export const ALTERNATIVES = {
 export const PREDICTION_NOTE = {
   level: "Medium",
   generated_at: "2026-12-24T23:40:00Z",
-  reason: "Thu Dec 24, evening. Hull away on Boxing Day (Premier League, 5.30pm GMT). ESPN's Christmas Eve predicted eleven matches this one player for player: ten who started against Tottenham, with Gomez in for the suspended Araujo (ESPN). Van Dijk, once again a big doubt and still not in training (ESPN), stays out; Jacquet, Szoboszlai and Munoz are treated as over their illnesses, none ruled out. LCB Low to Medium; overall Medium.",
+  reason: "Thu Dec 24, evening. Hull away on Boxing Day (Premier League, 5.30pm GMT). ESPN's Christmas Eve predicted eleven matches this one player for player: ten who started against Tottenham, with Gomez in for the suspended Araujo (ESPN). Van Dijk, once again a big doubt and still not in training (ESPN), stays out; Jacquet, Szoboszlai and Munoz were ill this week and none has been ruled out. LCB Low to Medium; overall Medium.",
 };
