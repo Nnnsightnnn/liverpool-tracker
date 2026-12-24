@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Christmas Eve, and the fitness test that matters most this morning is Hull's: Ryan Giles's calf, with their captain
-          already lost to concussion protocol. Liverpool's own list has not moved since Wednesday. Fourth on twenty-nine, they
-          go to the MKM on Saturday with Araujo banned and no word yet that Van Dijk has trained, two days from the first of four games in eleven.
+          Christmas Eve, and the captain still has not been seen in training: Van Dijk is once again a big doubt for Hull,
+          with Gomez lined up beside Jacquet. Liverpool have won their last eight Boxing Day games and have not won at Hull
+          since 2009. Fourth on twenty-nine, they find out on Saturday evening which record gives.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Thursday</span>{" "}
-              is Christmas Eve, and the one fitness test anybody has announced belongs to Hull. Ryan Giles trains alone with a sore
-              calf, and Jakirovic has called today "the main day": if Giles is held back for Leeds, Norton-Cuffy is the last natural
-              full-back Hull have. Liverpool's own list has not moved since Wednesday's press conference, which is its own kind of news.
-              Nobody has yet said Van Dijk is training, Araujo is banned, and Leoni, fifteen months after his knee gave way on his debut,
-              is spoken of as "very soon". The January window, meanwhile, is already doing its quiet work, with Romano
-              reporting that Chiesa wants out and that Endrick wants only Milan. The squad cannot grow until the new year. On Saturday it has to be enough.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
+              Hull's players are at home with their families, Jakirovic having kept his rule against Christmas Day training, and
+              Liverpool's captain is still the question nobody can answer. Thursday's team news called Van Dijk once again a big doubt
+              and put Gomez beside Jacquet. Araujo is banned. Leoni is back in team training but probably not ready to start.
+              Liverpool take an eight-game Boxing Day winning run to a ground where they have not won since Alonso and Kuyt in 2009,
+              against a side that has not lost at home all season. Both clubs are unbeaten in the league when they score first.
+              One of those streaks ends on Saturday, and the first goal will probably choose which.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: Hull's Christmas Eve fitness test; Leoni, very soon;
-              the striker who wants Milan; Chiesa's two minutes; and the twenty points since October.
+              five dispatches from the writers who never clock off: ninety-four Boxing Days; the captain not yet in training;
+              the Milan question; Hull's day with the families; and the first goal that wins.
               Hull City v Liverpool in the Premier League kicks off at 5.30pm on Saturday 26 December.
             </p>
           </div>
@@ -3829,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Christmas Eve is the main day.
+        One streak ends on Boxing Day.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",

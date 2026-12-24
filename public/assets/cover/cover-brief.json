@@ -3,7 +3,7 @@
   "generatedAt": "2026-10-01T12:00:00Z",
   "status": "OPEN",
   "tracker": "liverpool",
-  "leadStory": "Thursday morning 24 December: Hull test Ryan Giles's calf on Christmas Eve, with Coyle in concussion protocol, while Liverpool's centre-back question (Van Dijk untrained, Araujo banned) runs into Boxing Day.",
+  "leadStory": "Thursday evening 24 December: Van Dijk 'once again a big doubt' for Hull with Gomez lined up beside Jacquet (ESPN), as Liverpool take eight straight Boxing Day wins to a ground where they have not won since 2009 (Liverpool FC).",
   "action": "generate",
   "note": "Kenny asked for a better cover than the hand-drawn SVG plates. Generate ONE image per the prompt, save it at `output`, then set COVER_IMAGE.src to it, credit 'Illustration · Antigravity', a fresh generatedAt, and set this file's status to CLOSED. Evergreen on purpose: it should still be right after the City result.",
   "currentPlate": "/assets/cover/2026-10-01-anfield-after-dark.svg",
