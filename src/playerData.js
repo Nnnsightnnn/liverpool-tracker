@@ -65,7 +65,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 8, name: "Conor Bradley", number: 12, position: "DEF", nationality: "🇬🇧 N. Ireland", age: 23, appearances: 16, goals: 0, assists: 2, cleanSheets: 4, xG: 0.8, tacklesPer90: 2.6, passCompletion: 84, progressiveCarries: 5.1, form: 7.3, status: "injured", outSince: "2026-01-09", injuryNote: "Thu Dec 24, morning - Muscle problems, not the knee, have slowed him; 'he's gone slower than expected', and normal training is aimed at the beginning of January (Anfield Index).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p492777.png",
+    id: 8, name: "Conor Bradley", number: 12, position: "DEF", nationality: "🇬🇧 N. Ireland", age: 23, appearances: 16, goals: 0, assists: 2, cleanSheets: 4, xG: 0.8, tacklesPer90: 2.6, passCompletion: 84, progressiveCarries: 5.1, form: 7.3, status: "injured", outSince: "2026-01-09", injuryNote: "Thu Dec 24, morning - Muscle problems, not the knee, have slowed him, Iraola said on Wednesday; normal training is aimed at the beginning of January (Liverpool FC).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p492777.png",
     physical: { height: 180, weight: 72, pace: 83, acceleration: 85, sprintSpeed: 82 },
     career: [
       { years: "2019-2022", club: "Liverpool Academy", fee: null, type: "youth" },
@@ -1447,7 +1447,7 @@ export const DISPATCHES = [
     "byline": "Anfield Index",
     "dateline": "Kirkby · 23 December",
     "category": "Injuries",
-    "body": "Fifteen months after his knee gave way on his debut, Giovanni Leoni is close enough for the manager to sound like a man counting days. 'I hope we have him with us very soon,' Iraola said, and he wants the first minutes to come in this festive run (Anfield Index). Romano reports that Liverpool have refused to loan him out in January (CaughtOffside). Conor Bradley, the other long absentee, has 'gone slower than expected', and normal training is aimed at the beginning of January."
+    "body": "Fifteen months after his knee gave way on his debut, Giovanni Leoni is close enough for the manager to sound like a man counting days. 'I hope we have him with us very soon,' Iraola said, and he wants the first minutes to come in this festive run (Anfield Index). Romano reports that Liverpool have refused to loan him out in January (CaughtOffside). Conor Bradley, the other long absentee, has been slowed by muscle problems, his knee fine, with normal training aimed at the beginning of January (Liverpool FC)."
   },
   {
     "n": "03",
@@ -1491,7 +1491,7 @@ export const NEWS_DIGEST = {
     {
       "title": "Leoni: 'I Hope We Have Him With Us Very Soon' (Anfield Index, today)",
       "category": "injuries",
-      "detail": "Written up on Thursday morning from Iraola's pre-Hull remarks: Leoni, out fifteen months since tearing his ACL on his debut, is aimed at first-team minutes during the festive schedule (Anfield Index), and Romano reported on Wednesday that Liverpool will not loan him out in January (CaughtOffside). Bradley, by contrast, has 'gone slower than expected'."
+      "detail": "Written up on Thursday morning from Iraola's pre-Hull remarks: Leoni, out fifteen months since tearing his ACL on his debut, is aimed at first-team minutes during the festive schedule (Anfield Index), and Romano reported on Wednesday that Liverpool will not loan him out in January (CaughtOffside). Bradley, by contrast, has been slowed by muscle problems and aims for normal training in early January (Liverpool FC)."
     },
     {
       "title": "Centre-Back Arithmetic Carries Into Christmas (The Independent via LiveScore; Premier League, 1d ago)",

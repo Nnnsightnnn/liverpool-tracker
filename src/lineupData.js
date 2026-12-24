@@ -366,7 +366,7 @@ export const PLAYER_EVIDENCE = {
   3:   "Knee · no training news since Wed",
   5:   "LCB · fit senior stand-in",
   7:   "LB · fit, Hull short wide",
-  8:   "Muscle · 'slower than expected'",
+  8:   "Muscle · early January target",
   9:   "RB option · on for Szobo v Spurs",
   10:  "ACL · 'very soon' (Iraola)",
   11:  "RCB · 7 straight full games",

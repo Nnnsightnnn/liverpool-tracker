@@ -610,7 +610,7 @@ function CoverView({ onJump }) {
               calf, and Jakirovic has called today "the main day": if Giles is held back for Leeds, Norton-Cuffy is the last natural
               full-back Hull have. Liverpool's own list has not moved since Wednesday's press conference, which is its own kind of news.
               Nobody has yet said Van Dijk is training, Araujo is banned, and Leoni, fifteen months after his knee gave way on his debut,
-              is spoken of in days rather than weeks. The January window, meanwhile, is already doing its quiet work, with Romano
+              is spoken of as "very soon". The January window, meanwhile, is already doing its quiet work, with Romano
               reporting that Chiesa wants out and that Endrick wants only Milan. The squad cannot grow until the new year. On Saturday it has to be enough.
             </p>
             <p className="cover-letter-body" style={{
