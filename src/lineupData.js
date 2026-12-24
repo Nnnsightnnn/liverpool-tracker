@@ -361,32 +361,32 @@ export const FORMATIONS = {
 // Mon Dec 21 (evening): all 27 refreshed for Chiesa's decision to explore a January exit (Fabrizio Romano via CaughtOffside; Tribuna) and the first Hull previews (Squawka; The Stats Zone).
 // Tue Dec 22 (morning): all 27 refreshed for Hull's unbeaten home record (Opta via Betfair), Squawka's elevens (read this run) and Iraola's count of Isak's chances (The False 9).
 export const PLAYER_EVIDENCE = {
-  1:   "No. 1 · Hull keeper saves 81%",
-  2:   "Cup keeper · unmentioned Wed",
-  3:   "Knee · untrained all week",
-  5:   "LCB · 'can fill in' (PL)",
-  7:   "LB · fit, Tsimikas behind",
-  8:   "Hamstring · early January",
-  9:   "RB option · Szobo ill again",
-  10:  "ACL · 'not far', U21 x3",
-  11:  "RCB · ill this week",
-  12:  "Levante loan",
-  13:  "Pivot · Gravenberch out",
-  14:  "Heel · back in boots",
-  15:  "RB · ill again this week",
-  17:  "Calf · early January",
-  18:  "Ten · 6 open-play assists",
-  20:  "Pivot · beside Mac Allister",
-  22:  "LAM · 3G 6A in 16 (Opta)",
-  23:  "7 from 42 shots (Squawka)",
-  24:  "Achilles · 'slower than expected'",
-  25:  "Bench · Iraola stays out of it",
-  26:  "Bench · Italy interest (Sky)",
+  1:   "No. 1 · fit for the MKM",
+  2:   "Cup keeper · league bench",
+  3:   "Knee · no training news since Wed",
+  5:   "LCB · fit senior stand-in",
+  7:   "LB · fit, Hull short wide",
+  8:   "Muscle · 'slower than expected'",
+  9:   "RB option · on for Szobo v Spurs",
+  10:  "ACL · 'very soon' (Iraola)",
+  11:  "RCB · 7 straight full games",
+  12:  "On loan at Levante",
+  13:  "Pivot · won ball for opener",
+  14:  "Heel · Villa the next target",
+  15:  "RB · recovering from illness",
+  17:  "Soleus · early January",
+  18:  "Ten · 9 G+A in 16 (Opta)",
+  20:  "Pivot · 7 of last 8 fixtures",
+  22:  "LAM · 10 G+A v Spurs (Opta)",
+  23:  "ST · denied by Kinsky v Spurs",
+  24:  "Achilles · not yet in training",
+  25:  "Bench · on late v Spurs",
+  26:  "Bench · to leave in Jan (Romano)",
   27:  "Third keeper",
-  28:  "Ill this week · no ruling",
-  29:  "Banned for Hull",
-  30:  "RAM · assist for Spurs winner",
-  31:  "Fringe · former Hull loanee",
+  28:  "Illness · ST cover if fit",
+  29:  "Banned · back for Villa",
+  30:  "RAM · 5 assists in 13 (Opta)",
+  31:  "Fringe · unused v Spurs",
   32:  "LB cover · CB in a pinch",
 }
 // Sat 19 Dec (evening): currently pointed at Hull away, Saturday 26 December (Boxing Day), 5.30pm; the historical notes below are kept for the record.
@@ -688,6 +688,7 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 // Tue Dec 22 (evening): no personnel change. LAM High to Medium (Gakpo on individual work, Sky Sports via DaveOCKOP); LCB stays Low (Van Dijk in the gym, PA); RAM stays Medium (Barcola individual work, Munoz ill but expected fit).
 // Wed Dec 23 (morning): no level change. Van Dijk's Hull place waits on Iraola's Wednesday-afternoon presser (Empire of the Kop); Brit Brief's pre-training XI picks him, LCB stays Low with Gomez.
 // Wed Dec 23 (evening): no personnel change. RCB High to Medium (Jacquet named among the ill by Iraola, DaveOCKOP); LCB stays Low (Van Dijk untrained all week, Liverpool FC); RB stays Medium (Szoboszlai ill again).
+// Thu Dec 24 (morning): no level change and no personnel change; no new Liverpool team news since Wednesday's press conference.
 export const SLOT_CONFIDENCE = {
   GK: "High",
   LB: "High",
@@ -708,19 +709,18 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, was the target then; since Sat 19 Dec (evening) it is Hull away, Saturday 26 December, 5.30pm.
 export const SLOT_RATIONALE = {
-  GK: "Wed Dec 23, evening - Alisson, against a Hull side whose own keeper, Tzolakis, is saving 81 per cent (Opta Analyst). High.",
-  LB: "Wed Dec 23, evening - Kerkez, fit and unmentioned on Wednesday, with Tsimikas behind him. High.",
-  LCB: "Wed Dec 23, evening - Gomez, who 'can fill in if required' (Premier League), while Van Dijk has not trained all week and 'we have to wait' (Liverpool FC). Low.",
-  RCB: "Wed Dec 23, evening - Jacquet, the one ever-present, though Iraola named him among this week's illnesses (DaveOCKOP). Medium.",
-  RB: "Wed Dec 23, evening - Szoboszlai, ill again this week (DaveOCKOP); Frimpong the specialist alternative. Medium.",
-  LDM: "Wed Dec 23, evening - Mac Allister, with Gravenberch unlikely despite training in boots (Liverpool FC). Medium.",
-  RDM: "Wed Dec 23, evening - Nyoni, the Premier League's preview framing the pair as him, Mac Allister or Szoboszlai. Medium.",
-  LAM: "Wed Dec 23, evening - Gakpo, nine league goal involvements (Opta Analyst), unmentioned by Iraola after Tuesday's individual work. Medium.",
-  CAM: "Wed Dec 23, evening - Wirtz, the league's leader for open-play assists with six (Opta Analyst). High.",
-  RAM: "Wed Dec 23, evening - Barcola, five league assists in thirteen (Opta Analyst); Munoz, ill this week, the alternative. Medium.",
-  ST: "Wed Dec 23, evening - Isak, seven league goals from forty-two shots (Squawka), with Ekitike's return slower than expected (Liverpool FC). High.",
+  GK: "Thu Dec 24, morning - Alisson, fit and unchallenged for the league place. High.",
+  LB: "Thu Dec 24, morning - Kerkez, fit, against a Hull side with one natural full-back if Giles fails Thursday's test (RotoWire via theScore). High.",
+  LCB: "Thu Dec 24, morning - Gomez, the fit senior stand-in (Premier League); Van Dijk had not trained this week when Iraola last spoke (Liverpool FC). Low.",
+  RCB: "Thu Dec 24, morning - Jacquet, ninety minutes in each of the last seven league games (The False 9), recovering from this week's illness. Medium.",
+  RB: "Thu Dec 24, morning - Szoboszlai, who finished the Spurs game there before Frimpong replaced him (VAVEL). Medium.",
+  LDM: "Thu Dec 24, morning - Mac Allister, who won the ball for the opener against Spurs (Sky Sports); Gravenberch unlikely. Medium.",
+  RDM: "Thu Dec 24, morning - Nyoni, with Szoboszlai needed at right-back and Gravenberch out. Medium.",
+  LAM: "Thu Dec 24, morning - Gakpo, ten goal involvements against Spurs for Liverpool and six shots on Saturday (Opta Analyst). Medium.",
+  CAM: "Thu Dec 24, morning - Wirtz, nine league goal involvements in sixteen, more than all of last season (Opta Analyst). High.",
+  RAM: "Thu Dec 24, morning - Barcola, five league assists in thirteen, a pace bettered for Liverpool only by Coutinho (Opta Analyst). Medium.",
+  ST: "Thu Dec 24, morning - Isak, with Munoz recovering from illness and Ekitike not yet training (Liverpool FC). High.",
 }
-
 
 // ─── Alternatives per slot ──────────────────────────────────────────────────
 // Top 1-2 alternatives for each slot. Populated by the predictor; hand-set
@@ -745,6 +745,6 @@ export const ALTERNATIVES = {
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
   level: "Medium",
-  generated_at: "2026-12-23T23:30:00Z",
-  reason: "Wed Dec 23, evening. Hull away on Boxing Day (Premier League, 5.30pm GMT). Ten of these eleven started against Tottenham; Gomez replaces the suspended Araujo. Iraola said on Wednesday that Van Dijk has not trained this week, 'we have to wait' (Liverpool FC), and that Jacquet, Szoboszlai and Munoz have been ill (DaveOCKOP), so RCB drops to Medium. No personnel change; overall Medium.",
+  generated_at: "2026-12-24T09:40:00Z",
+  reason: "Thu Dec 24, morning. Hull away on Boxing Day (Premier League, 5.30pm GMT). Ten of these eleven started against Tottenham, with Gomez in for the suspended Araujo. No Liverpool team news has followed Wednesday's press conference, so Van Dijk stays out of the eleven and Jacquet, Szoboszlai and Munoz are treated as recovering from illness. No personnel change; overall Medium.",
 };

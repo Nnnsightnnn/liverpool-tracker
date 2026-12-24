@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Wednesday evening, and the press conference answered nothing it could not postpone. Van Dijk has not trained this
-          week, Araujo is banned, and a bug has gone through Jacquet, Szoboszlai and Munoz. Fourth on twenty-nine, Liverpool
-          go to Hull on Saturday not yet knowing who stands in the middle of their defence.
+          Christmas Eve, and the fitness test that matters most this morning is Hull's: Ryan Giles's calf, with their captain
+          already lost to concussion protocol. Liverpool's own list has not moved since Wednesday. Fourth on twenty-nine, they
+          go to the MKM on Saturday with Araujo banned and no word yet that Van Dijk has trained, two days from the first of four games in eleven.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Evening</span>{" "}
-              falls on a manager who chose his words like a man holding a door half open. Van Dijk "hasn't trained also today,"
-              Iraola said, "but still we have three days," and that was as far as he would go. The rest of the afternoon was a
-              ward round: Jacquet, Szoboszlai and Munoz ill, Gravenberch back in boots but not ready, Leoni through every process
-              and waiting only for the right moment, Ekitike slower than anyone hoped. Opta still makes Liverpool favourites at the
-              MKM, at forty-three per cent, against a Hull side who have beaten them there three times running and who have now
-              lost a full-back to concussion protocol. Hull, too, are counting bodies. Only one of the two sides has a captain to wait for.
+              <span style={{ fontStyle: "italic", color: T.red }}>Thursday</span>{" "}
+              is Christmas Eve, and the one fitness test anybody has announced belongs to Hull. Ryan Giles trains alone with a sore
+              calf, and Jakirovic has called today "the main day": if Giles is held back for Leeds, Norton-Cuffy is the last natural
+              full-back Hull have. Liverpool's own list has not moved since Wednesday's press conference, which is its own kind of news.
+              Nobody has yet said Van Dijk is training, Araujo is banned, and Leoni, fifteen months after his knee gave way on his debut,
+              is spoken of in days rather than weeks. The January window, meanwhile, is already doing its quiet work, with Romano
+              reporting that Chiesa wants out and that Endrick wants only Milan. The squad cannot grow until the new year. On Saturday it has to be enough.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: the waiting game over the captain; a bug in the building;
-              Leoni, nearly; Hull's missing full-backs; and what forty-three per cent means at the MKM.
+              five dispatches from the writers who never clock off: Hull's Christmas Eve fitness test; Leoni, very soon;
+              the striker who wants Milan; Chiesa's two minutes; and the twenty points since October.
               Hull City v Liverpool in the Premier League kicks off at 5.30pm on Saturday 26 December.
             </p>
           </div>
@@ -3829,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Three days, and we have to wait.
+        Christmas Eve is the main day.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
