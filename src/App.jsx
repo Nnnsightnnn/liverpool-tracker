@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Christmas Day, and the news comes from an office in Seville: Liverpool are reported to be working to bring in
-          Real Betis's Manu Fajardo as technical director. Tomorrow belongs to Hull, and to whether Van Dijk passes a late
-          fitness check. Fourth on twenty-nine, Liverpool kick off at 5.30pm at a ground where they have not won since 2009.
+          Christmas night, and Fabrizio Romano says the Fajardo deal is close, a 'here we go' expected soon. The man from Seville
+          is for the summer. Tomorrow evening is for Hull, a captain still a late call and a back four without Araujo, with
+          Liverpool fourth on twenty-nine and a point short of third at 5.30pm.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Christmas</span>{" "}
-              morning brings Liverpool a story that will matter in June rather than on Saturday. Reports on Thursday evening said
-              the club are working to appoint Manu Fajardo, Real Betis's sporting director, as technical director under Julian Ward,
-              and that he is expected to see out January in Seville. Iraola, meanwhile, has a captain to assess. Van Dijk faces a
-              late fitness check after a week without training, Araujo is banned, and if the test goes the wrong way Gomez and
-              Jacquet start at the MKM tomorrow evening. Hull have troubles of their own, three left-backs injured and a captain in
-              concussion protocols. The building is for next summer; the patching is for tomorrow.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
+              the Fajardo story has a new narrator. Romano says Liverpool are close to appointing the Betis sporting director,
+              with a 'here we go' to follow, which turns Thursday's report into something nearer a fact, though the club has said
+              nothing. The other Christmas story is a loan unravelling: Harvey Elliott wants out of Valencia, and Liverpool will
+              let him go only to a club that takes him on loan. None of this touches tomorrow. At the MKM, the predicted elevens
+              still cannot agree on Van Dijk, Gomez stands in for Araujo, and someone has suggested Leoni. The office is planning
+              June; the dressing room is planning 5.30pm.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: a technical director from Seville; one last look at the captain;
-              Iraola on Ngumoha's contract; the boy who asks for tape; and Hull's missing left-backs.
+              five dispatches from the writers who never clock off: Romano's word on Fajardo; Elliott's loan gone wrong;
+              a late call at centre-back; what Klopp said to Wirtz; and a Christmas list of midfielders.
               Hull City v Liverpool in the Premier League kicks off at 5.30pm tomorrow, Saturday 26 December.
             </p>
           </div>
@@ -3829,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        The building waits for summer.
+        Seville can wait. Hull cannot.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
