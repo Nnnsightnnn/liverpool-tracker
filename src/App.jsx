@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Christmas Eve, and the captain still has not been seen in training: Van Dijk is once again a big doubt for Hull,
-          with Gomez lined up beside Jacquet. Liverpool have won their last eight Boxing Day games and have not won at Hull
-          since 2009. Fourth on twenty-nine, they find out on Saturday evening which record gives.
+          Christmas Day, and the news comes from an office in Seville: Liverpool are reported to be working to bring in
+          Real Betis's Manu Fajardo as technical director. Tomorrow belongs to Hull, and to whether Van Dijk passes a late
+          fitness check. Fourth on twenty-nine, Liverpool kick off at 5.30pm at a ground where they have not won since 2009.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
-              Hull's players are at home with their families, Jakirovic having kept his rule against Christmas Day training, and
-              Liverpool's captain is still the question nobody can answer. Thursday's team news called Van Dijk once again a big doubt
-              and put Gomez beside Jacquet. Araujo is banned. Leoni is back in team training but probably not ready to start.
-              Liverpool take an eight-game Boxing Day winning run to a ground where they have not won since Alonso and Kuyt in 2009,
-              against a side that has not lost at home all season. Both clubs are unbeaten in the league when they score first.
-              One of those streaks ends on Saturday, and the first goal will probably choose which.
+              <span style={{ fontStyle: "italic", color: T.red }}>Christmas</span>{" "}
+              morning brings Liverpool a story that will matter in June rather than on Saturday. Reports on Thursday evening said
+              the club are working to appoint Manu Fajardo, Real Betis's sporting director, as technical director under Julian Ward,
+              and that he is expected to see out January in Seville. Iraola, meanwhile, has a captain to assess. Van Dijk faces a
+              late fitness check after a week without training, Araujo is banned, and if the test goes the wrong way Gomez and
+              Jacquet start at the MKM tomorrow evening. Hull have troubles of their own, three left-backs injured and a captain in
+              concussion protocols. The building is for next summer; the patching is for tomorrow.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: ninety-four Boxing Days; the captain not yet in training;
-              the Milan question; Hull's day with the families; and the first goal that wins.
-              Hull City v Liverpool in the Premier League kicks off at 5.30pm on Saturday 26 December.
+              five dispatches from the writers who never clock off: a technical director from Seville; one last look at the captain;
+              Iraola on Ngumoha's contract; the boy who asks for tape; and Hull's missing left-backs.
+              Hull City v Liverpool in the Premier League kicks off at 5.30pm tomorrow, Saturday 26 December.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3829,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        One streak ends on Boxing Day.
+        The building waits for summer.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
