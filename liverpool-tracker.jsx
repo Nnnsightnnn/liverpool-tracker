@@ -128,6 +128,7 @@ const RSS_FEEDS = [
 
 // ─── Latest News (sourced from LFC, BBC, Sky, TIA, EOTK, TAW) ─────────────
 const LATEST_NEWS = [
+  { source: "AnfieldWatch", title: "Game-changer: Fabrizio Romano confirms Liverpool on verge of agreement", time: "today", category: "fan" },
   { source: "CaughtOffside", title: "Liverpool closing in on appointment of Manu Fajardo as technical director", time: "1d ago", category: "fan" },
   { source: "LiveScore", title: "Liverpool weigh January moves as Elliott discusses exit", time: "today", category: "major" },
   { source: "This Is Anfield", title: "Liverpool Predicted XI vs. Hull - Late Virgil van Dijk call & midfield decision", time: "today", category: "fan" },

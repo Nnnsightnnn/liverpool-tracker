@@ -1486,12 +1486,12 @@ export const NEWS_DIGEST = {
   "summary": "Liverpool's Christmas Day ends with the Fajardo story moving: Fabrizio Romano now says the club are close to appointing the Real Betis sporting director and expects a 'here we go' soon, after Thursday evening's reports that he would become technical director under Julian Ward (AnfieldWatch via LiveScore; The Athletic via Dave.sport). Harvey Elliott has told Liverpool he wants to cut short his Valencia loan, and the club will only allow it if a third club agrees a new loan (CaughtOffside via LiveScore). For Hull tomorrow at 5.30pm, Van Dijk remains a late call and Araujo is banned, with Gomez the predicted replacement and AnfieldWatch urging minutes for Leoni (This Is Anfield; Football Talk; AnfieldWatch). Liverpool go into Boxing Day fourth on twenty-nine, a point behind Brighton (ESPN).",
   "keyTopics": [
     {
-      "title": "Romano: A 'Here We Go' Soon For Fajardo (AnfieldWatch, this evening)",
+      "title": "Romano: A 'Here We Go' Soon For Fajardo (AnfieldWatch, today)",
       "category": "general",
       "detail": "In Christmas Day's round-ups, a day after The Athletic first reported the move: Romano says Liverpool are close to appointing the Real Betis sporting director as they reshape recruitment, with a 'here we go' expected soon (AnfieldWatch via LiveScore). The role is technical director under Julian Ward, and Fajardo is expected to stay at Betis through January (The Athletic via Dave.sport; CaughtOffside)."
     },
     {
-      "title": "Elliott Wants Out Of Valencia (CaughtOffside, this evening)",
+      "title": "Elliott Wants Out Of Valencia (CaughtOffside, today)",
       "category": "transfers",
       "detail": "Reported on Christmas Day: Harvey Elliott wants to cut his loan short and has spoken to Liverpool about a January move, which the club will only sanction if a third club agrees a new loan (CaughtOffside via LiveScore). Goal reports talks between Liverpool and Valencia on ending the spell early (Goal)."
     },
@@ -1521,7 +1521,7 @@ export const NEWS_DIGEST = {
       "detail": "As of Christmas night there is no public verdict on Van Dijk, whose place This Is Anfield's predicted eleven calls a late decision; Football Talk has Gomez replacing the banned Araujo beside Jacquet (This Is Anfield; Football Talk). Gravenberch, Endo, Bradley and Ekitike all miss the trip (Liverpool FC)."
     },
     {
-      "title": "Four Points Cover Fourth To Ninth (ESPN, today)",
+      "title": "Five Points Cover Fourth To Ninth (ESPN, today)",
       "category": "matches",
       "detail": "Re-checked on Christmas evening, the table is unchanged: Liverpool fourth on twenty-nine, Brighton a point above, Leeds two below, and Hull ninth on twenty-four, with every side on sixteen games (ESPN)."
     }
@@ -1771,7 +1771,7 @@ export const FORM_TRENDS = {
       "label": "Five conceded without Van Dijk",
       "severity": "high",
       "source": "RESULTS / SI / ESPN / Dave.sport",
-      "detail": "Porto 2, Leeds 0, Bournemouth 2, Tottenham 1 since the knee went (RESULTS), and Spurs made 1.47 expected goals at Anfield (SI). On Christmas morning the captain still faced a late fitness check (Dave.sport), Liverpool have not kept a clean sheet in four away league games (ESPN), and Araujo, the most experienced stand-in, is suspended."
+      "detail": "Porto 2, Leeds 0, Bournemouth 2, Tottenham 1 since the knee went (RESULTS), and Spurs made 1.47 expected goals at Anfield (SI). On Christmas night the captain is still a late call in the predicted elevens (This Is Anfield), Liverpool have not kept a clean sheet in four away league games (ESPN), and Araujo, the most experienced stand-in, is suspended."
     },
     {
       "label": "Still finishing below the chances",
