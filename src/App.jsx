@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Christmas night, and Fabrizio Romano says the Fajardo deal is close, a 'here we go' expected soon. The man from Seville
-          is for the summer. Tomorrow evening is for Hull, a captain still a late call and a back four without Araujo, with
-          Liverpool fourth on twenty-nine and a point short of third at 5.30pm.
+          Boxing Day, and Florian Wirtz has issued the morning's only dare: maybe Liverpool can bring Hull their first home
+          defeat. The captain is still doubtful and Araujo is banned, but a ninth straight Boxing Day win is on offer at the
+          MKM at 5.30pm, where three points would lift Liverpool to thirty-two.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
-              the Fajardo story has a new narrator. Romano says Liverpool are close to appointing the Betis sporting director,
-              with a 'here we go' to follow, which turns Thursday's report into something nearer a fact, though the club has said
-              nothing. The other Christmas story is a loan unravelling: Harvey Elliott wants out of Valencia, and Liverpool will
-              let him go only to a club that takes him on loan. None of this touches tomorrow. At the MKM, the predicted elevens
-              still cannot agree on Van Dijk, Gomez stands in for Araujo, and someone has suggested Leoni. The office is planning
-              June; the dressing room is planning 5.30pm.
+              <span style={{ fontStyle: "italic", color: T.red }}>Saturday</span>{" "}
+              is Boxing Day, and Liverpool travel to the one kind of ground this season has made difficult: a home ground that has
+              not yet watched its side lose. Wirtz, fifty league games for the club if he plays, has said as much and then gone
+              further, wondering aloud whether Liverpool might be the first to beat Hull there. It is a brave sentence for a side
+              without Araujo and, on the morning of the game, still without a verdict on Van Dijk. Eight Boxing Days have ended in
+              Liverpool wins; no visit to Hull has since 2009. One of those records goes tonight. The only question is which.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: Romano's word on Fajardo; Elliott's loan gone wrong;
-              a late call at centre-back; what Klopp said to Wirtz; and a Christmas list of midfielders.
-              Hull City v Liverpool in the Premier League kicks off at 5.30pm tomorrow, Saturday 26 December.
+              five dispatches from the writers who never clock off: Wirtz's dare; eight Boxing Days in a row;
+              a captain doubtful on the morning of; a recruitment office planning for summer; and the number that matters tonight.
+              Hull City v Liverpool in the Premier League kicks off at 5.30pm this evening, Saturday 26 December.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3829,7 +3828,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Seville can wait. Hull cannot.
+        Eight Boxing Days. Now a ninth?
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",

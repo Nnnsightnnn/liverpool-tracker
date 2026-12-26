@@ -363,29 +363,29 @@ export const FORMATIONS = {
 export const PLAYER_EVIDENCE = {
   1:   "No. 1 · 16 of 16 league starts",
   2:   "Cup keeper · league bench",
-  3:   "Knee · still a late call",
-  5:   "LCB · in for Araujo (Football Talk)",
-  7:   "LB · fit, Hull short wide",
+  3:   "Knee · doubtful on matchday",
+  5:   "LCB · the previews' fallback pick",
+  7:   "LB · faces Norton-Cuffy",
   8:   "Muscle · early January target",
   9:   "RB option · on for Szobo v Spurs",
-  10:  "ACL · minutes urged (AnfieldWatch)",
-  11:  "RCB · 16 of 16 league starts",
+  10:  "ACL · training, not starting",
+  11:  "RCB · 17th straight start due",
   12:  "On loan at Levante",
   13:  "Pivot · won ball for opener",
   14:  "Heel · 'very good step' · out",
-  15:  "RB · ill this week, in ESPN's XI",
+  15:  "RB · not ruled out by illness",
   17:  "Soleus · early January",
-  18:  "Ten · credits Klopp (GOAL)",
+  18:  "Ten · 'first loss' dare (Goal)",
   20:  "Pivot · 7 of last 8 fixtures",
   22:  "LAM · 10 G+A v Spurs (Opta)",
   23:  "ST · denied by Kinsky v Spurs",
-  24:  "Achilles · listed out (ESPN)",
+  24:  "Achilles · recovery slowed",
   25:  "Bench · 'a big, big journey'",
   26:  "Bench · wants Jan move (Romano)",
   27:  "Third keeper",
   28:  "Illness · ST cover if fit",
-  29:  "Suspended · €55m option weighed",
-  30:  "RAM · 5 assists in 13 (Opta)",
+  29:  "Suspended · back for Villa",
+  30:  "RAM · Hull's left improvised",
   31:  "Fringe · 3 goals on loan at Hull",
   32:  "LB cover · Balde link hinges on him",
 }
@@ -692,6 +692,7 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 // Thu Dec 24 (evening): LCB Low to Medium (ESPN's Christmas Eve XI names Gomez beside Jacquet, Van Dijk "once again a big doubt"); no personnel change.
 // Fri Dec 25 (morning): no level change and no personnel change; Van Dijk's late fitness check (Dave.sport) keeps LCB at Medium.
 // Fri Dec 25 (evening): no level change and no personnel change; This Is Anfield calls Van Dijk a late call and Football Talk names Gomez for Araujo.
+// Sat Dec 26 (morning, matchday): no level change and no personnel change; Van Dijk still listed doubtful (CBS Sports; The L Files), Gomez held at LCB.
 export const SLOT_CONFIDENCE = {
   GK: "High",
   LB: "High",
@@ -712,17 +713,17 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, was the target then; since Sat 19 Dec (evening) it is Hull away, Saturday 26 December, 5.30pm.
 export const SLOT_RATIONALE = {
-  GK: "Fri Dec 25, evening - Alisson, ever-present with sixteen league starts (Liverpool FC). High.",
-  LB: "Fri Dec 25, evening - Kerkez, in ESPN's eleven; Hull's injuries are concentrated on their own left, not his flank (Liverpool FC; ESPN). High.",
-  LCB: "Fri Dec 25, evening - Gomez, named in for the banned Araujo by Football Talk, with Van Dijk still a late call (Football Talk; This Is Anfield). Medium.",
-  RCB: "Fri Dec 25, evening - Jacquet, sixteen league starts from sixteen, the fixed point beside whoever plays (Liverpool FC; ESPN). Medium.",
-  RB: "Fri Dec 25, evening - Szoboszlai, at right-back in ESPN's eleven after this week's illness; Frimpong if he moves inside (ESPN). Medium.",
-  LDM: "Fri Dec 25, evening - Mac Allister, with Gravenberch improving but ruled unlikely by Iraola (Liverpool FC; ESPN). Medium.",
-  RDM: "Fri Dec 25, evening - Nyoni, Mac Allister's partner in ESPN's eleven, Endo out until January (ESPN; Sports Mole). Medium.",
-  LAM: "Fri Dec 25, evening - Gakpo, scorer of both goals against Spurs, on the left of ESPN's three (ESPN). Medium.",
-  CAM: "Fri Dec 25, evening - Wirtz, who credits Klopp for his recovery (GOAL via LiveScore) and is due his fiftieth league game (Liverpool FC). High.",
-  RAM: "Fri Dec 25, evening - Barcola, five assists in thirteen (Opta Analyst), against a Hull side down to one fit full-back (Dave.sport). Medium.",
-  ST: "Fri Dec 25, evening - Isak, ESPN's centre-forward, with Ekitike definitely out and Munoz the cover (Liverpool FC; ESPN). High.",
+  GK: "Sat Dec 26, morning - Alisson, sixteen league starts from sixteen (Liverpool FC). High.",
+  LB: "Sat Dec 26, morning - Kerkez, in ESPN's eleven, facing Hull's one recognised fit full-back (ESPN; Dave.sport). High.",
+  LCB: "Sat Dec 26, morning - Gomez, the previews' pick with Araujo banned and Van Dijk still listed doubtful on matchday (Football Talk; CBS Sports). Medium.",
+  RCB: "Sat Dec 26, morning - Jacquet, due a seventeenth straight league start, over this week's illness (Liverpool FC; DaveOCKOP). Medium.",
+  RB: "Sat Dec 26, morning - Szoboszlai, at right-back in ESPN's eleven and not ruled out by illness; Frimpong if he moves inside (ESPN; DaveOCKOP). Medium.",
+  LDM: "Sat Dec 26, morning - Mac Allister, the senior man with Gravenberch and Endo out (Liverpool FC). Medium.",
+  RDM: "Sat Dec 26, morning - Nyoni, Mac Allister's partner in ESPN's eleven (ESPN). Medium.",
+  LAM: "Sat Dec 26, morning - Gakpo, both goals against Spurs, on the left of ESPN's three (ESPN). Medium.",
+  CAM: "Sat Dec 26, morning - Wirtz, who wants to hand Hull their first home defeat (Goal) and reaches fifty league games if he plays (This Is Anfield). High.",
+  RAM: "Sat Dec 26, morning - Barcola, five league assists in thirteen (Opta Analyst), against an improvised Hull left (Dave.sport). Medium.",
+  ST: "Sat Dec 26, morning - Isak, the only fit senior centre-forward in the previews, Ekitike's recovery slowed (ESPN; Yahoo Sports). High.",
 }
 
 // ─── Alternatives per slot ──────────────────────────────────────────────────
@@ -748,6 +749,6 @@ export const ALTERNATIVES = {
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
   level: "Medium",
-  generated_at: "2026-12-25T23:20:00Z",
-  reason: "Fri Dec 25, evening. Hull away tomorrow (Premier League, 5.30pm GMT). Ten of this eleven started against Tottenham, Gomez in for the suspended Araujo, the same swap Football Talk's predicted eleven makes (Football Talk). Van Dijk remains a late call (This Is Anfield) and stays out of this sheet until he is named; AnfieldWatch has urged minutes for Leoni, who ESPN says is unlikely to start. No personnel or level change; overall Medium.",
+  generated_at: "2026-12-26T09:40:00Z",
+  reason: "Sat Dec 26, morning (matchday). Hull away at 5.30pm GMT (Premier League). Ten of this eleven started against Tottenham, Gomez in for the suspended Araujo (Football Talk; ESPN). Van Dijk is still listed doubtful on the morning of the game (CBS Sports; The L Files) and stays out of this sheet until he is named; Leoni trains but is not expected to start (ESPN). No personnel or level change; overall Medium.",
 };
