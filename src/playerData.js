@@ -1524,14 +1524,14 @@ export const NEWS_DIGEST = {
       "detail": "Named an hour before kick-off: Gomez, Frimpong, Munoz and Ngumoha came in, and Leoni was among the substitutes as he returns from long-term injury, unused (Liverpool FC). Tsimikas, Chiesa and Koumas came on late."
     },
     {
-      "title": "Villa Beat Leeds And Go Fifth (Flashscore, this evening)",
-      "category": "matches",
-      "detail": "Earlier today Aston Villa beat Leeds 2-0 at Villa Park, Nicolas Jackson among the scorers, to move fifth on twenty-eight, two behind Liverpool (Flashscore; ESPN). City and Brighton also won, to thirty-four and thirty-three (ESPN)."
-    },
-    {
       "title": "Squawka Makes Villa Favourites For Wednesday (Squawka, this evening)",
       "category": "matches",
       "detail": "Published this evening: Squawka's model gives Villa 42 per cent, the draw 25 and Liverpool 33 for Wednesday's 8.15pm kick-off, with Jackson on ten league goals in 1,272 minutes (Squawka). Alysson and Lindelof are touch-and-go for Villa, Onana and Goretzka out (Squawka)."
+    },
+    {
+      "title": "Villa Beat Leeds And Go Fifth (Flashscore, today)",
+      "category": "matches",
+      "detail": "Earlier today Aston Villa beat Leeds 2-0 at Villa Park, Nicolas Jackson among the scorers, to move fifth on twenty-eight, two behind Liverpool (Flashscore; ESPN). City and Brighton also won, to thirty-four and thirty-three (ESPN)."
     }
   ],
   "sources": [
@@ -1676,6 +1676,14 @@ export const OPPOSITION = {
       "score": "3-3",
       "result": "D",
       "note": "Six goals at Villa Park, the only points dropped in the five (Squawka)."
+    },
+    {
+      "date": "2026-12-02",
+      "opponent": "Everton",
+      "home": true,
+      "score": "2-1",
+      "result": "W",
+      "note": "A home win, the first of the five (Squawka)."
     }
   ],
   "liverpoolAngle": "Villa's threat comes through the middle and into the box, Jackson's ten goals and McGinn's thirty-nine chances (Squawka), and it meets the department this page marks critical. Van Dijk is out with his knee (Liverpool FC), Squawka still lists Araujo suspended (Squawka), and Gomez and Jacquet are the pair who started at Hull, where Egan scored at the far post beyond Jacquet while Gomez was held off the pitch (The Sporting News via Yahoo Sports). Liverpool's wide forwards are the other question: Barcola and Gakpo are doubts (Squawka), so Munoz and Ngumoha, who started at Hull, may start again. Liverpool's one goal at the MKM came from a corner, their first of the season (The Sporting News via Yahoo Sports), which says something about how hard open play has been without the missing three.",
