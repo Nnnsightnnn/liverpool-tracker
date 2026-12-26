@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Boxing Day, and Florian Wirtz has issued the morning's only dare: maybe Liverpool can bring Hull their first home
-          defeat. The captain is still doubtful and Araujo is banned, but a ninth straight Boxing Day win is on offer at the
-          MKM at 5.30pm, where three points would lift Liverpool to thirty-two.
+          Boxing Day ended level at the MKM: Hull 1-1 Liverpool, Mac Allister's header answered by John Egan on sixty-one,
+          scored while Joe Gomez stood on the touchline waiting to be let back on. Liverpool are fourth on thirty, and Aston
+          Villa, two points behind after beating Leeds, are Wednesday's hosts.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Saturday</span>{" "}
-              is Boxing Day, and Liverpool travel to the one kind of ground this season has made difficult: a home ground that has
-              not yet watched its side lose. Wirtz, fifty league games for the club if he plays, has said as much and then gone
-              further, wondering aloud whether Liverpool might be the first to beat Hull there. It is a brave sentence for a side
-              without Araujo and, on the morning of the game, still without a verdict on Van Dijk. Eight Boxing Days have ended in
-              Liverpool wins; no visit to Hull has since 2009. One of those records goes tonight. The only question is which.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
+              the morning's dare reads differently. Wirtz, who wondered whether Liverpool might be the first to beat Hull at home,
+              began on the bench, too ill to have trained, and came on with twenty minutes left. By then Mac Allister had glanced in
+              Szoboszlai's corner, the club's first goal from a corner this season, and Egan had equalised at the far post with
+              Gomez held on the touchline after treatment. Iraola called it mistakes in a row. Barcola and Gakpo were not in the
+              squad, the captain's knee needs more time, and Villa Park comes in four days. Hull kept their record; Liverpool lost
+              theirs.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: Wirtz's dare; eight Boxing Days in a row;
-              a captain doubtful on the morning of; a recruitment office planning for summer; and the number that matters tonight.
-              Hull City v Liverpool in the Premier League kicks off at 5.30pm this evening, Saturday 26 December.
+              five dispatches from the writers who never clock off: a point at the MKM; a manager and a referee;
+              three names missing from the squad; a recruitment office still hiring; and the table four days before Villa Park.
+              Aston Villa v Liverpool in the Premier League kicks off at 8.15pm on Wednesday 30 December.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3828,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Eight Boxing Days. Now a ninth?
+        A point, and a minute on the line.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
