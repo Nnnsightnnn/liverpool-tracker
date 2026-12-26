@@ -1,4 +1,4 @@
-// ─── Liverpool FC Player Data (2026-27 Season · Updated 22 December 2026) ──────
+// ─── Liverpool FC Player Data (2026-27 Season · Updated 26 December 2026) ──────
 // Extracted from App.jsx — single source of truth for player, news, and RSS data
 
 // Statuses: "fit" | "injured" | "doubtful" | "recovering"
@@ -213,7 +213,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 25, name: "Rio Ngumoha", number: 48, position: "FWD", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 18, appearances: 14, goals: 2, assists: 2, cleanSheets: null, xG: 1.4, tacklesPer90: 0.3, passCompletion: 78, progressiveCarries: 3.5, form: 7.3, status: "fit", recentPlayedDates: ["2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-22", "2026-04-25", "2026-05-03", "2026-05-09", "2026-05-15"], injuryNote: "Sat Dec 26, morning - Calls his Anfield rise 'just the start of a big, big journey' and has praised the fans (AnfieldWatch via LiveScore); Bayern are linked, and his deal runs to 2028 (beIN Sports).", image: "https://r2.thesportsdb.com/images/media/player/cutout/ay5j761773955893.png",
+    id: 25, name: "Rio Ngumoha", number: 48, position: "FWD", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 18, appearances: 14, goals: 2, assists: 2, cleanSheets: null, xG: 1.4, tacklesPer90: 0.3, passCompletion: 78, progressiveCarries: 3.5, form: 7.3, status: "fit", recentPlayedDates: ["2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-22", "2026-04-25", "2026-05-03", "2026-05-09", "2026-05-15"], injuryNote: "Sat Dec 26, morning - Wing option off the bench; Bayern are linked and his deal runs to 2028 (beIN Sports), and The Times puts him on 1,067 minutes this season (via Dave.sport).", image: "https://r2.thesportsdb.com/images/media/player/cutout/ay5j761773955893.png",
     physical: { height: 175, weight: 68, pace: 85, acceleration: 88, sprintSpeed: 83 },
     career: [
       { years: "2019-2024", club: "Chelsea Academy", fee: null, type: "youth" },
@@ -231,7 +231,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 26, name: "Federico Chiesa", number: 14, position: "FWD", nationality: "🇮🇹 Italy", age: 28, appearances: 12, goals: 1, assists: 1, cleanSheets: null, xG: 1.5, tacklesPer90: 0.6, passCompletion: 80, progressiveCarries: 2.2, form: 6.0, status: "fit", injuryNote: "Sat Dec 26, morning - Wants a January move, Romano reported on Tuesday, Serie A preferred and Besiktas interested; no offer public yet (Empire of the Kop).", image: "https://r2.thesportsdb.com/images/media/player/cutout/idecla1757087689.png",
+    id: 26, name: "Federico Chiesa", number: 14, position: "FWD", nationality: "🇮🇹 Italy", age: 28, appearances: 12, goals: 1, assists: 1, cleanSheets: null, xG: 1.5, tacklesPer90: 0.6, passCompletion: 80, progressiveCarries: 2.2, form: 6.0, status: "fit", injuryNote: "Sat Dec 26, morning - Unused against Spurs (VAVEL); Romano reported last week that he wants a January move, Serie A preferred and Besiktas interested, with no offer public yet (Empire of the Kop).", image: "https://r2.thesportsdb.com/images/media/player/cutout/idecla1757087689.png",
     physical: { height: 175, weight: 70, pace: 84, acceleration: 86, sprintSpeed: 82 },
     career: [
       { years: "2016-2020", club: "Fiorentina", fee: null, type: "senior" },
@@ -259,7 +259,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 28, name: "Victor Munoz", number: 23, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 21, goals: 5, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "fit", recentPlayedDates: ["2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29"], injuryNote: "Sat Dec 26, morning - Illness: named among the unwell on Wednesday and not ruled out (Premier League News Now); the cover at centre-forward if fit.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
+    id: 28, name: "Victor Munoz", number: 23, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 21, goals: 5, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "fit", recentPlayedDates: ["2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29"], injuryNote: "Sat Dec 26, morning - Centre-forward cover if fit; among the players Iraola named as ill on Wednesday, and not ruled out (Premier League News Now).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
     physical: { height: 178, weight: 71, pace: 86, acceleration: 88, sprintSpeed: 84 },
     career: [
       { years: "2018-2023", club: "Osasuna Academy", fee: null, type: "youth" },
@@ -1455,7 +1455,7 @@ export const DISPATCHES = [
     "n": "02",
     "headline": "Eight Boxing Days In A Row.",
     "byline": "This Is Anfield",
-    "dateline": "Anfield · 26 December",
+    "dateline": "Hull · 26 December",
     "category": "Football News",
     "body": "Liverpool have treated 26 December as their own for most of a decade: eight straight Boxing Day wins and twenty-three goals in them, by the club's count (Liverpool FC). This Is Anfield's matchday piece frames today as the chase for a ninth (This Is Anfield). The other number in the same notes is less friendly. Liverpool have not won at Hull since April 2009, and this is the first time the clubs have met on Boxing Day (Liverpool FC). One of the two streaks ends tonight."
   },
@@ -1514,12 +1514,12 @@ export const NEWS_DIGEST = {
       "detail": "This Is Anfield's team-news count for the trip: three doubts, five injured and one suspended (This Is Anfield). The club's own list has Gravenberch, Endo, Bradley and Ekitike out and Araujo banned (Liverpool FC), and Ekitike's recovery has slowed (Yahoo Sports)."
     },
     {
-      "title": "Hull's Striker Decision Made (Hull Live via Yahoo Sports, 1d ago)",
+      "title": "Hull's Striker Decision Made (Hull Live via Yahoo Sports, 2d ago)",
       "category": "matches",
       "detail": "Hull Live's predicted eleven, carried by Yahoo Sports, says Jakirovic has settled his striker question with McBurnie still out (Yahoo Sports; Liverpool FC); ESPN's version pairs Ansah with Belloumi (ESPN). DaveOCKOP reports Jakirovic confirming a Hull player ruled out of the game (DaveOCKOP)."
     },
     {
-      "title": "Fajardo Still Awaits An Announcement (The Independent via LiveScore, 1d ago)",
+      "title": "Fajardo Still Awaits An Announcement (The Independent via LiveScore, 2d ago)",
       "category": "general",
       "detail": "No club confirmation by Boxing Day morning, after Romano said on Christmas Day that an agreement with the Real Betis sporting director was close (AnfieldWatch via LiveScore). The Independent frames the search as a response to an exodus from the club's hierarchy (The Independent via LiveScore; CaughtOffside)."
     },
