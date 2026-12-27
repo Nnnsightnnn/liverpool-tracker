@@ -128,8 +128,8 @@ const RSS_FEEDS = [
 
 // ─── Latest News (sourced from LFC, BBC, Sky, TIA, EOTK, TAW) ─────────────
 const LATEST_NEWS = [
-  { source: "The L Files", title: "Liverpool Daily Brief: Reds held by Hull as Kerkez misses Aston Villa trip", time: "today", category: "fan" },
   { source: "Liverpool FC", title: "Milos Kerkez suspended for Aston Villa v Liverpool", time: "1d ago", category: "official" },
+  { source: "The L Files", title: "Liverpool Daily Brief: Reds held by Hull as Kerkez misses Aston Villa trip", time: "today", category: "fan" },
   { source: "This Is Anfield", title: "Confirmed: Milos Kerkez suspended for Liverpool vs. Aston Villa", time: "1d ago", category: "fan" },
   { source: "The False 9", title: "Liverpool News Today: Hull 1-1 Draw, Van Dijk Out and Villa Trip (27 December)", time: "today", category: "fan" },
   { source: "RotoWire", title: "Milos Kerkez News: Suspended for next game", time: "1d ago", category: "major" },

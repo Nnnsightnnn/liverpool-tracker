@@ -1487,7 +1487,7 @@ export const DISPATCHES = [
     "n": "05",
     "headline": "Seventy In A Year.",
     "byline": "Opta Analyst",
-    "dateline": "Birmingham · 27 December",
+    "dateline": "Liverpool · 27 December",
     "category": "Race for Europe",
     "body": "Before Boxing Day, Opta counted seventy goals conceded by Liverpool in all competitions in 2026, against seventy-three in the whole of 2025 (Opta Analyst). Hull made it seventy-one. It is the number that sits behind the table: fourth on thirty, four points off City, two above Aston Villa, who beat Leeds to go fifth (ESPN). Villa Park on Wednesday is the last league game of the calendar year, with Coventry at Anfield on 2 January and Sunderland away on the 5th to follow (The L Files). Whatever happens there, the year will end with a defence still being rebuilt."
   }
@@ -1519,7 +1519,7 @@ export const NEWS_DIGEST = {
     {
       "title": "Iraola: 'Missed So Many Clear Chances' (BBC Sport, 1d ago)",
       "category": "matches",
-      "detail": "Speaking to Match of the Day on Saturday night, Iraola said Liverpool 'didn't have too many fresh legs on the bench and it cost us', after a week in which illness kept Barcola and Gakpo out and limited Wirtz to twenty minutes (BBC Sport via The False 9)."
+      "detail": "Speaking to Match of the Day on Saturday night, Iraola said Liverpool 'didn't have too many fresh legs on the bench and it cost us', after a week in which illness and niggles kept Barcola and Gakpo out and illness limited Wirtz to twenty minutes (BBC Sport via The False 9; Liverpool FC)."
     },
     {
       "title": "The Numbers: 2.63 Expected Goals To 1.32 (SI, 1d ago)",
