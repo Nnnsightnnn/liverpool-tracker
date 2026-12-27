@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Boxing Day ended level at the MKM: Hull 1-1 Liverpool, Mac Allister's header answered by John Egan on sixty-one,
-          scored while Joe Gomez stood on the touchline waiting to be let back on. Liverpool are fourth on thirty, and Aston
-          Villa, two points behind after beating Leeds, are Wednesday's hosts.
+          Sunday, and the point from Hull has come with a bill: Milos Kerkez, booked for simulation at the MKM, has his
+          fifth yellow of the season and is suspended for Villa Park. Liverpool are fourth on thirty, two clear of Villa,
+          and go there on Wednesday with Tsimikas the only senior left-back.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,20 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
-              the morning's dare reads differently. Wirtz, who wondered whether Liverpool might be the first to beat Hull at home,
-              began on the bench, too ill to have trained, and came on with twenty minutes left. By then Mac Allister had glanced in
-              Szoboszlai's corner, the club's first goal from a corner this season, and Egan had equalised at the far post with
-              Gomez held on the touchline after treatment. Iraola called it mistakes in a row. Barcola and Gakpo were not in the
-              squad, the captain's knee needs more time, and Villa Park comes in four days. Hull kept their record; Liverpool lost
-              theirs.
+              <span style={{ fontStyle: "italic", color: T.red }}>Sunday</span>{" "}
+              brings the small print. Kerkez went down at the MKM, the referee saw simulation, and the card was his fifth, so
+              Liverpool's first-choice left-back misses Wednesday at Villa Park. The numbers from Hull are no comfort:
+              twenty-one shots to eleven, 2.63 expected goals to 1.32, one goal, and that from a corner. Iraola said his side missed
+              so many clear chances and had no fresh legs to change it. Araujo, his own ban served, may come back in as Kerkez
+              goes out. Villa are two points behind and unbeaten in five. A suspension is only a booking that has learned to count.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: a point at the MKM; a manager and a referee;
-              three names missing from the squad; a recruitment office still hiring; and the table four days before Villa Park.
+              five dispatches from the writers who never clock off: a fifth yellow card; a bench without fresh legs;
+              twenty-one shots and one goal; a centre-back's way back in; and seventy goals conceded in a calendar year.
               Aston Villa v Liverpool in the Premier League kicks off at 8.15pm on Wednesday 30 December.
             </p>
           </div>
@@ -3829,7 +3828,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        A point, and a minute on the line.
+        Five yellows, and Villa Park without him.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
