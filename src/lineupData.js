@@ -731,7 +731,7 @@ export const SLOT_RATIONALE = {
   RB: "Sun Dec 27, evening - Frimpong, the one fit specialist; Bradley is not due back until January (Liverpool FC). Medium.",
   LDM: "Sun Dec 27, evening - Mac Allister, Liverpool's scorer at Hull (Liverpool FC). High.",
   RDM: "Sun Dec 27, evening - Nyoni again while Gravenberch is a doubt and Endo out (Squawka). Medium.",
-  LAM: "Sun Dec 27, evening - Ngumoha holds it unless Gakpo shakes off the illness; Rousing The Kop counts Gakpo among four possible absentees. Low.",
+  LAM: "Sun Dec 27, evening - Ngumoha holds it unless Gakpo is fit again; Rousing The Kop counts Gakpo among four possible absentees. Low.",
   CAM: "Sun Dec 27, evening - Szoboszlai, FotMob's best at Hull (SI); Wirtz the alternative after twenty minutes back from illness. Medium.",
   RAM: "Sun Dec 27, evening - Munoz while Barcola stays a fitness doubt (Squawka). Low.",
   ST: "Sun Dec 27, evening - Isak, scoreless since 25 November but backed publicly by Alisson on Sunday (All Out Soccer). High.",
@@ -761,5 +761,5 @@ export const ALTERNATIVES = {
 export const PREDICTION_NOTE = {
   level: "Medium",
   generated_at: "2026-12-27T23:30:00Z",
-  reason: "Sun Dec 27, evening. Aston Villa away, Wed 30 Dec, 8.15pm GMT (Premier League). Ten of the eleven who started at Hull (Liverpool FC), Tsimikas in for the suspended Kerkez (Liverpool FC). No new injury on Sunday; Gakpo and Barcola remain doubts after illness (Squawka; Rousing The Kop), Araujo's return is unconfirmed, and Van Dijk has no date. Overall Medium.",
+  reason: "Sun Dec 27, evening. Aston Villa away, Wed 30 Dec, 8.15pm GMT (Premier League). Ten of the eleven who started at Hull (Liverpool FC), Tsimikas in for the suspended Kerkez (Liverpool FC). No new injury on Sunday; Gakpo and Barcola remain doubts after illness and niggles (Squawka; Rousing The Kop), Araujo's return is unconfirmed, and Van Dijk has no date. Overall Medium.",
 };

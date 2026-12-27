@@ -182,7 +182,7 @@ export const PLAYERS = [
 
   // ── Forwards ──────────────────────────────────────────────────────────────
   {
-    id: 22, name: "Cody Gakpo", number: 18, position: "FWD", nationality: "🇳🇱 Netherlands", age: 27, appearances: 43, goals: 12, assists: 9, cleanSheets: null, xG: 7.1, tacklesPer90: 0.8, passCompletion: 81, progressiveCarries: 2.5, form: 7.0, status: "doubtful", injuryNote: "Sun Dec 27, evening - Illness kept him out of Hull (BBC via The False 9); Rousing The Kop counts him among four regulars who could miss Villa.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png",
+    id: 22, name: "Cody Gakpo", number: 18, position: "FWD", nationality: "🇳🇱 Netherlands", age: 27, appearances: 43, goals: 12, assists: 9, cleanSheets: null, xG: 7.1, tacklesPer90: 0.8, passCompletion: 81, progressiveCarries: 2.5, form: 7.0, status: "doubtful", injuryNote: "Sun Dec 27, evening - Missed Hull, one of two absentees Iraola put down to illness and niggles (Liverpool FC); Rousing The Kop counts him among four regulars who could miss Villa.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png",
     physical: { height: 189, weight: 82, pace: 80, acceleration: 82, sprintSpeed: 78 },
     career: [
       { years: "2007-2018", club: "PSV Academy", fee: null, type: "youth" },
@@ -213,7 +213,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 25, name: "Rio Ngumoha", number: 48, position: "FWD", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 18, appearances: 15, goals: 2, assists: 2, cleanSheets: null, xG: 1.4, tacklesPer90: 0.3, passCompletion: 78, progressiveCarries: 3.5, form: 7.3, status: "fit", recentPlayedDates: ["2026-12-26", "2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-22", "2026-04-25", "2026-05-03", "2026-05-09", "2026-05-15"], injuryNote: "Sun Dec 27, evening - Started on the right at Hull (FotMob 7.7, SI) and keeps his place if the illness cases do not clear.", image: "https://r2.thesportsdb.com/images/media/player/cutout/ay5j761773955893.png",
+    id: 25, name: "Rio Ngumoha", number: 48, position: "FWD", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 18, appearances: 15, goals: 2, assists: 2, cleanSheets: null, xG: 1.4, tacklesPer90: 0.3, passCompletion: 78, progressiveCarries: 3.5, form: 7.3, status: "fit", recentPlayedDates: ["2026-12-26", "2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-22", "2026-04-25", "2026-05-03", "2026-05-09", "2026-05-15"], injuryNote: "Sun Dec 27, evening - Started wide at Hull (FotMob 7.7, SI) and keeps his place if Gakpo and Barcola are not ready.", image: "https://r2.thesportsdb.com/images/media/player/cutout/ay5j761773955893.png",
     physical: { height: 175, weight: 68, pace: 85, acceleration: 88, sprintSpeed: 83 },
     career: [
       { years: "2019-2024", club: "Chelsea Academy", fee: null, type: "youth" },
@@ -259,7 +259,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 28, name: "Victor Munoz", number: 23, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 22, goals: 5, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "fit", recentPlayedDates: ["2026-12-26", "2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29"], injuryNote: "Sun Dec 27, evening - Started on the left at Hull (SI) and could stay there at Villa Park with Gakpo and Barcola doubts (Squawka).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
+    id: 28, name: "Victor Munoz", number: 23, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 22, goals: 5, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "fit", recentPlayedDates: ["2026-12-26", "2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29"], injuryNote: "Sun Dec 27, evening - Started wide at Hull (SI) and could keep that place at Villa Park with Gakpo and Barcola doubts (Squawka).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
     physical: { height: 178, weight: 71, pace: 86, acceleration: 88, sprintSpeed: 84 },
     career: [
       { years: "2018-2023", club: "Osasuna Academy", fee: null, type: "youth" },
@@ -279,7 +279,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 30, name: "Bradley Barcola", number: 29, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 8, goals: 4, assists: 2, cleanSheets: null, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 6.0, status: "doubtful", injuryNote: "Sun Dec 27, evening - Illness ruled him out of Hull (BBC via The False 9); a fitness doubt for Wednesday in Squawka's preview.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/330px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg",
+    id: 30, name: "Bradley Barcola", number: 29, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 8, goals: 4, assists: 2, cleanSheets: null, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 6.0, status: "doubtful", injuryNote: "Sun Dec 27, evening - Missed Hull with Gakpo, Iraola saying one was ill and the other had niggles (Liverpool FC); a fitness doubt for Wednesday in Squawka's preview.", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/330px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg",
     physical: { height: 182, weight: 72, pace: 91, acceleration: 92, sprintSpeed: 90 },
     career: [
       { years: "2010-2020", club: "Lyon Academy", fee: null, type: "youth" },
@@ -1467,8 +1467,8 @@ export const DISPATCHES = [
     "n": "02",
     "headline": "Common Sense, Applied.",
     "byline": "All Out Soccer",
-    "dateline": "Hull · 26 December",
-    "category": "Manager",
+    "dateline": "Liverpool · 27 December",
+    "category": "Football News",
     "body": "Alisson's second subject was the one that had kept the dressing room talking. He did not agree, he said, with Darren England's decision to keep Joe Gomez off the pitch while Hull scored, though he conceded the referee 'applied the rule' on paper. 'Sometimes common sense should be more applied' (All Out Soccer). He had been among those who confronted England at the final whistle. By Sunday, Rousing The Kop was arguing that Iraola has every right to be angry as decisions against Liverpool pile up (Rousing The Kop). Anger is a reasonable response. It does not move the point."
   },
   {
@@ -1477,7 +1477,7 @@ export const DISPATCHES = [
     "byline": "Rousing The Kop",
     "dateline": "Liverpool · 27 December",
     "category": "Injuries",
-    "body": "The count for Wednesday is still being kept. Rousing The Kop's Sunday tally has Liverpool missing at least four regular starters at Villa Park (Rousing The Kop): Kerkez is banned (Liverpool FC), Van Dijk's knee has no date (Liverpool FC via The False 9), and Gakpo and Barcola, both kept out of Hull by illness, are listed doubts (BBC via The False 9; Squawka). Gravenberch remains a doubt too (Squawka). Against that, Araujo's ban is served. Iraola speaks before the game, and his list will decide how much of this is real and how much is caution."
+    "body": "The count for Wednesday is still being kept. Rousing The Kop's Sunday tally has Liverpool missing at least four regular starters at Villa Park (Rousing The Kop): Kerkez is banned (Liverpool FC), Van Dijk's knee has no date (Liverpool FC via The False 9), and Gakpo and Barcola, kept out of Hull by illness and niggles, are listed doubts (Liverpool FC; Squawka). Gravenberch remains a doubt too (Squawka). Against that, Araujo's ban is served. Iraola speaks before the game, and his list will decide how much of this is real and how much is caution."
   },
   {
     "n": "04",
@@ -1523,7 +1523,7 @@ export const NEWS_DIGEST = {
     {
       "title": "Four Regulars Could Miss Villa (Rousing The Kop, today)",
       "category": "injuries",
-      "detail": "Sunday's injury round-up counts at least four regular starters who could be absent at Villa Park: Kerkez suspended, Van Dijk without a date, and Gakpo and Barcola still listed doubts after illness (Rousing The Kop; Liverpool FC; Squawka)."
+      "detail": "Sunday's injury round-up counts at least four regular starters who could be absent at Villa Park: Kerkez suspended, Van Dijk without a date, and Gakpo and Barcola still listed doubts after illness and niggles (Rousing The Kop; Liverpool FC; Squawka)."
     },
     {
       "title": "Iraola: Liverpool Must Look At Themselves (Yahoo Sports, today)",
@@ -1729,7 +1729,7 @@ export const FORM_TRENDS = {
   "generatedAt": "2026-12-27T23:30:00Z",
   "competition": "PL",
   "played": 17,
-  "headline": "Alisson put it in a sentence on Sunday, 'as a team we need to put him in better situations to score' (All Out Soccer), and the season's totals agree that finishing is the gap: twenty-four league goals from 30.57 expected, more than six below, against seventeen conceded from 21.50 across all seventeen games (sources per match card). Isak has not scored since 25 November (All Out Soccer), though at Hull he had seven efforts and hit the crossbar. The defence is running ahead of its numbers; the attack is running behind them.",
+  "headline": "Alisson put it in a sentence on Sunday, 'as a team we need to put him in better situations to score' (All Out Soccer), and the season's totals agree that finishing is the gap: twenty-four league goals from 30.57 expected, more than six below, against seventeen conceded from 21.50 across all seventeen games (sources per match card). Isak has not scored since 25 November (All Out Soccer), though at Hull he had seven efforts and hit the crossbar (All Out Soccer). The defence is running ahead of its numbers; the attack is running behind them.",
   "diagnosis": [
     {
       "label": "Eight corners, one goal",
@@ -2363,7 +2363,7 @@ export const FORM_TRENDS = {
 };
 export const SQUAD_LOAD = {
   "generatedAt": "2026-12-27T23:30:00Z",
-  "headline": "No new injury turned up in Sunday's reporting, which in this squad counts as news. Rousing The Kop counts at least four regulars who could miss Villa Park: Kerkez suspended, Van Dijk without a date, and Gakpo and Barcola still doubts after the illness that kept them out of Hull (Rousing The Kop; Liverpool FC; Squawka). Araujo's possible return is the one addition on offer (Sports Mole via The False 9), and the window that could add more opens on Friday.",
+  "headline": "No new injury turned up in Sunday's reporting, which in this squad counts as news. Rousing The Kop counts at least four regulars who could miss Villa Park: Kerkez suspended, Van Dijk without a date, and Gakpo and Barcola still doubts after the illness and niggles that kept them out of Hull (Rousing The Kop; Liverpool FC; Squawka). Araujo's possible return is the one addition on offer (Sports Mole via The False 9), and the window that could add more opens on Friday.",
   "minutesNote": "Premier League minutes are not published here yet. Seventeen league games, six Champions League games and three Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. One figure is now sourced: The Times puts Rio Ngumoha on 1,067 minutes in all competitions this season (via Dave.sport, 24 December). Nothing in this object is estimated.",
   "unavailable": [
     {

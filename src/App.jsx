@@ -609,7 +609,7 @@ function CoverView({ onJump }) {
               the loudest defence of Alexander Isak comes from the far end of the pitch. Alisson, asked about a striker who has
               not scored since Club Brugge in November, answered for the team rather than the player: we can do better, he said, we
               need to put him in better situations. At Hull Isak had seven attempts and hit the bar. Alisson also gave the referee
-              his rule and then asked for common sense instead. Arsenal dropped points at Palace this afternoon, the table is level
+              his rule and then asked for common sense instead. Arsenal dropped points at Palace on Sunday, the table is level
               at last, and Wednesday at Villa Park is fourth against fifth. A goalkeeper's loyalty is also, quietly, a critique of the supply line.
             </p>
             <p className="cover-letter-body" style={{
