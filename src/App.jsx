@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Sunday, and the point from Hull has come with a bill: Milos Kerkez, booked for simulation at the MKM, has his
-          fifth yellow of the season and is suspended for Villa Park. Liverpool are fourth on thirty, two clear of Villa,
-          and go there on Wednesday with Tsimikas the only senior left-back.
+          Sunday evening, and Alisson is the one talking about goals: the team, he says, must help Alexander Isak, more than
+          a month without one. Every club has now played seventeen; Liverpool are fourth on thirty, Villa fifth on twenty-eight,
+          and on Wednesday night, without the suspended Kerkez, they meet at Villa Park.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,20 +605,20 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Sunday</span>{" "}
-              brings the small print. Kerkez went down at the MKM, the referee saw simulation, and the card was his fifth, so
-              Liverpool's first-choice left-back misses Wednesday at Villa Park. The numbers from Hull are no comfort:
-              twenty-one shots to eleven, 2.63 expected goals to 1.32, one goal, and that from a corner. Iraola said his side missed
-              so many clear chances and had no fresh legs to change it. Araujo, his own ban served, may come back in as Kerkez
-              goes out. Villa are two points behind and unbeaten in five. A suspension is only a booking that has learned to count.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
+              the loudest defence of Alexander Isak comes from the far end of the pitch. Alisson, asked about a striker who has
+              not scored since Club Brugge in November, answered for the team rather than the player: we can do better, he said, we
+              need to put him in better situations. At Hull Isak had seven attempts and hit the bar. Alisson also gave the referee
+              his rule and then asked for common sense instead. Arsenal dropped points at Palace this afternoon, the table is level
+              at last, and Wednesday at Villa Park is fourth against fifth. A goalkeeper's loyalty is also, quietly, a critique of the supply line.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: a fifth yellow card; a bench without fresh legs;
-              twenty-one shots and one goal; a centre-back's way back in; and seventy goals conceded in a calendar year.
+              five dispatches from the writers who never clock off: a goalkeeper on a striker's drought; a plea for common sense;
+              the count of who might miss Villa Park; Rome calling for Chiesa; and a table that is level at last.
               Aston Villa v Liverpool in the Premier League kicks off at 8.15pm on Wednesday 30 December.
             </p>
           </div>
@@ -3828,7 +3828,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Five yellows, and Villa Park without him.
+        Put him in better situations.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
