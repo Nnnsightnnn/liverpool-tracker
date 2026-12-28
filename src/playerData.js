@@ -1758,8 +1758,8 @@ export const FORM_TRENDS = {
     {
       "label": "A full-back short",
       "severity": "medium",
-      "source": "Liverpool FC / SI",
-      "detail": "Kerkez's fifth booking, for simulation (SI), rules him out of Villa (Liverpool FC), and Bradley's return is still aimed at early January (Liverpool FC), so Frimpong and Tsimikas are the only fit specialist full-backs for Wednesday."
+      "source": "Liverpool FC / SI / Sports Mole",
+      "detail": "Kerkez's fifth booking, for simulation (SI), rules him out of Villa (Liverpool FC), and Bradley, training targeted for early January (Liverpool FC), has Crystal Palace on 16 January as his possible return (Sports Mole), so Frimpong and Tsimikas are the only fit specialist full-backs for Wednesday."
     }
   ],
   "matches": [
@@ -2832,7 +2832,6 @@ export const SEASON_PROJECTION = {
     "Liverpool FC (Hull stats preview, 24 Dec)",
     "Squawka (Villa preview, 26 Dec)",
     "Flashscore",
-    "The L Files",
     "Aston Villa News"
   ]
 };
