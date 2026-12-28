@@ -367,32 +367,33 @@ export const FORMATIONS = {
 // Mon Dec 21 (evening): all 27 refreshed for Chiesa's decision to explore a January exit (Fabrizio Romano via CaughtOffside; Tribuna) and the first Hull previews (Squawka; The Stats Zone).
 // Tue Dec 22 (morning): all 27 refreshed for Hull's unbeaten home record (Opta via Betfair), Squawka's elevens (read this run) and Iraola's count of Isak's chances (The False 9).
 // Sun Dec 27 (morning): all 27 refreshed for Kerkez's suspension (Liverpool FC; SI), SI's Hull stats and FotMob ratings, and The False 9's Sunday round-up.
+// Mon Dec 28 (morning): all 27 refreshed for BILD's Ngumoha report (via Sports Mole), Sports Mole's Monday Villa list and The False 9's FPL percentages.
 export const PLAYER_EVIDENCE = {
-  1:   "GK · backing Isak publicly",
+  1:   "GK · ever-present in the league",
   2:   "Cup keeper · FA Cup 9 Jan",
-  3:   "Knee · missed last four",
+  3:   "Knee · major doubt v Villa",
   5:   "LCB · FotMob 7.9 at Hull",
   7:   "Suspended v Villa · 5th yellow",
-  8:   "Muscle · early January aim",
+  8:   "Knee · possible return 16 Jan",
   9:   "RB · FotMob 7.3 at Hull",
   10:  "ACL · bench, no senior mins",
   11:  "RCB · FotMob 6.9 at Hull",
   12:  "Levante loan",
   13:  "Pivot · FotMob 8.0, scored",
-  14:  "Heel · no return date",
+  14:  "Heel · out v Villa",
   15:  "Ten · FotMob 8.5, top-rated",
   17:  "Soleus · early January",
   18:  "Back from illness · 6.6",
   20:  "Pivot · FotMob 7.5 at Hull",
-  22:  "Ill for Hull · Villa doubt",
-  23:  "ST · no goal since 25 Nov",
+  22:  "Minor doubt · 75% on FPL",
+  23:  "ST · told to find a nasty streak",
   24:  "Achilles · no date",
-  25:  "LAM · FotMob 7.7 at Hull",
+  25:  "LAM · BILD: €120m discussed",
   26:  "Bench · wants Jan move",
   27:  "Third keeper",
   28:  "RAM · FotMob 6.9 at Hull",
-  29:  "Ban served · Villa possible",
-  30:  "Ill for Hull · Villa doubt",
+  29:  "Off Sports Mole list · unclear",
+  30:  "Minor doubt · 75% on FPL",
   31:  "Late sub at Hull",
   32:  "LB · in for banned Kerkez",
 }
@@ -704,6 +705,7 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 //   LAM, RAM Low (Gakpo and Barcola doubts who could return, Squawka; Liverpool FC). Overall Medium.
 // Sun Dec 27 (morning): LB High to Medium, now Tsimikas for the suspended Kerkez (Liverpool FC), no named preview since the ban. Other levels unchanged.
 // Sun Dec 27 (evening): no level change and no personnel change; no new injury reported, Gakpo and Barcola still doubts (Rousing The Kop; Squawka).
+// Mon Dec 28 (morning): no level change and no personnel change; Sports Mole makes Gakpo and Barcola minor doubts, Van Dijk a major doubt, Gravenberch out.
 export const SLOT_CONFIDENCE = {
   GK: "High",
   LB: "Medium",
@@ -724,17 +726,17 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, was the target then; since Sat 26 Dec (evening) it is Aston Villa away, Wednesday 30 December, 8.15pm.
 export const SLOT_RATIONALE = {
-  GK: "Sun Dec 27, evening - Alisson, an ever-present in the league, and on Sunday the first to speak up for Isak (All Out Soccer). High.",
-  LB: "Sun Dec 27, evening - Tsimikas by necessity: Kerkez serves his ban at Villa Park and there is no other senior left-back (Liverpool FC). Medium.",
-  LCB: "Sun Dec 27, evening - Gomez, unless Araujo is cleared after serving his ban (Sports Mole via The False 9; Squawka still lists him suspended). Medium.",
-  RCB: "Sun Dec 27, evening - Jacquet, Gomez's partner at Hull and in Squawka's Villa eleven (Squawka). High.",
-  RB: "Sun Dec 27, evening - Frimpong, the one fit specialist; Bradley is not due back until January (Liverpool FC). Medium.",
-  LDM: "Sun Dec 27, evening - Mac Allister, Liverpool's scorer at Hull (Liverpool FC). High.",
-  RDM: "Sun Dec 27, evening - Nyoni again while Gravenberch is a doubt and Endo out (Squawka). Medium.",
-  LAM: "Sun Dec 27, evening - Ngumoha holds it unless Gakpo is fit again; Rousing The Kop counts Gakpo among four possible absentees. Low.",
-  CAM: "Sun Dec 27, evening - Szoboszlai, FotMob's best at Hull (SI); Wirtz the alternative after twenty minutes back from illness. Medium.",
-  RAM: "Sun Dec 27, evening - Munoz while Barcola stays a fitness doubt (Squawka). Low.",
-  ST: "Sun Dec 27, evening - Isak, scoreless since 25 November but backed publicly by Alisson on Sunday (All Out Soccer). High.",
+  GK: "Mon Dec 28, morning - Alisson, an ever-present in the league; AnfieldWatch's Tzolakis link (via LiveScore) changes nothing for Wednesday. High.",
+  LB: "Mon Dec 28, morning - Tsimikas covers the one game Kerkez is banned for; Kerkez is back for Coventry (Sports Mole). Medium.",
+  LCB: "Mon Dec 28, morning - Gomez, with Van Dijk a major doubt (Sports Mole) and Araujo's status still split between Sports Mole and Squawka. Medium.",
+  RCB: "Mon Dec 28, morning - Jacquet, unchanged from Hull and named in Squawka's Villa eleven (Squawka). High.",
+  RB: "Mon Dec 28, morning - Frimpong; Sports Mole now puts Bradley's possible return at 16 January (Sports Mole). Medium.",
+  LDM: "Mon Dec 28, morning - Mac Allister, who glanced in Szoboszlai's corner at Hull (The False 9). High.",
+  RDM: "Mon Dec 28, morning - Nyoni, with Gravenberch and Endo both out on Sports Mole's Monday list (Sports Mole). Medium.",
+  LAM: "Mon Dec 28, morning - Ngumoha, the subject of BILD's €120m report (via Sports Mole), unless Gakpo, a minor doubt, is back (Sports Mole). Low.",
+  CAM: "Mon Dec 28, morning - Szoboszlai, whose corner made the Hull goal (The False 9); Wirtz the alternative, absent from Monday's injury list (Sports Mole). Medium.",
+  RAM: "Mon Dec 28, morning - Munoz, in Squawka's eleven, unless Barcola, a minor doubt, is ready (Squawka; Sports Mole). Low.",
+  ST: "Mon Dec 28, morning - Isak, told in Liverpool.com's Monday headline to find a 'nasty streak'; Ekitike is still out (Sports Mole). High.",
 }
 
 // ─── Alternatives per slot ──────────────────────────────────────────────────
@@ -760,6 +762,6 @@ export const ALTERNATIVES = {
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
   level: "Medium",
-  generated_at: "2026-12-27T23:30:00Z",
-  reason: "Sun Dec 27, evening. Aston Villa away, Wed 30 Dec, 8.15pm GMT (Premier League). Ten of the eleven who started at Hull (Liverpool FC), Tsimikas in for the suspended Kerkez (Liverpool FC). No new injury on Sunday; Gakpo and Barcola remain doubts after illness and niggles (Squawka; Rousing The Kop), Araujo's return is unconfirmed, and Van Dijk has no date. Overall Medium.",
+  generated_at: "2026-12-28T09:30:00Z",
+  reason: "Mon Dec 28, morning. Aston Villa away, Wed 30 Dec, 8.15pm GMT (Premier League). Ten of the eleven who started at Hull (Liverpool FC), Tsimikas in for the suspended Kerkez (Liverpool FC). Sports Mole's Monday list makes Gakpo and Barcola minor doubts, Van Dijk a major doubt and Gravenberch out; Araujo's status is unconfirmed. Overall Medium.",
 };
