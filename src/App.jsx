@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Monday morning, and the overnight story is a number: Bayern, a German paper says, have talked about €120m for
-          Rio Ngumoha should his contract talks stall. Liverpool are fourth on thirty, Villa two behind and unbeaten in thirteen,
-          and on Wednesday night at Villa Park, with Kerkez banned and Van Dijk a major doubt, the two of them meet.
+          Monday evening, and the morning's number has met a condition: Sky's man in Munich says Bayern still want
+          Rio Ngumoha, but a new Liverpool contract is the likelier ending. Two days out from Villa Park, fourth plays fifth,
+          thirty against twenty-eight, with Araujo expected back, Kerkez banned and Van Dijk probably still watching.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,20 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Monday</span>{" "}
-              brings the first price spoken aloud. BILD reports that Bayern Munich have discussed €120m for Rio Ngumoha if
-              Liverpool cannot agree him a new contract; Iraola said last week there was no doubt the club wanted to keep him, and
-              hoped he would follow Nyoni in signing. The winger who started at Hull is eighteen. Meanwhile Wednesday's list thins
-              and thickens at once: Gakpo and Barcola are minor doubts, Van Dijk a major one, Gravenberch out. Villa have not lost a
-              league game since September and need only a draw to match a club record from 1998. A valuation is a compliment, and also a deadline.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
+              the price has a qualifier. Florian Plettenberg of Sky Sports says Bayern Munich still rank Rio Ngumoha their first
+              choice for the left wing and that talks continue, but there is no agreement on personal terms, and a new contract at
+              Anfield remains the most likely outcome, in which case Bayern walk away. The €120m from this morning has not vanished;
+              it has become leverage, and leverage cuts both ways. On Wednesday at Villa Park the previews expect Araujo back from his
+              ban and Wirtz over his illness, Tsimikas for Kerkez, and Van Dijk still absent. Fourth meets fifth, two points apart.
+              The best answer to a bid is a signature.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: a number spoken in Munich; Monday's sliding scale of
-              doubts; Villa one game short of 1998; Iraola on the goals Liverpool should have had at Hull; and the January door, opening on Friday.
+              five dispatches from the writers who never clock off: talks in Munich, but no terms; a defender back from a ban;
+              the Szoboszlai question; the case for Munoz over Isak; and who leaves first when the window opens on Friday.
               Aston Villa v Liverpool in the Premier League kicks off at 8.15pm on Wednesday 30 December.
             </p>
           </div>
@@ -3828,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Eighteen, and already priced.
+        The best answer to a bid is a signature.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",

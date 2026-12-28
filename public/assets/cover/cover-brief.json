@@ -3,7 +3,7 @@
   "generatedAt": "2026-10-01T12:00:00Z",
   "status": "OPEN",
   "tracker": "liverpool",
-  "leadStory": "Monday morning 28 December: BILD reports Bayern Munich have discussed a €120m fee for Rio Ngumoha if Liverpool cannot agree a new contract (via Sports Mole); Villa away on Wednesday, Kerkez suspended, Van Dijk a major doubt.",
+  "leadStory": "Monday evening 28 December: Sky Sports' Florian Plettenberg says Bayern still want Rio Ngumoha but a new Liverpool contract is the most likely scenario (via GiveMeSport); Villa away on Wednesday, Araujo expected back, Kerkez suspended, Van Dijk probably out.",
   "action": "generate",
   "note": "Kenny asked for a better cover than the hand-drawn SVG plates. Generate ONE image per the prompt, save it at `output`, then set COVER_IMAGE.src to it, credit 'Illustration · Antigravity', a fresh generatedAt, and set this file's status to CLOSED. Evergreen on purpose: it should still be right after the City result.",
   "currentPlate": "/assets/cover/2026-10-01-anfield-after-dark.svg",
