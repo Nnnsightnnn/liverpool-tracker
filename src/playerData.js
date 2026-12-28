@@ -1470,7 +1470,7 @@ export const DISPATCHES = [
   },
   {
     "n": "02",
-    "headline": "A Defender Comes Back.",
+    "headline": "A Defender, Expected Back.",
     "byline": "Brit Brief",
     "dateline": "Liverpool · 28 December",
     "category": "Injuries",
@@ -1498,7 +1498,7 @@ export const DISPATCHES = [
     "byline": "GiveMeSport",
     "dateline": "Liverpool · 28 December",
     "category": "Transfers",
-    "body": "Four days before the window opens, the exit list keeps lengthening. GiveMeSport, in Monday evening's piece, says Wataru Endo can leave in January and that Federico Chiesa wants to return to Italy (GiveMeSport). Nicolo Schira reported on Boxing Day that Joe Gomez's contract talks have stalled and that a good bid could take him this month, with his deal running to June 2027 (via Football365). Empire of the Kop reads the budget as 'one or, at a push, two bodies' coming in (Empire of the Kop). Every one of those names leaves a hole in a squad already asking a midfielder to play right-back."
+    "body": "Four days before the window opens, the exit list keeps lengthening. GiveMeSport, in Monday evening's piece, says Wataru Endo can leave in January and that Federico Chiesa wants to return to Italy (GiveMeSport). Nicolo Schira reported on Boxing Day that Joe Gomez's contract talks have stalled and that a good bid could take him in January, with his deal running to June 2027 (via Football365). Empire of the Kop reads the budget as 'one or, at a push, two bodies' coming in (Empire of the Kop). Every one of those names leaves a hole in a squad already asking a midfielder to play right-back."
   }
 ];
 export const NEWS_DIGEST = {
@@ -2445,7 +2445,7 @@ export const SQUAD_LOAD = {
     {
       "name": "Ronald Araujo",
       "issue": "Suspension served (yellow-card accumulation)",
-      "status": "Sat out Hull; absent from Sports Mole's Monday injury and suspension list for Villa (Sports Mole), though Squawka's preview still lists him suspended (Squawka)",
+      "status": "Sat out Hull; Brit Brief and Anfield Index both expect him available for Villa after the ban, and he is absent from Sports Mole's Monday list (Brit Brief; Anfield Index via Yahoo Sports; Sports Mole); the club has not yet confirmed it",
       "note": "Booked against Tottenham, his fifth domestic caution (The Athletic via News Minimalist); separately banned for the Carabao Cup semi-final first leg (Liverpool FC).",
       "source": "Sports Mole / Squawka / Liverpool FC"
     }
@@ -2472,7 +2472,7 @@ export const SQUAD_LOAD = {
     {
       "position": "Centre-back",
       "level": "critical",
-      "detail": "Critical. Van Dijk is a major doubt with no return date (Sports Mole); Araujo is absent from Sports Mole's Monday list but still suspended in Squawka's preview (Sports Mole; Squawka), so Gomez and Jacquet are the likely pair; Leoni has no senior minutes this season."
+      "detail": "Critical. Van Dijk is a major doubt with no return date (Sports Mole); Araujo is expected back from his ban by Brit Brief and Anfield Index, unconfirmed by the club (Brit Brief; Anfield Index via Yahoo Sports), so he or Gomez partners Jacquet; Leoni has no senior minutes this season."
     },
     {
       "position": "Left-back",
@@ -2482,7 +2482,7 @@ export const SQUAD_LOAD = {
     {
       "position": "Wide forward",
       "level": "high",
-      "detail": "High. Gakpo and Barcola are minor doubts for Villa (Sports Mole), Wirtz is back from illness, and Chiesa has Fiorentina interest reported for January (Sports Witness via LiveScore); Munoz and Ngumoha started at Hull."
+      "detail": "High. Gakpo and Barcola are minor doubts for Villa (Sports Mole), Wirtz is expected over his illness (Brit Brief), and Chiesa has Fiorentina interest reported for January (Sports Witness via LiveScore); Munoz and Ngumoha started at Hull."
     },
     {
       "position": "Right-back",
@@ -2492,7 +2492,7 @@ export const SQUAD_LOAD = {
     {
       "position": "Central midfield",
       "level": "high",
-      "detail": "High. Gravenberch and Endo are out on Sports Mole's Monday list (Sports Mole), leaving Mac Allister and Nyoni, who started together at Hull, as the only fit senior pair (Liverpool FC)."
+      "detail": "High. Gravenberch and Endo are out on Sports Mole's Monday list (Sports Mole), leaving Mac Allister and Nyoni, who started together at Hull (Liverpool FC), with Szoboszlai the only other fit senior option, and he may be needed at right-back or ten (Brit Brief)."
     },
     {
       "position": "Centre-forward",

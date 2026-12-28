@@ -381,7 +381,7 @@ export const PLAYER_EVIDENCE = {
   12:  "Levante loan",
   13:  "Pivot · FotMob 8.0, scored",
   14:  "Heel · out, no date",
-  15:  "Ten or RB · Brit Brief's question",
+  15:  "RB or pivot · Brit Brief's question",
   17:  "Calf · free to leave in Jan",
   18:  "Over illness? · back at ten",
   20:  "Pivot · FotMob 7.5 at Hull",

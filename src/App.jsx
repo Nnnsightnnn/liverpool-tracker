@@ -618,7 +618,7 @@ function CoverView({ onJump }) {
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: talks in Munich, but no terms; a defender back from a ban;
+              five dispatches from the writers who never clock off: talks in Munich, but no terms; a defender expected back from a ban;
               the Szoboszlai question; the case for Munoz over Isak; and who leaves first when the window opens on Friday.
               Aston Villa v Liverpool in the Premier League kicks off at 8.15pm on Wednesday 30 December.
             </p>
@@ -3829,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        The best answer to a bid is a signature.
+        Bayern can wait. Liverpool can sign.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",

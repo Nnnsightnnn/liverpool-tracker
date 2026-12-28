@@ -128,8 +128,8 @@ const RSS_FEEDS = [
 
 // ─── Latest News (sourced from LFC, BBC, Sky, TIA, EOTK, TAW) ─────────────
 const LATEST_NEWS = [
-  { source: "GiveMeSport", title: "Talks Ongoing: Liverpool Star Could Leave in January as Sky Sports U-Turn Emerges", time: "today", category: "major" },
   { source: "Empire of the Kop", title: "Rio Ngumoha most likely to sign new Liverpool contract", time: "today", category: "fan" },
+  { source: "GiveMeSport", title: "Talks Ongoing: Liverpool Star Could Leave in January as Sky Sports U-Turn Emerges", time: "today", category: "major" },
   { source: "Anfield Index", title: "Liverpool Target End-of-Year Victory Against In-Form Aston Villa", time: "today", category: "fan" },
   { source: "Brit Brief", title: "Iraola faces Szoboszlai decision as Liverpool prepare for Aston Villa", time: "today", category: "fan" },
   { source: "LiveScore", title: "Monday 28th Liverpool Daily News", time: "today", category: "major" },
