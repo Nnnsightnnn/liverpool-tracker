@@ -282,7 +282,7 @@ export const FORMATIONS = {
     // Tue 29 Dec (evening): Barcola for Munoz at RW, as in SI's Tuesday-evening eleven; Gomez stays the third centre-back.
     defaultXI: {
       GK: 1, // Alisson
-      LCB: 29, // Araujo (ban served at Hull; Villa a possible return, Sports Mole via The False 9)
+      LCB: 29, // Araujo (ban served at Hull; return confirmed in the club's team news, Liverpool FC)
       CCB: 5, // Gomez
       RCB: 11, // Jacquet
       LWB: 32, // Tsimikas (Kerkez suspended)

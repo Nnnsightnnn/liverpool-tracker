@@ -135,7 +135,6 @@ const LATEST_NEWS = [
   { source: "Liverpool FC", title: "Aston Villa v Liverpool: Team news", time: "today", category: "official" },
   { source: "Sky Sports", title: "Hull City 0-5 Leeds: Daniel Farke's side score five in dominant derby display to move fourth in Premier League", time: "today", category: "major" },
   { source: "theScore", title: "Man City stumble in Everton stalemate; Brighton held to draw with Spurs", time: "today", category: "major" },
-  { source: "Leeds United", title: "Five-star Whites finish 2026 with ruthless win over Hull City", time: "today", category: "official" },
   { source: "Dave.sport", title: "Aston Villa News Today: Villa Can Move Above Liverpool", time: "today", category: "fan" },
   { source: "The False 9", title: "Aston Villa vs Liverpool Lineups and Team News: Kerkez Banned, Araujo Back", time: "today", category: "fan" },
   { source: "CaughtOffside", title: "Liverpool make contract decision on 33-year-old amid January exit possibility", time: "today", category: "major" },

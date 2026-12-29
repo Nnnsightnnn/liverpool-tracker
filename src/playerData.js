@@ -1525,7 +1525,7 @@ export const NEWS_DIGEST = {
       "detail": "Set out in Tuesday evening's preview: two points separate the sides, a draw would leave Liverpool fourth at the end of 2026 and a Villa win would lift Villa into the Champions League places; Liverpool have won one of their last four league games (SI)."
     },
     {
-      "title": "Emery: 'A Huge Test For Us' (Aston Villa FC, this evening)",
+      "title": "Emery: 'A Huge Test For Us' (Aston Villa FC, today)",
       "category": "general",
       "detail": "Said at Bodymoor Heath on Tuesday afternoon: Emery called tomorrow 'a huge test for us' and, of the table, 'we can go higher or we can stop again' (Aston Villa FC)."
     },
