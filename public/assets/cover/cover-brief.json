@@ -3,7 +3,7 @@
   "generatedAt": "2026-10-01T12:00:00Z",
   "status": "OPEN",
   "tracker": "liverpool",
-  "leadStory": "Tuesday morning 29 December: The False 9's team news has Araujo back beside Jacquet, Tsimikas for the banned Kerkez and Wirtz on the left for Villa away tomorrow, and counts five equalisers conceded in Liverpool's last eight games.",
+  "leadStory": "Tuesday evening 29 December: Leeds won 5-0 at Hull and went fourth on goal difference, so Liverpool are fifth on the eve of Villa away; the club confirms Kerkez out and Araujo back, and SI puts Wirtz back at ten.",
   "action": "generate",
   "note": "Kenny asked for a better cover than the hand-drawn SVG plates. Generate ONE image per the prompt, save it at `output`, then set COVER_IMAGE.src to it, credit 'Illustration · Antigravity', a fresh generatedAt, and set this file's status to CLOSED. Evergreen on purpose: it should still be right after the City result.",
   "currentPlate": "/assets/cover/2026-10-01-anfield-after-dark.svg",

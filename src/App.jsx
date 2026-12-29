@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Tuesday morning, one night from Villa Park, and the team news carries a pattern inside it: Liverpool have
-          let in an equaliser in five of their last eight. Araujo is back beside Jacquet, Tsimikas stands in for the banned
-          Kerkez, and tomorrow fourth visits fifth, thirty points against twenty-eight, with a lead to win and then to keep.
+          Tuesday evening, and Liverpool are fifth without having played: Leeds won 5-0 at Hull and went past them on goal
+          difference. Tomorrow night at Villa Park a draw puts them back in the top four, a defeat drops them to sixth, and
+          Wirtz, Araujo and an illness nobody can schedule decide which.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tuesday</span>{" "}
-              brings the eleven into focus, and with it a habit. The False 9 counts five equalisers conceded in Liverpool's last
-              eight games, John Egan's at Hull the latest, and expects Iraola to answer with Araujo back from his ban beside Jacquet,
-              Tsimikas for the suspended Kerkez and Wirtz on the left. Van Dijk is given one chance in four. Elsewhere Fabrizio Romano
-              reports that Wataru Endo will not be offered a new contract, a quiet ending written up on the last Tuesday of the year.
-              Villa are unbeaten in thirteen and have still won only three league games at home. Tomorrow asks
-              Liverpool to keep a lead, the one lesson December has not yet taught them.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
+              the table moved without Liverpool in it. Leeds scored five at Hull, the last two from a substitute in the final ten
+              minutes, and now sit fourth on the same thirty points with the better goal difference. The club's own team news
+              confirms what the previews assumed: Kerkez is out, Araujo is back, and Van Dijk and Gravenberch are still the
+              questions Iraola called impossible to answer. SI puts Wirtz back at ten and Szoboszlai at right-back. At Bodymoor
+              Heath Unai Emery called the evening a huge test, and Villa, two points behind, can climb above them both. A point
+              would do; the trouble is that December has made a point feel like the hard part.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: the lead that will not stay; Araujo back and Gomez waiting;
-              no new deal for Endo; Emery's unfinished fortress; and Tsimikas's hundred and forty-four minutes.
+              five dispatches from the writers who never clock off: fifth without playing; the club's word on Araujo;
+              a ten again for Wirtz; Emery's test; and a point each for the sides above.
               Aston Villa v Liverpool in the Premier League kicks off at 8.15pm tomorrow, Wednesday 30 December.
             </p>
           </div>
@@ -3829,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Score first. Then keep it.
+        Fifth tonight. A point from fourth.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
