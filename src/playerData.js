@@ -1444,7 +1444,7 @@ export const STANDINGS_COMMENTARY = {
   "sourceUrl": "https://www.espn.com/soccer/table/_/league/eng.1",
   "matchweek": 17,
   "generatedAt": "2026-12-29T09:30:00Z",
-  "overview": "Nothing has moved since Sunday night, and the twenty clubs still sit on seventeen games each (ESPN). The one gap that matters to Liverpool is the two points between them in fourth and Aston Villa in fifth, and tomorrow night at Villa Park it can close or open by three (ESPN). Above them the order holds: Arsenal on thirty-eight, City on thirty-four, Brighton on thirty-three with the best goal difference in the division (ESPN). Below, Leeds on twenty-seven play at Hull on 29 December and would sit three behind Liverpool with a win (ESPN; Premier League). At the bottom Ipswich, Palace and Fulham are level on thirteen, a point behind Manchester United (ESPN).",
+  "overview": "Nothing has moved since Sunday night, and the twenty clubs still sit on seventeen games each (ESPN). The one gap that matters to Liverpool is the two points between them in fourth and Aston Villa in fifth, and tomorrow night at Villa Park it can close or open by three (ESPN). Above them the order holds: Arsenal on thirty-eight, City on thirty-four, Brighton on thirty-three with the best goal difference in the division (ESPN). Below, Leeds on twenty-seven play at Hull on 29 December and would draw level with Liverpool on thirty with a win (ESPN; Premier League). At the bottom Ipswich, Palace and Fulham are level on thirteen, a point behind Manchester United (ESPN).",
   "teams": {
     "Arsenal": "Thirty-eight points, four clear at the top and eight above Liverpool (ESPN).",
     "Manchester City": "Thirty-four, second, four behind the leaders and four ahead of Liverpool (ESPN).",
@@ -1452,7 +1452,7 @@ export const STANDINGS_COMMENTARY = {
     "Liverpool": "Fourth on thirty; Araujo back and Tsimikas for the banned Kerkez at Villa tomorrow in The False 9's eleven (ESPN; The False 9).",
     "Aston Villa": "Fifth on twenty-eight; three straight wins and thirteen unbeaten, but only three league wins at Villa Park (ESPN; The False 9).",
     "Leeds": "Sixth on twenty-seven, away at Hull on 29 December (ESPN; Premier League).",
-    "Chelsea": "Eighth on twenty-six after Sunday's win in hand (ESPN).",
+    "Chelsea": "Eighth on twenty-six, level on points with seventh-placed Brentford (ESPN).",
     "Hull": "Ninth on twenty-five, unbeaten at home, Liverpool among the sides held there (ESPN; Opta Analyst).",
     "Coventry": "Sixteenth on sixteen, Liverpool's visitors on 2 January (ESPN).",
     "Manchester United": "Seventeenth on fourteen, a point above the bottom three (ESPN).",
@@ -1484,7 +1484,7 @@ export const DISPATCHES = [
     "byline": "CaughtOffside",
     "dateline": "Liverpool · 29 December",
     "category": "Transfers",
-    "body": "The first contract decision of the new year arrived two days early. Fabrizio Romano, relayed by CaughtOffside from TEAMtalk, says Liverpool have chosen not to extend Wataru Endo's deal, which ends this summer, leaving a free transfer or a January sale as the only exits (CaughtOffside). Qoly has reported interest from five Asian clubs, his old side Urawa Red Diamonds among them (via CaughtOffside). Endo, injured and out of the Villa trip (The False 9), has said 2027 will be the year he must show 'Endo can still do it' (via CaughtOffside). The question is now where."
+    "body": "The year's last contract verdict was written up on Tuesday morning. Fabrizio Romano, relayed by CaughtOffside from TEAMtalk, says Liverpool have chosen not to extend Wataru Endo's deal, which ends this summer, leaving a free transfer or a January sale as the only exits (CaughtOffside). Qoly has reported interest from five Asian clubs, his old side Urawa Red Diamonds among them (via CaughtOffside). Endo, injured and out of the Villa trip (The False 9), has said 2027 will be the year he must show 'Endo can still do it' (via CaughtOffside). The question is now where."
   },
   {
     "n": "04",
@@ -1525,7 +1525,7 @@ export const NEWS_DIGEST = {
     {
       "title": "Romano: Liverpool Will Not Extend Endo (CaughtOffside, today)",
       "category": "transfers",
-      "detail": "Reported on Tuesday morning: Fabrizio Romano says Liverpool have decided not to extend Endo's contract, which runs to the end of the season; Qoly has reported interest from five Asian clubs including Urawa Red Diamonds, FC Seoul and Al-Nassr (CaughtOffside, via TEAMtalk and Qoly)."
+      "detail": "Relayed on Tuesday morning in CaughtOffside's write-up: Fabrizio Romano says Liverpool have decided not to extend Endo's contract, which runs to the end of the season; Qoly has reported interest from five Asian clubs including Urawa Red Diamonds, FC Seoul and Al-Nassr (CaughtOffside, via TEAMtalk and Qoly)."
     },
     {
       "title": "Tsimikas And His 144 Minutes (The False 9, today)",
@@ -2518,14 +2518,12 @@ export const SQUAD_LOAD = {
     "Daily Mail via Anfield Index",
     "101 Great Goals",
     "3 Added Minutes",
-    "Anfield Index",
     "AnfieldWatch",
     "AnfieldWatch via LiveScore",
     "AnfieldWatch via Yahoo Sports",
     "ArsenalCore",
     "Barça Universal",
     "Brit Brief",
-    "CaughtOffside",
     "CaughtOffside via Yardbarker",
     "Daily Cannon via Yahoo Sports",
     "Dave.sport",
@@ -2682,7 +2680,6 @@ export const SQUAD_LOAD = {
     "Transfermarkt via The Hard Tackle",
     "Hayters",
     "Goal via 7msport",
-    "Sports Mole via LiveScore",
     "Liverpool.com via NewsBreak",
     "RotoWire via theScore",
     "The Athletic via News Minimalist",
@@ -2697,9 +2694,7 @@ export const SQUAD_LOAD = {
     "Liverpool FC (Hull team news and match report, 26 Dec)",
     "Liverpool FC (Kerkez suspension, 26 Dec)",
     "SI (Hull ratings, 26 Dec)",
-    "The L Files",
     "Sports Mole via The False 9",
-    "Liverpool FC via The False 9",
     "BBC Sport via The False 9"
   ]
 };

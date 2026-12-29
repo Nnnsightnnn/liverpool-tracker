@@ -102,6 +102,7 @@ export const FORMATIONS = {
     // Sat 26 Dec (evening): Hull 1-1 Liverpool (Liverpool FC). Re-pointed at ASTON VILLA AWAY (PL, Wed 30 Dec, 8.15pm GMT) on the eleven that started at Hull, which is also Squawka's predicted Liverpool eleven (Squawka).
     // Sun 27 Dec (morning): ONE forced change, Tsimikas for Kerkez, suspended for Villa after his fifth league booking, for simulation, at Hull (Liverpool FC; SI).
     // Tue 29 Dec (morning): ONE personnel change, Araujo for Gomez at LCB, as in The False 9's Tuesday eleven and Monday's Brit Brief and Anfield Index previews.
+    // Tue 29 Dec (morning, auditor fix): this 4-3-3 now mirrors The False 9's eleven exactly, Wirtz LW and Ngumoha RW, Munoz out.
     defaultXI: {
       GK: 1, // Alisson (started at Hull)
       LB: 32, // Tsimikas (Kerkez suspended, Liverpool FC)
@@ -111,9 +112,9 @@ export const FORMATIONS = {
       LCM: 13, // Mac Allister (scored at Hull)
       CM: 20, // Nyoni (started at Hull)
       RCM: 15, // Szoboszlai (corner for the goal at Hull)
-      LW: 25, // Ngumoha (started at Hull; Gakpo a doubt, Squawka)
+      LW: 18, // Wirtz (The False 9's Tuesday 4-3-3 starts him on the left)
       ST: 23, // Isak (started at Hull)
-      RW: 28, // Munoz (started at Hull; Barcola a doubt, Squawka)
+      RW: 25, // Ngumoha (switched to the right by The False 9; Gakpo and Barcola 75%)
     },
 
   },
@@ -395,7 +396,7 @@ export const PLAYER_EVIDENCE = {
   25:  "Switched to the right",
   26:  "Bench · Italy the January story",
   27:  "Third keeper",
-  28:  "Out of The False 9's XI",
+  28:  "RAM in the 4-2-3-1 only",
   29:  "Ban served · starts at LCB",
   30:  "Illness · 75% on FPL",
   31:  "Bench option",

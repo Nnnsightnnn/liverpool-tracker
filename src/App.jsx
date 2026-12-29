@@ -609,8 +609,8 @@ function CoverView({ onJump }) {
               brings the eleven into focus, and with it a habit. The False 9 counts five equalisers conceded in Liverpool's last
               eight games, John Egan's at Hull the latest, and expects Iraola to answer with Araujo back from his ban beside Jacquet,
               Tsimikas for the suspended Kerkez and Wirtz on the left. Van Dijk is given one chance in four. Elsewhere Fabrizio Romano
-              reports that Wataru Endo will not be offered a new contract, a quiet ending for a midfielder who played thirty-two times
-              in the title season. Villa are unbeaten in thirteen and have still won only three league games at home. Tomorrow asks
+              reports that Wataru Endo will not be offered a new contract, a quiet ending written up on the last Tuesday of the year.
+              Villa are unbeaten in thirteen and have still won only three league games at home. Tomorrow asks
               Liverpool to keep a lead, the one lesson December has not yet taught them.
             </p>
             <p className="cover-letter-body" style={{
