@@ -572,7 +572,7 @@ function CoverView({ onJump }) {
         }}>
           Two down after twenty-six minutes at Villa Park, five goals to two by the end of it: Mings was sent off before
           half-time and Liverpool scored five times against ten men to finish 2026 back in fourth, on thirty-three. Coventry
-          come to Anfield on Saturday afternoon, with Barcola's knock the one shadow over the night.
+          come to Anfield on Saturday afternoon, with Barcola, reported injured, the one shadow over the night.
         </p>
 
         <StatStrip stats={stats} />
@@ -620,7 +620,7 @@ function CoverView({ onJump }) {
             }}>
               Inside, the squad as a roster, the standings live again, and
               five dispatches from the writers who never clock off: a comeback against ten men; a manager's half-time change; a
-              winger carried off; a league debut fifteen months after the knee went; and a top-four place regained. Liverpool v Coventry
+              winger reported injured; a league debut fifteen months after the knee went; and a top-four place regained. Liverpool v Coventry
               in the Premier League kicks off at 3pm on Saturday 2 January, at Anfield.
             </p>
           </div>

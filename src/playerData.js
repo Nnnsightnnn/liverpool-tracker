@@ -1549,9 +1549,9 @@ export const NEWS_DIGEST = {
       "detail": "Explained by Iraola before Wednesday's kick-off: Munoz 'had a temperature just before travelling, so we decided that it didn't make sense' (DaveOCKOP)."
     },
     {
-      "title": "Twenty-Two Shots, 3.45 Expected (101 Great Goals, tonight)",
+      "title": "Twenty-Two Shots, 3.39 Expected (Squawka, tonight)",
       "category": "tactics",
-      "detail": "Wednesday's match stats give Liverpool 3.45 expected goals to Villa's 2.32, twenty-two shots to eighteen and 58 per cent of the ball (101 Great Goals)."
+      "detail": "Published after Wednesday's game: Squawka gives Liverpool 3.39 expected goals to Villa's 2.24, 2.87 to 0.37 after half-time, and 101 Great Goals counts twenty-two shots to eighteen and 58 per cent of the ball (Squawka; 101 Great Goals)."
     },
     {
       "title": "Coventry Next, At Anfield (Squawka, tonight)",
@@ -1605,7 +1605,7 @@ export const OPPOSITION = {
   "manager": "Frank Lampard (Coventry Telegraph; Dave.sport)",
   "formation": "4-2-3-1 in Squawka's predicted eleven (Squawka)",
   "leaguePosition": 17,
-  "summary": "Coventry arrive at Anfield seventeenth on sixteen points from eighteen games, three above the relegation places, and on a run that has turned against them: 6-0 at home to Aston Villa on 13 December, 1-1 at Bournemouth, then home defeats by Chelsea and, on Wednesday night, Brentford, both 3-1 (ESPN; Squawka; Sky Sports). Lampard was left fuming at a 'wrong decision' against Brentford, by the Coventry Telegraph's account, and Dave.sport reports a 'big plea' from him after the two home defeats (Coventry Telegraph; Dave.sport). They will be without the suspended Caleb Yirenkyi and the injured Taiwo Awoniyi, Haji Wright and Josh Eccles (Squawka). Squawka's model makes Liverpool 68 per cent favourites (Squawka). No ruling, sanction or takeover story about Coventry appeared in this run's searches.",
+  "summary": "Coventry arrive at Anfield seventeenth on sixteen points from eighteen games, three above the relegation places, and on a run that has turned against them: beaten 6-0 at home by Aston Villa on 13 December, 1-1 at Bournemouth, then home defeats by Chelsea and, on Wednesday night, Brentford, both 3-1 (ESPN; Squawka; Sky Sports). Lampard was left fuming at a 'wrong decision' against Brentford, by the Coventry Telegraph's account, and Dave.sport reports a 'big plea' from him after the two home defeats (Coventry Telegraph; Dave.sport). They will be without the suspended Caleb Yirenkyi and the injured Taiwo Awoniyi, Haji Wright and Josh Eccles (Squawka). Squawka's model makes Liverpool 68 per cent favourites (Squawka). No ruling, sanction or takeover story about Coventry appeared in this run's searches.",
   "shape": "Squawka has Coventry in a 4-2-3-1, with Grimes and Onyeka as the pivot and Gboho, Rudoni and Sakamoto behind Thomas-Asante (Squawka). Rudoni is the creative hub, credited with thirty-four chances created (Squawka). With Wright and Awoniyi both injured, the centre-forward's job falls to Thomas-Asante, who had no league goals by ESPN's count at the start of December (Squawka; ESPN).",
   "keyPlayers": [
     {
@@ -1670,7 +1670,7 @@ export const OPPOSITION = {
       "home": true,
       "score": "1-3",
       "result": "L",
-      "note": "Igor Thiago scored one and set up two for Brentford (Sky Sports); Lampard complained of a 'wrong decision' (Coventry Telegraph)."
+      "note": "A second home defeat in four days: Igor Thiago scored one and set up two for Brentford (Sky Sports); Lampard complained of a 'wrong decision' (Coventry Telegraph)."
     },
     {
       "date": "2026-12-27",
@@ -1678,7 +1678,7 @@ export const OPPOSITION = {
       "home": true,
       "score": "1-3",
       "result": "L",
-      "note": "A second home defeat in four days (Squawka)."
+      "note": "A home defeat, three days before Brentford (Squawka)."
     },
     {
       "date": "2026-12-19",
@@ -1697,7 +1697,7 @@ export const OPPOSITION = {
       "note": "Six conceded at home to Villa (Squawka)."
     }
   ],
-  "liverpoolAngle": "The match that matters for Liverpool is less Coventry's attack than their own team sheet. The wide forwards are this page's most stretched department tonight: Barcola went off at Villa Park and is reported injured, Gakpo and Munoz were ill, which leaves Ngumoha and Chiesa, who changed the game from the bench, as the cover (Sky Sports; DaveOCKOP; Liverpool FC). Coventry's goals against are the opening: six conceded in their last two home games and six more to Villa before that, while Liverpool have just produced 3.45 expected goals against Villa (Squawka; Sky Sports; 101 Great Goals). Set pieces remain the risk: Villa's opener came from a flicked-on corner, and centre-back is still without Van Dijk (Liverpool FC; Squawka). Kerkez's return at left-back removes one of Wednesday's improvisations (Sports Mole).",
+  "liverpoolAngle": "The match that matters for Liverpool is less Coventry's attack than their own team sheet. The wide forwards are this page's most stretched department tonight: Barcola went off at Villa Park and is reported injured, Gakpo and Munoz were ill, which leaves Ngumoha and Chiesa, who changed the game from the bench, as the cover (Sky Sports; DaveOCKOP; Liverpool FC). Coventry's goals against are the opening: six conceded in their last two home games and six more to Villa before that, while Liverpool have just produced 3.39 expected goals against Villa (Squawka; Sky Sports). Set pieces remain the risk: Villa's opener came from a flicked-on corner, and centre-back is still without Van Dijk (Liverpool FC; Squawka). Kerkez's return at left-back removes one of Wednesday's improvisations (Sports Mole).",
   "modelLine": {
     "source": "Squawka Signal",
     "liverpool": 68,
@@ -1721,13 +1721,13 @@ export const FORM_TRENDS = {
   "generatedAt": "2026-12-30T23:30:00Z",
   "competition": "PL",
   "played": 18,
-  "headline": "Villa Park was the night Liverpool's finishing caught up with their chances: five goals from 3.45 expected, against 2.32 for Villa, from twenty-two shots and 58 per cent of the ball (101 Great Goals). Across eighteen league cards that makes twenty-nine goals from 34.02 expected, a shortfall now down to about five (card totals). Most of the night's volume came against ten men after Mings' red on forty, so it says as much about the shape of the game as the shape of the team (Liverpool FC). The defensive line is still the weak one: Villa scored twice before the red card, one from a corner and one a penalty (Sky Sports).",
+  "headline": "Villa Park was the night Liverpool's finishing caught up with their chances: five goals from 3.39 expected, against 2.24 for Villa, and 2.87 to 0.37 after half-time (Squawka), from twenty-two shots and 58 per cent of the ball (101 Great Goals). Across eighteen league cards that makes twenty-nine goals from 33.96 expected, a shortfall now down to about five (card totals). Most of the night's volume came against ten men after Mings' red on forty, so it says as much about the shape of the game as the shape of the team (Liverpool FC). The defensive line is still the weak one: Villa scored twice before the red card, one from a corner and one a penalty (Sky Sports).",
   "diagnosis": [
     {
       "label": "Ten men, then the volume",
       "severity": "positive",
-      "source": "101 Great Goals / Liverpool FC",
-      "detail": "Twenty-two shots to eighteen, ten on target to seven, 3.45 expected goals to 2.32 and 58 per cent of the ball at Villa Park (101 Great Goals); all five goals came after Mings' red card on forty (Liverpool FC)."
+      "source": "101 Great Goals / Squawka / Liverpool FC",
+      "detail": "Twenty-two shots to eighteen, ten on target to seven and 58 per cent of the ball at Villa Park (101 Great Goals); expected goals went from 0.52 to 1.87 before half-time to 2.87 to 0.37 after it (Squawka), and all five goals came after Mings' red card on forty (Liverpool FC)."
     },
     {
       "label": "Eight conceded in six without Van Dijk",
@@ -1738,8 +1738,8 @@ export const FORM_TRENDS = {
     {
       "label": "The gap is closing",
       "severity": "medium",
-      "source": "Card totals / 101 Great Goals / ESPN",
-      "detail": "Twenty-nine league goals from 34.02 expected across eighteen cards, after twenty-four from 30.57 before Villa Park (card totals; 101 Great Goals). Goal difference moved from plus seven to plus ten, three short of fifth-placed Leeds' plus thirteen (ESPN)."
+      "source": "Card totals / Squawka / ESPN",
+      "detail": "Twenty-nine league goals from 33.96 expected across eighteen cards, after twenty-four from 30.57 before Villa Park (card totals; Squawka). Goal difference moved from plus seven to plus ten, three short of fifth-placed Leeds' plus thirteen (ESPN)."
     },
     {
       "label": "The bench decided it",
@@ -1761,14 +1761,14 @@ export const FORM_TRENDS = {
       "home": false,
       "score": "5-2",
       "result": "W",
-      "xgFor": 3.45,
-      "xgAgainst": 2.32,
-      "xgFirstHalfFor": null,
-      "xgFirstHalfAgainst": null,
+      "xgFor": 3.39,
+      "xgAgainst": 2.24,
+      "xgFirstHalfFor": 0.52,
+      "xgFirstHalfAgainst": 1.87,
       "shotsFor": 22,
       "pending": false,
-      "verdict": "Torres (21') and McGinn's penalty (26') put Villa two up; Mings was sent off on forty after a VAR review, and Nyoni (45+8'), Mac Allister (62'), Chiesa (71'), Koumas (87') and Wirtz (89') scored (Sky Sports; Liverpool FC). 101 Great Goals' stats give 3.45 expected goals to 2.32, twenty-two shots to eighteen, ten on target to seven and 58 per cent of the ball; the page names no provider, so these stand until Opta's own are readable. First-half splits are not published and stay null.",
-      "source": "101 Great Goals / Sky Sports / Liverpool FC"
+      "verdict": "Torres (21') and McGinn's penalty (26') put Villa two up; Mings was sent off on forty after a VAR review, and Nyoni (45+8'), Mac Allister (62'), Chiesa (71'), Koumas (87') and Wirtz (89') scored (Sky Sports; Liverpool FC). Squawka's post-match analysis gives 3.39 expected goals to 2.24, 0.52 to 1.87 at half-time and 2.87 to 0.37 after it; 101 Great Goals, which names no provider, had 3.45 to 2.32, and its twenty-two shots to eighteen, ten on target to seven and 58 per cent of the ball are kept for shots and possession.",
+      "source": "Squawka / 101 Great Goals / Sky Sports / Liverpool FC"
     },
     {
       "date": "2026-12-26",
@@ -2171,12 +2171,12 @@ export const FORM_TRENDS = {
     }
   ],
   "totals": {
-    "xgFor": 34.02,
-    "xgAgainst": 23.82,
+    "xgFor": 33.96,
+    "xgAgainst": 23.74,
     "goalsFor": 29,
     "goalsAgainst": 19,
     "points": 33,
-    "note": "Premier League only, eighteen games played; expected-goals totals cover all eighteen. xG for is 3.45 (Villa, 101 Great Goals' match stats) plus 2.63 (Hull, SI's post-match table) plus 1.67 (Tottenham, SI's FotMob figures) plus 2.35 (Leeds, Opta Analyst) plus 0.65 (Chelsea, beIN Sports) plus 2.79 (Sunderland, The False 9) plus 1.49 (Everton, ESPN) plus 4.38 (United, Opta Analyst) plus 2.73 (Newcastle) plus 1.61 (Forest) plus 0.53 (Ipswich) plus 1.13 (Fulham) plus 1.57 (Bournemouth) plus 0.86 (City) plus 1.51 (Brentford) plus 0.87 (Brighton) plus 1.15 (Arsenal) plus 2.65 (Palace); xG against is 2.32 plus 1.32 plus 1.47 plus 1.10 plus 2.73 plus 0.76 plus 0.71 plus 0.64 plus 1.43 plus 2.30 plus 0.72 plus 0.71 plus 0.76 plus 1.30 plus 0.85 plus 1.35 plus 0.96 plus 2.39. The Everton figures are ESPN's team-stats page, the Palace figures are The Transfer Hub's (2.39 being its 1.60 non-penalty figure plus its 0.79 for the penalty), the Brentford and Brighton figures are FotMob's, reported by SI, the City card's 1.30 is Sofascore's and the Arsenal card is LiveScore's; Opta's own figures replace them when published. Provenance caveat from 21 September stands: Opta's published season expected-goals-against figure through five games was 6.12 rather than the 5.92 those per-match cards summed to. Champions League and Carabao Cup cards are shown but not aggregated. First-half splits exist only for Forest, City and Tottenham (NBC Sports, half-time) among the league cards (and for the Tottenham Carabao Cup card) and are not aggregated."
+    "note": "Premier League only, eighteen games played; expected-goals totals cover all eighteen. xG for is 3.39 (Villa, Squawka's post-match analysis) plus 2.63 (Hull, SI's post-match table) plus 1.67 (Tottenham, SI's FotMob figures) plus 2.35 (Leeds, Opta Analyst) plus 0.65 (Chelsea, beIN Sports) plus 2.79 (Sunderland, The False 9) plus 1.49 (Everton, ESPN) plus 4.38 (United, Opta Analyst) plus 2.73 (Newcastle) plus 1.61 (Forest) plus 0.53 (Ipswich) plus 1.13 (Fulham) plus 1.57 (Bournemouth) plus 0.86 (City) plus 1.51 (Brentford) plus 0.87 (Brighton) plus 1.15 (Arsenal) plus 2.65 (Palace); xG against is 2.24 plus 1.32 plus 1.47 plus 1.10 plus 2.73 plus 0.76 plus 0.71 plus 0.64 plus 1.43 plus 2.30 plus 0.72 plus 0.71 plus 0.76 plus 1.30 plus 0.85 plus 1.35 plus 0.96 plus 2.39. The Everton figures are ESPN's team-stats page, the Palace figures are The Transfer Hub's (2.39 being its 1.60 non-penalty figure plus its 0.79 for the penalty), the Brentford and Brighton figures are FotMob's, reported by SI, the City card's 1.30 is Sofascore's and the Arsenal card is LiveScore's; Opta's own figures replace them when published. Provenance caveat from 21 September stands: Opta's published season expected-goals-against figure through five games was 6.12 rather than the 5.92 those per-match cards summed to. Champions League and Carabao Cup cards are shown but not aggregated. First-half splits exist only for Villa (Squawka), Forest, City and Tottenham (NBC Sports, half-time) among the league cards (and for the Tottenham Carabao Cup card) and are not aggregated."
   },
   "optaFacts": [
     "Liverpool scored at least twice in each of the previous nine Premier League visits to Villa Park (Opta Analyst); Wednesday's five makes it ten.",

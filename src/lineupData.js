@@ -105,8 +105,8 @@ export const FORMATIONS = {
     // Tue 29 Dec (morning, auditor fix): this 4-3-3 now mirrors The False 9's eleven exactly, Wirtz LW and Ngumoha RW, Munoz out.
     // Tue 29 Dec (evening): unchanged; The False 9's eleven held as the 4-3-3, SI's evening sheet drives the default 4-2-3-1 instead.
     // Wed 30 Dec (morning, matchday): unchanged; Opta Analyst's 4-3-3 (28 Dec) differs only at LW/RW (Ngumoha, Munoz), held on The False 9's sheet.
-    // Wed 30 Dec (evening): Aston Villa 2-5 Liverpool (Liverpool FC). Re-pointed at COVENTRY AT HOME (PL, Sat 2 Jan, 3pm GMT) on the Villa Park eleven with ONE change,
-    //   Kerkez back from his ban for Tsimikas. Barcola (replaced on 69', reported injured: Sky Sports; DaveOCKOP) was not in this shape; Ngumoha stays right.
+    // Wed 30 Dec (evening): Aston Villa 2-5 Liverpool (Liverpool FC). Re-pointed at COVENTRY AT HOME (PL, Sat 2 Jan, 3pm GMT) on the Villa Park eleven with TWO changes,
+    //   Kerkez back from his ban for Tsimikas, and Ngumoha, on at half-time, on the right for Barcola (replaced on 69', reported injured: Sky Sports; DaveOCKOP).
     defaultXI: {
       GK: 1, // Alisson (started at Villa Park)
       LB: 7, // Kerkez (ban served at Villa Park)
