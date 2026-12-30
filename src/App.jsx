@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Wednesday, and overnight Van Dijk became an even chance for Villa Park tonight. Liverpool arrive fifth, level on
-          points with Leeds, needing only a draw to climb back into the top four, against a side Opta's computer makes the
-          favourites.
+          Two down after twenty-six minutes at Villa Park, five goals to two by the end of it: Mings was sent off before
+          half-time and Liverpool scored five times against ten men to finish 2026 back in fourth, on thirty-three. Coventry
+          come to Anfield on Saturday afternoon, with Barcola's knock the one shadow over the night.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,23 +605,23 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Wednesday</span>{" "}
-              began with the captain moving from a quarter to a half: overnight the official injury table raised Van Dijk's
-              chance of playing at Villa Park to 50 per cent, and left Gravenberch at nothing. It is the morning of a game the
-              numbers expect Liverpool to lose. Opta's supercomputer gives Villa 43.5 per cent and Liverpool 29.8, and rates the
-              draw, the one result that would put Liverpool back in fourth, more likely here than anywhere else this round.
-              Iraola has spent the week saying the illness takes someone new almost every day, and
-              nobody yet knows whom it took yesterday. Villa have not lost a league game in thirteen, but they have won only three
-              of nine at home. Somewhere between those two facts is the evening Liverpool need.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
+              the computer's favourites were beaten 5-2 on their own ground. Villa led through Torres and a McGinn penalty inside
+              twenty-six minutes, and for a quarter of an hour the evening looked exactly as Opta had drawn it. Then Mings lunged at
+              Mac Allister, VAR sent him off, and Nyoni ran through to score in the eighth minute of first-half stoppage time.
+              Mac Allister volleyed the equaliser, Chiesa scored with his first touch, and Koumas and Wirtz finished it in the last
+              three minutes. The win lifts Liverpool back to fourth and ends Villa's thirteen-game unbeaten run. It came without
+              Van Dijk, Gravenberch, Gakpo or Munoz, and it may have cost Barcola, who went off on sixty-nine. A team that has spent
+              December losing players found, for one night, that it had enough of them.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: a captain at fifty per cent; a manager losing someone
-              every day; three team sheets and two right-backs; a window that opens on Friday; and a computer that picks Villa.
-              Aston Villa v Liverpool in the Premier League kicks off at 8.15pm tonight, Wednesday 30 December.
+              five dispatches from the writers who never clock off: a comeback against ten men; a manager's half-time change; a
+              winger carried off; a league debut fifteen months after the knee went; and a top-four place regained. Liverpool v Coventry
+              in the Premier League kicks off at 3pm on Saturday 2 January, at Anfield.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3830,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Half a captain, a whole evening.
+        Two down, ten men, five goals.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
