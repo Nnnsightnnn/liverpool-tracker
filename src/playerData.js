@@ -1503,7 +1503,7 @@ export const DISPATCHES = [
     "byline": "Opta Analyst",
     "dateline": "Birmingham · 28 December",
     "category": "Race for Europe",
-    "body": "Opta ran tonight ten thousand times and Liverpool won fewer than a third of them: Villa 43.5 per cent, Liverpool 29.8, and a draw at 26.8, the highest draw probability of any game this round (Opta Analyst). The reasons are written in the form guide. Villa are unbeaten in thirteen league games, one short of their longest Premier League run, and Nicolas Jackson has ten goals in sixteen appearances (Opta Analyst). The reason for hope is the ground itself: the last nine league meetings at Villa Park produced forty-three goals, and Liverpool scored at least twice in every one (Opta Analyst)."
+    "body": "Opta ran Wednesday's game ten thousand times and Liverpool won fewer than a third of them: Villa 43.5 per cent, Liverpool 29.8, and a draw at 26.8, the highest draw probability of any game this round (Opta Analyst). The reasons are written in the form guide. Villa are unbeaten in thirteen league games, one short of their longest Premier League run, and Nicolas Jackson has ten goals in sixteen appearances (Opta Analyst). The reason for hope is the ground itself: the last nine league meetings at Villa Park produced forty-three goals, and Liverpool scored at least twice in every one (Opta Analyst)."
   }
 ];
 export const NEWS_DIGEST = {
@@ -1526,11 +1526,6 @@ export const NEWS_DIGEST = {
       "detail": "Relayed in Wednesday's early roundup: Iraola said 'we are now losing almost every day' to illness, and some of the Hull starters had not trained that week (The False 9)."
     },
     {
-      "title": "Balde Stays At Barcelona (Dave.sport, today)",
-      "category": "transfers",
-      "detail": "Rounded up on Wednesday morning: Fabrizio Romano reports Barcelona will keep Balde until the summer after Jorge Mendes met Joan Laporta; Liverpool had wanted a loan without an obligation to buy (Dave.sport)."
-    },
-    {
       "title": "N'Guessan Expected In January (Dave.sport, today)",
       "category": "transfers",
       "detail": "Noted on Wednesday morning: The Athletic's James Pearce expects the striker, signed from Saint-Etienne in September for a reported five million euros, to join from his Brest loan in January (Dave.sport)."
@@ -1544,6 +1539,11 @@ export const NEWS_DIGEST = {
       "title": "Villa's Soft Spot Is Home (Sports Mole, 1d ago)",
       "category": "matches",
       "detail": "Pointed out on Tuesday: Villa are unbeaten in thirteen league games but have 'won just three of their nine league games at Villa Park this season' (Sports Mole)."
+    },
+    {
+      "title": "Balde Stays At Barcelona (Sports Mole, 2d ago)",
+      "category": "transfers",
+      "detail": "Reported on Monday and rounded up again by Dave.sport on Wednesday morning: Fabrizio Romano says Barcelona will keep Balde until the summer after Jorge Mendes met Joan Laporta; Liverpool had wanted a loan without an obligation to buy (Sports Mole; Dave.sport)."
     },
     {
       "title": "Dortmund Weigh A Frimpong Loan (Bild, 2d ago)",
@@ -1752,8 +1752,8 @@ export const FORM_TRENDS = {
     {
       "label": "Six conceded without Van Dijk",
       "severity": "high",
-      "source": "RESULTS / Liverpool FC / The Sporting News via Yahoo Sports",
-      "detail": "Porto 2, Leeds 0, Bournemouth 2, Tottenham 1 and Hull 1 since the knee went (RESULTS). Hull's goal came from a deep cross to the far post beyond Jacquet with Gomez off the pitch (The Sporting News via Yahoo Sports), and Iraola says the captain is 'not ready right now' (Liverpool FC)."
+      "source": "RESULTS / Liverpool FC / The Sporting News via Yahoo Sports / The False 9",
+      "detail": "Porto 2, Leeds 0, Bournemouth 2, Tottenham 1 and Hull 1 since the knee went (RESULTS). Hull's goal came from a deep cross to the far post beyond Jacquet with Gomez off the pitch (The Sporting News via Yahoo Sports), and the captain is only at 50 per cent on official FPL data on matchday morning (The False 9)."
     },
     {
       "label": "Still finishing below the chances",

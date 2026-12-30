@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Wednesday, and Villa Park is tonight. Liverpool arrive fifth, level on points with Leeds, needing only a draw to
-          climb back into the top four; Opta's computer makes Villa the favourites, and the overnight injury table has given
-          Van Dijk an even chance of being there to argue.
+          Wednesday, and overnight Van Dijk became an even chance for Villa Park tonight. Liverpool arrive fifth, level on
+          points with Leeds, needing only a draw to climb back into the top four, against a side Opta's computer makes the
+          favourites.
         </p>
 
         <StatStrip stats={stats} />
@@ -606,10 +606,11 @@ function CoverView({ onJump }) {
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
               <span style={{ fontStyle: "italic", color: T.red }}>Wednesday</span>{" "}
-              is the morning of a game the numbers expect Liverpool to lose. Opta's supercomputer gives Villa 43.5 per cent and
-              Liverpool 29.8, and it rates the draw, the one result that would put Liverpool back in fourth, more likely here
-              than anywhere else this round. Overnight the official injury table moved Van Dijk from a quarter to a half and left
-              Gravenberch at nothing. Iraola has spent the week saying the illness takes someone new almost every day, and
+              began with the captain moving from a quarter to a half: overnight the official injury table raised Van Dijk's
+              chance of playing at Villa Park to 50 per cent, and left Gravenberch at nothing. It is the morning of a game the
+              numbers expect Liverpool to lose. Opta's supercomputer gives Villa 43.5 per cent and Liverpool 29.8, and rates the
+              draw, the one result that would put Liverpool back in fourth, more likely here than anywhere else this round.
+              Iraola has spent the week saying the illness takes someone new almost every day, and
               nobody yet knows whom it took yesterday. Villa have not lost a league game in thirteen, but they have won only three
               of nine at home. Somewhere between those two facts is the evening Liverpool need.
             </p>

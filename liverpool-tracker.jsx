@@ -128,8 +128,8 @@ const RSS_FEEDS = [
 
 // ─── Latest News (sourced from LFC, BBC, Sky, TIA, EOTK, TAW) ─────────────
 const LATEST_NEWS = [
-  { source: "The False 9", title: "Liverpool News Today: Villa Team News, Illness Woes and Hull Draw (30 December)", time: "today", category: "fan" },
   { source: "Dave.sport", title: "Liverpool Talking Points: Van Dijk doubt for huge Villa Park clash and 3 more big stories", time: "today", category: "fan" },
+  { source: "The False 9", title: "Liverpool News Today: Villa Team News, Illness Woes and Hull Draw (30 December)", time: "today", category: "fan" },
   { source: "Sports Mole", title: "Liverpool team news: Andoni Iraola says \"impossible to say\" which players could return for Aston Villa showdown", time: "1d ago", category: "major" },
   { source: "Sports Mole", title: "Preview: Aston Villa vs Liverpool - prediction, team news, lineups", time: "1d ago", category: "major" },
   { source: "Liverpool FC", title: "Aston Villa v Liverpool: Team news", time: "1d ago", category: "official" },
