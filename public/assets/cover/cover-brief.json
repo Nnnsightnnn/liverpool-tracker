@@ -3,7 +3,7 @@
   "generatedAt": "2026-10-01T12:00:00Z",
   "status": "OPEN",
   "tracker": "liverpool",
-  "leadStory": "Tuesday evening 29 December: Leeds won 5-0 at Hull and went fourth on goal difference, so Liverpool are fifth on the eve of Villa away; the club confirms Kerkez out and Araujo back, and SI puts Wirtz back at ten.",
+  "leadStory": "Wednesday morning 30 December, matchday at Villa Park: official FPL data moves Van Dijk from 25 to 50 per cent overnight, Gravenberch stays at zero, and Opta's supercomputer makes Villa favourites at 43.5 per cent to Liverpool's 29.8.",
   "action": "generate",
   "note": "Kenny asked for a better cover than the hand-drawn SVG plates. Generate ONE image per the prompt, save it at `output`, then set COVER_IMAGE.src to it, credit 'Illustration · Antigravity', a fresh generatedAt, and set this file's status to CLOSED. Evergreen on purpose: it should still be right after the City result.",
   "currentPlate": "/assets/cover/2026-10-01-anfield-after-dark.svg",

@@ -104,6 +104,7 @@ export const FORMATIONS = {
     // Tue 29 Dec (morning): ONE personnel change, Araujo for Gomez at LCB, as in The False 9's Tuesday eleven and Monday's Brit Brief and Anfield Index previews.
     // Tue 29 Dec (morning, auditor fix): this 4-3-3 now mirrors The False 9's eleven exactly, Wirtz LW and Ngumoha RW, Munoz out.
     // Tue 29 Dec (evening): unchanged; The False 9's eleven held as the 4-3-3, SI's evening sheet drives the default 4-2-3-1 instead.
+    // Wed 30 Dec (morning, matchday): unchanged; Opta Analyst's 4-3-3 (28 Dec) differs only at LW/RW (Ngumoha, Munoz), held on The False 9's sheet.
     defaultXI: {
       GK: 1, // Alisson (started at Hull)
       LB: 32, // Tsimikas (Kerkez suspended, Liverpool FC)
@@ -210,6 +211,7 @@ export const FORMATIONS = {
     // Tue 29 Dec (morning): ONE personnel change, Araujo for Gomez at LCB, as in The False 9's Tuesday eleven and Monday's Brit Brief and Anfield Index previews.
     // Tue 29 Dec (evening): TWO personnel changes from SI's Tuesday-evening 4-2-3-1 (5.40pm): Wirtz for Szoboszlai at CAM and Barcola, expected back (SI), for Munoz at RAM.
     //   SI also moves Szoboszlai to RB; Frimpong held there on The False 9's eleven, Szoboszlai the first alternative. Araujo's return confirmed by the club (Liverpool FC).
+    // Wed 30 Dec (morning, matchday): no personnel change; no newer named eleven. Sports Mole (29 Dec, 10.59am) and Opta Analyst (28 Dec) both keep Frimpong at RB.
     defaultXI: {
       GK: 1, // Alisson (started at Hull; both Tuesday previews)
       LB: 32, // Tsimikas (Kerkez definitely out, Liverpool FC)
@@ -280,6 +282,7 @@ export const FORMATIONS = {
     // Sun 27 Dec (morning): Kerkez suspended (Liverpool FC), so Tsimikas moves to LWB and Araujo, his ban served at Hull (Sports Mole via The False 9), takes LCB; unconfirmed by the club.
     // Tue 29 Dec (morning): unchanged; Araujo already at LCB, now in The False 9's eleven too, Gomez kept as the third centre-back.
     // Tue 29 Dec (evening): Barcola for Munoz at RW, as in SI's Tuesday-evening eleven; Gomez stays the third centre-back.
+    // Wed 30 Dec (morning, matchday): unchanged; Van Dijk at 50 per cent overnight (The False 9), Gomez stays the third centre-back.
     defaultXI: {
       GK: 1, // Alisson
       LCB: 29, // Araujo (ban served at Hull; return confirmed in the club's team news, Liverpool FC)
@@ -377,35 +380,36 @@ export const FORMATIONS = {
 // Sun Dec 27 (morning): all 27 refreshed for Kerkez's suspension (Liverpool FC; SI), SI's Hull stats and FotMob ratings, and The False 9's Sunday round-up.
 // Mon Dec 28 (morning): all 27 refreshed for BILD's Ngumoha report (via Sports Mole), Sports Mole's Monday Villa list and The False 9's FPL percentages.
 // Tue Dec 29 (morning): all 27 refreshed for The False 9's Tuesday team news (Araujo back, Wirtz left, FPL percentages) and Romano's Endo report (CaughtOffside).
+// Wed Dec 30 (morning, matchday): all 27 refreshed for The False 9's overnight FPL figures (Van Dijk 50%, Gravenberch 0%), Sports Mole's and Opta Analyst's elevens.
 // Tue Dec 29 (evening): all 27 refreshed for the club's Villa team news, SI's Tuesday-evening eleven (Wirtz at ten, Szoboszlai RB, Barcola right) and the Irish Examiner's write-up.
 export const PLAYER_EVIDENCE = {
-  1:   "GK · in both Tuesday elevens",
+  1:   "GK · in all three named XIs",
   2:   "Cup keeper · FA Cup on 9 Jan",
-  3:   "Knee · 'impossible to say'",
-  5:   "Bench in both Tuesday XIs",
-  7:   "Banned for Villa · back 2 Jan",
-  8:   "Sidelined · target 16 Jan",
-  9:   "RB in The False 9's XI only",
-  10:  "ACL · closing in on a return",
-  11:  "RCB · every preview's pick",
+  3:   "Knee · 50% overnight (FPL)",
+  5:   "Bench · Araujo-Jacquet in all XIs",
+  7:   "Banned tonight · back 2 Jan",
+  8:   "Knee rehab · target 16 Jan",
+  9:   "RB for Sports Mole and Opta",
+  10:  "ACL · no senior game yet",
+  11:  "RCB · in every named XI",
   12:  "On loan at Levante",
-  13:  "Pivot · scored at Hull",
-  14:  "Heel · 'more difficult'",
-  15:  "RB for SI, midfield elsewhere",
-  17:  "Calf · deal to run out",
-  18:  "Back at ten (SI)",
-  20:  "Pivot with Mac Allister",
-  22:  "Illness · outside SI's XI",
-  23:  "ST · no league goal since 8 Nov",
-  24:  "Achilles · sidelined",
-  25:  "Wide left (SI) or right",
+  13:  "Pivot · header at Hull",
+  14:  "Heel · 0% overnight (FPL)",
+  15:  "Pivot, midfield or RB",
+  17:  "Calf · training in January",
+  18:  "Ten for Sports Mole and SI",
+  20:  "In Opta's and SI's XIs",
+  22:  "75% · 'greater fears'",
+  23:  "ST · seven games, no goal",
+  24:  "Achilles · return unknown",
+  25:  "Starts for Opta and SI",
   26:  "Bench · on late at Hull",
   27:  "Third keeper",
-  28:  "Out of both Tuesday XIs",
-  29:  "Back from ban · club confirms",
-  30:  "Back on the right (SI)",
-  31:  "Bench option · late sub at Hull",
-  32:  "LB for the banned Kerkez",
+  28:  "Back in Opta's, Sports Mole's XIs",
+  29:  "Ban served · in every XI",
+  30:  "75% · right for Sports Mole",
+  31:  "Bench option · no XI",
+  32:  "LB · Kerkez banned tonight",
 }
 // Sat 26 Dec (evening): currently pointed at Aston Villa away, Wednesday 30 December, 8.15pm, after Hull 1-1 Liverpool; the historical notes below are kept for the record.
 // Default formation when entering the view: the 4-2-3-1 Iraola has used in every league game,
@@ -719,14 +723,15 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 // Mon Dec 28 (evening): no level change and no personnel change; Brit Brief and Anfield Index expect Araujo and Wirtz back, held until the club's team news.
 // Tue Dec 29 (morning): ONE personnel change, Araujo for Gomez at LCB; LCB Medium to High and LB Medium to High (Araujo and Tsimikas in every preview read since Monday).
 // Tue Dec 29 (evening): RB Medium to Low (the previews split Frimpong and Szoboszlai); RDM Medium to High (Nyoni in both); LAM Low to Medium (Ngumoha in both, flank differs); CAM now Wirtz, Medium; RAM now Barcola, Low.
+// Wed Dec 30 (morning, matchday): no personnel change; no new named eleven since Tuesday evening. RB Low to Medium (Frimpong in Sports Mole's and Opta Analyst's elevens); RDM High to Medium (Sports Mole pairs Mac Allister with Szoboszlai).
 export const SLOT_CONFIDENCE = {
   GK: "High",
   LB: "High",
   LCB: "High",
   RCB: "High",
-  RB: "Low",
+  RB: "Medium",
   LDM: "High",
-  RDM: "High",
+  RDM: "Medium",
   LAM: "Medium",
   CAM: "Medium",
   RAM: "Low",
@@ -739,17 +744,17 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, was the target then; since Sat 26 Dec (evening) it is Aston Villa away, Wednesday 30 December, 8.15pm.
 export const SLOT_RATIONALE = {
-  GK: "Tue Dec 29, evening - Alisson, in goal in SI's and The False 9's Tuesday elevens (SI; The False 9). High.",
-  LB: "Tue Dec 29, evening - Tsimikas; the club says Liverpool 'will definitely be without' Kerkez (Liverpool FC). High.",
-  LCB: "Tue Dec 29, evening - Araujo, 'back to the fold' in the club's words, beside Jacquet in both previews; Van Dijk 'a big doubt' (Liverpool FC; SI; Irish Examiner). High.",
-  RCB: "Tue Dec 29, evening - Jacquet, named by every Tuesday preview read (SI; The False 9). High.",
-  RB: "Tue Dec 29, evening - Frimpong held on The False 9's eleven, but SI's evening sheet moves Szoboszlai here (SI; The False 9). Low.",
-  LDM: "Tue Dec 29, evening - Mac Allister, at the base of SI's 4-2-3-1 (SI). High.",
-  RDM: "Tue Dec 29, evening - Nyoni, Mac Allister's partner in SI's pivot and in The False 9's three (SI; The False 9). High.",
-  LAM: "Tue Dec 29, evening - Ngumoha, left in SI's eleven and right in The False 9's; a starter in both (SI; The False 9). Medium.",
-  CAM: "Tue Dec 29, evening - Wirtz, back at ten in SI's eleven after the illness that kept him on the bench at Hull (SI; Liverpool FC). Medium.",
-  RAM: "Tue Dec 29, evening - Barcola, expected back and named on the right by SI; the club calls his availability unclear (SI; Liverpool FC). Low.",
-  ST: "Tue Dec 29, evening - Isak, in both Tuesday elevens, though without a league goal since 8 November (SI; Irish Examiner). High.",
+  GK: "Wed Dec 30, morning - Alisson, in goal in Opta Analyst's, Sports Mole's and SI's elevens (Opta Analyst; Sports Mole; SI). High.",
+  LB: "Wed Dec 30, morning - Tsimikas, with Kerkez serving his ban tonight, in all three named elevens (Sports Mole; Opta Analyst; SI). High.",
+  LCB: "Wed Dec 30, morning - Araujo, ban served, beside Jacquet in all three; Van Dijk only at 50 per cent overnight (The False 9; Sports Mole). High.",
+  RCB: "Wed Dec 30, morning - Jacquet, the one centre-back no preview leaves out (Opta Analyst; Sports Mole; SI). High.",
+  RB: "Wed Dec 30, morning - Frimpong, at right-back for Sports Mole and Opta Analyst; SI alone moves Szoboszlai here (Sports Mole; Opta Analyst; SI). Medium.",
+  LDM: "Wed Dec 30, morning - Mac Allister, in the pivot or the three in every named eleven (Sports Mole; Opta Analyst; SI). High.",
+  RDM: "Wed Dec 30, morning - Nyoni, Mac Allister's partner for SI and Opta Analyst; Sports Mole picks Szoboszlai instead (SI; Opta Analyst; Sports Mole). Medium.",
+  LAM: "Wed Dec 30, morning - Ngumoha, a starter for SI and Opta Analyst; Sports Mole plays Munoz on that side (SI; Opta Analyst; Sports Mole). Medium.",
+  CAM: "Wed Dec 30, morning - Wirtz, the ten for Sports Mole and SI; Opta Analyst leaves him out after the Hull illness (Sports Mole; SI; Opta Analyst). Medium.",
+  RAM: "Wed Dec 30, morning - Barcola, on the right for Sports Mole and SI, 75 per cent on FPL data overnight (Sports Mole; SI; The False 9). Low.",
+  ST: "Wed Dec 30, morning - Isak, in every named eleven, though without a goal in his last seven appearances (Sports Mole). High.",
 }
 
 // ─── Alternatives per slot ──────────────────────────────────────────────────
@@ -763,8 +768,8 @@ export const ALTERNATIVES = {
   RCB: [{ playerId: 10, reason: "Leoni · back from ACL" }],
   RB:  [{ playerId: 15, reason: "Szoboszlai · SI's right-back" }],
   LDM: [{ playerId: 15, reason: "Szoboszlai · if Frimpong plays" }],
-  RDM: [{ playerId: 15, reason: "Szoboszlai · The False 9's three" }],
-  LAM: [{ playerId: 22, reason: "Gakpo · expected back (SI)" }],
+  RDM: [{ playerId: 15, reason: "Szoboszlai · Sports Mole's pivot" }],
+  LAM: [{ playerId: 28, reason: "Munoz · Sports Mole's left" }, { playerId: 22, reason: "Gakpo · 75% on FPL data" }],
   CAM: [{ playerId: 15, reason: "Szoboszlai · if Wirtz is short" }],
   RAM: [{ playerId: 28, reason: "Munoz · started at Hull" }, { playerId: 22, reason: "Gakpo · expected back (SI)" }],
   ST:  [{ playerId: 28, reason: "Munoz · the cup double" }, { playerId: 31, reason: "Koumas · on late at Hull" }],
@@ -775,6 +780,6 @@ export const ALTERNATIVES = {
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
   level: "Medium",
-  generated_at: "2026-12-29T23:15:00Z",
-  reason: "Tue Dec 29, evening. Aston Villa away, Wed 30 Dec, 8.15pm GMT (Premier League). SI's Tuesday-evening 4-2-3-1 adopted in two slots, Wirtz at ten and Barcola right; seven of the eleven started at Hull (Liverpool FC), Tsimikas in for Kerkez, whose ban and Araujo's return the club's team news confirms. The previews split at right-back (Frimpong or Szoboszlai). Overall Medium.",
+  generated_at: "2026-12-30T09:15:00Z",
+  reason: "Wed Dec 30, morning (matchday). Aston Villa away, 8.15pm GMT tonight (Premier League). No personnel change: no named eleven has appeared since SI's on Tuesday evening, so its 4-2-3-1 stands, seven of the eleven having started at Hull (Liverpool FC). Sports Mole and Opta Analyst both keep Frimpong at right-back, so RB rises to Medium; Van Dijk moved to 50 per cent overnight on FPL data and is held out until the team sheet (The False 9). Overall Medium.",
 };

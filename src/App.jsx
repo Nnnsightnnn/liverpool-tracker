@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Tuesday evening, and Liverpool are fifth without having played: Leeds won 5-0 at Hull and went past them on goal
-          difference. Tomorrow night at Villa Park a draw puts them back in the top four, a defeat drops them to sixth, and
-          Wirtz, Araujo and an illness nobody can schedule decide which.
+          Wednesday, and Villa Park is tonight. Liverpool arrive fifth, level on points with Leeds, needing only a draw to
+          climb back into the top four; Opta's computer makes Villa the favourites, and the overnight injury table has given
+          Van Dijk an even chance of being there to argue.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
-              the table moved without Liverpool in it. Leeds scored five at Hull, the last two from a substitute in the final ten
-              minutes, and now sit fourth on the same thirty points with the better goal difference. The club's own team news
-              confirms what the previews assumed: Kerkez is out, Araujo is back, and Van Dijk and Gravenberch are still the
-              questions Iraola called impossible to answer. SI puts Wirtz back at ten and Szoboszlai at right-back. At Bodymoor
-              Heath Unai Emery called the evening a huge test, and Villa, two points behind, can climb above them both. A point
-              would do; the trouble is that December has made a point feel like the hard part.
+              <span style={{ fontStyle: "italic", color: T.red }}>Wednesday</span>{" "}
+              is the morning of a game the numbers expect Liverpool to lose. Opta's supercomputer gives Villa 43.5 per cent and
+              Liverpool 29.8, and it rates the draw, the one result that would put Liverpool back in fourth, more likely here
+              than anywhere else this round. Overnight the official injury table moved Van Dijk from a quarter to a half and left
+              Gravenberch at nothing. Iraola has spent the week saying the illness takes someone new almost every day, and
+              nobody yet knows whom it took yesterday. Villa have not lost a league game in thirteen, but they have won only three
+              of nine at home. Somewhere between those two facts is the evening Liverpool need.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: fifth without playing; the club's word on Araujo;
-              a ten again for Wirtz; Emery's test; and a point each for the sides above.
-              Aston Villa v Liverpool in the Premier League kicks off at 8.15pm tomorrow, Wednesday 30 December.
+              five dispatches from the writers who never clock off: a captain at fifty per cent; a manager losing someone
+              every day; three team sheets and two right-backs; a window that opens on Friday; and a computer that picks Villa.
+              Aston Villa v Liverpool in the Premier League kicks off at 8.15pm tonight, Wednesday 30 December.
             </p>
           </div>
           <div style={{ background: T.rule }} />
@@ -3829,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Fifth tonight. A point from fourth.
+        Half a captain, a whole evening.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
