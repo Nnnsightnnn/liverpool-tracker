@@ -107,6 +107,7 @@ export const FORMATIONS = {
     // Wed 30 Dec (morning, matchday): unchanged; Opta Analyst's 4-3-3 (28 Dec) differs only at LW/RW (Ngumoha, Munoz), held on The False 9's sheet.
     // Wed 30 Dec (evening): Aston Villa 2-5 Liverpool (Liverpool FC). Re-pointed at COVENTRY AT HOME (PL, Sat 2 Jan, 3pm GMT) on the Villa Park eleven with TWO changes,
     //   Kerkez back from his ban for Tsimikas, and Ngumoha, on at half-time, on the right for Barcola (replaced on 69', reported injured: Sky Sports; DaveOCKOP).
+    // Thu 31 Dec (morning): unchanged; Barcola could not walk unaided (RotoWire) and stays out. Premier League News Now's 4-2-3-1 drives the default shape.
     defaultXI: {
       GK: 1, // Alisson (started at Villa Park)
       LB: 7, // Kerkez (ban served at Villa Park)
@@ -217,17 +218,19 @@ export const FORMATIONS = {
     // Wed 30 Dec (evening): Aston Villa 2-5 Liverpool (Liverpool FC). Re-pointed at COVENTRY AT HOME (PL, Sat 2 Jan, 3pm GMT). Built on the eleven that started at Villa Park
     //   (Alisson; Frimpong, Jacquet, Araujo, Tsimikas; Mac Allister, Nyoni; Barcola, Wirtz, Szoboszlai; Isak, per Liverpool FC) with TWO changes: Kerkez back for Tsimikas,
     //   and Ngumoha, on at half-time, for Barcola, replaced on 69' and reported injured (Sky Sports; DaveOCKOP). Squawka's preview (30 Dec) still lists the Villa eleven.
+    // Thu 31 Dec (morning): matched to Premier League News Now's Coventry eleven (31 Dec, 8.08am): Alisson; Szoboszlai, Jacquet, Araujo, Kerkez; Nyoni, Mac Allister;
+    //   Frimpong, Wirtz, Ngumoha; Isak. Szoboszlai to RB, Frimpong to RAM, Wirtz to CAM, Ngumoha to LAM. Barcola (right leg, could not walk unaided: RotoWire) stays out.
     defaultXI: {
       GK: 1, // Alisson (started at Villa Park)
-      LB: 7, // Kerkez (ban served at Villa Park)
-      LCB: 29, // Araujo (started at Villa Park)
-      RCB: 11, // Jacquet (started at Villa Park)
-      RB: 9, // Frimpong (started at Villa Park; Squawka's right-back)
+      LB: 7, // Kerkez (ban served; in Premier League News Now's eleven)
+      LCB: 29, // Araujo (late exit at Villa Park, no FPL flag)
+      RCB: 11, // Jacquet (ninety minutes at Villa Park)
+      RB: 15, // Szoboszlai (Premier League News Now's right-back)
       LDM: 13, // Mac Allister (equaliser at Villa Park)
       RDM: 20, // Nyoni (scored at Villa Park)
-      LAM: 18, // Wirtz (goal and assist at Villa Park)
-      CAM: 15, // Szoboszlai (started at Villa Park; hit the bar)
-      RAM: 25, // Ngumoha (on at half-time; for the injured Barcola)
+      LAM: 25, // Ngumoha (in Barcola's place)
+      CAM: 18, // Wirtz (Premier League News Now's ten)
+      RAM: 9, // Frimpong (moved up the right by Premier League News Now)
       ST: 23, // Isak (started at Villa Park)
     },
 
@@ -289,6 +292,7 @@ export const FORMATIONS = {
     // Tue 29 Dec (evening): Barcola for Munoz at RW, as in SI's Tuesday-evening eleven; Gomez stays the third centre-back.
     // Wed 30 Dec (morning, matchday): unchanged; Van Dijk at 50 per cent overnight (The False 9), Gomez stays the third centre-back.
     // Wed 30 Dec (evening): re-pointed at Coventry at home after Aston Villa 2-5 Liverpool. Kerkez back at LWB; Chiesa, who scored with his first touch, for Barcola at RW.
+    // Thu 31 Dec (morning): unchanged; Gomez stays the third centre-back, Araujo's late exit carries no FPL flag (Premier League News Now).
     defaultXI: {
       GK: 1, // Alisson
       LCB: 29, // Araujo (started at Villa Park)
@@ -390,33 +394,33 @@ export const FORMATIONS = {
 // Tue Dec 29 (evening): all 27 refreshed for the club's Villa team news, SI's Tuesday-evening eleven (Wirtz at ten, Szoboszlai RB, Barcola right) and the Irish Examiner's write-up.
 // Wed Dec 30 (evening): all 27 refreshed for Aston Villa 2-5 Liverpool (Liverpool FC; Sky Sports; 101 Great Goals) and the Barcola and Munoz reports (Sky Sports; DaveOCKOP).
 export const PLAYER_EVIDENCE = {
-  1:   "GK · started the 5-2 at Villa Park",
-  2:   "Unused at Villa · FA Cup 9 Jan",
-  3:   "Knee · not in the Villa squad",
-  5:   "On for Tsimikas at 69'",
-  7:   "Ban served · back for Coventry",
-  8:   "Knee rehab · out for Coventry",
-  9:   "Started RB · off at half-time",
-  10:  "PL debut at Villa Park · 90+1'",
-  11:  "Started RCB · ninety at Villa",
+  1:   "GK · in the Coventry previews",
+  2:   "Backup · FA Cup 9 Jan",
+  3:   "Knee · 50% on FPL, not risked",
+  5:   "Praised by Iraola · Araujo cover",
+  7:   "Back from ban · LB for Coventry",
+  8:   "Knee · no FPL return date",
+  9:   "Moved up to RAM in one preview",
+  10:  "Fourth fit centre-back",
+  11:  "RCB · ninety at Villa Park",
   12:  "On loan at Levante",
-  13:  "Equaliser at Villa Park",
-  14:  "Heel · not in the Villa squad",
-  15:  "Hit the bar · crossed for 2-2",
-  17:  "Calf · out for Coventry",
-  18:  "Scored and assisted at Villa",
-  20:  "Scored the first at Villa Park",
-  22:  "Illness · not in the Villa squad",
-  23:  "Started · off on 85', no goal",
-  24:  "Achilles · out for Coventry",
-  25:  "On at half-time · turned it",
-  26:  "Scored with his first touch",
+  13:  "Holding role · equaliser at Villa",
+  14:  "Foot · no FPL return date",
+  15:  "Named at RB for Coventry",
+  17:  "Muscle · FPL return 30 Jan",
+  18:  "At ten · rated 9 at Villa",
+  20:  "'Brilliant' at Villa · holds DM",
+  22:  "75% on FPL · bench if fit",
+  23:  "Leads the line for Coventry",
+  24:  "Achilles · no FPL return date",
+  25:  "In for Barcola · wide left",
+  26:  "Far-post runner · Iraola",
   27:  "Third keeper",
-  28:  "Illness · missed Villa Park",
-  29:  "Started · off in stoppage time",
-  30:  "Off on 69' · reported injured",
-  31:  "Scored off the bench at Villa",
-  32:  "Started LB · off on 69'",
+  28:  "Illness · 75% on FPL",
+  29:  "Late exit · no FPL flag",
+  30:  "Right leg · couldn't walk off",
+  31:  "Sent on to finish it · scored",
+  32:  "Out for Kerkez's return",
 }
 // Sat 26 Dec (evening): currently pointed at Aston Villa away, Wednesday 30 December, 8.15pm, after Hull 1-1 Liverpool; the historical notes below are kept for the record.
 // Default formation when entering the view: the 4-2-3-1 Iraola has used in every league game,
@@ -733,10 +737,12 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 // Wed Dec 30 (morning, matchday): no personnel change; no new named eleven since Tuesday evening. RB Low to Medium (Frimpong in Sports Mole's and Opta Analyst's elevens); RDM High to Medium (Sports Mole pairs Mac Allister with Szoboszlai).
 // Wed Dec 30 (evening): re-pointed at Coventry at home after Aston Villa 2-5 Liverpool. GK, LCB, RCB, LDM, RDM, ST High (all started and finished the comeback);
 //   LB Medium (Kerkez back from a ban); RB Low (Frimpong hooked at half-time); LAM, CAM Medium (flanks not stated by the club); RAM Low (Barcola's injury unconfirmed).
+// Thu Dec 31 (morning): 4-2-3-1 matched to Premier League News Now's eleven. LB Medium to High (Kerkez named); LCB High to Medium (Araujo's late exit, no FPL flag);
+//   RB Low (now Szoboszlai, previews split); LAM Medium (Ngumoha); CAM Medium (Wirtz); RAM Low (Frimpong out of position).
 export const SLOT_CONFIDENCE = {
   GK: "High",
-  LB: "Medium",
-  LCB: "High",
+  LB: "High",
+  LCB: "Medium",
   RCB: "High",
   RB: "Low",
   LDM: "High",
@@ -753,17 +759,17 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, was the target then; since Sat 26 Dec (evening) it is Aston Villa away, Wednesday 30 December, 8.15pm.
 export const SLOT_RATIONALE = {
-  GK: "Wed Dec 30, evening - Alisson, who started the 5-2 at Villa Park and saved from Mbaye (Liverpool FC). High.",
-  LB: "Wed Dec 30, evening - Kerkez, his one-match ban served at Villa Park while Tsimikas started (Liverpool FC; Sports Mole). Medium.",
-  LCB: "Wed Dec 30, evening - Araujo, who started beside Jacquet at Villa Park; Van Dijk was not in the squad (Liverpool FC). High.",
-  RCB: "Wed Dec 30, evening - Jacquet, who played the whole comeback at Villa Park (Liverpool FC). High.",
-  RB: "Wed Dec 30, evening - Frimpong, Squawka's right-back, though he was replaced by Ngumoha at half-time at Villa Park (Squawka; Liverpool FC). Low.",
-  LDM: "Wed Dec 30, evening - Mac Allister, who volleyed the equaliser at Villa Park (Liverpool FC). High.",
-  RDM: "Wed Dec 30, evening - Nyoni, scorer of Liverpool's first at Villa Park (Liverpool FC; Sky Sports). High.",
-  LAM: "Wed Dec 30, evening - Wirtz, who crossed for Koumas and scored the fifth at Villa Park; the club does not give his flank (Liverpool FC). Medium.",
-  CAM: "Wed Dec 30, evening - Szoboszlai, a starter at Villa Park who hit the bar and crossed for the equaliser (Liverpool FC). Medium.",
-  RAM: "Wed Dec 30, evening - Ngumoha, on at half-time at Villa Park, in for Barcola, replaced on sixty-nine and reported injured (Liverpool FC; Sky Sports; DaveOCKOP). Low.",
-  ST: "Wed Dec 30, evening - Isak, who started at Villa Park before Koumas replaced him on eighty-five (Liverpool FC). High.",
+  GK: "Thu Dec 31, morning - Alisson, in Premier League News Now's Coventry eleven after starting the 5-2 at Villa Park (Premier League News Now). High.",
+  LB: "Thu Dec 31, morning - Kerkez, back from his ban and straight into Premier League News Now's eleven for Tsimikas (Premier League News Now). High.",
+  LCB: "Thu Dec 31, morning - Araujo, kept in by Premier League News Now: ESPN's commentary called his stoppage-time exit an injury but FPL shows no flag; Gomez if he is sore (Premier League News Now). Medium.",
+  RCB: "Thu Dec 31, morning - Jacquet, who played ninety minutes at Villa Park and stays in Premier League News Now's eleven (Liverpool FC; Premier League News Now). High.",
+  RB: "Thu Dec 31, morning - Szoboszlai, Premier League News Now's right-back, with Frimpong the alternative if he is rested (Premier League News Now). Low.",
+  LDM: "Thu Dec 31, morning - Mac Allister, beside Nyoni in Premier League News Now's double pivot (Premier League News Now). High.",
+  RDM: "Thu Dec 31, morning - Nyoni, scorer of the first at Villa Park and kept in midfield for Coventry (Liverpool FC; Premier League News Now). High.",
+  LAM: "Thu Dec 31, morning - Ngumoha, in Barcola's place in Premier League News Now's eleven after his half-time arrival at Villa Park (Premier League News Now; Liverpool FC). Medium.",
+  CAM: "Thu Dec 31, morning - Wirtz, Premier League News Now's number ten after his final-minute fifth at Villa Park (Premier League News Now). Medium.",
+  RAM: "Thu Dec 31, morning - Frimpong, moved up the right in Premier League News Now's eleven; Barcola could not walk unaided after hurting his right leg (Premier League News Now; RotoWire). Low.",
+  ST: "Thu Dec 31, morning - Isak, leading the line in Premier League News Now's eleven, with Ekitike out and Koumas on the bench (Premier League News Now). High.",
 }
 
 // ─── Alternatives per slot ──────────────────────────────────────────────────
@@ -773,14 +779,14 @@ export const SLOT_RATIONALE = {
 export const ALTERNATIVES = {
   GK:  [{ playerId: 2, reason: "Mamardashvili · cup keeper" }, { playerId: 27, reason: "Woodman · third choice" }],
   LB:  [{ playerId: 32, reason: "Tsimikas · started at Villa Park" }],
-  LCB: [{ playerId: 5, reason: "Gomez · on at Villa Park" }, { playerId: 10, reason: "Leoni · debut at Villa Park" }],
+  LCB: [{ playerId: 5, reason: "Gomez · if Araujo is sore" }, { playerId: 10, reason: "Leoni · debut at Villa Park" }],
   RCB: [{ playerId: 10, reason: "Leoni · back from ACL" }],
-  RB:  [{ playerId: 15, reason: "Szoboszlai · if Frimpong sits" }],
-  LDM: [{ playerId: 15, reason: "Szoboszlai · the third midfielder" }],
-  RDM: [{ playerId: 15, reason: "Szoboszlai · the third midfielder" }],
-  LAM: [{ playerId: 26, reason: "Chiesa · scored at Villa Park" }, { playerId: 22, reason: "Gakpo · if over the illness" }],
-  CAM: [{ playerId: 18, reason: "Wirtz · at ten if Szoboszlai drops" }],
-  RAM: [{ playerId: 26, reason: "Chiesa · scored off the bench" }, { playerId: 30, reason: "Barcola · if the knock is minor" }],
+  RB:  [{ playerId: 9, reason: "Frimpong · if Szoboszlai is rested" }],
+  LDM: [{ playerId: 15, reason: "Szoboszlai · if not at right-back" }],
+  RDM: [{ playerId: 15, reason: "Szoboszlai · if not at right-back" }],
+  LAM: [{ playerId: 26, reason: "Chiesa · scored at Villa Park" }, { playerId: 22, reason: "Gakpo · 75% on FPL" }],
+  CAM: [{ playerId: 15, reason: "Szoboszlai · if Frimpong plays RB" }],
+  RAM: [{ playerId: 26, reason: "Chiesa · far-post runner" }, { playerId: 28, reason: "Munoz · 75% on FPL" }],
   ST:  [{ playerId: 31, reason: "Koumas · scored off the bench" }, { playerId: 28, reason: "Munoz · if over the illness" }],
 };
 
@@ -789,6 +795,6 @@ export const ALTERNATIVES = {
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
   level: "Medium",
-  generated_at: "2026-12-30T23:30:00Z",
-  reason: "Wed Dec 30, evening. Re-pointed at Coventry at Anfield, 3pm GMT on Saturday 2 January (Premier League), after Aston Villa 2-5 Liverpool. Nine of the eleven started at Villa Park (Liverpool FC): Kerkez returns from his ban for Tsimikas, and Ngumoha, on at half-time, replaces Barcola, taken off on sixty-nine and reported injured (Sky Sports; DaveOCKOP) with no club diagnosis. Van Dijk, Gravenberch, Gakpo and Munoz (illness) were not in the Villa squad and are held out. Overall Medium.",
+  generated_at: "2026-12-31T09:45:00Z",
+  reason: "Thu Dec 31, morning. Coventry at Anfield, 3pm GMT on Saturday 2 January (Premier League). The default 4-2-3-1 now follows Premier League News Now's eleven (31 Dec): Szoboszlai at right-back, Frimpong on the right of the three, Wirtz at ten and Ngumoha wide, with Kerkez back for Tsimikas. Nine of the eleven started at Villa Park (Liverpool FC), but four of them change position. Barcola could not walk unaided after hurting his right leg (RotoWire, citing Liverpool.com); Gakpo and Munoz are 75 per cent and Van Dijk 50 on FPL data, all held out. Overall Medium.",
 };

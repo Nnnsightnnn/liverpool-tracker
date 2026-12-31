@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          Two down after twenty-six minutes at Villa Park, five goals to two by the end of it: Mings was sent off before
-          half-time and Liverpool scored five times against ten men to finish 2026 back in fourth, on thirty-three. Coventry
-          come to Anfield on Saturday afternoon, with Barcola, reported injured, the one shadow over the night.
+          New Year's Eve, and Villa Park's five goals have sent one bill: Barcola, hurt on sixty-nine, could not walk to the
+          tunnel on his own, and no timeline has followed. Liverpool are fourth on thirty-three, Leeds play on Friday, and
+          Coventry, a midfielder short after Onyeka's red card, come to Anfield on Saturday at three.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
-              the computer's favourites were beaten 5-2 on their own ground. Villa led through Torres and a McGinn penalty inside
-              twenty-six minutes, and for a quarter of an hour the evening looked exactly as Opta had drawn it. Then Mings lunged at
-              Mac Allister, VAR sent him off, and Nyoni ran through to score in the eighth minute of first-half stoppage time.
-              Mac Allister volleyed the equaliser, Chiesa scored with his first touch, and Koumas and Wirtz finished it in the last
-              three minutes. The win lifts Liverpool back to fourth and ends Villa's thirteen-game unbeaten run. It came without
-              Van Dijk, Gravenberch, Gakpo or Munoz, and it may have cost Barcola, who went off on sixty-nine. A team that has spent
-              December losing players found, for one night, that it had enough of them.
+              <span style={{ fontStyle: "italic", color: T.red }}>Thursday</span>{" "}
+              brings the bill for Wednesday. The 5-2 at Villa Park put Liverpool back in fourth and ended a thirteen-game unbeaten
+              run, but Bradley Barcola left it on sixty-nine minutes having landed awkwardly on his right leg, unable to reach the
+              tunnel unaided, and the club has offered no timeline. Gakpo and Munoz are doubts as well, so the three wide forwards
+              Iraola would pick first are all in question for Coventry. The manager, for his part, spent his press conference on the
+              twenty-six minutes in which his side lost composure rather than the hour in which it scored five. Coventry arrive
+              without Onyeka, sent off against Brentford. The window opens tomorrow. It was a good night, and this is the long
+              morning after it.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: a comeback against ten men; a manager's half-time change; a
-              winger reported injured; a league debut fifteen months after the knee went; and a top-four place regained. Liverpool v Coventry
+              five dispatches from the writers who never clock off: a winger who could not walk off; a manager on the minutes he
+              regretted; a substitution drawn up for the far post; a Coventry midfielder banned; and a window that opens tomorrow. Liverpool v Coventry
               in the Premier League kicks off at 3pm on Saturday 2 January, at Anfield.
             </p>
           </div>
@@ -3830,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Two down, ten men, five goals.
+        The morning after five goals.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",

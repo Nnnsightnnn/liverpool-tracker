@@ -14,7 +14,7 @@
 export const PLAYERS = [
   // ── Goalkeepers ───────────────────────────────────────────────────────────
   {
-    id: 1, name: "Alisson Becker", number: 1, position: "GK", nationality: "🇧🇷 Brazil", age: 34, appearances: 35, goals: 0, assists: 0, cleanSheets: 10, xG: 0, tacklesPer90: 0, passCompletion: 82, progressiveCarries: 0.2, form: 6.5, status: "fit", injuryNote: "Wed Dec 30, evening - Started the 5-2 at Villa Park and saved from Mbaye; beaten twice inside twenty-six minutes, by Torres from a flicked-on corner and McGinn's penalty (Liverpool FC; Sky Sports).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8amq961757087569.png",
+    id: 1, name: "Alisson Becker", number: 1, position: "GK", nationality: "🇧🇷 Brazil", age: 34, appearances: 35, goals: 0, assists: 0, cleanSheets: 10, xG: 0, tacklesPer90: 0, passCompletion: 82, progressiveCarries: 0.2, form: 6.5, status: "fit", injuryNote: "Thu Dec 31, morning - Iraola said the side 'lost composure' after Villa's corner and conceded the penalty soon after; Alisson keeps his place in Premier League News Now's Coventry eleven (Liverpool FC; Premier League News Now).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8amq961757087569.png",
     physical: { height: 191, weight: 91, pace: 48, acceleration: 45, sprintSpeed: 50 },
     career: [
       { years: "2008-2013", club: "Internacional", fee: null, type: "youth" },
@@ -24,7 +24,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 2, name: "Giorgi Mamardashvili", number: 25, position: "GK", nationality: "🇬🇪 Georgia", age: 26, appearances: 19, goals: 0, assists: 0, cleanSheets: 5, xG: 0, tacklesPer90: 0, passCompletion: 76, progressiveCarries: 0.1, form: 6.2, status: "fit", injuryNote: "Wed Dec 30, evening - Unused on the bench at Villa Park; the FA Cup tie on 9 January remains his likeliest start (Liverpool FC; The L Files).", image: "https://r2.thesportsdb.com/images/media/player/cutout/3yoja81757088527.png",
+    id: 2, name: "Giorgi Mamardashvili", number: 25, position: "GK", nationality: "🇬🇪 Georgia", age: 26, appearances: 19, goals: 0, assists: 0, cleanSheets: 5, xG: 0, tacklesPer90: 0, passCompletion: 76, progressiveCarries: 0.1, form: 6.2, status: "fit", injuryNote: "Thu Dec 31, morning - Behind Alisson again in Premier League News Now's Coventry eleven; the FA Cup tie on 9 January is still his likeliest start (Premier League News Now; The L Files).", image: "https://r2.thesportsdb.com/images/media/player/cutout/3yoja81757088527.png",
     physical: { height: 197, weight: 93, pace: 42, acceleration: 40, sprintSpeed: 44 },
     career: [
       { years: "2017-2021", club: "Dinamo Tbilisi", fee: null, type: "youth" },
@@ -36,7 +36,7 @@ export const PLAYERS = [
 
   // ── Defenders ─────────────────────────────────────────────────────────────
   {
-    id: 3, name: "Virgil van Dijk", number: 4, position: "DEF", nationality: "🇳🇱 Netherlands", age: 35, appearances: 43, goals: 6, assists: 1, cleanSheets: 11, xG: 3.2, tacklesPer90: 1.2, passCompletion: 92, progressiveCarries: 0.8, form: 7.4, status: "injured", outSince: "2026-12-09", injuryNote: "Wed Dec 30, evening - Knee: not in the matchday squad at Villa Park despite the overnight move to 50 per cent; Squawka still lists him a doubt for Coventry on Saturday (Liverpool FC; Squawka).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p97032.png",
+    id: 3, name: "Virgil van Dijk", number: 4, position: "DEF", nationality: "🇳🇱 Netherlands", age: 35, appearances: 43, goals: 6, assists: 1, cleanSheets: 11, xG: 3.2, tacklesPer90: 1.2, passCompletion: 92, progressiveCarries: 0.8, form: 7.4, status: "injured", outSince: "2026-12-09", injuryNote: "Thu Dec 31, morning - Knee: still 50 per cent on official FPL data and 'not risked' in Premier League News Now's Coventry preview, which notes he has not played in the league since 5 December (Premier League News Now).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p97032.png",
     physical: { height: 193, weight: 92, pace: 72, acceleration: 68, sprintSpeed: 75 },
     career: [
       { years: "2011-2013", club: "Groningen", fee: null, type: "youth" },
@@ -46,7 +46,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 5, name: "Joe Gomez", number: 2, position: "DEF", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 22, goals: 0, assists: 1, cleanSheets: 5, xG: 0.2, tacklesPer90: 1.3, passCompletion: 88, progressiveCarries: 1.5, form: 5.9, status: "fit", injuryNote: "Wed Dec 30, evening - Came on for Tsimikas on sixty-nine at Villa Park with the score 2-2, and was on the pitch for the three late goals (Liverpool FC).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p171287.png",
+    id: 5, name: "Joe Gomez", number: 2, position: "DEF", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 22, goals: 0, assists: 1, cleanSheets: 5, xG: 0.2, tacklesPer90: 1.3, passCompletion: 88, progressiveCarries: 1.5, form: 5.9, status: "fit", injuryNote: "Thu Dec 31, morning - Iraola singled out his defending against Alysson after he came on at Villa Park; Premier League News Now names him as the replacement if Araujo is sore for Coventry (Liverpool FC; Premier League News Now).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p171287.png",
     physical: { height: 188, weight: 80, pace: 76, acceleration: 78, sprintSpeed: 74 },
     career: [
       { years: "2012-2015", club: "Charlton Athletic", fee: null, type: "youth" },
@@ -54,7 +54,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 7, name: "Milos Kerkez", number: 6, position: "DEF", nationality: "🇭🇺 Hungary", age: 22, appearances: 40, goals: 2, assists: 2, cleanSheets: 7, xG: 0.4, tacklesPer90: 2.0, passCompletion: 80, progressiveCarries: 4.8, form: 6.8, status: "fit", injuryNote: "Wed Dec 30, evening - Ban served at Villa Park, where Tsimikas started at left-back; free again for Coventry at Anfield on Saturday (Liverpool FC; Sports Mole).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p544877.png",
+    id: 7, name: "Milos Kerkez", number: 6, position: "DEF", nationality: "🇭🇺 Hungary", age: 22, appearances: 40, goals: 2, assists: 2, cleanSheets: 7, xG: 0.4, tacklesPer90: 2.0, passCompletion: 80, progressiveCarries: 4.8, form: 6.8, status: "fit", injuryNote: "Thu Dec 31, morning - Available again after his ban and straight back into Premier League News Now's Coventry eleven, the one change it makes at the back from Villa Park (Premier League News Now).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p544877.png",
     physical: { height: 185, weight: 78, pace: 82, acceleration: 84, sprintSpeed: 80 },
     career: [
       { years: "2018-2021", club: "Györ", fee: null, type: "youth" },
@@ -65,7 +65,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 8, name: "Conor Bradley", number: 12, position: "DEF", nationality: "🇬🇧 N. Ireland", age: 23, appearances: 16, goals: 0, assists: 2, cleanSheets: 4, xG: 0.8, tacklesPer90: 2.6, passCompletion: 84, progressiveCarries: 5.1, form: 7.3, status: "injured", outSince: "2026-01-09", injuryNote: "Wed Dec 30, evening - Knee rehabilitation: absent again at Villa Park and listed out for Coventry by Squawka; Sports Mole has given 16 January against Palace as his date (Squawka; Sports Mole).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p492777.png",
+    id: 8, name: "Conor Bradley", number: 12, position: "DEF", nationality: "🇬🇧 N. Ireland", age: 23, appearances: 16, goals: 0, assists: 2, cleanSheets: 4, xG: 0.8, tacklesPer90: 2.6, passCompletion: 84, progressiveCarries: 5.1, form: 7.3, status: "injured", outSince: "2026-01-09", injuryNote: "Thu Dec 31, morning - Knee: no return date on official FPL data and out for Coventry in Premier League News Now's preview; Sports Mole's 16 January target against Palace stands (Premier League News Now; Sports Mole).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p492777.png",
     physical: { height: 180, weight: 72, pace: 83, acceleration: 85, sprintSpeed: 82 },
     career: [
       { years: "2019-2022", club: "Liverpool Academy", fee: null, type: "youth" },
@@ -74,7 +74,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 9, name: "Jeremie Frimpong", number: 30, position: "DEF", nationality: "🇳🇱 Netherlands", age: 25, appearances: 38, goals: 2, assists: 6, cleanSheets: 7, xG: 0.9, tacklesPer90: 2.2, passCompletion: 83, progressiveCarries: 3.8, form: 6.4, status: "fit", injuryNote: "Wed Dec 30, evening - Started at right-back at Villa Park and was replaced by Ngumoha at half-time with Liverpool 2-1 down, the change that came before the comeback (Liverpool FC).", image: "https://r2.thesportsdb.com/images/media/player/cutout/ehf7fi1757088020.png",
+    id: 9, name: "Jeremie Frimpong", number: 30, position: "DEF", nationality: "🇳🇱 Netherlands", age: 25, appearances: 38, goals: 2, assists: 6, cleanSheets: 7, xG: 0.9, tacklesPer90: 2.2, passCompletion: 83, progressiveCarries: 3.8, form: 6.4, status: "fit", injuryNote: "Thu Dec 31, morning - Hooked at half-time at Villa Park, he moves up to the right of the attacking three in Premier League News Now's Coventry eleven, and back to right-back if Szoboszlai is rested (Premier League News Now).", image: "https://r2.thesportsdb.com/images/media/player/cutout/ehf7fi1757088020.png",
     physical: { height: 171, weight: 66, pace: 91, acceleration: 93, sprintSpeed: 89 },
     career: [
       { years: "2017-2019", club: "Manchester City Academy", fee: null, type: "youth" },
@@ -84,7 +84,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 10, name: "Giovanni Leoni", number: 15, position: "DEF", nationality: "🇮🇹 Italy", age: 19, appearances: 2, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 0, status: "fit", recentPlayedDates: ["2026-12-30"], injuryNote: "Wed Dec 30, evening - Made his Premier League debut on for Araujo in stoppage time at Villa Park, his first senior minutes since the knee injury of September 2025 (Liverpool FC).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8aws9t1766829004.png",
+    id: 10, name: "Giovanni Leoni", number: 15, position: "DEF", nationality: "🇮🇹 Italy", age: 19, appearances: 2, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 0, status: "fit", recentPlayedDates: ["2026-12-30"], injuryNote: "Thu Dec 31, morning - Wednesday's stoppage-time debut makes him the fourth fit senior centre-back behind Araujo, Jacquet and Gomez going into Coventry (Liverpool FC; Premier League News Now).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8aws9t1766829004.png",
     physical: { height: 190, weight: 82, pace: 70, acceleration: 68, sprintSpeed: 72 },
     career: [
       { years: "2020-2023", club: "Padova", fee: null, type: "youth" },
@@ -94,7 +94,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 11, name: "Jérémy Jacquet", number: 5, position: "DEF", nationality: "🇫🇷 France", age: 21, appearances: 10, goals: 1, assists: 0, cleanSheets: 3, xG: 0.2, tacklesPer90: 1.6, passCompletion: 86, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Wed Dec 30, evening - Played the whole of the 5-2 at Villa Park beside Araujo; Villa scored twice before the red card and not again after it (Liverpool FC; Sky Sports).", image: "https://r2.thesportsdb.com/images/media/player/cutout/d6qx171766136993.png",
+    id: 11, name: "Jérémy Jacquet", number: 5, position: "DEF", nationality: "🇫🇷 France", age: 21, appearances: 10, goals: 1, assists: 0, cleanSheets: 3, xG: 0.2, tacklesPer90: 1.6, passCompletion: 86, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Thu Dec 31, morning - Kept at centre-back beside Araujo in Premier League News Now's Coventry eleven after ninety minutes at Villa Park (Premier League News Now; Liverpool FC).", image: "https://r2.thesportsdb.com/images/media/player/cutout/d6qx171766136993.png",
     physical: { height: 184, weight: 76, pace: 74, acceleration: 72, sprintSpeed: 75 },
     career: [
       { years: "2019-2024", club: "Rennes Academy", fee: null, type: "youth" },
@@ -103,7 +103,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 12, name: "Ifeanyi Ndukwe", number: 53, position: "DEF", nationality: "🇳🇬 Nigeria", age: 19, appearances: 2, goals: 0, assists: 0, cleanSheets: 1, xG: 0, tacklesPer90: 1.2, passCompletion: 82, progressiveCarries: 0.8, form: 6.3, status: "fit", injuryNote: "Wed Dec 30, evening - On loan at Levante; outside the Villa Park coverage.", image: "https://r2.thesportsdb.com/images/media/player/cutout/iagott1769030864.png",
+    id: 12, name: "Ifeanyi Ndukwe", number: 53, position: "DEF", nationality: "🇳🇬 Nigeria", age: 19, appearances: 2, goals: 0, assists: 0, cleanSheets: 1, xG: 0, tacklesPer90: 1.2, passCompletion: 82, progressiveCarries: 0.8, form: 6.3, status: "fit", injuryNote: "Thu Dec 31, morning - On loan at Levante; not part of the Coventry build-up.", image: "https://r2.thesportsdb.com/images/media/player/cutout/iagott1769030864.png",
     physical: { height: 186, weight: 78, pace: 72, acceleration: 70, sprintSpeed: 73 },
     career: [
       { years: "2021-2025", club: "Liverpool Academy", fee: null, type: "youth" },
@@ -111,7 +111,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 32, name: "Kostas Tsimikas", number: 21, position: "DEF", nationality: "🇬🇷 Greece", age: 30, appearances: 8, goals: 0, assists: 3, cleanSheets: 1, xG: 0.2, tacklesPer90: 1.7, passCompletion: 79, progressiveCarries: 3.1, form: 5.8, status: "fit", injuryNote: "Wed Dec 30, evening - Started at left-back for the banned Kerkez at Villa Park and was replaced by Gomez on sixty-nine (Liverpool FC).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p214285.png",
+    id: 32, name: "Kostas Tsimikas", number: 21, position: "DEF", nationality: "🇬🇷 Greece", age: 30, appearances: 8, goals: 0, assists: 3, cleanSheets: 1, xG: 0.2, tacklesPer90: 1.7, passCompletion: 79, progressiveCarries: 3.1, form: 5.8, status: "fit", injuryNote: "Thu Dec 31, morning - Three league starts and none finished, by Premier League News Now's count, and out of its Coventry eleven for the returning Kerkez (Premier League News Now).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p214285.png",
     physical: { height: 178, weight: 76, pace: 79, acceleration: 80, sprintSpeed: 78 },
     career: [
       { years: "2017-2020", club: "Olympiacos", fee: null, type: "senior" },
@@ -122,7 +122,7 @@ export const PLAYERS = [
 
   // ── Midfielders ───────────────────────────────────────────────────────────
   {
-    id: 13, name: "Alexis Mac Allister", number: 10, position: "MID", nationality: "🇦🇷 Argentina", age: 27, appearances: 44, goals: 4, assists: 4, cleanSheets: null, xG: 1.9, tacklesPer90: 1.9, passCompletion: 90, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Wed Dec 30, evening - Gave away the penalty McGinn scored, was the player Mings lunged at for the red card, then volleyed the equaliser from Szoboszlai's cross on sixty-two (Liverpool FC; Sky Sports).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243016.png",
+    id: 13, name: "Alexis Mac Allister", number: 10, position: "MID", nationality: "🇦🇷 Argentina", age: 27, appearances: 44, goals: 4, assists: 4, cleanSheets: null, xG: 1.9, tacklesPer90: 1.9, passCompletion: 90, progressiveCarries: 1.4, form: 6.7, status: "fit", injuryNote: "Thu Dec 31, morning - Partners Nyoni at the base of Premier League News Now's 4-2-3-1 for Coventry, a day after conceding Villa's penalty and volleying the equaliser (Premier League News Now; Sky Sports).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243016.png",
     physical: { height: 174, weight: 72, pace: 68, acceleration: 70, sprintSpeed: 66 },
     career: [
       { years: "2013-2019", club: "Argentinos Juniors", fee: null, type: "youth" },
@@ -131,7 +131,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 14, name: "Ryan Gravenberch", number: 38, position: "MID", nationality: "🇳🇱 Netherlands", age: 24, appearances: 41, goals: 6, assists: 5, cleanSheets: null, xG: 3.1, tacklesPer90: 2.8, passCompletion: 91, progressiveCarries: 3.2, form: 7.2, status: "injured", outSince: "2026-11-03", injuryNote: "Wed Dec 30, evening - Heel: not in the squad at Villa Park; Squawka lists him a doubt for Coventry, though the overnight FPL figure was zero (Squawka; The False 9).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p441266.png",
+    id: 14, name: "Ryan Gravenberch", number: 38, position: "MID", nationality: "🇳🇱 Netherlands", age: 24, appearances: 41, goals: 6, assists: 5, cleanSheets: null, xG: 3.1, tacklesPer90: 2.8, passCompletion: 91, progressiveCarries: 3.2, form: 7.2, status: "injured", outSince: "2026-11-03", injuryNote: "Thu Dec 31, morning - Foot: no return date on official FPL data and 'Out' for Coventry in Premier League News Now's preview, absent since the end of October (Premier League News Now).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p441266.png",
     physical: { height: 190, weight: 80, pace: 74, acceleration: 76, sprintSpeed: 72 },
     career: [
       { years: "2010-2018", club: "Ajax Academy", fee: null, type: "youth" },
@@ -141,7 +141,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 15, name: "Dominik Szoboszlai", number: 8, position: "MID", nationality: "🇭🇺 Hungary", age: 25, appearances: 52, goals: 13, assists: 9, cleanSheets: null, xG: 6.2, tacklesPer90: 2.1, passCompletion: 86, progressiveCarries: 2.8, form: 7.6, status: "fit", injuryNote: "Wed Dec 30, evening - Hit the bar with the free kick that followed Mings' red card, then crossed from the right for Mac Allister's equaliser at Villa Park (Liverpool FC).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p424876.png",
+    id: 15, name: "Dominik Szoboszlai", number: 8, position: "MID", nationality: "🇭🇺 Hungary", age: 25, appearances: 52, goals: 13, assists: 9, cleanSheets: null, xG: 6.2, tacklesPer90: 2.1, passCompletion: 86, progressiveCarries: 2.8, form: 7.6, status: "fit", injuryNote: "Thu Dec 31, morning - Named at right-back in Premier League News Now's Coventry eleven, with Frimpong the alternative there if he is rested (Premier League News Now).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p424876.png",
     physical: { height: 186, weight: 79, pace: 76, acceleration: 78, sprintSpeed: 74 },
     career: [
       { years: "2015-2018", club: "Liefering", fee: null, type: "youth" },
@@ -151,7 +151,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 17, name: "Wataru Endo", number: 3, position: "MID", nationality: "🇯🇵 Japan", age: 33, appearances: 14, goals: 0, assists: 1, cleanSheets: null, xG: 0.3, tacklesPer90: 3.1, passCompletion: 87, progressiveCarries: 1.2, form: 6.2, status: "injured", outSince: "2026-11-22", injuryNote: "Wed Dec 30, evening - Calf: absent at Villa Park and listed out for Coventry by Squawka; Iraola has given January as his training target (Squawka; Sports Mole).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p158983.png",
+    id: 17, name: "Wataru Endo", number: 3, position: "MID", nationality: "🇯🇵 Japan", age: 33, appearances: 14, goals: 0, assists: 1, cleanSheets: null, xG: 0.3, tacklesPer90: 3.1, passCompletion: 87, progressiveCarries: 1.2, form: 6.2, status: "injured", outSince: "2026-11-22", injuryNote: "Thu Dec 31, morning - Muscle: official FPL data, cited by Premier League News Now, gives 30 January as his expected return; out for Coventry (Premier League News Now).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p158983.png",
     physical: { height: 178, weight: 76, pace: 60, acceleration: 58, sprintSpeed: 62 },
     career: [
       { years: "2010-2012", club: "Yokohama F. Marinos", fee: null, type: "youth" },
@@ -163,7 +163,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 18, name: "Florian Wirtz", number: 7, position: "MID", nationality: "🇩🇪 Germany", age: 23, appearances: 36, goals: 8, assists: 8, cleanSheets: null, xG: 4.9, tacklesPer90: 1.0, passCompletion: 87, progressiveCarries: 4.1, form: 7.1, status: "fit", injuryNote: "Wed Dec 30, evening - Played the full game at Villa Park, crossed low for Koumas's fourth and dinked the fifth past Suzuki in the final minute (Liverpool FC; Sky Sports).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8t6bzo1757088899.png",
+    id: 18, name: "Florian Wirtz", number: 7, position: "MID", nationality: "🇩🇪 Germany", age: 23, appearances: 36, goals: 8, assists: 8, cleanSheets: null, xG: 4.9, tacklesPer90: 1.0, passCompletion: 87, progressiveCarries: 4.1, form: 7.1, status: "fit", injuryNote: "Thu Dec 31, morning - The number ten in Premier League News Now's Coventry eleven after his final-minute fifth at Villa Park; Yahoo Sports' ratings gave him a nine (Premier League News Now; Yahoo Sports).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8t6bzo1757088899.png",
     physical: { height: 176, weight: 70, pace: 78, acceleration: 82, sprintSpeed: 75 },
     career: [
       { years: "2015-2020", club: "1. FC Köln Academy", fee: null, type: "youth" },
@@ -172,7 +172,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 24, goals: 3, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-12-30", "2026-12-26", "2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Wed Dec 30, evening - Scored Liverpool's first at Villa Park, a run and low finish deep in first-half stoppage time: 'Luckily we got the goal before half-time' (Liverpool FC; Sky Sports via Liverpool FC).", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
+    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 24, goals: 3, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-12-30", "2026-12-26", "2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Thu Dec 31, morning - 'Brilliant' in the headline of Yahoo Sports' player ratings, and kept beside Mac Allister for Coventry by Premier League News Now (Yahoo Sports; Premier League News Now).", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
     physical: { height: 178, weight: 68, pace: 74, acceleration: 76, sprintSpeed: 72 },
     career: [
       { years: "2020-2023", club: "Leicester City Academy", fee: null, type: "youth" },
@@ -182,7 +182,7 @@ export const PLAYERS = [
 
   // ── Forwards ──────────────────────────────────────────────────────────────
   {
-    id: 22, name: "Cody Gakpo", number: 18, position: "FWD", nationality: "🇳🇱 Netherlands", age: 27, appearances: 43, goals: 12, assists: 9, cleanSheets: null, xG: 7.1, tacklesPer90: 0.8, passCompletion: 81, progressiveCarries: 2.5, form: 7.0, status: "doubtful", injuryNote: "Wed Dec 30, evening - Illness: not in the matchday squad at Villa Park after Wednesday's 75 per cent rating; Squawka lists him a doubt for Coventry (Liverpool FC; Squawka).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png",
+    id: 22, name: "Cody Gakpo", number: 18, position: "FWD", nationality: "🇳🇱 Netherlands", age: 27, appearances: 43, goals: 12, assists: 9, cleanSheets: null, xG: 7.1, tacklesPer90: 0.8, passCompletion: 81, progressiveCarries: 2.5, form: 7.0, status: "doubtful", injuryNote: "Thu Dec 31, morning - Unspecified problem: 75 per cent on official FPL data and 'bench if fit' for Coventry in Premier League News Now's preview (Premier League News Now).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p243298.png",
     physical: { height: 189, weight: 82, pace: 80, acceleration: 82, sprintSpeed: 78 },
     career: [
       { years: "2007-2018", club: "PSV Academy", fee: null, type: "youth" },
@@ -191,7 +191,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 23, name: "Alexander Isak", number: 9, position: "FWD", nationality: "🇸🇪 Sweden", age: 27, appearances: 23, goals: 12, assists: 2, cleanSheets: null, xG: 9.6, tacklesPer90: 0.4, passCompletion: 76, progressiveCarries: 3.2, form: 7.5, status: "fit", injuryNote: "Wed Dec 30, evening - Led the line at Villa Park until Koumas replaced him on eighty-five, without a goal again on a five-goal night (Liverpool FC; Sky Sports).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
+    id: 23, name: "Alexander Isak", number: 9, position: "FWD", nationality: "🇸🇪 Sweden", age: 27, appearances: 23, goals: 12, assists: 2, cleanSheets: null, xG: 9.6, tacklesPer90: 0.4, passCompletion: 76, progressiveCarries: 3.2, form: 7.5, status: "fit", injuryNote: "Thu Dec 31, morning - Leads the line again in Premier League News Now's Coventry eleven, with Ekitike out and Koumas the cover from the bench (Premier League News Now).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p219168.png",
     physical: { height: 192, weight: 80, pace: 82, acceleration: 80, sprintSpeed: 84 },
     career: [
       { years: "2014-2017", club: "AIK", fee: null, type: "youth" },
@@ -202,7 +202,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 24, name: "Hugo Ekitike", number: 22, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 41, goals: 18, assists: 5, cleanSheets: null, xG: 14.2, tacklesPer90: 0.4, passCompletion: 78, progressiveCarries: 2.1, form: 7.3, status: "injured", outSince: "2026-04-15", injuryNote: "Wed Dec 30, evening - Achilles: still out, and listed injured for Coventry in Squawka's team news (Squawka).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8za47v1757087851.png",
+    id: 24, name: "Hugo Ekitike", number: 22, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 41, goals: 18, assists: 5, cleanSheets: null, xG: 14.2, tacklesPer90: 0.4, passCompletion: 78, progressiveCarries: 2.1, form: 7.3, status: "injured", outSince: "2026-04-15", injuryNote: "Thu Dec 31, morning - Achilles: no return date on official FPL data and out for Coventry, per Premier League News Now (Premier League News Now).", image: "https://r2.thesportsdb.com/images/media/player/cutout/8za47v1757087851.png",
     physical: { height: 190, weight: 78, pace: 83, acceleration: 85, sprintSpeed: 82 },
     career: [
       { years: "2016-2020", club: "Reims Academy", fee: null, type: "youth" },
@@ -213,7 +213,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 25, name: "Rio Ngumoha", number: 48, position: "FWD", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 18, appearances: 16, goals: 2, assists: 2, cleanSheets: null, xG: 1.4, tacklesPer90: 0.3, passCompletion: 78, progressiveCarries: 3.5, form: 7.3, status: "fit", recentPlayedDates: ["2026-12-30", "2026-12-26", "2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-22", "2026-04-25", "2026-05-03", "2026-05-09", "2026-05-15"], injuryNote: "Wed Dec 30, evening - Came on for Frimpong at half-time at Villa Park with Liverpool behind, and was involved in the short corner that led to Chiesa's goal (Liverpool FC).", image: "https://r2.thesportsdb.com/images/media/player/cutout/ay5j761773955893.png",
+    id: 25, name: "Rio Ngumoha", number: 48, position: "FWD", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 18, appearances: 16, goals: 2, assists: 2, cleanSheets: null, xG: 1.4, tacklesPer90: 0.3, passCompletion: 78, progressiveCarries: 3.5, form: 7.3, status: "fit", recentPlayedDates: ["2026-12-30", "2026-12-26", "2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-22", "2026-04-25", "2026-05-03", "2026-05-09", "2026-05-15"], injuryNote: "Thu Dec 31, morning - In Barcola's place in Premier League News Now's Coventry eleven, after his half-time arrival turned Villa Park (Premier League News Now; Liverpool FC).", image: "https://r2.thesportsdb.com/images/media/player/cutout/ay5j761773955893.png",
     physical: { height: 175, weight: 68, pace: 85, acceleration: 88, sprintSpeed: 83 },
     career: [
       { years: "2019-2024", club: "Chelsea Academy", fee: null, type: "youth" },
@@ -221,7 +221,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 31, name: "Lewis Koumas", number: 67, position: "FWD", nationality: "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales", age: 21, appearances: 19, goals: 3, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.3, passCompletion: 77, progressiveCarries: 1.8, form: 6.3, status: "fit", injuryNote: "Wed Dec 30, evening - On for Isak at eighty-five and tapped in Wirtz's low cross two minutes later: 'It's an important win' (Liverpool FC; Sky Sports).", image: "",
+    id: 31, name: "Lewis Koumas", number: 67, position: "FWD", nationality: "🏴󠁧󠁢󠁷󠁬󠁳󠁿 Wales", age: 21, appearances: 19, goals: 3, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.3, passCompletion: 77, progressiveCarries: 1.8, form: 6.3, status: "fit", injuryNote: "Thu Dec 31, morning - Sent on to 'finish the game' at Villa Park, Iraola said, and he did; bench cover through the middle and wide for Coventry (Liverpool FC).", image: "",
     physical: { height: 180, weight: 73, pace: 80, acceleration: 81, sprintSpeed: 79 },
     career: [
       { years: "2013-", club: "Liverpool", fee: null, type: "youth" },
@@ -231,7 +231,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 26, name: "Federico Chiesa", number: 14, position: "FWD", nationality: "🇮🇹 Italy", age: 28, appearances: 14, goals: 2, assists: 1, cleanSheets: null, xG: 1.5, tacklesPer90: 0.6, passCompletion: 80, progressiveCarries: 2.2, form: 6.0, status: "fit", injuryNote: "Wed Dec 30, evening - On for Barcola at sixty-nine and scored with his first touch two minutes later, the goal that put Liverpool 3-2 up at Villa Park (Liverpool FC; Sky Sports).", image: "https://r2.thesportsdb.com/images/media/player/cutout/idecla1757087689.png",
+    id: 26, name: "Federico Chiesa", number: 14, position: "FWD", nationality: "🇮🇹 Italy", age: 28, appearances: 14, goals: 2, assists: 1, cleanSheets: null, xG: 1.5, tacklesPer90: 0.6, passCompletion: 80, progressiveCarries: 2.2, form: 6.0, status: "fit", injuryNote: "Thu Dec 31, morning - 'Delighted' for him, Iraola said after Villa Park, describing a forward who has played as a nine and reads second balls and the far post rather than a traditional winger (Liverpool FC).", image: "https://r2.thesportsdb.com/images/media/player/cutout/idecla1757087689.png",
     physical: { height: 175, weight: 70, pace: 84, acceleration: 86, sprintSpeed: 82 },
     career: [
       { years: "2016-2020", club: "Fiorentina", fee: null, type: "senior" },
@@ -242,7 +242,7 @@ export const PLAYERS = [
 
   // ── Late additions ────────────────────────────────────────────────────────
   {
-    id: 27, name: "Freddie Woodman", number: 28, position: "GK", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 2, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 78, progressiveCarries: 0.1, form: 7.4, status: "fit", recentPlayedDates: ["2026-04-25", "2026-05-03"], injuryNote: "Wed Dec 30, evening - Third goalkeeper; not among the substitutes at Villa Park (Liverpool FC).", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p155503.png",
+    id: 27, name: "Freddie Woodman", number: 28, position: "GK", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 29, appearances: 2, goals: 0, assists: 0, cleanSheets: 0, xG: 0, tacklesPer90: 0, passCompletion: 78, progressiveCarries: 0.1, form: 7.4, status: "fit", recentPlayedDates: ["2026-04-25", "2026-05-03"], injuryNote: "Thu Dec 31, morning - Third goalkeeper; outside the Coventry previews.", image: "https://resources.premierleague.com/premierleague/photos/players/110x140/p155503.png",
     physical: { height: 188, weight: 82, pace: 47, acceleration: 45, sprintSpeed: 50 },
     career: [
       { years: "2009-2013", club: "Crystal Palace Academy", fee: null, type: "youth" },
@@ -259,7 +259,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 28, name: "Victor Munoz", number: 23, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 22, goals: 5, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "doubtful", recentPlayedDates: ["2026-12-26", "2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29"], injuryNote: "Wed Dec 30, evening - Illness: left out at Villa Park after 'he had a temperature just before travelling', Iraola said before kick-off (DaveOCKOP; RotoWire).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
+    id: 28, name: "Victor Munoz", number: 23, position: "FWD", nationality: "🇪🇸 Spain", age: 22, appearances: 22, goals: 5, assists: 0, cleanSheets: null, xG: 0.3, tacklesPer90: 0.7, passCompletion: 79, progressiveCarries: 2.6, form: 7.6, status: "doubtful", recentPlayedDates: ["2026-12-26", "2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29"], injuryNote: "Thu Dec 31, morning - Illness: 75 per cent on official FPL data and 'bench if fit' for Coventry in Premier League News Now's preview (Premier League News Now).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg/330px-Victor_Munoz_Argentina_v_Spain_19_July_2026-020.jpg",
     physical: { height: 178, weight: 71, pace: 86, acceleration: 88, sprintSpeed: 84 },
     career: [
       { years: "2018-2023", club: "Osasuna Academy", fee: null, type: "youth" },
@@ -269,7 +269,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 29, name: "Ronald Araujo", number: 33, position: "DEF", nationality: "🇺🇾 Uruguay", age: 27, appearances: 5, goals: 1, assists: 0, cleanSheets: 1, xG: 0.1, tacklesPer90: 1.8, passCompletion: 87, progressiveCarries: 1.1, form: 7.7, status: "fit", recentPlayedDates: ["2026-12-30", "2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Wed Dec 30, evening - Back from his ban to start beside Jacquet at Villa Park; replaced by Leoni in stoppage time (Liverpool FC).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg/330px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg",
+    id: 29, name: "Ronald Araujo", number: 33, position: "DEF", nationality: "🇺🇾 Uruguay", age: 27, appearances: 5, goals: 1, assists: 0, cleanSheets: 1, xG: 0.1, tacklesPer90: 1.8, passCompletion: 87, progressiveCarries: 1.1, form: 7.7, status: "fit", recentPlayedDates: ["2026-12-30", "2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Thu Dec 31, morning - Replaced in stoppage time at Villa Park; Premier League News Now notes that ESPN's commentary called it an injury but FPL shows no flag, so it keeps him in its Coventry eleven (Premier League News Now).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg/330px-FC_Red_Bull_Salzburg_gegen_CF_Barcelona_%28Testspiel_4._August_2021%29_45_%28cropped%29.jpg",
     physical: { height: 188, weight: 79, pace: 78, acceleration: 74, sprintSpeed: 80 },
     career: [
       { years: "2016-2018", club: "Rentistas", fee: null, type: "youth" },
@@ -279,7 +279,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 30, name: "Bradley Barcola", number: 29, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 9, goals: 4, assists: 2, cleanSheets: null, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 6.0, status: "doubtful", injuryNote: "Wed Dec 30, evening - Started on the right at Villa Park and was replaced by Chiesa on sixty-nine; Sky Sports says he went off injured and DaveOCKOP that he was stretchered off, with no diagnosis from the club yet (Liverpool FC; Sky Sports; DaveOCKOP).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/330px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg",
+    id: 30, name: "Bradley Barcola", number: 29, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 9, goals: 4, assists: 2, cleanSheets: null, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 6.0, status: "doubtful", injuryNote: "Thu Dec 31, morning - Right leg: landed awkwardly and could not walk unaided to the tunnel on sixty-nine at Villa Park, with no timeline (RotoWire, citing Liverpool.com); 75 per cent on official FPL data and out of Premier League News Now's Coventry eleven (Premier League News Now).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/330px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg",
     physical: { height: 182, weight: 72, pace: 91, acceleration: 92, sprintSpeed: 90 },
     career: [
       { years: "2010-2020", club: "Lyon Academy", fee: null, type: "youth" },
@@ -523,7 +523,8 @@ export const COVER_IMAGE = {
   alt: "Editorial plate: an empty pitch under floodlights seen from the gantry, the white lines drawn in perspective through a low mist, the stand beyond in shadow.",
   focus: "Anfield, after dark",
   credit: "Editorial plate",
-  generatedAt: "2026-12-30T23:30:00Z",
+  generatedAt: "2026-12-31T09:45:00Z",
+  // Morning pass (Thu 31 December, cloud): NO LIVERPOOL MATCH since the evening edition, Tier 3; lead is Barcola's right-leg injury at Villa Park, unable to walk to the tunnel unaided, no timeline (RotoWire, citing Liverpool.com). Not a photograph; plate carried (STEP 7.5 not runnable in cloud).
   // Morning pass (Wed 30 December, cloud, matchday at Villa Park): NO LIVERPOOL MATCH since the last edition, Tier 3; lead is Van Dijk's overnight move from 25 to 50 per cent on official FPL data (The False 9), with Opta's supercomputer making Villa favourites behind it. Not a photograph; plate carried (STEP 7.5 not runnable in cloud).
   // Evening pass (Tue 29 December, cloud): NO LIVERPOOL MATCH, Tier 3; lead is Leeds' 5-0 at Hull pushing Liverpool to fifth on the eve of Villa, with the club's team news (Kerkez out, Araujo back) and SI's eleven behind it. Not a photograph; plate carried (STEP 7.5 not runnable in cloud).
   // Morning pass (Tue 29 December, cloud): NO LIVERPOOL MATCH, Tier 3; lead is The False 9's Tuesday team news (Araujo back, Wirtz left, Tsimikas for Kerkez) and its count of five equalisers conceded in eight. Not a photograph; plate carried (STEP 7.5 not runnable in cloud).
@@ -1419,6 +1420,7 @@ export const RESULTS = [
 // Refresh 2026-12-29 (Tuesday evening pass, cloud). Re-fetched from ESPN after Tuesday's games: Hull 0-5 Leeds, Everton 0-0 Manchester City, Tottenham 1-1 Brighton (theScore). LEEDS FOURTH on thirty on goal difference; LIVERPOOL FIFTH on thirty; Villa sixth on twenty-eight, Liverpool's hosts tomorrow night.
 // Refresh 2026-12-30 (Wednesday morning pass, cloud). Re-fetched from ESPN before Wednesday's games: unchanged since Tuesday night. LIVERPOOL FIFTH on thirty; Villa sixth on twenty-eight, Liverpool's hosts tonight.
 // Refresh 2026-12-30 (Wednesday evening pass, cloud). Re-fetched from ESPN after Wednesday's games: Aston Villa 2-5 Liverpool (Liverpool FC), Arsenal won at Fulham, Coventry 1-3 Brentford (Sky Sports); every side now on eighteen. LIVERPOOL FOURTH on thirty-three; Villa down to eighth on twenty-eight.
+// Refresh 2026-12-31 (Thursday morning pass, cloud). Re-fetched from ESPN: unchanged since Wednesday night, every side on eighteen. LIVERPOOL FOURTH on thirty-three; Coventry seventeenth on sixteen, Liverpool's visitors on Saturday.
 export const STANDINGS = [
   { pos: 1, team: "Arsenal", p: 18, w: 12, d: 5, l: 1, gd: 15, pts: 41, qualification: "UCL" },
   { pos: 2, team: "Manchester City", p: 18, w: 10, d: 5, l: 3, gd: 12, pts: 35, qualification: "UCL" },
@@ -1451,127 +1453,130 @@ export const STANDINGS_COMMENTARY = {
   "source": "ESPN",
   "sourceUrl": "https://www.espn.com/soccer/table/_/league/eng.1",
   "matchweek": 18,
-  "generatedAt": "2026-12-30T23:30:00Z",
-  "overview": "Liverpool end the calendar year fourth on thirty-three, three points clear of Leeds and one behind Brighton in third, after the 5-2 at Villa Park (ESPN; Liverpool FC). The night was worth more than the three points: Villa began it two behind Liverpool and finish it eighth on twenty-eight, passed by Brentford, 3-1 winners at Coventry, and by Chelsea (ESPN; Sky Sports). Arsenal won at Fulham and are six clear of City at the top on forty-one (ESPN). Every side has now played eighteen, so the table no longer flatters anyone with a game in hand (ESPN). At the bottom, Fulham, Crystal Palace and Ipswich are level on thirteen, three behind Coventry, who come to Anfield on Saturday (ESPN; Squawka).",
+  "generatedAt": "2026-12-31T09:45:00Z",
+  "overview": "The table has not moved overnight, and on New Year's Eve that is its own kind of news: Liverpool sit fourth on thirty-three with every side on eighteen, one point behind Brighton and three clear of Leeds (ESPN). Arsenal lead on forty-one, six ahead of City as the calendar turns (ESPN). Leeds can close to level on points when they play Everton on New Year's Day, the day before Liverpool host Coventry (Premier League News Now; ESPN). Coventry, seventeenth on sixteen, arrive three points above Fulham, Crystal Palace and Ipswich, who share the bottom three on thirteen, and without the suspended Frank Onyeka (ESPN; RotoWire).",
   "teams": {
-    "Arsenal": "Top on forty-one after Wednesday's win at Fulham, six clear of City (ESPN).",
-    "Manchester City": "Second on thirty-five, six points behind Arsenal (ESPN).",
-    "Brighton": "Third on thirty-four, a point above Liverpool, with the division's best goal difference, plus twenty-five (ESPN).",
-    "Liverpool": "Fourth on thirty-three after the 5-2 at Villa Park, three clear of Leeds; Coventry at Anfield on Saturday (ESPN; Liverpool FC).",
-    "Leeds": "Fifth on thirty, back below Liverpool after Wednesday's results (ESPN).",
-    "Brentford": "Sixth on twenty-nine after winning 3-1 at Coventry, Igor Thiago scoring one and setting up two (Sky Sports; ESPN).",
-    "Aston Villa": "Eighth on twenty-eight; the 5-2 home defeat by Liverpool ended a thirteen-game unbeaten league run (Sky Sports; ESPN).",
-    "Coventry": "Seventeenth on sixteen, three above the bottom three after home defeats by Chelsea and Brentford; at Anfield on Saturday (ESPN; Squawka).",
-    "Fulham": "Eighteenth on thirteen after Wednesday's home defeat by Arsenal (ESPN).",
-    "Crystal Palace": "Nineteenth on thirteen, Liverpool's Carabao Cup semi-final opponents and league visitors on 16 January (ESPN; Sports Mole)."
+    "Arsenal": "Top on forty-one with eighteen played, six points clear of City going into 2027 (ESPN).",
+    "Manchester City": "Second on thirty-five, a point above Brighton (ESPN).",
+    "Brighton": "Third on thirty-four with the league's best goal difference, plus twenty-five; one point above Liverpool (ESPN).",
+    "Liverpool": "Fourth on thirty-three, plus ten on goal difference; Coventry at Anfield at 3pm on Saturday (ESPN; Premier League News Now).",
+    "Leeds": "Fifth on thirty, three behind Liverpool, with Everton to play on New Year's Day (ESPN; Premier League News Now).",
+    "Brentford": "Sixth on twenty-nine after the 3-1 win at Coventry that cost the hosts Onyeka for Saturday (ESPN; RotoWire).",
+    "Aston Villa": "Eighth on twenty-eight, five behind Liverpool after Wednesday's 5-2 (ESPN).",
+    "Coventry": "Seventeenth on sixteen, three above the bottom three, and without Onyeka (one-match ban) at Anfield (ESPN; RotoWire).",
+    "Fulham": "Eighteenth on thirteen, level with the two sides below them (ESPN).",
+    "Crystal Palace": "Nineteenth on thirteen; Liverpool's Carabao Cup semi-final opponents and league visitors on 16 January (ESPN; Sports Mole)."
   }
 };
 // ─── Dispatches (hand-curated long reads — separate from the wire feed) ────
 export const DISPATCHES = [
   {
     "n": "01",
-    "headline": "Two Down, Then Five.",
-    "byline": "Sky Sports",
+    "headline": "The Walk He Could Not Make.",
+    "byline": "Liverpool.com",
     "dateline": "Birmingham · 30 December",
-    "category": "Match Report",
-    "body": "For twenty-six minutes Villa Park played the game Opta had forecast. Pau Torres scored from a flicked-on corner, John McGinn scored a penalty after Mac Allister tripped Manzambi, and Liverpool looked like a side that had spent December in sickbays (Sky Sports). Then Tyrone Mings lunged at Mac Allister, VAR sent him off on forty, and the evening turned over. Nyoni scored in the eighth minute of stoppage time; Mac Allister, Chiesa, Koumas and Wirtz added the rest, and Villa's thirteen-game unbeaten run was over (Sky Sports; Liverpool FC)."
+    "category": "Injuries",
+    "body": "The image the morning carries out of Villa Park is not a goal. It is Bradley Barcola on sixty-nine minutes, landing awkwardly on his right leg and leaving with the medical staff holding him up, unable to reach the tunnel on his own (RotoWire, citing Liverpool.com). By Thursday breakfast there was still no timeline from the club. Official FPL data had him at 75 per cent, a number that measures doubt rather than damage, and Premier League News Now had already written him out of Saturday's eleven (Premier League News Now)."
   },
   {
     "n": "02",
-    "headline": "The Half-Time Change.",
+    "headline": "Composure, Twice Lost.",
     "byline": "Liverpool FC",
     "dateline": "Birmingham · 30 December",
     "category": "Manager",
-    "body": "Iraola's first move came at the interval, and it was not a cautious one: Frimpong off, Ngumoha on, a full-back exchanged for a winger with Liverpool still a goal down against ten men (Liverpool FC). At sixty-nine he went again, Gomez for Tsimikas and Chiesa for Barcola, and Chiesa scored with his first touch two minutes later (Liverpool FC; Sky Sports). Koumas, sent on for Isak with five minutes left, scored two minutes after arriving (Liverpool FC). Four of the five goals came after a substitution. On a night of absences, the bench was where the depth turned out to be."
+    "body": "Iraola did not spend his press conference on the five goals. He spent part of it on the two. After the corner, he said, his side panicked and 'lost composure', and the penalty followed almost at once; the same thing had happened at Hull, and a team that wants to be reliable cannot keep doing it (Liverpool FC). He was happier talking about the bench, and about Joe Gomez's defending against Alysson. It was the voice of a manager who had won by three and knew precisely which twenty-six minutes he would be watching again."
   },
   {
     "n": "03",
-    "headline": "Carried Off, Not Yet Named.",
-    "byline": "DaveOCKOP",
+    "headline": "The Far Post, By Design.",
+    "byline": "Liverpool FC",
     "dateline": "Birmingham · 30 December",
-    "category": "Injuries",
-    "body": "The one thing the scoreline cannot carry is Bradley Barcola. He started on the right, was replaced by Chiesa on sixty-nine, and Sky Sports reports that he went off injured; DaveOCKOP says he was stretchered off (Sky Sports; DaveOCKOP). The club's match report records only the substitution (Liverpool FC). He joins a list that already ran long before kick-off: Van Dijk, Gravenberch and Gakpo outside the squad, and Munoz sent home from the hotel with a temperature, Iraola explaining that 'it didn't make sense' for him to play (Liverpool FC; DaveOCKOP)."
+    "category": "Tactics",
+    "body": "Chiesa's goal looked like instinct. Iraola described it as a plan. Liverpool were creating so much down the flanks, he explained, that what they lacked was someone arriving at the second post, and Chiesa, who has played as a nine and is not a traditional winger, was sent on to be that man (Liverpool FC). Two minutes later he was. Koumas, he added, came on to finish the game, and nearly scored before he did (Liverpool FC). The substitutions read less like a gamble than a diagnosis."
   },
   {
     "n": "04",
-    "headline": "The Academy Finished It.",
-    "byline": "Liverpool FC",
-    "dateline": "Birmingham · 30 December",
+    "headline": "One Holding Midfielder Down.",
+    "byline": "RotoWire",
+    "dateline": "Coventry · 30 December",
     "category": "Football News",
-    "body": "The goals at either end of the comeback belonged to the academy. Trey Nyoni, nineteen, ran through to make it 2-1 before half-time and afterwards spoke like a senior player: 'We had to win this game' (Liverpool FC, from Sky Sports). Lewis Koumas, back from his loans, tapped in the fourth: 'the team showed great mentality' (Liverpool FC). And in stoppage time Giovanni Leoni came on for Araujo, his Premier League debut and his first senior minutes since the knee injury that took his first Liverpool season in September 2025 (Liverpool FC)."
+    "body": "Coventry's own Wednesday ended with a red card. Frank Onyeka, booked in the tenth minute against Brentford, his former club, collected a second yellow on sixty-six and now serves a one-match ban (RotoWire; Sky Sports). The match he misses is Anfield. RotoWire names Victor Torp and Gustavo Hamer as the natural replacements; Premier League News Now suggests Caleb Yirenkyi and Torp (RotoWire; Premier League News Now). Either way, Lampard loses one of the two players who sit in front of a defence that has conceded forty league goals (Premier League News Now)."
   },
   {
     "n": "05",
-    "headline": "Fourth, And Clear.",
-    "byline": "ESPN",
-    "dateline": "Liverpool · 30 December",
-    "category": "Race for Europe",
-    "body": "At breakfast Liverpool were fifth on goal difference. By midnight they were fourth on thirty-three, three clear of Leeds and a point behind Brighton, with every club in the division on eighteen games and no game in hand left to hide behind (ESPN). Villa, two points behind them at kick-off, fell to eighth. Saturday brings Coventry, seventeenth after home defeats by Chelsea and Brentford, and Squawka's model gives Liverpool 68 per cent (Squawka; ESPN). The window opens a day before, with a winger's fitness now added to the questions it is asked."
+    "headline": "The Window Opens Tomorrow.",
+    "byline": "Premier League News Now",
+    "dateline": "Liverpool · 31 December",
+    "category": "Transfers",
+    "body": "On New Year's Day the market reopens, and the first name through Liverpool's door may already belong to them. Djylian N'Guessan, eighteen and on loan at Brest, could arrive around 5 January, according to L'Équipe, though Premier League News Now expects no debut against Coventry (Premier League News Now). Empire of the Kop reported the same move on Tuesday (Empire of the Kop). He is a striker. The department this week has exposed is the one beside him: wide forward, where Barcola, Gakpo and Munoz are all doubts (Premier League News Now)."
   }
 ];
 export const NEWS_DIGEST = {
-  "generatedAt": "2026-12-30T23:30:00Z",
-  "summary": "As of Wednesday night, Liverpool are back in fourth after coming from two goals down to win 5-2 at Villa Park, where Tyrone Mings was sent off on forty minutes after a VAR review of his lunge at Mac Allister (Sky Sports; Liverpool FC). Torres and a McGinn penalty had Villa 2-0 up inside twenty-six minutes before Nyoni, Mac Allister, the substitute Chiesa with his first touch, Koumas and Wirtz scored, ending Villa's thirteen-game unbeaten league run (Liverpool FC; Sky Sports). The cost may be Bradley Barcola, replaced on sixty-nine and reported injured, stretchered off by one account, with no club diagnosis yet (Sky Sports; DaveOCKOP). Van Dijk, Gravenberch and Gakpo were not in the squad and Munoz missed the trip with a temperature, while Giovanni Leoni made his Premier League debut in stoppage time (Liverpool FC; DaveOCKOP). Coventry, seventeenth after two straight home defeats, come to Anfield at 3pm on Saturday (ESPN; Squawka).",
+  "generatedAt": "2026-12-31T09:45:00Z",
+  "summary": "As of Thursday morning the cost of Wednesday's 5-2 at Villa Park is clearer: Bradley Barcola landed awkwardly on his right leg and could not walk to the tunnel unaided, and no timeline has followed (RotoWire, citing Liverpool.com). Official FPL data has him at 75 per cent, and Premier League News Now's Coventry eleven replaces him with Ngumoha, moves Szoboszlai to right-back and brings Kerkez back from his ban (Premier League News Now). Coventry lose a midfielder of their own, Frank Onyeka, sent off against Brentford and banned for Anfield (RotoWire; Sky Sports). Iraola, happy with his substitutes, said the side 'lost composure' after Villa's corner, the second game running a goal had unsettled them (Liverpool FC). The window opens tomorrow, with Brest's N'Guessan expected around 5 January, and Liverpool go into Saturday's 3pm kick-off fourth on thirty-three (Premier League News Now; ESPN).",
   "keyTopics": [
     {
-      "title": "Villa 2-5 Liverpool (Sky Sports, tonight)",
-      "category": "matches",
-      "detail": "Played on Wednesday night: Torres (21') and McGinn's penalty (26') put Villa two up; Mings was sent off on forty and Nyoni, Mac Allister, Chiesa, Koumas and Wirtz scored (Sky Sports; Liverpool FC)."
-    },
-    {
-      "title": "Mings Sent Off After VAR Review (Liverpool FC, tonight)",
-      "category": "matches",
-      "detail": "Shown a straight red on forty minutes on Wednesday for a lunging tackle on Mac Allister outside the area; Szoboszlai hit the bar from the free kick (Liverpool FC; 101 Great Goals)."
-    },
-    {
-      "title": "Barcola Off On Sixty-Nine (DaveOCKOP, tonight)",
+      "title": "Barcola Could Not Walk Unaided, Now 75 Per Cent (Premier League News Now, today)",
       "category": "injuries",
-      "detail": "Reported on Wednesday night: Barcola went off injured and was replaced by Chiesa, stretchered off according to DaveOCKOP; the club's report notes only the substitution (Sky Sports; DaveOCKOP; Liverpool FC)."
+      "detail": "Reported late on Wednesday night and taken up on Thursday morning: Barcola landed awkwardly on his right leg and needed the medical staff to reach the tunnel, with no timeline given (RotoWire, citing Liverpool.com); official FPL data has him at 75 per cent and Premier League News Now's 8am eleven leaves him out (Premier League News Now)."
     },
     {
-      "title": "Chiesa Scores With His First Touch (Sky Sports, tonight)",
+      "title": "Szoboszlai To Right-Back In The Coventry Eleven (Premier League News Now, today)",
       "category": "tactics",
-      "detail": "On for Barcola on sixty-nine on Wednesday, he scored two minutes later to make it 3-2; Ngumoha, on at half-time for Frimpong, was involved in the short corner that led to it (Sky Sports; Liverpool FC)."
+      "detail": "Published on Thursday: Premier League News Now's eleven puts Szoboszlai at right-back, Frimpong on the right of the three, Wirtz at ten and Ngumoha wide, with Kerkez back for Tsimikas (Premier League News Now)."
     },
     {
-      "title": "Nyoni And Koumas, Academy Scorers (Liverpool FC, tonight)",
-      "category": "general",
-      "detail": "Speaking to Sky Sports after Wednesday's game, Nyoni said 'We had to win this game' and Koumas called it 'an important win' (Liverpool FC)."
-    },
-    {
-      "title": "Leoni's Premier League Debut (Liverpool FC, tonight)",
-      "category": "general",
-      "detail": "Sent on for Araujo in stoppage time on Wednesday, his first senior minutes since his knee injury in September 2025 (Liverpool FC)."
-    },
-    {
-      "title": "Munoz Left Out Ill (DaveOCKOP, tonight)",
+      "title": "Araujo's Late Exit Unflagged (Premier League News Now, today)",
       "category": "injuries",
-      "detail": "Explained by Iraola before Wednesday's kick-off: Munoz 'had a temperature just before travelling, so we decided that it didn't make sense' (DaveOCKOP)."
+      "detail": "Noted on Thursday: ESPN's commentary called Araujo's stoppage-time exit at Villa Park an injury, but FPL carries no flag and Premier League News Now keeps him in, with Gomez next if he is sore (Premier League News Now)."
     },
     {
-      "title": "Twenty-Two Shots, 3.39 Expected (Squawka, tonight)",
+      "title": "N'Guessan Could Arrive Around 5 January (Premier League News Now, today)",
+      "category": "transfers",
+      "detail": "Reported on Thursday, citing L'Équipe: the eighteen-year-old striker on loan at Brest could join around 5 January, with no debut expected against Coventry; Empire of the Kop reported the move on Tuesday (Premier League News Now; Empire of the Kop)."
+    },
+    {
+      "title": "Leeds Play Everton On New Year's Day (Premier League News Now, today)",
+      "category": "matches",
+      "detail": "Noted on Thursday: Leeds, fifth and three behind Liverpool, play Everton on Friday, a day before Coventry come to Anfield (Premier League News Now; ESPN)."
+    },
+    {
+      "title": "Onyeka Banned For Anfield (RotoWire, overnight)",
+      "category": "matches",
+      "detail": "Reported on Wednesday night: Coventry's Frank Onyeka, booked on ten, was sent off with a second yellow on sixty-six against Brentford and serves a one-match ban (RotoWire; Sky Sports)."
+    },
+    {
+      "title": "Iraola: The Side 'Lost Composure' (Liverpool FC, overnight)",
       "category": "tactics",
-      "detail": "Published after Wednesday's game: Squawka gives Liverpool 3.39 expected goals to Villa's 2.24, 2.87 to 0.37 after half-time, and 101 Great Goals counts twenty-two shots to eighteen and 58 per cent of the ball (Squawka; 101 Great Goals)."
+      "detail": "Said after Wednesday's win: Iraola said the team panicked after Villa's corner and conceded the penalty soon after, as they had at Hull, and must be more reliable (Liverpool FC)."
     },
     {
-      "title": "Coventry Next, At Anfield (Squawka, tonight)",
-      "category": "matches",
-      "detail": "Published on Wednesday night: Saturday's 3pm kick-off, Coventry without Yirenkyi (suspended), Awoniyi, Haji Wright and Eccles, and Squawka's model at 68 per cent for Liverpool (Squawka)."
+      "title": "Chiesa Sent On For The Far Post (Liverpool FC, overnight)",
+      "category": "tactics",
+      "detail": "Explained by Iraola on Wednesday night: Liverpool were creating plenty from wide and needed someone arriving at the second post, so Chiesa, who has played as a nine, was sent on; he was 'Delighted' for him (Liverpool FC)."
     },
     {
-      "title": "Coventry Lose Again At Home (Sky Sports, tonight)",
+      "title": "Wirtz Gets A Nine In The Ratings (Yahoo Sports, overnight)",
+      "category": "general",
+      "detail": "Published after Wednesday's game: one set of ratings gave Wirtz nine and Szoboszlai eight, another called Nyoni 'brilliant' with three more on eight (Yahoo Sports)."
+    },
+    {
+      "title": "Lampard Unmoved By The Goals Against (beIN Sports, Tuesday)",
       "category": "matches",
-      "detail": "Also on Wednesday: Coventry lost 3-1 at home to Brentford, Igor Thiago scoring one and setting up two, and Lampard fumed at a 'wrong decision' (Sky Sports; Coventry Telegraph)."
+      "detail": "Reported on Tuesday, before the Brentford defeat: Lampard said he was not concerned by Coventry's defensive record (beIN Sports)."
     }
   ],
   "sources": [
+    "RotoWire",
+    "Liverpool.com",
+    "Premier League News Now",
     "Sky Sports",
     "Liverpool FC",
-    "DaveOCKOP",
-    "101 Great Goals",
-    "Squawka",
+    "Yahoo Sports",
+    "L'Équipe",
+    "Empire of the Kop",
     "ESPN",
-    "Coventry Telegraph"
+    "beIN Sports"
   ]
 };
 // ─────────────────────────────────────────────────────────────────────────────
@@ -1592,7 +1597,7 @@ export const NEWS_DIGEST = {
 // next edition and then into the auditor's blind spot.
 
 export const OPPOSITION = {
-  "generatedAt": "2026-12-30T23:30:00Z",
+  "generatedAt": "2026-12-31T09:45:00Z",
   "opponent": "Coventry",
   "shortName": "Coventry",
   "fixture": {
@@ -1605,14 +1610,14 @@ export const OPPOSITION = {
   "manager": "Frank Lampard (Coventry Telegraph; Dave.sport)",
   "formation": "4-2-3-1 in Squawka's predicted eleven (Squawka)",
   "leaguePosition": 17,
-  "summary": "Coventry arrive at Anfield seventeenth on sixteen points from eighteen games, three above the relegation places, and on a run that has turned against them: beaten 6-0 at home by Aston Villa on 13 December, 1-1 at Bournemouth, then home defeats by Chelsea and, on Wednesday night, Brentford, both 3-1 (ESPN; Squawka; Sky Sports). Lampard was left fuming at a 'wrong decision' against Brentford, by the Coventry Telegraph's account, and Dave.sport reports a 'big plea' from him after the two home defeats (Coventry Telegraph; Dave.sport). They will be without the suspended Caleb Yirenkyi and the injured Taiwo Awoniyi, Haji Wright and Josh Eccles (Squawka). Squawka's model makes Liverpool 68 per cent favourites (Squawka). No ruling, sanction or takeover story about Coventry appeared in this run's searches.",
-  "shape": "Squawka has Coventry in a 4-2-3-1, with Grimes and Onyeka as the pivot and Gboho, Rudoni and Sakamoto behind Thomas-Asante (Squawka). Rudoni is the creative hub, credited with thirty-four chances created (Squawka). With Wright and Awoniyi both injured, the centre-forward's job falls to Thomas-Asante, who had no league goals by ESPN's count at the start of December (Squawka; ESPN).",
+  "summary": "Coventry come to Anfield a midfielder short: Frank Onyeka, booked on ten minutes and sent off for a second yellow on sixty-six against Brentford on Wednesday, serves a one-match ban (RotoWire; Sky Sports). That 3-1 home defeat followed a 3-1 home defeat by Chelsea three days earlier, a 1-1 at Bournemouth and a 6-0 home defeat by Aston Villa, and leaves Lampard's side seventeenth on sixteen points, three above the bottom three (ESPN; Squawka; Sky Sports). Premier League News Now counts forty league goals conceded and one win in eight away games (Premier League News Now). Lampard said on Tuesday that he was not concerned by the defensive record, then fumed at a 'wrong decision' against Brentford (beIN Sports; Coventry Telegraph). Squawka's model makes Liverpool 68 per cent favourites (Squawka). No ruling, sanction or takeover story about Coventry appeared in this run's searches.",
+  "shape": "Squawka had Coventry in a 4-2-3-1 with Grimes and Onyeka as the pivot and Gboho, Rudoni and Sakamoto behind Thomas-Asante (Squawka). Onyeka's ban breaks that pivot: RotoWire names Victor Torp and Gustavo Hamer as the natural replacements, Premier League News Now Torp and Caleb Yirenkyi (RotoWire; Premier League News Now). Rudoni, with thirty-four chances created by Squawka's count and five league goals, the latest against Brentford, remains the player the shape is built to feed (Squawka; Premier League News Now).",
   "keyPlayers": [
     {
       "name": "Jack Rudoni",
       "role": "Attacking midfielder",
-      "threat": "Five goals, three assists and thirty-four chances created; 'comfortably their biggest offensive threat this season' (Squawka).",
-      "source": "Squawka"
+      "threat": "Five league goals, the most recent against Brentford on Wednesday, three assists and thirty-four chances created; 'comfortably their biggest offensive threat this season' (Squawka; Premier League News Now).",
+      "source": "Squawka / Premier League News Now"
     },
     {
       "name": "Tatsuhiro Sakamoto",
@@ -1634,17 +1639,22 @@ export const OPPOSITION = {
     "B. Thomas",
     "van Ewijk",
     "Grimes",
-    "Onyeka",
+    "Torp",
     "Gboho",
     "Rudoni",
     "Sakamoto",
     "Thomas-Asante"
   ],
-  "predictedXISource": "Squawka's predicted eleven, page updated 10.42pm GMT on Wednesday 30 December (Tom Dutton): Rushworth; Mfuni, Pinnock, B. Thomas, van Ewijk; Grimes, Onyeka; Gboho, Rudoni, Sakamoto; Thomas-Asante, a 4-2-3-1, listed in Squawka's order (Squawka).",
+  "predictedXISource": "Squawka's predicted eleven, page updated 10.42pm GMT on Wednesday 30 December (Tom Dutton): Rushworth; Mfuni, Pinnock, B. Thomas, van Ewijk; Grimes, Onyeka; Gboho, Rudoni, Sakamoto; Thomas-Asante, a 4-2-3-1 (Squawka). Amended this morning for Onyeka's one-match ban (RotoWire): Torp, the one replacement named by both RotoWire and Premier League News Now, takes his place (RotoWire; Premier League News Now).",
   "absentees": [
     {
+      "name": "Frank Onyeka",
+      "issue": "Suspended: sent off for a second yellow card on 66 minutes against Brentford, one-match ban (RotoWire; Sky Sports)",
+      "status": "Out"
+    },
+    {
       "name": "Caleb Yirenkyi",
-      "issue": "Suspended (Squawka)",
+      "issue": "Suspended on Squawka's list; contested, since Premier League News Now names him as a possible replacement for Onyeka (Squawka; Premier League News Now)",
       "status": "Out"
     },
     {
@@ -1670,7 +1680,7 @@ export const OPPOSITION = {
       "home": true,
       "score": "1-3",
       "result": "L",
-      "note": "A second home defeat in four days: Igor Thiago scored one and set up two for Brentford (Sky Sports); Lampard complained of a 'wrong decision' (Coventry Telegraph)."
+      "note": "Onyeka sent off for a second yellow on sixty-six, a ban that rules him out of Anfield (RotoWire); Igor Thiago scored one and set up two (Sky Sports), and Lampard complained of a 'wrong decision' (Coventry Telegraph)."
     },
     {
       "date": "2026-12-27",
@@ -1697,7 +1707,7 @@ export const OPPOSITION = {
       "note": "Six conceded at home to Villa (Squawka)."
     }
   ],
-  "liverpoolAngle": "The match that matters for Liverpool is less Coventry's attack than their own team sheet. The wide forwards are this page's most stretched department tonight: Barcola went off at Villa Park and is reported injured, Gakpo and Munoz were ill, which leaves Ngumoha and Chiesa, who changed the game from the bench, as the cover (Sky Sports; DaveOCKOP; Liverpool FC). Coventry's goals against are the opening: six conceded in their last two home games and six more to Villa before that, while Liverpool have just produced 3.39 expected goals against Villa (Squawka; Sky Sports). Set pieces remain the risk: Villa's opener came from a flicked-on corner, and centre-back is still without Van Dijk (Liverpool FC; Squawka). Kerkez's return at left-back removes one of Wednesday's improvisations (Sports Mole).",
+  "liverpoolAngle": "Without Onyeka, Coventry's screen in front of a defence that has conceded forty league goals is weaker, and Liverpool's best route through it runs where Iraola said the Villa game was won: from wide areas, with a runner arriving at the far post (Premier League News Now; Liverpool FC). The catch is that wide forward is this page's critical department. Barcola could not walk unaided after hurting his right leg at Villa Park, and Gakpo and Munoz are 75 per cent on official FPL data, leaving Ngumoha, Chiesa and Koumas as the certain options (RotoWire; Premier League News Now). Iraola's own worry is composure: Liverpool conceded twice in quick succession at Villa Park, a corner then a penalty, and did something similar at Hull (Liverpool FC). Set pieces stay the risk while Van Dijk, 50 per cent on FPL data, is not risked (Premier League News Now).",
   "modelLine": {
     "source": "Squawka Signal",
     "liverpool": 68,
@@ -1709,25 +1719,24 @@ export const OPPOSITION = {
     "Squawka",
     "ESPN",
     "Sky Sports",
+    "RotoWire",
+    "Premier League News Now",
     "Coventry Telegraph",
-    "Dave.sport",
-    "Liverpool FC",
-    "DaveOCKOP",
-    "101 Great Goals",
-    "Sports Mole"
+    "beIN Sports",
+    "Liverpool FC"
   ]
 };
 export const FORM_TRENDS = {
-  "generatedAt": "2026-12-30T23:30:00Z",
+  "generatedAt": "2026-12-31T09:45:00Z",
   "competition": "PL",
   "played": 18,
-  "headline": "Villa Park was the night Liverpool's finishing caught up with their chances: five goals from 3.39 expected, against 2.24 for Villa, and 2.87 to 0.37 after half-time (Squawka), from twenty-two shots and 58 per cent of the ball (101 Great Goals). Across eighteen league cards that makes twenty-nine goals from 33.96 expected, a shortfall now down to about five (card totals). Most of the night's volume came against ten men after Mings' red on forty, so it says as much about the shape of the game as the shape of the team (Liverpool FC). The defensive line is still the weak one: Villa scored twice before the red card, one from a corner and one a penalty (Sky Sports).",
+  "headline": "Iraola's own reading of Villa Park was not the five goals but the two: after the corner his side 'lost composure', the penalty followed, and he said the same pattern had shown at Hull (Liverpool FC). The numbers back him. Villa's 1.87 expected goals came before half-time and their 0.37 after it, while Liverpool went from 0.52 to 2.87 once Mings had gone (Squawka). Across eighteen league cards Liverpool have twenty-nine goals from 33.96 expected and have conceded nineteen from 23.74 (card totals), so the finishing gap is narrowing while the volatility in defence is what the manager is talking about.",
   "diagnosis": [
     {
-      "label": "Ten men, then the volume",
-      "severity": "positive",
-      "source": "101 Great Goals / Squawka / Liverpool FC",
-      "detail": "Twenty-two shots to eighteen, ten on target to seven and 58 per cent of the ball at Villa Park (101 Great Goals); expected goals went from 0.52 to 1.87 before half-time to 2.87 to 0.37 after it (Squawka), and all five goals came after Mings' red card on forty (Liverpool FC)."
+      "label": "Two goals, one wobble",
+      "severity": "high",
+      "source": "Liverpool FC / Squawka / Sky Sports",
+      "detail": "Iraola said Liverpool panicked after Villa's corner and conceded the penalty quickly afterwards, as at Hull (Liverpool FC); Villa built 1.87 expected goals before half-time (Squawka), with both goals inside twenty-six minutes (Sky Sports)."
     },
     {
       "label": "Eight conceded in six without Van Dijk",
@@ -1742,16 +1751,16 @@ export const FORM_TRENDS = {
       "detail": "Twenty-nine league goals from 33.96 expected across eighteen cards, after twenty-four from 30.57 before Villa Park (card totals; Squawka). Goal difference moved from plus seven to plus ten, three short of fifth-placed Leeds' plus thirteen (ESPN)."
     },
     {
-      "label": "The bench decided it",
+      "label": "Wide runners, far post",
       "severity": "positive",
       "source": "Liverpool FC / Sky Sports",
-      "detail": "Ngumoha on at half-time, Chiesa scoring within two minutes of coming on and Koumas within two minutes of his (Liverpool FC; Sky Sports). Three of the five goals came after the sixty-ninth minute."
+      "detail": "Iraola said Liverpool were creating plenty from wide and lacked a runner at the second post, so he sent on Chiesa, who scored within two minutes (Liverpool FC; Sky Sports). Ngumoha, on at half-time, and Koumas, on to 'finish the game', changed it too (Liverpool FC)."
     },
     {
       "label": "A winger short again",
       "severity": "high",
-      "source": "Sky Sports / DaveOCKOP / Liverpool FC",
-      "detail": "Barcola, the starter on the right, went off on sixty-nine and is reported injured (Sky Sports; DaveOCKOP), with Gakpo and Munoz already missing ill (Liverpool FC; DaveOCKOP)."
+      "source": "RotoWire / Premier League News Now",
+      "detail": "Barcola, the starter on the right, landed awkwardly on his right leg and could not walk unaided on sixty-nine (RotoWire, citing Liverpool.com); Gakpo and Munoz are 75 per cent on official FPL data (Premier League News Now)."
     }
   ],
   "matches": [
@@ -2179,10 +2188,10 @@ export const FORM_TRENDS = {
     "note": "Premier League only, eighteen games played; expected-goals totals cover all eighteen. xG for is 3.39 (Villa, Squawka's post-match analysis) plus 2.63 (Hull, SI's post-match table) plus 1.67 (Tottenham, SI's FotMob figures) plus 2.35 (Leeds, Opta Analyst) plus 0.65 (Chelsea, beIN Sports) plus 2.79 (Sunderland, The False 9) plus 1.49 (Everton, ESPN) plus 4.38 (United, Opta Analyst) plus 2.73 (Newcastle) plus 1.61 (Forest) plus 0.53 (Ipswich) plus 1.13 (Fulham) plus 1.57 (Bournemouth) plus 0.86 (City) plus 1.51 (Brentford) plus 0.87 (Brighton) plus 1.15 (Arsenal) plus 2.65 (Palace); xG against is 2.24 plus 1.32 plus 1.47 plus 1.10 plus 2.73 plus 0.76 plus 0.71 plus 0.64 plus 1.43 plus 2.30 plus 0.72 plus 0.71 plus 0.76 plus 1.30 plus 0.85 plus 1.35 plus 0.96 plus 2.39. The Everton figures are ESPN's team-stats page, the Palace figures are The Transfer Hub's (2.39 being its 1.60 non-penalty figure plus its 0.79 for the penalty), the Brentford and Brighton figures are FotMob's, reported by SI, the City card's 1.30 is Sofascore's and the Arsenal card is LiveScore's; Opta's own figures replace them when published. Provenance caveat from 21 September stands: Opta's published season expected-goals-against figure through five games was 6.12 rather than the 5.92 those per-match cards summed to. Champions League and Carabao Cup cards are shown but not aggregated. First-half splits exist only for Villa (Squawka), Forest, City and Tottenham (NBC Sports, half-time) among the league cards (and for the Tottenham Carabao Cup card) and are not aggregated."
   },
   "optaFacts": [
-    "Liverpool scored at least twice in each of the previous nine Premier League visits to Villa Park (Opta Analyst); Wednesday's five makes it ten.",
-    "Opta's supercomputer gave Villa 43.5 per cent before kick-off and Liverpool 29.8 (Opta Analyst); Liverpool won by three.",
-    "Villa were unbeaten in thirteen Premier League games, a point from equalling their longest run in the competition (Opta Analyst); the 5-2 ended it (Sky Sports).",
-    "Liverpool had lost their final league match of the calendar year only once in the previous twelve years (Opta Analyst); 2026 ends with a win."
+    "Liverpool scored at least twice in each of their previous nine Premier League visits to Villa Park (Opta Analyst); the five on Wednesday made it ten.",
+    "Opta's supercomputer gave Villa 43.5 per cent before kick-off and Liverpool 29.8 (Opta Analyst); the 5-2 ended Villa's thirteen-game unbeaten league run (Sky Sports).",
+    "After Mings' red card, Liverpool's expected goals ran 2.87 to Villa's 0.37 (Squawka).",
+    "Liverpool had lost their final league match of the calendar year only once in the previous twelve years (Opta Analyst); 2026 ended with a win."
   ],
   "sources": [
     "All Out Soccer via Yahoo Sports",
@@ -2371,74 +2380,74 @@ export const FORM_TRENDS = {
   ]
 };
 export const SQUAD_LOAD = {
-  "generatedAt": "2026-12-30T23:30:00Z",
-  "headline": "Villa Park was won with a squad that kept shrinking right up to kick-off: Van Dijk, Gravenberch and Gakpo were outside the matchday eighteen and Munoz was sent home from the hotel with a temperature (Liverpool FC; DaveOCKOP). The win may have cost another winger, Barcola, replaced on sixty-nine and reported injured, with no club diagnosis yet (Sky Sports; DaveOCKOP). Kerkez is back from his ban for Coventry and Leoni has his first league minutes, which helps the back line. The wide forwards are now the department one more absence would break.",
+  "generatedAt": "2026-12-31T09:45:00Z",
+  "headline": "The morning after Villa Park, the worry has a shape: Barcola landed awkwardly on his right leg and could not walk to the tunnel unaided, and no timeline has followed (RotoWire, citing Liverpool.com). He, Gakpo and Munoz all sit at 75 per cent on official FPL data, so the three wide forwards Liverpool would choose first are all doubts for Coventry (Premier League News Now). Kerkez is back from his ban and Araujo's late exit carries no FPL flag. The squad stays closed for one more day; the window opens on Friday.",
   "minutesNote": "Premier League minutes are not published here yet. Eighteen league games, six Champions League games and three Carabao Cup ties have been played and no reliable per-player season minutes have been sourced, so this board tracks availability, starts, substitution times and return timelines instead, and will fill with minutes as the season accumulates them. One figure is now sourced: The Times puts Rio Ngumoha on 1,067 minutes in all competitions this season (via Dave.sport, 24 December). Nothing in this object is estimated.",
   "unavailable": [
     {
       "name": "Bradley Barcola",
-      "issue": "Injury in the second half at Villa Park, nature not stated (Sky Sports)",
-      "expected": "Replaced by Chiesa on sixty-nine; Sky Sports says he went off injured and DaveOCKOP that he was stretchered off; no club diagnosis, so a doubt for Coventry (Sky Sports; DaveOCKOP; Liverpool FC)",
-      "note": "Had missed Hull with illness or a niggle before starting on the right at Villa Park (Liverpool FC).",
-      "source": "Sky Sports / DaveOCKOP / Liverpool FC"
+      "issue": "Right leg, after landing awkwardly in the second half at Villa Park (RotoWire, citing Liverpool.com)",
+      "expected": "Could not walk unaided and was helped to the tunnel on sixty-nine; no timeline (RotoWire). 75 per cent on official FPL data and out of Premier League News Now's Coventry eleven (Premier League News Now)",
+      "note": "Had only just returned from the illness that kept him out at Hull (RotoWire).",
+      "source": "RotoWire / Liverpool.com / Premier League News Now"
     },
     {
       "name": "Victor Munoz",
       "issue": "Illness (DaveOCKOP; RotoWire)",
-      "expected": "Missed Villa Park; Iraola: 'he had a temperature just before travelling, so we decided that it didn't make sense' (DaveOCKOP). No word yet on Coventry",
+      "expected": "Missed Villa Park with a temperature (DaveOCKOP); 75 per cent on official FPL data, 'bench if fit' for Coventry (Premier League News Now)",
       "note": "Iraola: 'He travelled on his own in a car. He was here in the hotel' (DaveOCKOP).",
-      "source": "DaveOCKOP / RotoWire"
+      "source": "DaveOCKOP / RotoWire / Premier League News Now"
     },
     {
       "name": "Cody Gakpo",
-      "issue": "Illness (Squawka)",
-      "expected": "Not in the matchday squad at Villa Park after a 75 per cent FPL rating that morning (Liverpool FC; The False 9); a doubt for Coventry (Squawka)",
+      "issue": "Illness or unspecified problem (Squawka; Premier League News Now)",
+      "expected": "Missed Hull and Villa Park; 75 per cent on official FPL data, 'bench if fit' for Coventry (Premier League News Now)",
       "note": "Has now missed Hull and Villa; Iraola called his and Barcola's absences at Hull 'different circumstances' (Liverpool FC).",
-      "source": "Liverpool FC / The False 9 / Squawka"
+      "source": "Liverpool FC / Squawka / Premier League News Now"
     },
     {
       "name": "Virgil van Dijk",
       "issue": "Knee (Evening Standard via AOL)",
-      "expected": "Not in the matchday squad at Villa Park despite moving to 50 per cent on official FPL data overnight (Liverpool FC; The False 9); a doubt for Coventry on Squawka's list (Squawka)",
+      "expected": "50 per cent on official FPL data and 'not risked' in Premier League News Now's Coventry preview; no league game since 5 December (Premier League News Now)",
       "note": "Iraola: 'Now we want to give him more time until he feels safe and the knee doesn't react at all' (Liverpool FC via Dave.sport). Out of contract next summer (Sky Sports via DaveOCKOP).",
-      "source": "Liverpool FC / The False 9 / Squawka / Liverpool FC via Dave.sport / Sky Sports via DaveOCKOP"
+      "source": "Premier League News Now / Liverpool FC via Dave.sport / Sky Sports via DaveOCKOP"
     },
     {
       "name": "Ryan Gravenberch",
-      "issue": "Heel (Sports Mole)",
-      "expected": "Not in the Villa Park squad (Liverpool FC); 0 per cent on official FPL data with no return date (The False 9), a doubt on Squawka's Coventry list (Squawka)",
+      "issue": "Heel or foot (Sports Mole; Premier League News Now)",
+      "expected": "No return date on official FPL data; out for Coventry (Premier League News Now)",
       "note": "Back in boots last week, 'a very good step forward' (Liverpool FC). Last played on 28 October (Sports Mole).",
-      "source": "Liverpool FC / The False 9 / Squawka / Sports Mole"
+      "source": "Liverpool FC / Premier League News Now / Sports Mole"
     },
     {
       "name": "Wataru Endo",
       "issue": "Calf, the soleus muscle (Sports Mole)",
-      "expected": "Absent at Villa Park and out for Coventry on Squawka's list (Squawka); Iraola has said he will train again in January (Sports Mole)",
+      "expected": "Official FPL data gives 30 January as his return, cited by Premier League News Now; out for Coventry (Premier League News Now)",
       "note": "On the club's injury list with a soleus problem, expected back around early January (Liverpool FC via The False 9). Fabrizio Romano reports Liverpool have decided not to extend his contract, which ends this summer (CaughtOffside via TEAMtalk).",
-      "source": "Squawka / Sports Mole / The False 9 / CaughtOffside / Liverpool FC via The False 9"
+      "source": "Premier League News Now / Sports Mole / CaughtOffside"
     },
     {
       "name": "Conor Bradley",
       "issue": "Hamstring and muscle problems during his knee rehabilitation (Liverpool FC)",
-      "expected": "Out for Coventry on Squawka's list (Squawka); Sports Mole lists Crystal Palace at home, 16 January, as his possible return (Sports Mole)",
+      "expected": "No return date on official FPL data and out for Coventry (Premier League News Now); Sports Mole has given Crystal Palace at home, 16 January, as his possible return (Sports Mole)",
       "note": "'Nothing wrong, the knee is fine'; two or three weeks behind Leoni, and will follow the same process (Liverpool FC; BBC Sport via AOL).",
-      "source": "Squawka / Sports Mole / Liverpool FC / BBC Sport via AOL"
+      "source": "Premier League News Now / Sports Mole / Liverpool FC / BBC Sport via AOL"
     },
     {
       "name": "Hugo Ekitike",
       "issue": "Achilles (Sports Mole)",
-      "expected": "Out for Coventry on Squawka's list, no return date (Squawka; Sports Mole)",
+      "expected": "No return date on official FPL data; out for Coventry (Premier League News Now)",
       "note": "The aim had been the last two Champions League games; Iraola: 'it is going to be difficult' (BBC Sport via AOL).",
-      "source": "Squawka / Sports Mole / Liverpool FC / BBC Sport via AOL"
+      "source": "Premier League News Now / Sports Mole / BBC Sport via AOL"
     }
   ],
   "returning": [
     {
       "name": "Milos Kerkez",
       "issue": "Suspension served (five Premier League bookings)",
-      "status": "Sat out Villa Park, where Tsimikas started (Liverpool FC); free for Coventry, the return Sports Mole had listed (Sports Mole)",
+      "status": "Available again after serving his ban at Villa Park, and back in Premier League News Now's Coventry eleven (Liverpool FC; Premier League News Now)",
       "note": "The fifth booking came at Hull, for simulation (SI).",
-      "source": "Liverpool FC / Sports Mole / SI"
+      "source": "Liverpool FC / Premier League News Now / SI"
     },
     {
       "name": "Giovanni Leoni",
@@ -2470,22 +2479,22 @@ export const SQUAD_LOAD = {
     {
       "position": "Wide forward",
       "level": "critical",
-      "detail": "Critical. Barcola went off on sixty-nine at Villa Park and is reported injured (Sky Sports; DaveOCKOP), Gakpo and Munoz missed the game ill (Liverpool FC; DaveOCKOP); Ngumoha, Chiesa and Koumas are the fit options, and the window opens on Friday."
+      "detail": "Critical. Barcola could not walk unaided after hurting his right leg at Villa Park (RotoWire, citing Liverpool.com); he, Gakpo and Munoz are 75 per cent on official FPL data (Premier League News Now). Ngumoha, Chiesa and Koumas are the certain options, and the window opens on Friday."
     },
     {
       "position": "Centre-back",
       "level": "high",
-      "detail": "High. Van Dijk was not in the Villa squad (Liverpool FC); Araujo and Jacquet started, Gomez came on and Leoni has now played his first league minutes (Liverpool FC), so there are four fit senior options again, none of them the captain."
+      "detail": "High. Van Dijk is 50 per cent on FPL data and 'not risked' (Premier League News Now); Araujo's stoppage-time exit at Villa Park was called an injury on ESPN's commentary but carries no FPL flag (Premier League News Now). Jacquet, Gomez and Leoni are the other fit options."
     },
     {
       "position": "Right-back",
       "level": "high",
-      "detail": "High. Frimpong, the only fit specialist, was replaced at half-time at Villa Park (Liverpool FC); BILD says Dortmund are weighing a loan for him (Bild via YSscores), and Bradley's target is 16 January (Sports Mole)."
+      "detail": "High. Frimpong, the only fit specialist, was taken off at half-time at Villa Park (Liverpool FC), and Premier League News Now's Coventry eleven plays Szoboszlai there instead (Premier League News Now); Bradley has no return date on FPL data."
     },
     {
       "position": "Central midfield",
       "level": "high",
-      "detail": "High. Gravenberch and Endo are out (Squawka), leaving Mac Allister, Nyoni and Szoboszlai, who all started and finished at Villa Park (Liverpool FC)."
+      "detail": "High. Gravenberch has no return date and Endo's is 30 January on FPL data (Premier League News Now), leaving Mac Allister, Nyoni and Szoboszlai, and Szoboszlai may be needed at right-back."
     },
     {
       "position": "Left-back",
@@ -2698,23 +2707,26 @@ export const SQUAD_LOAD = {
     "Sports Mole (Villa injury list, 28 Dec)",
     "Liverpool FC (Villa match report, 30 Dec)",
     "Sky Sports (Villa report, 30 Dec)",
-    "Squawka (Coventry preview, 30 Dec)"
+    "Squawka (Coventry preview, 30 Dec)",
+    "RotoWire (Barcola, 30 Dec)",
+    "Premier League News Now (Coventry predicted lineup, 31 Dec)",
+    "Liverpool FC (Iraola press conference, 30 Dec)"
   ]
 };
 export const SEASON_PROJECTION = {
-  "generatedAt": "2026-12-30T23:30:00Z",
+  "generatedAt": "2026-12-31T09:45:00Z",
   "played": 18,
   "points": 33,
   "pointsPerGame": 1.83,
   "projectedPoints": 70,
   "projectedFinish": "Seventy points at the current pace, two above Champions League par; fourth after eighteen games, three clear of fifth-placed Leeds",
-  "headline": "Thirty-three points from eighteen, 1.83 a game and a projection of seventy, two above this page's Champions League par, after the win at Villa Park (ESPN). Twelve hours earlier the pace was 1.76 and the projection sixty-seven, a point under it; one result moved the line by three points. Eighteen games is still under half a season, and the arithmetic here is not a forecast.",
+  "headline": "The year ends on thirty-three points from eighteen games, 1.83 a game and a projection of seventy, two above this page's Champions League par (ESPN). Nothing in the table moved overnight. Eighteen games is still under half a season, and the line here is arithmetic, not a forecast.",
   "thresholds": [
     {
       "label": "Champions League (top 4)",
       "points": 68,
       "gap": 0,
-      "note": "Historical par for the last Champions League place. At 1.83 a game Liverpool finish two above it, and they hold fourth tonight, three points clear of Leeds (ESPN)."
+      "note": "Historical par for the last Champions League place. At 1.83 a game Liverpool finish two above it; they are fourth, three points clear of Leeds, who play Everton on New Year's Day (ESPN; Premier League News Now)."
     },
     {
       "label": "Europa League (5th)",
@@ -2770,7 +2782,7 @@ export const SEASON_PROJECTION = {
       "difficulty": "medium"
     }
   ],
-  "runInVerdict": "Coventry at home on Saturday and Sunderland away next Tuesday, both sides in the bottom five, then Crystal Palace, nineteenth, and Manchester United, fifteenth (ESPN). Six points from the first two would make it thirty-nine from twenty, a pace near seventy-four; two would make it thirty-five, near sixty-seven, back under the Champions League par. Kerkez returns for Coventry, Barcola's fitness is unknown (Sports Mole; Sky Sports). The list shows four fixtures; the fifth and sixth league dates were not confirmed in this run's sources.",
+  "runInVerdict": "Coventry at home on Saturday and Sunderland away next Tuesday are both against bottom-five sides, then Crystal Palace, nineteenth, and Manchester United, fifteenth (ESPN). Six points from the first two would make it thirty-nine from twenty, a pace near seventy-four; two would make it thirty-five, near sixty-seven and back under the Champions League par. Coventry arrive without the suspended Onyeka, Liverpool possibly without Barcola, Gakpo and Munoz (RotoWire; Premier League News Now). The list shows four fixtures; the fifth and sixth league dates were not confirmed in this run's sources.",
   "sources": [
     "ESPN",
     "SI",
@@ -2832,6 +2844,8 @@ export const SEASON_PROJECTION = {
     "Flashscore",
     "Aston Villa News",
     "Opta Analyst (Villa preview, 28 Dec)",
-    "Squawka (Coventry preview, 30 Dec)"
+    "Squawka (Coventry preview, 30 Dec)",
+    "RotoWire",
+    "Premier League News Now"
   ]
 };
