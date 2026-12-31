@@ -279,7 +279,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 30, name: "Bradley Barcola", number: 29, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 9, goals: 4, assists: 2, cleanSheets: null, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 6.0, status: "doubtful", injuryNote: "Thu Dec 31, evening - Cramp, not calf damage, according to L'Equipe via CaughtOffside: not expected to be out for long, though he could be rested for Coventry. No club diagnosis yet, so he stays a doubt (CaughtOffside; Eurosport).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/330px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg",
+    id: 30, name: "Bradley Barcola", number: 29, position: "FWD", nationality: "🇫🇷 France", age: 24, appearances: 9, goals: 4, assists: 2, cleanSheets: null, xG: 0, tacklesPer90: 0, passCompletion: 0, progressiveCarries: 0, form: 6.0, status: "doubtful", recentPlayedDates: ["2026-12-30"], injuryNote: "Thu Dec 31, evening - Cramp, not calf damage, according to L'Equipe via CaughtOffside: not expected to be out for long, though he could be rested for Coventry. No club diagnosis yet, so he stays a doubt (CaughtOffside; Eurosport).", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg/330px-Bradley_Barcola_France_v_Spain_7.24.26-112_%28cropped%29.jpg",
     physical: { height: 182, weight: 72, pace: 91, acceleration: 92, sprintSpeed: 90 },
     career: [
       { years: "2010-2020", club: "Lyon Academy", fee: null, type: "youth" },
@@ -1498,17 +1498,17 @@ export const DISPATCHES = [
   {
     "n": "04",
     "headline": "Lampard Rebuilds the Pivot.",
-    "byline": "RotoWire",
+    "byline": "Squawka",
     "dateline": "Coventry · 31 December",
     "category": "Football News",
-    "body": "Coventry's preparation for Anfield begins with a gap at the base of midfield. Frank Onyeka's second yellow against Brentford on Wednesday carries a one-match ban, and RotoWire names Victor Torp and Gustavo Hamer as the obvious replacements (RotoWire). Coventry have lost three of their last four, all three at home, with a point at Bournemouth the exception, and sit seventeenth, three points above the bottom three (Squawka; ESPN). Squawka's model still gives his side fourteen per cent at Anfield (Squawka). For a team that has conceded forty, that is a generous number."
+    "body": "Lampard goes into New Year's Day with a gap at the base of midfield. Frank Onyeka's second yellow against Brentford on Wednesday carries a one-match ban, and RotoWire names Victor Torp and Gustavo Hamer as the obvious replacements (RotoWire). Coventry have lost three of their last four, all three at home, with a point at Bournemouth the exception, and sit seventeenth, three points above the bottom three (Squawka; ESPN). Squawka's model still gives his side fourteen per cent at Anfield (Squawka). For a team that has conceded forty league goals, by Premier League News Now's count, that is a generous number (Premier League News Now)."
   },
   {
     "n": "05",
     "headline": "Two Managers and a Derby.",
     "byline": "This Is Anfield",
     "dateline": "Liverpool · 31 December",
-    "category": "Farewells",
+    "category": "Football News",
     "body": "This Is Anfield closed the year with a photo essay whose headline does the work of a season review: two managers, derby delight, false dawns and fresh starts (This Is Anfield). It is a fair summary of 2026. Arne Slot was sacked at the end of May, and Andoni Iraola, formerly of Bournemouth, replaced him (beIN Sports; Sky Sports). The year Liverpool leave behind ends with them fourth on thirty-three after winning 5-2 at Villa Park (ESPN). The window reopens at midnight, and so does the argument about what the second half of this season should look like."
   }
 ];
@@ -1549,7 +1549,7 @@ export const NEWS_DIGEST = {
     {
       "title": "Gakpo And Munoz Still Doubts (Dave.sport, this week)",
       "category": "injuries",
-      "detail": "Noted on Thursday: Dave.sport framed Barcola as one more concern on Iraola's list while Van Dijk stays absent; Gakpo and Munoz are 75 per cent on FPL data (Dave.sport; Premier League News Now)."
+      "detail": "Noted this week: Dave.sport framed Barcola as one more concern on Iraola's list while Van Dijk stays absent; Gakpo and Munoz are 75 per cent on FPL data (Dave.sport; Premier League News Now)."
     },
     {
       "title": "Iraola's Worrying Issue After The 5-2 (SportsJOE, yesterday)",
@@ -2188,7 +2188,7 @@ export const FORM_TRENDS = {
     "note": "Premier League only, eighteen games played; expected-goals totals cover all eighteen. xG for is 3.39 (Villa, Squawka's post-match analysis) plus 2.63 (Hull, SI's post-match table) plus 1.67 (Tottenham, SI's FotMob figures) plus 2.35 (Leeds, Opta Analyst) plus 0.65 (Chelsea, beIN Sports) plus 2.79 (Sunderland, The False 9) plus 1.49 (Everton, ESPN) plus 4.38 (United, Opta Analyst) plus 2.73 (Newcastle) plus 1.61 (Forest) plus 0.53 (Ipswich) plus 1.13 (Fulham) plus 1.57 (Bournemouth) plus 0.86 (City) plus 1.51 (Brentford) plus 0.87 (Brighton) plus 1.15 (Arsenal) plus 2.65 (Palace); xG against is 2.24 plus 1.32 plus 1.47 plus 1.10 plus 2.73 plus 0.76 plus 0.71 plus 0.64 plus 1.43 plus 2.30 plus 0.72 plus 0.71 plus 0.76 plus 1.30 plus 0.85 plus 1.35 plus 0.96 plus 2.39. The Everton figures are ESPN's team-stats page, the Palace figures are The Transfer Hub's (2.39 being its 1.60 non-penalty figure plus its 0.79 for the penalty), the Brentford and Brighton figures are FotMob's, reported by SI, the City card's 1.30 is Sofascore's and the Arsenal card is LiveScore's; Opta's own figures replace them when published. Provenance caveat from 21 September stands: Opta's published season expected-goals-against figure through five games was 6.12 rather than the 5.92 those per-match cards summed to. Champions League and Carabao Cup cards are shown but not aggregated. First-half splits exist only for Villa (Squawka), Forest, City and Tottenham (NBC Sports, half-time) among the league cards (and for the Tottenham Carabao Cup card) and are not aggregated."
   },
   "optaFacts": [
-    "Villa built 1.87 expected goals before half-time and only 0.37 after it (Squawka).",
+    "Chiesa scored on seventy-one minutes, two after coming on for Barcola (Sky Sports; Liverpool FC).",
     "Liverpool's 3.39 expected goals at Villa Park is their second-highest league figure of the season on this page's cards, behind 4.38 against Manchester United (Squawka; Opta Analyst).",
     "Liverpool scored at least twice in each of their previous nine Premier League visits to Villa Park (Opta Analyst); Wednesday's five made it ten."
   ],
@@ -2422,7 +2422,7 @@ export const SQUAD_LOAD = {
       "name": "Wataru Endo",
       "issue": "Calf, the soleus muscle (Sports Mole)",
       "expected": "Official FPL data gives 30 January as his return, cited by Premier League News Now; out for Coventry (Premier League News Now)",
-      "note": "On the club's injury list with a soleus problem, expected back around early January (Liverpool FC via The False 9). Fabrizio Romano reports Liverpool have decided not to extend his contract, which ends this summer (CaughtOffside via TEAMtalk).",
+      "note": "On the club's injury list with a soleus problem, expected back around early January (Liverpool FC via The False 9). Fabrizio Romano reports Liverpool have decided not to extend his contract, which ends next summer (CaughtOffside via TEAMtalk).",
       "source": "Premier League News Now / Sports Mole / CaughtOffside"
     },
     {

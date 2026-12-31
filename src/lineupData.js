@@ -410,7 +410,7 @@ export const PLAYER_EVIDENCE = {
   15:  "RB in the Coventry preview",
   17:  "Soleus · FPL return 30 Jan",
   18:  "Number ten · rated 9 at Villa",
-  20:  "Opened scoring at Villa · DM",
+  20:  "Began the comeback at Villa · DM",
   22:  "75% on FPL · bench at best",
   23:  "Only fit senior nine",
   24:  "Achilles · no return date",
