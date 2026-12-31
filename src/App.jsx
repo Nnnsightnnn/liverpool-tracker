@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          New Year's Eve, and Villa Park's five goals have sent one bill: Barcola, hurt on sixty-nine, could not walk to the
-          tunnel on his own, and no timeline has followed. Liverpool are fourth on thirty-three, Leeds play on Friday, and
-          Coventry, a midfielder short after Onyeka's red card, come to Anfield on Saturday at three.
+          The last evening of the year softens the bill from Villa Park: L'Équipe reports that Barcola's exit was severe cramp,
+          not damage to the calf, and that he should not be out for long, though he may be rested on Saturday. Liverpool are
+          fourth on thirty-three, and Coventry come to Anfield on Saturday at three.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Thursday</span>{" "}
-              brings the bill for Wednesday. The 5-2 at Villa Park put Liverpool back in fourth and ended Villa's thirteen-game unbeaten
-              league run, but Bradley Barcola left it on sixty-nine minutes having landed awkwardly on his right leg, unable to reach the
-              tunnel unaided, and the club has offered no timeline. Gakpo and Munoz are doubts as well, so the three wide forwards
-              Iraola would pick first are all in question for Coventry. The manager, for his part, spent his press conference on the
-              twenty-six minutes in which his side lost composure rather than the hour in which it scored five. Coventry arrive
-              without Onyeka, sent off against Brentford. The window opens tomorrow. It was a good night, and this is the long
-              morning after it.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
+              the picture of Bradley Barcola being helped from Villa Park has a kinder caption. L'Équipe, as relayed by CaughtOffside,
+              reports severe cramp with no damage to his calf and says he is not expected to be out for long; Eurosport and Tribuna
+              carried reassuring headlines of their own. No diagnosis has come from the club, and Barcola may still be rested
+              for Coventry, which leaves Ngumoha, Chiesa and Koumas as the wide players Iraola can count on while Gakpo and Munoz
+              recover. Coventry arrive on Saturday without Onyeka. The window opens at midnight, and the year closes with Liverpool
+              fourth. What read in the morning as a lasting injury reads by evening as a spasm.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: a winger who could not walk off; a manager on the minutes he
-              regretted; a substitution drawn up for the far post; a Coventry midfielder banned; and a window that opens tomorrow. Liverpool v Coventry
+              five dispatches from the writers who never clock off: a winger's scare downgraded to cramp; a wide department counted
+              again; a captain still waiting; a Coventry side rebuilding its midfield; and a year looked back on. Liverpool v Coventry
               in the Premier League kicks off at 3pm on Saturday 2 January, at Anfield.
             </p>
           </div>
@@ -3830,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        The morning after five goals.
+        Cramp, not a calf.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
