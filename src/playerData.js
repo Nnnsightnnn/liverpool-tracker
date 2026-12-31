@@ -1474,7 +1474,7 @@ export const DISPATCHES = [
     "n": "01",
     "headline": "The Walk He Could Not Make.",
     "byline": "Liverpool.com",
-    "dateline": "Birmingham · 30 December",
+    "dateline": "Liverpool · 31 December",
     "category": "Injuries",
     "body": "The image the morning carries out of Villa Park is not a goal. It is Bradley Barcola on sixty-nine minutes, landing awkwardly on his right leg and leaving with the medical staff holding him up, unable to reach the tunnel on his own (RotoWire, citing Liverpool.com). By Thursday breakfast there was still no timeline from the club. Official FPL data had him at 75 per cent, a number that measures doubt rather than damage, and Premier League News Now had already written him out of Saturday's eleven (Premier League News Now)."
   },
@@ -1760,7 +1760,7 @@ export const FORM_TRENDS = {
       "label": "A winger short again",
       "severity": "high",
       "source": "RotoWire / Premier League News Now",
-      "detail": "Barcola, the starter on the right, landed awkwardly on his right leg and could not walk unaided on sixty-nine (RotoWire, citing Liverpool.com); Gakpo and Munoz are 75 per cent on official FPL data (Premier League News Now)."
+      "detail": "Barcola, a starting wide forward at Villa Park, landed awkwardly on his right leg and could not walk unaided on sixty-nine (RotoWire, citing Liverpool.com); Gakpo and Munoz are 75 per cent on official FPL data (Premier League News Now)."
     }
   ],
   "matches": [

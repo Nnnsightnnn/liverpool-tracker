@@ -796,5 +796,5 @@ export const ALTERNATIVES = {
 export const PREDICTION_NOTE = {
   level: "Medium",
   generated_at: "2026-12-31T09:45:00Z",
-  reason: "Thu Dec 31, morning. Coventry at Anfield, 3pm GMT on Saturday 2 January (Premier League). The default 4-2-3-1 now follows Premier League News Now's eleven (31 Dec): Szoboszlai at right-back, Frimpong on the right of the three, Wirtz at ten and Ngumoha wide, with Kerkez back for Tsimikas. Nine of the eleven started at Villa Park (Liverpool FC), but four of them change position. Barcola could not walk unaided after hurting his right leg (RotoWire, citing Liverpool.com); Gakpo and Munoz are 75 per cent and Van Dijk 50 on FPL data, all held out. Overall Medium.",
+  reason: "Thu Dec 31, morning. Coventry at Anfield, 3pm GMT on Saturday 2 January (Premier League). The default 4-2-3-1 now follows Premier League News Now's eleven (31 Dec): Szoboszlai at right-back, Frimpong on the right of the three, Wirtz at ten and Ngumoha wide, with Kerkez back for Tsimikas. Nine of the eleven started at Villa Park (Liverpool FC), and Szoboszlai and Frimpong change position. Barcola could not walk unaided after hurting his right leg (RotoWire, citing Liverpool.com); Gakpo and Munoz are 75 per cent and Van Dijk 50 on FPL data, all held out. Overall Medium.",
 };

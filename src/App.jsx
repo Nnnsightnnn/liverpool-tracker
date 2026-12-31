@@ -606,8 +606,8 @@ function CoverView({ onJump }) {
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
               <span style={{ fontStyle: "italic", color: T.red }}>Thursday</span>{" "}
-              brings the bill for Wednesday. The 5-2 at Villa Park put Liverpool back in fourth and ended a thirteen-game unbeaten
-              run, but Bradley Barcola left it on sixty-nine minutes having landed awkwardly on his right leg, unable to reach the
+              brings the bill for Wednesday. The 5-2 at Villa Park put Liverpool back in fourth and ended Villa's thirteen-game unbeaten
+              league run, but Bradley Barcola left it on sixty-nine minutes having landed awkwardly on his right leg, unable to reach the
               tunnel unaided, and the club has offered no timeline. Gakpo and Munoz are doubts as well, so the three wide forwards
               Iraola would pick first are all in question for Coventry. The manager, for his part, spent his press conference on the
               twenty-six minutes in which his side lost composure rather than the hour in which it scored five. Coventry arrive
