@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          New Year's Day opens the window and starts a clock on the captain: Van Dijk, filmed running with a ball at the
-          training ground, and Alisson are free from today to talk to clubs abroad, both contracts ending in June. Liverpool are
-          fourth on thirty-three, and Coventry, seventeenth, come to Anfield tomorrow at three.
+          Iraola spent New Year's Day lowering one hope and raising four: Van Dijk, he said, is 'very difficult' for Coventry,
+          while Barcola's exit at Villa Park was only cramp and Gakpo has a chance. Leeds won to move above Liverpool, who are
+          fifth on goal difference with a game in hand, and that game is at Anfield tomorrow at three.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,22 +605,21 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Friday</span>{" "}
-              brings the new year and, with it, two kinds of deadline. On Instagram, Virgil van Dijk was running with a ball at
-              the AXA Training Centre, a picture rather than a bulletin, since the club has said nothing new about the knee. On
-              paper, he and Alisson became free this morning to agree moves abroad, because both contracts end in June. Neither
-              has said he wants to go, and Alisson said in November that he wanted to stay. Tomorrow's eleven is settled in the
-              previews, Szoboszlai at right-back and Ngumoha wide, because Barcola, Gakpo and Munoz are still doubts. Coventry
-              arrive seventeenth and without Onyeka. The window gives Liverpool a month to find a midfielder, and the calendar
-              six to keep a captain.
+              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
+              the captain's pictures have a caption. Virgil van Dijk was filmed running at the training ground this morning; by the
+              afternoon Andoni Iraola had explained that he 'hasn't trained with us properly' and that playing Coventry, two and a
+              half days away, is 'very difficult'. The rest of the team news ran the other way. Barcola's limp at Villa Park was
+              cramp in the calves, Gakpo 'has a chance', and Kerkez and Munoz are shaking off temperatures. Leeds, meanwhile, beat
+              Everton and stepped over Liverpool into fourth. None of that is permanent: the game in hand is tomorrow, at home, against
+              the seventeenth-placed side. A week of caution, and three o'clock to test it.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: a captain running again; two contracts in their final six
-              months; an eleven the previews agree on; a Monaco midfielder priced in euros; and a defender who came home. Liverpool v Coventry
+              five dispatches from the writers who never clock off: two and a half days for a captain; a manager who wants to end
+              January stronger; a cramp and two temperatures; Leeds over the line; and a lovely kid, slowly. Liverpool v Coventry
               in the Premier League kicks off at 3pm on Saturday 2 January, at Anfield.
             </p>
           </div>
@@ -3830,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Six months left on the captain's clock.
+        Two and a half days, and not enough.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",

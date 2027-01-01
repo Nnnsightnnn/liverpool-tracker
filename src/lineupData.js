@@ -395,34 +395,35 @@ export const FORMATIONS = {
 // Fri Jan 1 (morning): all 27 refreshed for KopTalk's window-day briefing (Van Dijk running, contracts), Sports Mole's Coventry eleven and The False 9's FPL figures.
 // Thu Dec 31 (evening): all 27 refreshed for L'Equipe's Barcola report, severe cramp and no calf damage (CaughtOffside); no personnel change.
 // Wed Dec 30 (evening): all 27 refreshed for Aston Villa 2-5 Liverpool (Liverpool FC; Sky Sports; 101 Great Goals) and the Barcola and Munoz reports (Sky Sports; DaveOCKOP).
+// Fri Jan 1 (evening): all 27 refreshed for Iraola's New Year's Day press conference (Liverpool FC; Sports Mole): Van Dijk 'very difficult', Barcola cramp, Gakpo 'a chance', Kerkez and Munoz ill.
 export const PLAYER_EVIDENCE = {
-  1:   "GK · free to talk abroad",
-  2:   "Cup keeper · Forest 9 Jan",
-  3:   "Knee · running, 50% on FPL",
-  5:   "CB cover · talks stalled",
-  7:   "Reinstated at LB",
-  8:   "Knee · no FPL return date",
-  9:   "Wide right · plans to stay",
-  10:  "Back after ACL · fourth CB",
-  11:  "RCB · beside Araujo again",
-  12:  "Levante loan",
-  13:  "Pivot · scored at Villa",
-  14:  "Heel · no return date",
-  15:  "RB · two assists at Villa",
-  17:  "Muscular · back 30 Jan",
-  18:  "POTM shortlist · number ten",
-  20:  "Pivot · kept by Sports Mole",
-  22:  "75% on FPL · wide doubt",
-  23:  "Only fit nine · goalless in 8",
-  24:  "Achilles · no return date",
-  25:  "Wide left · Bayern rebuffed",
-  26:  "Exit expected · wide cover",
+  1:   "GK · no word on contract",
+  2:   "Cup keeper · Forest on 9 Jan",
+  3:   "Knee · 'very difficult' for Sat",
+  5:   "First CB off the bench",
+  7:   "LB · had a temperature",
+  8:   "Knee · Palace 16 Jan target",
+  9:   "Wide right · cover for three",
+  10:  "'Slowly, slowly' · fourth CB",
+  11:  "RCB · partner for Araujo",
+  12:  "Levante loan · away",
+  13:  "Pivot · scored in last two",
+  14:  "Heel · not named by Iraola",
+  15:  "RB · no fitness worry",
+  17:  "Calf · still out, 30 Jan",
+  18:  "Ten · POTM vote open",
+  20:  "Pivot · three goals this term",
+  22:  "'Has a chance' · doubt",
+  23:  "Lone fit nine · 8 without goal",
+  24:  "Achilles · still out",
+  25:  "Wide left · if doubts persist",
+  26:  "'Wants to play' · missed a session",
   27:  "Third keeper",
-  28:  "Illness · 75% on FPL",
-  29:  "LCB · option about €55m",
-  30:  "To be assessed · 75% on FPL",
-  31:  "First PL goal at Villa",
-  32:  "Bench · Schira: free to go",
+  28:  "Temperature · hoped for",
+  29:  "LCB · leads the back line",
+  30:  "Cramp, not injury · doubt",
+  31:  "Bench · first PL goal at Villa",
+  32:  "Bench · exit his decision",
 }
 // Sat 26 Dec (evening): currently pointed at Aston Villa away, Wednesday 30 December, 8.15pm, after Hull 1-1 Liverpool; the historical notes below are kept for the record.
 // Default formation when entering the view: the 4-2-3-1 Iraola has used in every league game,
@@ -743,10 +744,11 @@ export const DEFAULT_FORMATION = "4-2-3-1";
 //   RB Low (now Szoboszlai, previews split); LAM Medium (Ngumoha); CAM Medium (Wirtz); RAM Low (Frimpong out of position).
 // Fri Jan 1 (morning): RB Low to Medium (Sports Mole's eleven joins Premier League News Now's in playing Szoboszlai there); no personnel change.
 // Thu Dec 31 (evening): no level change; Barcola's injury reported as cramp (CaughtOffside, citing L'Equipe) but he may be rested, so RAM stays Low.
+// Fri Jan 1 (evening): LB High to Medium (Kerkez ill in Villa week, Sports Mole); LCB Medium to High (Van Dijk 'very difficult', Liverpool FC); no personnel change.
 export const SLOT_CONFIDENCE = {
   GK: "High",
-  LB: "High",
-  LCB: "Medium",
+  LB: "Medium",
+  LCB: "High",
   RCB: "High",
   RB: "Medium",
   LDM: "High",
@@ -763,17 +765,17 @@ export const SLOT_CONFIDENCE = {
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
 // fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, was the target then; since Sat 26 Dec (evening) it is Aston Villa away, Wednesday 30 December, 8.15pm.
 export const SLOT_RATIONALE = {
-  GK: "Fri Jan 1, morning - Alisson, first choice in Sports Mole's eleven on the day he became free to talk to clubs abroad (Sports Mole; KopTalk). High.",
-  LB: "Fri Jan 1, morning - Kerkez, reinstated after his ban in place of Tsimikas (Sports Mole). High.",
-  LCB: "Fri Jan 1, morning - Araujo, Sports Mole's choice beside Jacquet; Gomez is next if he is sore after Villa Park (Sports Mole). Medium.",
-  RCB: "Fri Jan 1, morning - Jacquet, unchanged in the second preview running (Sports Mole; Premier League News Now). High.",
-  RB: "Fri Jan 1, morning - Szoboszlai, who made two goals there at Villa Park and 'may continue in an auxiliary role'; now the pick of two previews (Sports Mole; Premier League News Now). Medium.",
-  LDM: "Fri Jan 1, morning - Mac Allister, one half of the double pivot in Sports Mole's eleven (Sports Mole). High.",
-  RDM: "Fri Jan 1, morning - Nyoni, kept beside Mac Allister after his Villa Park goal (Sports Mole). High.",
-  LAM: "Fri Jan 1, morning - Ngumoha, who 'could join Frimpong in starting out wide' with Barcola, Gakpo and Munoz all doubts (Sports Mole). Medium.",
-  CAM: "Fri Jan 1, morning - Wirtz, on the Player of the Matchweek shortlist after a goal and two assists at Villa Park (The False 9; Sports Mole). Medium.",
-  RAM: "Fri Jan 1, morning - Frimpong, out of position on the right in both previews; Barcola, 'to be assessed', is the likeliest change (Sports Mole; KopTalk). Low.",
-  ST: "Fri Jan 1, morning - Isak, the only fit senior nine, though without a goal in eight games (Sports Mole). High.",
+  GK: "Fri Jan 1, evening - Alisson, untouched by Iraola's New Year's Day team news (Liverpool FC; Sports Mole). High.",
+  LB: "Fri Jan 1, evening - Kerkez, back from his ban, though Iraola says he was at home with a temperature in Villa week and is one of four he is hoping to have (Sports Mole). Medium.",
+  LCB: "Fri Jan 1, evening - Araujo, now clearer than this morning: Iraola calls it 'very difficult' that Van Dijk plays (Liverpool FC). High.",
+  RCB: "Fri Jan 1, evening - Jacquet, the other half of the pairing used since Van Dijk's knee went (Sports Mole). High.",
+  RB: "Fri Jan 1, evening - Szoboszlai, the right-back in both previews read, with Frimpong needed further forward while the wide doubts last (Sports Mole; Premier League News Now). Medium.",
+  LDM: "Fri Jan 1, evening - Mac Allister, scorer at Hull and at Villa Park (Liverpool FC). High.",
+  RDM: "Fri Jan 1, evening - Nyoni, with Gravenberch not named in Iraola's reply and Endo still out (Sports Mole). High.",
+  LAM: "Fri Jan 1, evening - Ngumoha, unless Gakpo's 'chance' becomes a start (Liverpool FC; Sports Mole). Medium.",
+  CAM: "Fri Jan 1, evening - Wirtz, a goal and two assists at Villa Park (The False 9). Medium.",
+  RAM: "Fri Jan 1, evening - Frimpong, out of position; Barcola's problem was cramp, Iraola says, so he is the likeliest change (Liverpool FC; Sports Mole). Low.",
+  ST: "Fri Jan 1, evening - Isak; Munoz, the other option, 'was still with a temperature' at Villa Park (Liverpool FC). High.",
 }
 
 // ─── Alternatives per slot ──────────────────────────────────────────────────
@@ -788,9 +790,9 @@ export const ALTERNATIVES = {
   RB:  [{ playerId: 9, reason: "Frimpong · if Szoboszlai is rested" }],
   LDM: [{ playerId: 15, reason: "Szoboszlai · if not at right-back" }],
   RDM: [{ playerId: 15, reason: "Szoboszlai · if not at right-back" }],
-  LAM: [{ playerId: 26, reason: "Chiesa · first-touch goal at Villa" }, { playerId: 22, reason: "Gakpo · doubt, 75% on FPL" }],
+  LAM: [{ playerId: 22, reason: "Gakpo · 'has a chance'" }, { playerId: 26, reason: "Chiesa · missed a session" }],
   CAM: [{ playerId: 15, reason: "Szoboszlai · if Frimpong plays RB" }],
-  RAM: [{ playerId: 30, reason: "Barcola · to be assessed" }, { playerId: 26, reason: "Chiesa · far-post runner" }],
+  RAM: [{ playerId: 30, reason: "Barcola · cramp, says Iraola" }, { playerId: 26, reason: "Chiesa · far-post runner" }],
   ST:  [{ playerId: 31, reason: "Koumas · first PL goal at Villa" }, { playerId: 28, reason: "Munoz · if over the illness" }],
 };
 
@@ -799,6 +801,6 @@ export const ALTERNATIVES = {
 // metadata when generated by lineupPredictor.js.
 export const PREDICTION_NOTE = {
   level: "Medium",
-  generated_at: "2027-01-01T09:30:00Z",
-  reason: "Fri Jan 1, morning. Coventry at Anfield, 3pm GMT on Saturday 2 January (Premier League). No personnel change: Sports Mole's eleven, published overnight, matches this sheet and Premier League News Now's, with Szoboszlai at right-back, Frimpong and Ngumoha wide, Wirtz at ten and Kerkez back (Sports Mole). Nine of the eleven started at Villa Park (Liverpool FC). Barcola is 'to be assessed' and 75 per cent, Gakpo and Munoz 75 and Van Dijk 50 on FPL data, all held out (KopTalk; The False 9). Overall Medium.",
+  generated_at: "2027-01-01T23:30:00Z",
+  reason: "Fri Jan 1, evening. Coventry at Anfield, 3pm GMT on Saturday 2 January (Premier League). No personnel change after Iraola's New Year's Day team news: Van Dijk 'very difficult' to play, so Araujo and Jacquet stay; Barcola's exit at Villa Park was cramp, Gakpo 'has a chance', and Kerkez and Munoz have had temperatures (Liverpool FC; Sports Mole). The wide doubts are held out until the team sheet, which keeps Sports Mole's eleven, nine of whom started at Villa Park. Overall Medium.",
 };
