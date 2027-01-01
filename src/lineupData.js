@@ -304,7 +304,7 @@ export const FORMATIONS = {
       RWB: 9, // Frimpong
       LW: 25, // Ngumoha
       ST: 23, // Isak
-      RW: 26, // Chiesa (scored at Villa Park; Barcola reported injured)
+      RW: 26, // Chiesa (scored at Villa Park; Barcola doubtful, cramp)
     },
 
   },

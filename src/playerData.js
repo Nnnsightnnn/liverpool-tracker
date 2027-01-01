@@ -1465,7 +1465,7 @@ export const STANDINGS_COMMENTARY = {
     "Brighton": "Third on thirty-four; their plus twenty-five is still the division's best goal difference (ESPN).",
     "Liverpool": "Fourth on thirty-three; Coventry at Anfield tomorrow at 3pm, Sunderland away on Tuesday (ESPN; KopTalk).",
     "Leeds": "Fifth on thirty, three behind Liverpool and able to close the gap before Saturday (ESPN).",
-    "Aston Villa": "Eighth on twenty-eight; they have appealed Mings' red card from the 5-2, KopTalk reports (ESPN; KopTalk).",
+    "Aston Villa": "Eighth on twenty-eight; KopTalk reports an appeal against Mings' red card from the 5-2, not yet confirmed elsewhere (ESPN; KopTalk).",
     "Sunderland": "Sixteenth on seventeen; Liverpool visit on Tuesday at 8.15pm (ESPN; KopTalk).",
     "Coventry": "Seventeenth on sixteen after four defeats in five; at Anfield tomorrow without Onyeka (ESPN; Squawka; RotoWire).",
     "Nott'm Forest": "Thirteenth on nineteen in the league, and Liverpool's FA Cup third-round hosts on 9 January (ESPN; KopTalk).",
@@ -1552,7 +1552,7 @@ export const NEWS_DIGEST = {
     {
       "title": "Villa Appeal The Mings Red Card (KopTalk, today)",
       "category": "matches",
-      "detail": "Noted in Friday's briefing: Aston Villa have appealed the red card shown to Tyrone Mings in the 5-2, a dismissal that carries a three-match ban (KopTalk)."
+      "detail": "Noted in Friday's briefing: KopTalk reports that Aston Villa have appealed the red card shown to Tyrone Mings in the 5-2, which carries a three-match ban; this edition found no second outlet confirming the appeal (KopTalk)."
     },
     {
       "title": "Romano Still Sees Chiesa Leaving (KopTalk, today)",
@@ -2424,7 +2424,7 @@ export const SQUAD_LOAD = {
       "name": "Wataru Endo",
       "issue": "Calf, the soleus muscle (Sports Mole)",
       "expected": "Official FPL data gives 30 January; out for Coventry (The False 9)",
-      "note": "On the club's injury list with a soleus problem, expected back around early January (Liverpool FC via The False 9). Fabrizio Romano reports Liverpool have decided not to extend his contract, which ends next summer (CaughtOffside via TEAMtalk).",
+      "note": "On the club's injury list with a soleus problem; the FPL return date of 30 January is the later and current estimate (The False 9). Fabrizio Romano reports Liverpool have decided not to extend his contract, which ends next summer (CaughtOffside via TEAMtalk).",
       "source": "The False 9 / Sports Mole / CaughtOffside"
     },
     {
@@ -2453,7 +2453,7 @@ export const SQUAD_LOAD = {
     {
       "name": "Giovanni Leoni",
       "issue": "Knee, ACL recovery",
-      "status": "Made his Premier League debut on for Araujo in stoppage time at Villa Park, his first senior minutes since September 2025 (Liverpool FC)",
+      "status": "Made his Premier League debut, coming on for Araujo in stoppage time at Villa Park, his first senior minutes since September 2025 (Liverpool FC)",
       "note": "Wrote afterwards that recent months had been 'some of the hardest of my career' (The False 9); Romano reports he will not be loaned out in January (Dave.sport).",
       "source": "Liverpool FC / The False 9 / Dave.sport"
     }
