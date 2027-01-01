@@ -1480,11 +1480,11 @@ export const STANDINGS_COMMENTARY = {
 export const DISPATCHES = [
   {
     "n": "01",
-    "headline": "Two and a Half Days.",
+    "headline": "Not Pushing the Captain.",
     "byline": "Sports Mole",
     "dateline": "Liverpool · 1 January",
     "category": "Injuries",
-    "body": "Andoni Iraola's arithmetic was the story of New Year's Day. Asked about Virgil van Dijk, he counted the time to Coventry, 'basically two days and a half', and found it too short: the captain 'hasn't trained with us properly', and it is 'very difficult he plays' (Sports Mole; Liverpool FC). 'We are not pushing him at all,' he added. The morning's pictures of Van Dijk running had invited hope; the afternoon's press conference priced it. Araujo and Jacquet, the pairing since December, go again, and a knee that has cost him six games will probably cost him a seventh."
+    "body": "Andoni Iraola's arithmetic was the story of New Year's Day. Asked about Virgil van Dijk, he counted the days before Coventry, 'basically two days and a half' when he spoke, and found them too few: the captain 'hasn't trained with us properly', and it is 'very difficult he plays' (Sports Mole; Liverpool FC). 'We are not pushing him at all,' he added. The morning's pictures of Van Dijk running had invited hope; the afternoon's press conference priced it. Araujo and Jacquet, the pairing since December, go again, and a knee that has cost him six games will probably cost him a seventh."
   },
   {
     "n": "02",
@@ -1521,7 +1521,7 @@ export const DISPATCHES = [
 ];
 export const NEWS_DIGEST = {
   "generatedAt": "2027-01-01T23:30:00Z",
-  "summary": "Iraola's pre-Coventry team news, released on New Year's Day afternoon, all but ruled Virgil van Dijk out of tomorrow: 'Right now, he hasn't trained with us properly,' he said, and it is 'very difficult he plays' two and a half days on (Liverpool FC; Sports Mole). He is hopeful instead on four others: Barcola, whose Villa Park exit he put down to cramp in the calves, Gakpo, who 'has a chance', and Kerkez and Munoz, both of whom have had temperatures this week (Sports Mole; Liverpool FC). On the window he wants 'to finish the January market stronger than we started', and of Chiesa he said he 'wants to play, like every player' (Liverpool FC). Leeds' 3-1 win over Everton on New Year's Day moved them above Liverpool into fourth on goal difference, level on thirty-three with a game more played (ESPN; Goal via Yahoo Sports). Coventry, seventeenth, come to Anfield at 3pm tomorrow, and Squawka's model makes Liverpool 71 per cent favourites (Squawka).",
+  "summary": "Iraola's pre-Coventry team news, released on New Year's Day afternoon, all but ruled Virgil van Dijk out of tomorrow: 'Right now, he hasn't trained with us properly,' he said, and it is 'very difficult he plays' against Coventry (Liverpool FC; Sports Mole). He is hopeful instead on four others: Barcola, whose Villa Park exit he put down to cramp in the calves, Gakpo, who 'has a chance', and Kerkez and Munoz, both of whom have had temperatures this week (Sports Mole; Liverpool FC). On the window he wants 'to finish the January market stronger than we started', and of Chiesa he said he 'wants to play, like every player' (Liverpool FC). Leeds' 3-1 win over Everton on New Year's Day moved them above Liverpool into fourth on goal difference, level on thirty-three with a game more played (ESPN; Goal via Yahoo Sports). Coventry, seventeenth, come to Anfield at 3pm tomorrow, and Squawka's model makes Liverpool 71 per cent favourites (Squawka).",
   "keyTopics": [
     {
       "title": "Iraola: Van Dijk 'Very Difficult' For Coventry (Liverpool FC, today)",
@@ -1738,7 +1738,7 @@ export const FORM_TRENDS = {
   "generatedAt": "2027-01-01T23:30:00Z",
   "competition": "PL",
   "played": 18,
-  "headline": "Eighteen cards in, Liverpool's league numbers still say they have been wasteful in front of goal and fortunate at the back in roughly equal measure: twenty-nine scored from 33.96 expected, nineteen conceded from 23.74 (card totals). Fifth place, where New Year's Day left them, is a goal-difference verdict rather than a performance one; Leeds are plus fifteen, Liverpool plus ten (ESPN). The defensive half of that ledger has been kept for six games without Van Dijk, and Iraola's team news makes a seventh likely (Liverpool FC).",
+  "headline": "Eighteen cards in, Liverpool's league numbers still say they have been wasteful in front of goal and fortunate at the back in roughly equal measure: twenty-nine scored from 33.96 expected, nineteen conceded from 23.74 (this page's sum of the per-match cards, from Squawka, SI and Opta Analyst). Fifth place, where New Year's Day left them, is a goal-difference verdict rather than a performance one; Leeds are plus fifteen, Liverpool plus ten (ESPN). The defensive half of that ledger has been kept for six games without Van Dijk, and Iraola's team news makes a seventh likely (Liverpool FC).",
   "diagnosis": [
     {
       "label": "Two goals, one wobble",
@@ -1755,8 +1755,8 @@ export const FORM_TRENDS = {
     {
       "label": "Five goals short of fourth",
       "severity": "medium",
-      "source": "Card totals / Squawka / ESPN / Goal via Yahoo Sports",
-      "detail": "Twenty-nine league goals from 33.96 expected across eighteen cards (card totals; Squawka). Leeds' 3-1 over Everton put them on plus fifteen to Liverpool's plus ten, the margin by which Liverpool slipped to fifth on New Year's Day (ESPN; Goal via Yahoo Sports)."
+      "source": "Squawka / SI / Opta Analyst / ESPN / Goal via Yahoo Sports",
+      "detail": "Twenty-nine league goals from 33.96 expected, summed from the eighteen match cards below (Squawka; SI; Opta Analyst). Leeds' 3-1 over Everton put them on plus fifteen to Liverpool's plus ten, the margin by which Liverpool slipped to fifth on New Year's Day (ESPN; Goal via Yahoo Sports)."
     },
     {
       "label": "Wide runners, far post",

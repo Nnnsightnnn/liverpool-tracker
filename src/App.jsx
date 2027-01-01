@@ -606,9 +606,9 @@ function CoverView({ onJump }) {
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
               <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
-              the captain's pictures have a caption. Virgil van Dijk was filmed running at the training ground this morning; by the
-              afternoon Andoni Iraola had explained that he 'hasn't trained with us properly' and that playing Coventry, two and a
-              half days away, is 'very difficult'. The rest of the team news ran the other way. Barcola's limp at Villa Park was
+              the captain's pictures have a caption. Virgil van Dijk posted pictures of himself running on New Year's Day; by the
+              afternoon Andoni Iraola's team news had explained that he 'hasn't trained with us properly' and that playing Coventry
+              is 'very difficult'. The rest of the team news ran the other way. Barcola's limp at Villa Park was
               cramp in the calves, Gakpo 'has a chance', and Kerkez and Munoz are shaking off temperatures. Leeds, meanwhile, beat
               Everton and stepped over Liverpool into fourth. None of that is permanent: the game in hand is tomorrow, at home, against
               the seventeenth-placed side. A week of caution, and three o'clock to test it.
@@ -618,7 +618,7 @@ function CoverView({ onJump }) {
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: two and a half days for a captain; a manager who wants to end
+              five dispatches from the writers who never clock off: a captain not yet ready; a manager who wants to end
               January stronger; a cramp and two temperatures; Leeds over the line; and a lovely kid, slowly. Liverpool v Coventry
               in the Premier League kicks off at 3pm on Saturday 2 January, at Anfield.
             </p>
@@ -3829,7 +3829,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Two and a half days, and not enough.
+        Running again, but not yet ready.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
