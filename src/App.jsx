@@ -570,9 +570,9 @@ function CoverView({ onJump }) {
           fontFamily: T.serif, fontWeight: 400, fontSize: 24, lineHeight: 1.4,
           color: T.ivoryDim, maxWidth: "62ch", marginBottom: 48,
         }}>
-          The last evening of the year softens the bill from Villa Park: L'Équipe reports that Barcola's exit was severe cramp,
-          not damage to the calf, and that he should not be out for long, though he may be rested on Saturday. Liverpool are
-          fourth on thirty-three, and Coventry come to Anfield on Saturday at three.
+          New Year's Day opens the window and starts a clock on the captain: Van Dijk, filmed running with a ball at the
+          training ground, and Alisson are free from today to talk to clubs abroad, both contracts ending in June. Liverpool are
+          fourth on thirty-three, and Coventry, seventeenth, come to Anfield tomorrow at three.
         </p>
 
         <StatStrip stats={stats} />
@@ -605,21 +605,22 @@ function CoverView({ onJump }) {
               fontFamily: T.serif, fontSize: 22, lineHeight: 1.5, color: T.ivory,
               fontWeight: 400, marginBottom: 24, textWrap: "pretty",
             }}>
-              <span style={{ fontStyle: "italic", color: T.red }}>Tonight</span>{" "}
-              the picture of Bradley Barcola being helped from Villa Park has a kinder caption. L'Équipe, as relayed by CaughtOffside,
-              reports severe cramp with no damage to his calf and says he is not expected to be out for long; Eurosport and Tribuna
-              carried reassuring headlines of their own. No diagnosis has come from the club, and Barcola may still be rested
-              for Coventry, which leaves Ngumoha, Chiesa and Koumas as the wide players Iraola can count on while Gakpo and Munoz
-              recover. Coventry arrive on Saturday without Onyeka. The window opens at midnight, and the year closes with Liverpool
-              fourth. What read in the morning as a lasting injury reads by evening as a spasm.
+              <span style={{ fontStyle: "italic", color: T.red }}>Friday</span>{" "}
+              brings the new year and, with it, two kinds of deadline. On Instagram, Virgil van Dijk was running with a ball at
+              the AXA Training Centre, a picture rather than a bulletin, since the club has said nothing new about the knee. On
+              paper, he and Alisson became free this morning to agree moves abroad, because both contracts end in June. Neither
+              has said he wants to go, and Alisson said in November that he wanted to stay. Tomorrow's eleven is settled in the
+              previews, Szoboszlai at right-back and Ngumoha wide, because Barcola, Gakpo and Munoz are still doubts. Coventry
+              arrive seventeenth and without Onyeka. The window gives Liverpool a month to find a midfielder, and the calendar
+              six to keep a captain.
             </p>
             <p className="cover-letter-body" style={{
               fontFamily: T.serif, fontSize: 18, lineHeight: 1.6, color: T.ivoryDim,
               fontWeight: 400, textWrap: "pretty",
             }}>
               Inside, the squad as a roster, the standings live again, and
-              five dispatches from the writers who never clock off: a winger's scare downgraded to cramp; a wide department counted
-              again; a captain still waiting; a Coventry side rebuilding its midfield; and a year looked back on. Liverpool v Coventry
+              five dispatches from the writers who never clock off: a captain running again; two contracts in their final six
+              months; an eleven the previews agree on; a Monaco midfielder priced in euros; and a defender who came home. Liverpool v Coventry
               in the Premier League kicks off at 3pm on Saturday 2 January, at Anfield.
             </p>
           </div>
@@ -3829,7 +3830,7 @@ function Footer() {
         fontSize: 32, lineHeight: 1.2, color: T.ivory, maxWidth: "30ch",
         letterSpacing: "-0.01em",
       }}>
-        Cramp, not a calf, says Paris.
+        Six months left on the captain's clock.
       </div>
       <div style={{
         fontSize: 10, letterSpacing: "0.22em", textTransform: "uppercase",
