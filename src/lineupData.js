@@ -224,7 +224,7 @@ export const FORMATIONS = {
     // Sat 2 Jan (morning, matchday): ONE personnel change, Chiesa for Frimpong at RAM, as in The False 9's eleven updated at 4.08am; Barcola, Gakpo and Munoz (all 75 per cent) stay out.
     defaultXI: {
       GK: 1, // Alisson (started at Villa Park)
-      LB: 7, // Kerkez (ban served; in Premier League News Now's eleven)
+      LB: 7, // Kerkez (ban served; in The False 9's eleven)
       LCB: 29, // Araujo (late exit at Villa Park, no FPL flag)
       RCB: 11, // Jacquet (ninety minutes at Villa Park)
       RB: 15, // Szoboszlai (Premier League News Now's right-back)
@@ -416,7 +416,7 @@ export const PLAYER_EVIDENCE = {
   15:  "RB in both named XIs",
   17:  "Muscle · back ~30 Jan",
   18:  "Ten · between Ngumoha, Chiesa",
-  20:  "Pivot · every game since 22 Nov",
+  20:  "Pivot · every PL game since 22 Nov",
   22:  "75% · 'minor issue' · bench",
   23:  "The nine in every XI",
   24:  "Achilles · out",
@@ -429,7 +429,7 @@ export const PLAYER_EVIDENCE = {
   31:  "Bench · scored at Villa",
   32:  "Bench · ready to leave",
 }
-// Sat 26 Dec (evening): currently pointed at Aston Villa away, Wednesday 30 December, 8.15pm, after Hull 1-1 Liverpool; the historical notes below are kept for the record.
+// Currently pointed at Coventry at home, Saturday 2 January, 3pm (re-pointed Wed 30 Dec evening after Aston Villa 2-5 Liverpool); the historical notes below are kept for the record.
 // Default formation when entering the view: the 4-2-3-1 Iraola has used in every league game,
 // now pointed at Manchester City at home on Sunday 11 October, 4.30pm at Anfield. This is no
 // longer a predicted XI assembled from previews. It is the eleven that beat Bournemouth 1-0 on 20 September, confirmed by ESPN and the BBC: Alisson in goal, Van Dijk and Jacquet at centre-back,
@@ -768,7 +768,7 @@ export const SLOT_CONFIDENCE = {
 // ─── Per-slot rationale ────────────────────────────────────
 // The editorial note shown beneath each slot. Refreshed by the daily run. Re-pointed Sun Nov 8 (evening) at Manchester United at home after Crystal Palace 1-3 Liverpool, against the XI that started at Selhurst (ESPN). Re-pointed Sun Nov 1 (evening) at Fenerbahçe away (UCL) after Liverpool 0-1 Arsenal, against the Anfield XI. Re-pointed Wed Oct 28 (evening) at Arsenal at home after Liverpool 1-1 Chelsea (6-5 pens), against The False 9's and OG's XIs. Reviewed Tue Oct 27 (evening) for Chelsea after Iraola's press conference, against Rush The Kop's and The Hard Tackle's XIs; four personnel changes. Reviewed Tue Oct 27 (morning) for Chelsea against Sports Mole's and Goal's XIs; no personnel change. Re-pointed Sun Oct 25 (evening) at Chelsea in the Carabao Cup after Liverpool 2-0 Brighton, against The False 9's XI. Previously reviewed Sun Oct 25 (morning, matchday) for Brighton against Liverpool.com's 6am XI and Dave.sport's preview. Previously reviewed Sat Oct 24 (morning) for Brighton against Saturday's three predicted XIs (Sports Mole; The False 9; The Hard Tackle). Previously reviewed Fri Oct 23 (evening) for Brighton against Iraola's Friday press conference. Previously reviewed Fri Oct 23 (morning) for Brighton against the Evening Standard's predicted XI. Previously reviewed Thu Oct 22 (evening) for Brighton against Thursday's training reports (Sky Sports; Liverpool Echo). Previously reviewed Thu Oct 22 (morning) for Brighton against Brit Brief's preview and The False 9's FPL figures. Previously reviewed Wed Oct 21 (evening) for Brighton against Rush The Kop's injury list; no new preview. Previously reviewed Wed Oct 21 (morning) for Brighton after Iraola's explanations of Tuesday's selection; no new preview. Previously reviewed Tue Oct 20 (evening) for Brighton at home, after Liverpool 4-3 Villarreal, against Squawka's Brighton XI. Previously reviewed Mon Oct 19 (morning) for Villarreal against Sports Mole's Monday XI and The Stats Zone's preview. Previously reviewed Sun Oct 18 (evening) for Villarreal against Eurosport's and Sports Mole's evening XIs. Previously reviewed Sun Oct 18 (morning) for Villarreal. Previously reviewed Sat Oct 17 (evening), after Brentford 1-2 Liverpool, for Villarreal. Previously reviewed Sat Oct 17 (morning, matchday) against the Liverpool Echo's four XIs (Brit Brief) and The Football Faithful's preview.
 // Originally set Wed Sep 23 (evening) against the confirmed XI and player ratings from Bournemouth 0-1 Liverpool. The next
-// fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, was the target then; since Sat 26 Dec (evening) it is Aston Villa away, Wednesday 30 December, 8.15pm.
+// fixture, Manchester City at Anfield on Sunday 11 October at 4.30pm, was the target then; since Wed 30 Dec (evening) it is Coventry at home, Saturday 2 January, 3pm.
 export const SLOT_RATIONALE = {
   GK: "Sat Jan 2, morning - Alisson, in goal in The False 9's updated eleven and every other read this week (The False 9; Sports Mole). High.",
   LB: "Sat Jan 2, morning - Kerkez, back from his ban in The False 9's eleven but listed at 75 per cent for illness on its FPL table (The False 9). Medium.",

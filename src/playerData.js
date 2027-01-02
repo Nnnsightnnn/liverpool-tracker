@@ -172,7 +172,7 @@ export const PLAYERS = [
     ],
   },
   {
-    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 24, goals: 3, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-12-30", "2026-12-26", "2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Sat Jan 2, morning - In the pivot again in The False 9's eleven; by this page's record he has played every game since 22 November (The False 9).", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
+    id: 20, name: "Trey Nyoni", number: 42, position: "MID", nationality: "🏴󠁧󠁢󠁥󠁮󠁧󠁿 England", age: 19, appearances: 24, goals: 3, assists: 0, cleanSheets: null, xG: 0.2, tacklesPer90: 1.0, passCompletion: 84, progressiveCarries: 2.8, form: 6.0, status: "fit", recentPlayedDates: ["2026-12-30", "2026-12-26", "2026-12-19", "2026-12-16", "2026-12-12", "2026-12-05", "2026-12-02", "2026-11-29", "2026-11-22", "2026-09-15"], injuryNote: "Sat Jan 2, morning - In the pivot again in The False 9's eleven; by this page's record he has played every league game since 22 November (The False 9).", image: "https://backend.liverpoolfc.com/sites/default/files/styles/xs/public/2025-08/trey-nyoni-2025-26-bodyshot_c04372ac9100f85a5647a0cd12e323c0.webp?itok=nTrwzG0A",
     physical: { height: 178, weight: 68, pace: 74, acceleration: 76, sprintSpeed: 72 },
     career: [
       { years: "2020-2023", club: "Leicester City Academy", fee: null, type: "youth" },
@@ -1518,7 +1518,7 @@ export const DISPATCHES = [
     "byline": "Squawka",
     "dateline": "Coventry · 2 January",
     "category": "Football News",
-    "body": "Frank Lampard brings a side that has not won in four league games, beaten 6-0 at home by Villa, held at Bournemouth, and then beaten 3-1 twice in four days by Chelsea and Brentford (Squawka). Frank Onyeka's second yellow against Brentford costs them their holding midfielder, and The False 9's Coventry eleven fills the gap with Torp beside Grimes (The False 9). The better news for Lampard is Jack Rudoni, back from a shoulder problem and scorer against Brentford (The False 9). He has made thirty-four chances this season by Squawka's count, the one Coventry number Liverpool's makeshift right side has to watch (Squawka)."
+    "body": "Frank Lampard brings a side that has not won in four league games, beaten 6-0 at home by Villa, held at Bournemouth, and then beaten 3-1 twice in three days by Chelsea and Brentford (Squawka). Frank Onyeka's second yellow against Brentford costs them their holding midfielder, and The False 9's Coventry eleven fills the gap with Torp beside Grimes (The False 9). The better news for Lampard is Jack Rudoni, back from a shoulder problem and scorer against Brentford (The False 9). He has made thirty-four chances this season by Squawka's count, the one Coventry number Liverpool's makeshift right side has to watch (Squawka)."
   }
 ];
 export const NEWS_DIGEST = {
@@ -1573,7 +1573,7 @@ export const NEWS_DIGEST = {
     {
       "title": "Coventry Four Without A League Win (Squawka, this week)",
       "category": "matches",
-      "detail": "Per Squawka's preview this week: 0-6 at home to Villa, 1-1 at Bournemouth, then 1-3 at home to Chelsea and Brentford in four days (Squawka)."
+      "detail": "Per Squawka's preview this week: 0-6 at home to Villa, 1-1 at Bournemouth, then 1-3 at home to Chelsea and Brentford in three days (Squawka)."
     }
   ],
   "sources": [
@@ -1617,7 +1617,7 @@ export const OPPOSITION = {
   "manager": "Frank Lampard (Coventry Telegraph; Dave.sport)",
   "formation": "4-2-3-1 in The False 9's and Squawka's predicted elevens (The False 9; Squawka)",
   "leaguePosition": 17,
-  "summary": "Lampard's Coventry reach Anfield this afternoon four league games without a win, beaten 6-0 at home by Villa and 3-1 at home twice in four days by Chelsea and Brentford, with a draw at Bournemouth in between (Squawka). They are seventeenth on sixteen, three points clear of the bottom three, with nineteen scored and forty conceded in eighteen (ESPN; Squawka). Onyeka is suspended after his second yellow against Brentford, and Eccles, Wright and Awoniyi are out, but Jack Rudoni is back from a shoulder problem and scored on Wednesday (The False 9). Lampard's pre-Liverpool press conference, covering transfers, Simms and Tchaouna, could not be read this run (Coventry Telegraph). No ruling, sanction, sacking or takeover story about Coventry surfaced in this morning's searches, and Squawka's model, last updated on 31 December, gives Liverpool 71 per cent (Squawka).",
+  "summary": "Lampard's Coventry reach Anfield this afternoon four league games without a win, beaten 6-0 at home by Villa and 3-1 at home twice in three days by Chelsea and Brentford, with a draw at Bournemouth in between (Squawka). They are seventeenth on sixteen, three points clear of the bottom three, with nineteen scored and forty conceded in eighteen (ESPN; Squawka). Onyeka is suspended after his second yellow against Brentford, and Eccles, Wright and Awoniyi are out, but Jack Rudoni is back from a shoulder problem and scored on Wednesday (The False 9). Lampard's pre-Liverpool press conference, covering transfers, Simms and Tchaouna, could not be read this run (Coventry Telegraph). No ruling, sanction, sacking or takeover story about Coventry surfaced in this morning's searches, and Squawka's model, last updated on 31 December, gives Liverpool 71 per cent (Squawka).",
   "shape": "The False 9's Coventry 4-2-3-1 fills Onyeka's place with Torp beside Grimes, with Sakamoto, Rudoni and Gboho behind Thomas-Asante (The False 9). Squawka's version, last modified on Thursday, had Onyeka in the pivot and Gboho and Sakamoto on opposite flanks (Squawka). Either way the side is built to get the ball to Rudoni, five league goals, three assists and thirty-four chances created by Squawka's count (Squawka).",
   "keyPlayers": [
     {
